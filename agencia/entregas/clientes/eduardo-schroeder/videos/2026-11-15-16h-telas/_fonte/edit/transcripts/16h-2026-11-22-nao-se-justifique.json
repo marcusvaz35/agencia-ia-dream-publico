@@ -1,0 +1,611 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-22-nao-se-justifique.mp4",
+  "source_sig": "54113193:1794748028720000000",
+  "stem": "16h-2026-11-22-nao-se-justifique",
+  "duration": 35.46,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Quando",
+      "start": 0.0,
+      "end": 0.28,
+      "prob": 0.867
+    },
+    {
+      "text": "você",
+      "start": 0.28,
+      "end": 0.56,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 0.56,
+      "end": 0.76,
+      "prob": 1.0
+    },
+    {
+      "text": "justifica,",
+      "start": 0.76,
+      "end": 1.44,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 1.62,
+      "end": 1.76,
+      "prob": 1.0
+    },
+    {
+      "text": "revela",
+      "start": 1.76,
+      "end": 2.22,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 2.22,
+      "end": 2.32,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 2.32,
+      "end": 2.42,
+      "prob": 1.0
+    },
+    {
+      "text": "ponto",
+      "start": 2.42,
+      "end": 2.68,
+      "prob": 1.0
+    },
+    {
+      "text": "fraco.",
+      "start": 2.68,
+      "end": 3.22,
+      "prob": 1.0
+    },
+    {
+      "text": "Quando",
+      "start": 3.619,
+      "end": 3.76,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 3.76,
+      "end": 4.02,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 4.02,
+      "end": 4.18,
+      "prob": 1.0
+    },
+    {
+      "text": "defende,",
+      "start": 4.18,
+      "end": 4.68,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 4.86,
+      "end": 4.98,
+      "prob": 1.0
+    },
+    {
+      "text": "revela",
+      "start": 4.98,
+      "end": 5.44,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 5.44,
+      "end": 5.54,
+      "prob": 1.0
+    },
+    {
+      "text": "aquilo",
+      "start": 5.54,
+      "end": 5.78,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 5.78,
+      "end": 5.94,
+      "prob": 1.0
+    },
+    {
+      "text": "feriu.",
+      "start": 5.94,
+      "end": 6.34,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 6.54,
+      "end": 6.88,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 6.88,
+      "end": 7.08,
+      "prob": 0.898
+    },
+    {
+      "text": "gente",
+      "start": 7.08,
+      "end": 7.24,
+      "prob": 1.0
+    },
+    {
+      "text": "permanece",
+      "start": 7.24,
+      "end": 8.06,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 8.06,
+      "end": 8.3,
+      "prob": 1.0
+    },
+    {
+      "text": "paz,",
+      "start": 8.3,
+      "end": 8.8,
+      "prob": 1.0
+    },
+    {
+      "text": "derramando",
+      "start": 9.04,
+      "end": 9.82,
+      "prob": 1.0
+    },
+    {
+      "text": "as",
+      "start": 9.82,
+      "end": 10.0,
+      "prob": 1.0
+    },
+    {
+      "text": "nossas",
+      "start": 10.0,
+      "end": 10.28,
+      "prob": 1.0
+    },
+    {
+      "text": "orações",
+      "start": 10.28,
+      "end": 11.0,
+      "prob": 1.0
+    },
+    {
+      "text": "aos",
+      "start": 11.417,
+      "end": 11.58,
+      "prob": 0.861
+    },
+    {
+      "text": "pés",
+      "start": 11.58,
+      "end": 11.96,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 11.96,
+      "end": 12.12,
+      "prob": 1.0
+    },
+    {
+      "text": "Senhor,",
+      "start": 12.12,
+      "end": 12.46,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 12.46,
+      "end": 12.72,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 12.72,
+      "end": 12.84,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 12.84,
+      "end": 13.04,
+      "prob": 1.0
+    },
+    {
+      "text": "único",
+      "start": 13.04,
+      "end": 13.52,
+      "prob": 0.997
+    },
+    {
+      "text": "que",
+      "start": 13.52,
+      "end": 13.8,
+      "prob": 0.995
+    },
+    {
+      "text": "nos",
+      "start": 13.8,
+      "end": 14.08,
+      "prob": 1.0
+    },
+    {
+      "text": "justifica.",
+      "start": 14.08,
+      "end": 14.96,
+      "prob": 1.0
+    },
+    {
+      "text": "Com",
+      "start": 15.449,
+      "end": 15.665,
+      "prob": 0.744
+    },
+    {
+      "text": "excelência,",
+      "start": 15.665,
+      "end": 16.865,
+      "prob": 0.998
+    },
+    {
+      "text": "confiando",
+      "start": 17.065,
+      "end": 17.925,
+      "prob": 0.995
+    },
+    {
+      "text": "que",
+      "start": 17.925,
+      "end": 18.185,
+      "prob": 0.995
+    },
+    {
+      "text": "o",
+      "start": 18.185,
+      "end": 18.365,
+      "prob": 1.0
+    },
+    {
+      "text": "Senhor",
+      "start": 18.365,
+      "end": 18.685,
+      "prob": 0.953
+    },
+    {
+      "text": "do",
+      "start": 18.685,
+      "end": 18.945,
+      "prob": 1.0
+    },
+    {
+      "text": "tempo",
+      "start": 18.945,
+      "end": 19.445,
+      "prob": 0.922
+    },
+    {
+      "text": "fará",
+      "start": 19.445,
+      "end": 19.905,
+      "prob": 0.994
+    },
+    {
+      "text": "as",
+      "start": 19.905,
+      "end": 20.125,
+      "prob": 0.998
+    },
+    {
+      "text": "coisas",
+      "start": 20.125,
+      "end": 20.545,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 20.545,
+      "end": 21.005,
+      "prob": 0.986
+    },
+    {
+      "text": "colocarem",
+      "start": 21.005,
+      "end": 21.805,
+      "prob": 0.999
+    },
+    {
+      "text": "no",
+      "start": 21.805,
+      "end": 22.225,
+      "prob": 1.0
+    },
+    {
+      "text": "devido",
+      "start": 22.225,
+      "end": 22.605,
+      "prob": 1.0
+    },
+    {
+      "text": "lugar.",
+      "start": 22.605,
+      "end": 22.925,
+      "prob": 1.0
+    },
+    {
+      "text": "Você",
+      "start": 23.245,
+      "end": 23.565,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 23.565,
+      "end": 23.705,
+      "prob": 1.0
+    },
+    {
+      "text": "gasta",
+      "start": 23.705,
+      "end": 23.985,
+      "prob": 1.0
+    },
+    {
+      "text": "tempo",
+      "start": 23.985,
+      "end": 24.265,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 24.265,
+      "end": 24.425,
+      "prob": 1.0
+    },
+    {
+      "text": "justificando,",
+      "start": 24.425,
+      "end": 25.125,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 25.305,
+      "end": 25.425,
+      "prob": 0.999
+    },
+    {
+      "text": "continua",
+      "start": 25.425,
+      "end": 25.965,
+      "prob": 1.0
+    },
+    {
+      "text": "construindo",
+      "start": 25.965,
+      "end": 26.605,
+      "prob": 1.0
+    },
+    {
+      "text": "aquilo",
+      "start": 26.605,
+      "end": 26.885,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 26.885,
+      "end": 27.065,
+      "prob": 1.0
+    },
+    {
+      "text": "Deus",
+      "start": 27.065,
+      "end": 27.325,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 27.325,
+      "end": 27.485,
+      "prob": 0.999
+    },
+    {
+      "text": "chamou",
+      "start": 27.485,
+      "end": 27.905,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 27.905,
+      "end": 28.445,
+      "prob": 0.677
+    },
+    {
+      "text": "fazer",
+      "start": 28.445,
+      "end": 28.965,
+      "prob": 1.0
+    },
+    {
+      "text": "até",
+      "start": 28.965,
+      "end": 29.265,
+      "prob": 0.964
+    },
+    {
+      "text": "que",
+      "start": 29.265,
+      "end": 29.465,
+      "prob": 1.0
+    },
+    {
+      "text": "aquilo",
+      "start": 29.465,
+      "end": 29.785,
+      "prob": 1.0
+    },
+    {
+      "text": "fique",
+      "start": 29.785,
+      "end": 30.085,
+      "prob": 1.0
+    },
+    {
+      "text": "pronto",
+      "start": 30.085,
+      "end": 30.645,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 30.645,
+      "end": 31.125,
+      "prob": 0.5
+    },
+    {
+      "text": "que",
+      "start": 31.125,
+      "end": 31.245,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 31.245,
+      "end": 31.345,
+      "prob": 1.0
+    },
+    {
+      "text": "nome",
+      "start": 31.345,
+      "end": 31.585,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 31.585,
+      "end": 31.785,
+      "prob": 1.0
+    },
+    {
+      "text": "Senhor",
+      "start": 31.785,
+      "end": 32.065,
+      "prob": 1.0
+    },
+    {
+      "text": "seja",
+      "start": 32.065,
+      "end": 32.405,
+      "prob": 1.0
+    },
+    {
+      "text": "glorificado",
+      "start": 32.405,
+      "end": 33.165,
+      "prob": 1.0
+    },
+    {
+      "text": "através",
+      "start": 33.165,
+      "end": 33.545,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 33.545,
+      "end": 33.905,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 33.905,
+      "end": 34.265,
+      "prob": 0.999
+    },
+    {
+      "text": "vida.",
+      "start": 34.265,
+      "end": 35.145,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.22,
+      "text": "Quando você se justifica, você revela o seu ponto fraco."
+    },
+    {
+      "start": 3.619,
+      "end": 6.34,
+      "text": "Quando você se defende, você revela que aquilo te feriu."
+    },
+    {
+      "start": 6.54,
+      "end": 12.46,
+      "text": "Então a gente permanece em paz, derramando as nossas orações aos pés do Senhor,"
+    },
+    {
+      "start": 12.46,
+      "end": 14.96,
+      "text": "que é o único que nos justifica."
+    },
+    {
+      "start": 15.449,
+      "end": 22.925,
+      "text": "Com excelência, confiando que o Senhor do tempo fará as coisas se colocarem no devido lugar."
+    },
+    {
+      "start": 23.245,
+      "end": 30.645,
+      "text": "Você não gasta tempo se justificando, você continua construindo aquilo que Deus te chamou para fazer até que aquilo fique pronto"
+    },
+    {
+      "start": 30.645,
+      "end": 35.145,
+      "text": "e que o nome do Senhor seja glorificado através da sua vida."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.8,
+      -16.8
+    ],
+    "mix_db": -16.9,
+    "used": "mix",
+    "noise_db": -18.6,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 3
+  },
+  "timing": {
+    "audio_s": 0.34,
+    "whisper_s": 4.01,
+    "total_s": 4.35
+  },
+  "voz_s": 34.42
+}

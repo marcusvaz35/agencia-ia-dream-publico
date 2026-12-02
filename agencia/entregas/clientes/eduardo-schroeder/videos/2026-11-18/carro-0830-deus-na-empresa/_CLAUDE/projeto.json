@@ -1,0 +1,65 @@
+{
+ "projeto": "2026-11-18_carro-0830-deus-na-empresa",
+ "perfil": "agencia",
+ "tipo": "carro",
+ "cliente": "eduardo-schroeder",
+ "criado": "2026-11-17",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "concluido",
+  "motion_mapa": "nao_precisa",
+  "assets": "nao_precisa",
+  "motion_render": "nao_precisa",
+  "camera": "nao_precisa",
+  "sfx": "nao_precisa",
+  "entrega": "aguardando_ceo"
+ },
+ "pendencias": [],
+ "midia": {
+  "arquivo": "/Users/marcusbrito/Movies/agencia-carro/IMG_3097/IMG_3097-sdr.mp4",
+  "duracao": 74.868,
+  "tem_audio": true,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 60.0,
+  "codec": "h264",
+  "color_transfer": "bt709",
+  "vfr": false,
+  "alertas": []
+ },
+ "transcricao": {
+  "palavras": "_CLAUDE/transcricao/palavras.json",
+  "frases": "_CLAUDE/transcricao/frases.txt",
+  "n_palavras": 188,
+  "n_frases": 11,
+  "silencios": [],
+  "buracos_para_retranscrever": [],
+  "modelo": "ggml-large-v3-turbo-q5_0.bin"
+ },
+ "notas_edicao": [],
+ "cortes": {
+  "versao": 1,
+  "arquivo": "Renders/carro-0830-deus-na-empresa_corte_v01.mp4",
+  "leve": "Renders/carro-0830-deus-na-empresa_corte_v01-leve.mp4",
+  "duracao": 66.2,
+  "gancho": {
+   "palavras": [
+    59,
+    85
+   ],
+   "texto": "Qual foi o momento que você achou que a história que você escreve é maior do que a história que ele já escreveu para a sua vida?",
+   "headline": "Sua história é maior que a que Deus escreveu?"
+  },
+  "ordem": "original, com o gancho trazido para o início (sem repetir)",
+  "muletas_cortadas": [
+   25,
+   86,
+   96,
+   151
+  ],
+  "plano": "_CLAUDE/plano-carro.json (cópia do plano usado; original em ~/Movies/agencia-carro/IMG_3097/plano.json)",
+  "portao": "PASSOU: sem quadro preto, sem respiro ≥ 0,25 s, texto dentro da zona segura; −14,7 LUFS, pico −1,3 dBTP",
+  "baseado_em_corte": 1
+ }
+}

@@ -1,0 +1,13 @@
+
+[00:00:00.000 --> 00:00:02.500]   Esses são os 5 conectores mais poderosos do cloud.
+[00:00:02.900 --> 00:00:08.560]   O número 1 é o perplexity, que dá para o cloud acesso a um dos mecanismos de pesquisa mais fortes que existe.
+[00:00:08.860 --> 00:00:14.840]   Então você consegue fazer uma pesquisa profunda sobre qualquer assunto e puxar a informação em tempo real da internet inteira.
+[00:00:15.200 --> 00:00:18.580]   O número 2 é o firecrawl, que faz o cloud enxergar a internet.
+[00:00:18.980 --> 00:00:25.700]   Então ele consegue copiar qualquer site, puxar a identidade visual inteira de uma marca e até fazer pesquisas de concorrente por você na hora.
+[00:00:25.700 --> 00:00:30.040]   O número 3 é o posthog, que transforma o cloud no seu detetive particular.
+[00:00:30.540 --> 00:00:35.360]   Ele acha bug, mostra onde você está perdendo o cliente e ainda diz o que melhorar no seu site.
+[00:00:35.660 --> 00:00:38.860]   O número 4 é o playwright, que te dá mãos para o cloud.
+[00:00:39.160 --> 00:00:45.560]   Então ele controla o seu navegador, preenche o formulário, testa site e usa até ferramentas que não tem conexão com o IA.
+[00:00:45.840 --> 00:00:50.200]   E o número 5 é o composer, que conecta o cloud em todos os aplicativos que você usa.
+[00:00:50.460 --> 00:00:54.280]   Então em vez de perder tempo instalando um por um, você conecta tudo de uma vez só.
+[00:00:54.280 --> 00:00:59.560]   Se você quer o prompt, que configura todos eles de uma vez, comenta conectores que eu te mando aqui embaixo.

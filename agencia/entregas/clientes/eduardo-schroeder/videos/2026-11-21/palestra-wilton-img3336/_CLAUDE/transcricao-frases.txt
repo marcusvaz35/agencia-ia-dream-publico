@@ -1,0 +1,19 @@
+#0-22 (1.0s) Eu quero ter certeza no hoje, dos passos e do resultado que esse passo de hoje vai dar daqui dois anos, três anos.
+#23-30 (7.4s) Você não vai conseguir ter certeza disso nunca.
+#31-40 (10.3s) Isso não é só pra negócios, isso é pra vida.
+#41-52 (14.0s) Então, mas tem um passo que eu consigo ter certeza, o próximo.
+#53-56 (17.1s) Eu brinco sobre isso.
+#57-64 (18.4s) A gente tem na empresa um avião próprio.
+#65-78 (21.1s) Hoje eu vou no Brasil, de um lado pro outro, no nosso avião próprio.
+#79-106 (25.1s) Quando eu decolo de Varginha, porque eu moro em Varginha, no sul de Minas, e o nosso escritório fica em Varginha e no Favir, onde o Eduardo fica
+#107-114 (31.4s) também, em São Paulo, nós temos três escritórios.
+#115-128 (34.6s) Quando eu decolo de Varginha, eu coloco a prova do avião para o destino.
+#129-136 (39.8s) Mas eu {não} {estou} {enxergando} {o} {destino,} {cara.}
+#137-141 (43.0s) {Não} {estou} enxergando o destino.
+#142-167 (44.9s) Eu sei {que} {eu} {vou} {para} {lá,} {só} que eu vou voar, milha e milha, sem mesmo ver o destino, mas eu quero ir para lá.
+#168-187 (56.8s) Porém, no meio do caminho, eu posso ter uma tempestade, e talvez eu precise desviar e pousar em outro aeroporto.
+#188-199 (63.7s) Mas eu vou conseguir chegar, mesmo que eu precise fazer um desvio.
+#200-206 (68.2s) Mas eu não consigo enxergar o caminho.
+
+[entre colchetes] = cortado automaticamente (muleta ou começo falso repetido)
+{entre chaves} = talvez repetição/correção — decidir (cortar_extra) ou deixar

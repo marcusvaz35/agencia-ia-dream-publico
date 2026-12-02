@@ -1,0 +1,29 @@
+{
+ "minerado": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-03-tubaroes-equipe/_fonte/minerado-marca-borrada.mp4",
+ "minerado_original": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-03-tubaroes-equipe/_fonte/minerado.mp4",
+ "obs": "minerado-marca-borrada.mp4 = cópia do original com a marca do podcast (TV ao fundo) desfocada só nos planos abertos (20,14-20,44 s e 46,07-50,10 s); o borrar da ferramenta vale para o vídeo todo e cobriria o rosto dela",
+ "faixas": [
+  [
+   0.0,
+   72.33
+  ]
+ ],
+ "gancho": "G33",
+ "topo": {
+  "modo": "encaixe",
+  "ya": 120,
+  "yb": 1260
+ },
+ "borrar": [],
+ "gancho_y": 360,
+ "minerado_sem_legenda": [],
+ "reacao_ini": 0,
+ "reacao_y": 940,
+ "reacao_zoom": 1.15,
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-03-tubaroes-equipe/react-tubaroes-equipe_v02.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/react/build-hl-03",
+ "headline": {
+  "texto": "Tratar todo mundo igual não é justo",
+  "de_minerado": 4.9
+ }
+}

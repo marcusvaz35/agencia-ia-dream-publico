@@ -1,0 +1,6 @@
+[0:a]highpass=f=75,acompressor=threshold=-22dB:ratio=2.2:attack=8:release=180:makeup=1.5,apad=whole_dur=172.500,asplit=2[voz][chave];
+[1:a]aformat=sample_rates=48000:channel_layouts=stereo[fx];
+[2:a]atrim=0:172.500,asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume=eval=frame:volume='if(lt(t,170.40),0.115,0.115+min((t-170.40)/0.5,1)*0.33)',afade=t=in:st=0:d=1.2,afade=t=out:st=171.20:d=1.3[mus0];
+[mus0][chave]sidechaincompress=threshold=0.04:ratio=3:attack=40:release=450:makeup=1[mus];
+[voz][fx][mus]amix=inputs=3:normalize=0:duration=first[mix0];
+[mix0]atrim=0:172.500,loudnorm=I=-14:TP=-1.5:LRA=11[a]

@@ -1,0 +1,75 @@
+{
+  "created_at": "2026-11-20T13:53:17-03:00",
+  "edit_dir": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/edit",
+  "videos": [
+    {
+      "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/IMG_3262-sdr.mp4",
+      "stem": "IMG_3262-sdr",
+      "duration": 235.63,
+      "regions": "regions",
+      "noise_from": "pausas",
+      "pause_seconds": 21.14,
+      "noise_db": -51.6,
+      "speech_db": -24.9,
+      "snr_db": 26.6,
+      "level": "leve",
+      "advice": "ruído leve",
+      "suggest": "leve",
+      "voz": {
+        "saturacao": {
+          "level": "possivel",
+          "peak_dbfs": 0.51,
+          "ceiling_dbfs": -6.0,
+          "pileup": 1.0,
+          "near_ceiling_fraction": 0.00153,
+          "moments": 104,
+          "moment_times": [
+            0.39,
+            0.88,
+            2.14,
+            3.02,
+            3.16,
+            3.47,
+            7.29,
+            7.46,
+            8.43,
+            16.56,
+            17.39,
+            17.54
+          ],
+          "plateaus": 0,
+          "over_full_scale": 692,
+          "over_moments": 7,
+          "speech_s": 161.71
+        },
+        "eco": {
+          "level": "nao",
+          "rt60_s": 0.215,
+          "offsets": 45,
+          "worst_times": [
+            120.73,
+            84.82,
+            58.72,
+            78.27,
+            16.75
+          ],
+          "floor_db": -52.2,
+          "repeticao": {
+            "z": 11.3,
+            "atraso_s": 0.069,
+            "janelas": 880
+          }
+        }
+      }
+    }
+  ],
+  "recommendation": {
+    "suggest": "leve",
+    "worst": "IMG_3262-sdr",
+    "text": "Recomendação: ofereça Remover ruído de fundo Leve (o pior é IMG_3262-sdr, diferença de 27 dB entre voz e fundo)."
+  },
+  "thresholds_db": {
+    "limpo": 30,
+    "leve": 20
+  }
+}

@@ -1,0 +1,804 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-26-94-anos-conselho.mp4",
+  "source_sig": "60208770:1794748160300000000",
+  "stem": "16h-2026-11-26-94-anos-conselho",
+  "duration": 39.967,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Eu",
+      "start": 0.0,
+      "end": 0.12,
+      "prob": 0.964
+    },
+    {
+      "text": "tenho",
+      "start": 0.12,
+      "end": 0.3,
+      "prob": 1.0
+    },
+    {
+      "text": "94",
+      "start": 0.3,
+      "end": 0.7,
+      "prob": 0.999
+    },
+    {
+      "text": "anos.",
+      "start": 0.7,
+      "end": 1.36,
+      "prob": 1.0
+    },
+    {
+      "text": "Durante",
+      "start": 1.46,
+      "end": 1.76,
+      "prob": 0.997
+    },
+    {
+      "text": "toda",
+      "start": 1.76,
+      "end": 1.92,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 1.92,
+      "end": 2.06,
+      "prob": 1.0
+    },
+    {
+      "text": "vida,",
+      "start": 2.06,
+      "end": 2.16,
+      "prob": 1.0
+    },
+    {
+      "text": "qual",
+      "start": 2.22,
+      "end": 2.3,
+      "prob": 1.0
+    },
+    {
+      "text": "foi",
+      "start": 2.3,
+      "end": 2.42,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 2.42,
+      "end": 2.5,
+      "prob": 0.987
+    },
+    {
+      "text": "maior",
+      "start": 2.5,
+      "end": 2.66,
+      "prob": 1.0
+    },
+    {
+      "text": "aprendizado",
+      "start": 2.66,
+      "end": 3.12,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 3.12,
+      "end": 3.3,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 3.3,
+      "end": 3.38,
+      "prob": 0.98
+    },
+    {
+      "text": "senhora",
+      "start": 3.38,
+      "end": 3.56,
+      "prob": 0.988
+    },
+    {
+      "text": "teve?",
+      "start": 3.56,
+      "end": 3.78,
+      "prob": 0.997
+    },
+    {
+      "text": "Todas",
+      "start": 4.0,
+      "end": 4.38,
+      "prob": 0.965
+    },
+    {
+      "text": "nós",
+      "start": 4.38,
+      "end": 4.9,
+      "prob": 0.982
+    },
+    {
+      "text": "temos",
+      "start": 4.9,
+      "end": 5.4,
+      "prob": 1.0
+    },
+    {
+      "text": "alegrias",
+      "start": 5.4,
+      "end": 6.04,
+      "prob": 0.999
+    },
+    {
+      "text": "e",
+      "start": 6.04,
+      "end": 6.24,
+      "prob": 1.0
+    },
+    {
+      "text": "tristezas",
+      "start": 6.24,
+      "end": 6.72,
+      "prob": 0.925
+    },
+    {
+      "text": "ao",
+      "start": 6.72,
+      "end": 6.88,
+      "prob": 1.0
+    },
+    {
+      "text": "longo",
+      "start": 6.88,
+      "end": 7.08,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 7.08,
+      "end": 7.24,
+      "prob": 1.0
+    },
+    {
+      "text": "vida.",
+      "start": 7.24,
+      "end": 7.58,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 7.64,
+      "end": 7.84,
+      "prob": 0.542
+    },
+    {
+      "text": "considero",
+      "start": 7.84,
+      "end": 8.96,
+      "prob": 0.769
+    },
+    {
+      "text": "uma",
+      "start": 8.96,
+      "end": 9.26,
+      "prob": 0.996
+    },
+    {
+      "text": "pessoa",
+      "start": 9.26,
+      "end": 9.72,
+      "prob": 1.0
+    },
+    {
+      "text": "feliz",
+      "start": 9.72,
+      "end": 10.34,
+      "prob": 0.995
+    },
+    {
+      "text": "com",
+      "start": 10.34,
+      "end": 11.5,
+      "prob": 0.879
+    },
+    {
+      "text": "os",
+      "start": 11.5,
+      "end": 12.08,
+      "prob": 0.999
+    },
+    {
+      "text": "acontecimentos",
+      "start": 12.08,
+      "end": 12.78,
+      "prob": 1.0
+    },
+    {
+      "text": "normais",
+      "start": 12.78,
+      "end": 13.22,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 13.22,
+      "end": 13.34,
+      "prob": 0.938
+    },
+    {
+      "text": "vida",
+      "start": 13.34,
+      "end": 13.64,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 13.64,
+      "end": 13.78,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 13.78,
+      "end": 13.9,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoa.",
+      "start": 13.9,
+      "end": 14.38,
+      "prob": 1.0
+    },
+    {
+      "text": "Uma",
+      "start": 15.42,
+      "end": 15.8,
+      "prob": 0.932
+    },
+    {
+      "text": "velhice",
+      "start": 15.8,
+      "end": 16.18,
+      "prob": 0.956
+    },
+    {
+      "text": "agradável.",
+      "start": 16.18,
+      "end": 16.686,
+      "prob": 0.999
+    },
+    {
+      "text": "Se",
+      "start": 17.004,
+      "end": 17.08,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 17.08,
+      "end": 17.14,
+      "prob": 1.0
+    },
+    {
+      "text": "senhora",
+      "start": 17.14,
+      "end": 17.28,
+      "prob": 1.0
+    },
+    {
+      "text": "pudesse",
+      "start": 17.28,
+      "end": 17.58,
+      "prob": 0.999
+    },
+    {
+      "text": "dar",
+      "start": 17.58,
+      "end": 17.7,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 17.7,
+      "end": 17.78,
+      "prob": 1.0
+    },
+    {
+      "text": "conselho",
+      "start": 17.78,
+      "end": 18.2,
+      "prob": 1.0
+    },
+    {
+      "text": "hoje",
+      "start": 18.2,
+      "end": 18.36,
+      "prob": 0.997
+    },
+    {
+      "text": "para",
+      "start": 18.36,
+      "end": 18.5,
+      "prob": 0.882
+    },
+    {
+      "text": "os",
+      "start": 18.5,
+      "end": 18.58,
+      "prob": 1.0
+    },
+    {
+      "text": "jovens",
+      "start": 18.58,
+      "end": 18.84,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 18.84,
+      "end": 18.96,
+      "prob": 1.0
+    },
+    {
+      "text": "estão",
+      "start": 18.96,
+      "end": 19.08,
+      "prob": 1.0
+    },
+    {
+      "text": "nos",
+      "start": 19.08,
+      "end": 19.24,
+      "prob": 1.0
+    },
+    {
+      "text": "assistindo,",
+      "start": 19.24,
+      "end": 19.76,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 19.84,
+      "end": 19.9,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 19.9,
+      "end": 19.94,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 19.94,
+      "end": 20.04,
+      "prob": 0.999
+    },
+    {
+      "text": "senhora",
+      "start": 20.04,
+      "end": 20.24,
+      "prob": 1.0
+    },
+    {
+      "text": "daria",
+      "start": 20.24,
+      "end": 20.54,
+      "prob": 0.984
+    },
+    {
+      "text": "de",
+      "start": 20.54,
+      "end": 20.62,
+      "prob": 0.978
+    },
+    {
+      "text": "conselho?",
+      "start": 20.62,
+      "end": 21.06,
+      "prob": 0.996
+    },
+    {
+      "text": "A",
+      "start": 21.16,
+      "end": 21.3,
+      "prob": 0.999
+    },
+    {
+      "text": "gente",
+      "start": 21.3,
+      "end": 21.46,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa",
+      "start": 21.46,
+      "end": 21.88,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 21.88,
+      "end": 22.3,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 22.3,
+      "end": 22.5,
+      "prob": 0.996
+    },
+    {
+      "text": "certa",
+      "start": 22.5,
+      "end": 22.82,
+      "prob": 1.0
+    },
+    {
+      "text": "tolerância",
+      "start": 22.82,
+      "end": 23.62,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 23.62,
+      "end": 23.78,
+      "prob": 1.0
+    },
+    {
+      "text": "flexibilidade",
+      "start": 23.78,
+      "end": 24.4,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 24.4,
+      "end": 24.54,
+      "prob": 0.644
+    },
+    {
+      "text": "se",
+      "start": 24.54,
+      "end": 24.62,
+      "prob": 0.981
+    },
+    {
+      "text": "adaptar",
+      "start": 24.62,
+      "end": 25.02,
+      "prob": 1.0
+    },
+    {
+      "text": "ao",
+      "start": 25.02,
+      "end": 25.1,
+      "prob": 0.966
+    },
+    {
+      "text": "que",
+      "start": 25.1,
+      "end": 25.18,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 25.18,
+      "end": 25.3,
+      "prob": 0.998
+    },
+    {
+      "text": "acontecendo.",
+      "start": 25.3,
+      "end": 25.82,
+      "prob": 0.976
+    },
+    {
+      "text": "Você",
+      "start": 26.02,
+      "end": 26.36,
+      "prob": 0.61
+    },
+    {
+      "text": "observa",
+      "start": 26.36,
+      "end": 26.86,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 26.86,
+      "end": 26.96,
+      "prob": 0.904
+    },
+    {
+      "text": "nosso",
+      "start": 26.96,
+      "end": 27.1,
+      "prob": 1.0
+    },
+    {
+      "text": "país.",
+      "start": 27.1,
+      "end": 27.44,
+      "prob": 1.0
+    },
+    {
+      "text": "O",
+      "start": 27.725,
+      "end": 27.725,
+      "prob": 0.104
+    },
+    {
+      "text": "que",
+      "start": 27.725,
+      "end": 27.805,
+      "prob": 0.942
+    },
+    {
+      "text": "tem",
+      "start": 27.805,
+      "end": 27.905,
+      "prob": 0.949
+    },
+    {
+      "text": "mudado,",
+      "start": 27.905,
+      "end": 28.525,
+      "prob": 0.997
+    },
+    {
+      "text": "tem",
+      "start": 28.665,
+      "end": 28.765,
+      "prob": 0.528
+    },
+    {
+      "text": "sempre",
+      "start": 28.765,
+      "end": 29.045,
+      "prob": 0.995
+    },
+    {
+      "text": "para",
+      "start": 29.045,
+      "end": 29.245,
+      "prob": 0.507
+    },
+    {
+      "text": "melhor.",
+      "start": 29.245,
+      "end": 29.505,
+      "prob": 0.571
+    },
+    {
+      "text": "A",
+      "start": 29.725,
+      "end": 29.845,
+      "prob": 0.939
+    },
+    {
+      "text": "gente",
+      "start": 29.845,
+      "end": 29.945,
+      "prob": 0.999
+    },
+    {
+      "text": "tem",
+      "start": 29.945,
+      "end": 30.125,
+      "prob": 0.996
+    },
+    {
+      "text": "que",
+      "start": 30.125,
+      "end": 30.225,
+      "prob": 0.99
+    },
+    {
+      "text": "ter",
+      "start": 30.225,
+      "end": 30.465,
+      "prob": 0.997
+    },
+    {
+      "text": "comportamento",
+      "start": 30.465,
+      "end": 31.705,
+      "prob": 0.932
+    },
+    {
+      "text": "que",
+      "start": 31.705,
+      "end": 32.005,
+      "prob": 0.899
+    },
+    {
+      "text": "nos",
+      "start": 32.005,
+      "end": 32.265,
+      "prob": 0.948
+    },
+    {
+      "text": "faça",
+      "start": 32.265,
+      "end": 32.485,
+      "prob": 0.994
+    },
+    {
+      "text": "aceitar",
+      "start": 32.485,
+      "end": 32.945,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 32.945,
+      "end": 33.065,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 33.065,
+      "end": 33.145,
+      "prob": 0.999
+    },
+    {
+      "text": "acontece,",
+      "start": 33.145,
+      "end": 33.645,
+      "prob": 0.997
+    },
+    {
+      "text": "procurar",
+      "start": 33.885,
+      "end": 34.145,
+      "prob": 0.994
+    },
+    {
+      "text": "melhorar",
+      "start": 34.145,
+      "end": 34.845,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 34.845,
+      "end": 35.165,
+      "prob": 0.838
+    },
+    {
+      "text": "não",
+      "start": 35.165,
+      "end": 36.085,
+      "prob": 0.986
+    },
+    {
+      "text": "culpar",
+      "start": 36.085,
+      "end": 36.565,
+      "prob": 0.998
+    },
+    {
+      "text": "ninguém",
+      "start": 36.565,
+      "end": 37.005,
+      "prob": 0.96
+    },
+    {
+      "text": "por",
+      "start": 37.005,
+      "end": 37.385,
+      "prob": 0.79
+    },
+    {
+      "text": "nossos",
+      "start": 37.385,
+      "end": 38.245,
+      "prob": 0.927
+    },
+    {
+      "text": "possíveis",
+      "start": 38.245,
+      "end": 38.925,
+      "prob": 0.997
+    },
+    {
+      "text": "fracassos.",
+      "start": 38.925,
+      "end": 39.497,
+      "prob": 0.999
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.36,
+      "text": "Eu tenho 94 anos."
+    },
+    {
+      "start": 1.46,
+      "end": 3.78,
+      "text": "Durante toda a vida, qual foi o maior aprendizado que a senhora teve?"
+    },
+    {
+      "start": 4.0,
+      "end": 7.58,
+      "text": "Todas nós temos alegrias e tristezas ao longo da vida."
+    },
+    {
+      "start": 7.64,
+      "end": 14.38,
+      "text": "Eu considero uma pessoa feliz com os acontecimentos normais da vida de uma pessoa."
+    },
+    {
+      "start": 15.42,
+      "end": 16.686,
+      "text": "Uma velhice agradável."
+    },
+    {
+      "start": 17.004,
+      "end": 19.76,
+      "text": "Se a senhora pudesse dar um conselho hoje para os jovens que estão nos assistindo,"
+    },
+    {
+      "start": 19.84,
+      "end": 21.06,
+      "text": "o que a senhora daria de conselho?"
+    },
+    {
+      "start": 21.16,
+      "end": 25.82,
+      "text": "A gente precisa ter uma certa tolerância e flexibilidade para se adaptar ao que vai acontecendo."
+    },
+    {
+      "start": 26.02,
+      "end": 27.44,
+      "text": "Você observa o nosso país."
+    },
+    {
+      "start": 27.725,
+      "end": 29.505,
+      "text": "O que tem mudado, tem sempre para melhor."
+    },
+    {
+      "start": 29.725,
+      "end": 33.645,
+      "text": "A gente tem que ter comportamento que nos faça aceitar o que acontece,"
+    },
+    {
+      "start": 33.885,
+      "end": 39.497,
+      "text": "procurar melhorar e não culpar ninguém por nossos possíveis fracassos."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix",
+    "noise_db": -20.1,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 3
+  },
+  "timing": {
+    "audio_s": 0.38,
+    "whisper_s": 5.78,
+    "total_s": 6.16
+  },
+  "voz_s": 39.18
+}

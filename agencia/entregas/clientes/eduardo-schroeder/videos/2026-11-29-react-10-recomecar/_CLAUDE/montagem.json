@@ -1,0 +1,39 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-10-recomecar/react-recomecar_v03.mp4",
+ "gancho": {
+  "id": "G38",
+  "ini": 97.14,
+  "fim": 100.02,
+  "texto": "A verdade é que quase ninguém tem coragem de falar isso."
+ },
+ "gancho_pedacos": [
+  [
+   97.05,
+   100.12
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   54.0
+  ]
+ ],
+ "split_dur": 54.0,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   14.266667000000005
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 61.24
+}

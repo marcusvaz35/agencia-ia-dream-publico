@@ -1,0 +1,2 @@
+- [ ] entrega · carro 08:30: texto fora dos 14% de cima e dos 35% de baixo (y 269–1248 em 1080x1920); se a headline do peito cair embaixo, sobe até a borda e anota (pedido do CEO via gerente) · 21/11/2026
+- [ ] cortes · carro 08:30: rosto baixo no quadro (selfie perto) + zona 269–1248 deixa a legenda no queixo/boca; headline de 1 linha cobre menos o rosto que a de 2–3 linhas (decisão do editor, a confirmar com o CEO) · 21/11/2026

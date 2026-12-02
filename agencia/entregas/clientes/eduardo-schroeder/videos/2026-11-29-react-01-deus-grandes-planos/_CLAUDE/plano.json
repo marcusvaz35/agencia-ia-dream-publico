@@ -1,0 +1,8 @@
+{"minerado": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-01-deus-grandes-planos/_fonte/minerado.mp4",
+ "faixas": [[0.0, 45.35]],
+ "gancho": "G32",
+ "topo": {"modo": "cheio", "y0": 150},
+ "borrar": [{"x": 286, "y": 804, "w": 148, "h": 56}],
+ "gancho_y": 360, "minerado_sem_legenda": [], "reacao_ini": 0, "reacao_y": 940, "reacao_zoom": 1.15,
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-01-deus-grandes-planos/react-deus-grandes-planos_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/react/build-A-01"}

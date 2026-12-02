@@ -1,0 +1,641 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v2/edit/cut.mp4",
+  "source_sig": "31781320:1795217788080000000",
+  "stem": "cut",
+  "duration": 28.933,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Cheirin",
+      "start": 0.0,
+      "end": 0.46,
+      "prob": 0.356
+    },
+    {
+      "text": "Bão",
+      "start": 0.46,
+      "end": 0.66,
+      "prob": 0.513
+    },
+    {
+      "text": "chegou",
+      "start": 0.66,
+      "end": 0.98,
+      "prob": 0.972
+    },
+    {
+      "text": "nos",
+      "start": 0.98,
+      "end": 1.16,
+      "prob": 0.986
+    },
+    {
+      "text": "Estados",
+      "start": 1.16,
+      "end": 1.32,
+      "prob": 0.901
+    },
+    {
+      "text": "Unidos",
+      "start": 1.32,
+      "end": 1.68,
+      "prob": 0.999
+    },
+    {
+      "text": "e",
+      "start": 1.68,
+      "end": 1.86,
+      "prob": 0.554
+    },
+    {
+      "text": "você",
+      "start": 1.86,
+      "end": 2.24,
+      "prob": 0.986
+    },
+    {
+      "text": "que",
+      "start": 2.24,
+      "end": 2.4,
+      "prob": 0.697
+    },
+    {
+      "text": "é",
+      "start": 2.4,
+      "end": 2.46,
+      "prob": 0.658
+    },
+    {
+      "text": "aí",
+      "start": 2.46,
+      "end": 2.54,
+      "prob": 0.837
+    },
+    {
+      "text": "do",
+      "start": 2.54,
+      "end": 2.62,
+      "prob": 0.997
+    },
+    {
+      "text": "Brasil,",
+      "start": 2.62,
+      "end": 3.04,
+      "prob": 0.993
+    },
+    {
+      "text": "eu",
+      "start": 3.26,
+      "end": 3.28,
+      "prob": 0.689
+    },
+    {
+      "text": "quero",
+      "start": 3.28,
+      "end": 3.38,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 3.38,
+      "end": 3.48,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 3.48,
+      "end": 3.54,
+      "prob": 0.995
+    },
+    {
+      "text": "saiba",
+      "start": 3.54,
+      "end": 3.82,
+      "prob": 0.998
+    },
+    {
+      "text": "de",
+      "start": 3.82,
+      "end": 4.04,
+      "prob": 0.997
+    },
+    {
+      "text": "uma",
+      "start": 4.04,
+      "end": 4.18,
+      "prob": 1.0
+    },
+    {
+      "text": "coisa",
+      "start": 4.18,
+      "end": 4.62,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 4.62,
+      "end": 4.86,
+      "prob": 0.032
+    },
+    {
+      "text": "possível",
+      "start": 4.86,
+      "end": 5.28,
+      "prob": 0.999
+    },
+    {
+      "text": "empreender",
+      "start": 5.28,
+      "end": 5.74,
+      "prob": 0.999
+    },
+    {
+      "text": "aqui",
+      "start": 5.74,
+      "end": 6.0,
+      "prob": 1.0
+    },
+    {
+      "text": "nos",
+      "start": 6.0,
+      "end": 6.14,
+      "prob": 0.999
+    },
+    {
+      "text": "Estados",
+      "start": 6.14,
+      "end": 6.36,
+      "prob": 0.99
+    },
+    {
+      "text": "Unidos,",
+      "start": 6.36,
+      "end": 6.74,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 6.94,
+      "end": 7.04,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 7.04,
+      "end": 7.14,
+      "prob": 0.999
+    },
+    {
+      "text": "Brasil",
+      "start": 7.14,
+      "end": 7.64,
+      "prob": 0.998
+    },
+    {
+      "text": "ainda",
+      "start": 7.64,
+      "end": 8.18,
+      "prob": 0.996
+    },
+    {
+      "text": "continua",
+      "start": 8.18,
+      "end": 8.66,
+      "prob": 0.996
+    },
+    {
+      "text": "sendo",
+      "start": 8.66,
+      "end": 9.04,
+      "prob": 0.997
+    },
+    {
+      "text": "um",
+      "start": 9.04,
+      "end": 9.18,
+      "prob": 0.987
+    },
+    {
+      "text": "lugar",
+      "start": 9.18,
+      "end": 9.4,
+      "prob": 1.0
+    },
+    {
+      "text": "incrível",
+      "start": 9.4,
+      "end": 10.2,
+      "prob": 0.997
+    },
+    {
+      "text": "pra",
+      "start": 10.2,
+      "end": 10.38,
+      "prob": 0.387
+    },
+    {
+      "text": "empreender",
+      "start": 10.38,
+      "end": 10.96,
+      "prob": 0.999
+    },
+    {
+      "text": "E",
+      "start": 10.96,
+      "end": 11.24,
+      "prob": 0.4
+    },
+    {
+      "text": "a",
+      "start": 11.24,
+      "end": 11.34,
+      "prob": 0.996
+    },
+    {
+      "text": "Cheirin",
+      "start": 11.34,
+      "end": 11.58,
+      "prob": 0.984
+    },
+    {
+      "text": "Bão",
+      "start": 11.58,
+      "end": 11.74,
+      "prob": 0.993
+    },
+    {
+      "text": "continua",
+      "start": 11.74,
+      "end": 12.18,
+      "prob": 0.998
+    },
+    {
+      "text": "crescendo",
+      "start": 12.18,
+      "end": 12.8,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 12.8,
+      "end": 12.98,
+      "prob": 0.999
+    },
+    {
+      "text": "todo",
+      "start": 12.98,
+      "end": 13.12,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 13.12,
+      "end": 13.26,
+      "prob": 0.984
+    },
+    {
+      "text": "Brasil",
+      "start": 13.26,
+      "end": 13.54,
+      "prob": 1.0
+    },
+    {
+      "text": "Nós",
+      "start": 13.54,
+      "end": 13.78,
+      "prob": 0.914
+    },
+    {
+      "text": "temos,",
+      "start": 13.78,
+      "end": 13.98,
+      "prob": 1.0
+    },
+    {
+      "text": "obviamente,",
+      "start": 14.06,
+      "end": 14.48,
+      "prob": 0.999
+    },
+    {
+      "text": "centenas",
+      "start": 14.8,
+      "end": 15.42,
+      "prob": 0.999
+    },
+    {
+      "text": "já",
+      "start": 15.42,
+      "end": 15.8,
+      "prob": 0.919
+    },
+    {
+      "text": "de",
+      "start": 15.8,
+      "end": 15.96,
+      "prob": 1.0
+    },
+    {
+      "text": "franquias",
+      "start": 15.96,
+      "end": 16.5,
+      "prob": 1.0
+    },
+    {
+      "text": "espalhadas",
+      "start": 16.5,
+      "end": 17.1,
+      "prob": 0.992
+    },
+    {
+      "text": "em",
+      "start": 17.1,
+      "end": 17.28,
+      "prob": 0.997
+    },
+    {
+      "text": "mais",
+      "start": 17.28,
+      "end": 17.46,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 17.46,
+      "end": 17.56,
+      "prob": 1.0
+    },
+    {
+      "text": "300",
+      "start": 17.56,
+      "end": 17.84,
+      "prob": 0.974
+    },
+    {
+      "text": "cidades",
+      "start": 17.84,
+      "end": 18.32,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 18.32,
+      "end": 18.46,
+      "prob": 0.999
+    },
+    {
+      "text": "país",
+      "start": 18.46,
+      "end": 18.74,
+      "prob": 0.999
+    },
+    {
+      "text": "Mas",
+      "start": 18.74,
+      "end": 19.3,
+      "prob": 0.986
+    },
+    {
+      "text": "existe",
+      "start": 19.3,
+      "end": 19.82,
+      "prob": 0.917
+    },
+    {
+      "text": "oportunidade",
+      "start": 19.82,
+      "end": 20.4,
+      "prob": 0.993
+    },
+    {
+      "text": "pra",
+      "start": 20.4,
+      "end": 20.56,
+      "prob": 0.986
+    },
+    {
+      "text": "você",
+      "start": 20.56,
+      "end": 20.82,
+      "prob": 1.0
+    },
+    {
+      "text": "ainda,",
+      "start": 20.82,
+      "end": 21.06,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 21.1,
+      "end": 21.22,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 21.22,
+      "end": 21.36,
+      "prob": 1.0
+    },
+    {
+      "text": "quiser",
+      "start": 21.36,
+      "end": 21.62,
+      "prob": 1.0
+    },
+    {
+      "text": "fazer",
+      "start": 21.62,
+      "end": 21.84,
+      "prob": 1.0
+    },
+    {
+      "text": "parte",
+      "start": 21.84,
+      "end": 22.3,
+      "prob": 1.0
+    },
+    {
+      "text": "desse",
+      "start": 22.325,
+      "end": 22.585,
+      "prob": 0.754
+    },
+    {
+      "text": "time",
+      "start": 22.585,
+      "end": 22.785,
+      "prob": 0.984
+    },
+    {
+      "text": "campeão,",
+      "start": 22.785,
+      "end": 23.365,
+      "prob": 0.995
+    },
+    {
+      "text": "de",
+      "start": 23.545,
+      "end": 23.625,
+      "prob": 0.995
+    },
+    {
+      "text": "uma",
+      "start": 23.625,
+      "end": 23.845,
+      "prob": 0.996
+    },
+    {
+      "text": "marca",
+      "start": 23.845,
+      "end": 24.345,
+      "prob": 0.998
+    },
+    {
+      "text": "brasileira",
+      "start": 24.345,
+      "end": 24.865,
+      "prob": 0.996
+    },
+    {
+      "text": "e",
+      "start": 24.865,
+      "end": 24.945,
+      "prob": 0.921
+    },
+    {
+      "text": "agora",
+      "start": 24.945,
+      "end": 25.165,
+      "prob": 0.985
+    },
+    {
+      "text": "multinacional.",
+      "start": 25.165,
+      "end": 26.085,
+      "prob": 0.998
+    },
+    {
+      "text": "Chama",
+      "start": 26.265,
+      "end": 26.645,
+      "prob": 0.987
+    },
+    {
+      "text": "aqui",
+      "start": 26.645,
+      "end": 26.805,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 26.805,
+      "end": 26.925,
+      "prob": 0.993
+    },
+    {
+      "text": "nosso",
+      "start": 26.925,
+      "end": 27.085,
+      "prob": 1.0
+    },
+    {
+      "text": "time",
+      "start": 27.085,
+      "end": 27.465,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 27.465,
+      "end": 27.705,
+      "prob": 0.981
+    },
+    {
+      "text": "vem",
+      "start": 27.705,
+      "end": 27.825,
+      "prob": 0.989
+    },
+    {
+      "text": "fazer",
+      "start": 27.825,
+      "end": 28.085,
+      "prob": 1.0
+    },
+    {
+      "text": "parte.",
+      "start": 28.085,
+      "end": 28.465,
+      "prob": 0.999
+    },
+    {
+      "text": "Bora!",
+      "start": 28.645,
+      "end": 28.785,
+      "prob": 0.998
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.62,
+      "text": "Cheirin Bão chegou nos Estados Unidos e você que é aí do Brasil, eu quero que você saiba de uma coisa"
+    },
+    {
+      "start": 4.62,
+      "end": 10.96,
+      "text": "É possível empreender aqui nos Estados Unidos, mas o Brasil ainda continua sendo um lugar incrível pra empreender"
+    },
+    {
+      "start": 10.96,
+      "end": 13.54,
+      "text": "E a Cheirin Bão continua crescendo em todo o Brasil"
+    },
+    {
+      "start": 13.54,
+      "end": 18.74,
+      "text": "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país"
+    },
+    {
+      "start": 18.74,
+      "end": 22.3,
+      "text": "Mas existe oportunidade pra você ainda, se você quiser fazer parte"
+    },
+    {
+      "start": 22.325,
+      "end": 26.085,
+      "text": "desse time campeão, de uma marca brasileira e agora multinacional."
+    },
+    {
+      "start": 26.265,
+      "end": 28.785,
+      "text": "Chama aqui o nosso time e vem fazer parte. Bora!"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Cheirin Bão, Estados Unidos, franquia, franqueados, xícara, metodologia",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.5,
+      -18.5
+    ],
+    "mix_db": -18.5,
+    "used": "mix",
+    "noise_db": -22.1,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 0
+  },
+  "timing": {
+    "audio_s": 0.36,
+    "whisper_s": 8.08,
+    "total_s": 8.43
+  },
+  "voz_s": 28.95
+}

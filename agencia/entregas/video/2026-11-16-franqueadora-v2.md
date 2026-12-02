@@ -1,0 +1,2 @@
+Franqueadora v2 (gancho): 69,4 s + 1 s final parado. Arquivo: entregas/clientes/eduardo-schroeder/videos/2026-11-16/franqueadora-v2-gancho.mp4. Projeto: .../_fonte/v2/franqueadora-gancho. Ganchos: franqueadora-v2-ganchos.md. A v1 (franqueadora-o-que-e.mp4) foi mantida.
+Portão: sem quadro preto, sem respiro, -15,3 LUFS, pico -1,5 dBTP; os 2 avisos de texto são a TV do fundo da gravação ("Seu negócio é franqueável?"), não são nossos.

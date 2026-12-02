@@ -1,0 +1,55 @@
+=== Transcrição do corte (transcribe) · 25 s
+cut: 112 palavras, 32.6s de áudio, 24.4s (44.9s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v4/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 1 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 20 s
+Verificação do corte · cut.mp4
+Duração: 32.63s (979 quadros) · áudio 32.63s · timeline 32.63s
+Loudness: -14.4 LUFS · pico real -1.19 dBTP · LRA 4.0 · amostras estouradas 0
+Junções: 16 · estalos 0 · pior 0.8x
+Bordas dos trechos: 34 · dentro da fala 1 · no meio de palavra 1
+Nível dos trechos: de -4.3 a +1.7 dB da referência (-16.5 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (4):
+  00:00.00  EDGE-IN-SPEECH  r001 começa com som ainda saindo (fonte 194.46s, -33/-34 dB): ajuste o start para uma pausa
+  00:16.00  EDGE-IN-WORD    r008 termina no meio da palavra "cidades," (fonte 14.37s, palavra 13.51-14.47s): mova o end para perto de 14.47s e confira no speech_regions.py
+  00:16.00  LOW-LEVEL       r009 está 4.1 dB abaixo do nível de referência (-16.5 dB): use gain_db +4.3 nele no EDL (hoje +0.0)
+  00:19.23  LOW-LEVEL       r010 está 4.3 dB abaixo do nível de referência (-16.5 dB): use gain_db +4.4 nele no EDL (hoje +0.0)
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v4/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 17 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v4/edit/verify/contact_cut.png (64 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Nós chegamos na América, pessoal."
+  00:00.00  Nós chegamos na América, pessoal,
+00:02.10  VIRADA · escrito: "Mas eu quero te convidar ainda para investir aí no Brasil, porque ainda cabe muita unidade"  ≠ confira: falta "para", a mais "pra eu"
+  00:02.14  mas eu quero te convidar ainda pra investir aí no Brasil,
+  00:04.66  porque ainda cabe muita unidade Eu
+00:06.70  OFERTA · escrito: "Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,"  ≠ confira: falta "eu", a mais "nos"
+  00:06.84  quero que você tenha essa unidade aqui, Cheirin Bão, aí,
+  00:10.32  perto da sua casa, na sua cidade, na sua região Nós
+00:13.33  PROVA · escrito: "nós estamos presentes em mais de 300 cidades,"  ≠ confira: falta "nos"
+  00:13.50  estamos presentes em mais de...
+  00:14.62  300 cidades.
+00:16.00  TESE · escrito: "O brasileiro pode até cortar algumas coisas, mas o cafezinho ele nunca vai cortar."  ≠ confira: a mais "ele"
+  00:16.05  O brasileiro, ele pode até cortar algumas coisas, mas o cafezinho,
+  00:19.18  ele nunca vai cortar.
+00:20.30  OFERTA · escrito: "Então se você quer investir num negócio sólido, num negócio que não para de crescer,"
+  00:20.32  Então, se você quer investir num negócio sólido,
+  00:22.23  num negócio que não para de crescer,
+00:23.97  OFERTA · escrito: "você acabou de achar Empório Mineiro, Cheirin Bão"  ≠ confira: falta "cheirin", a mais "cheirinho"
+  00:24.05  você acabou de achar Empório Mineiro, Cheirinho Bão.
+00:26.10  OFERTA · escrito: "E a próxima pode ser a sua,"
+  00:26.14  E a próxima pode ser a sua.
+00:27.87  CTA · escrito: "clica aqui no link e vem conhecer mais que eu, como fundador, faço questão de te atender."  ≠ confira: falta "clica", a mais "clique"
+  00:27.89  Clique aqui no link e vem conhecer mais que eu, como fundador,
+  00:31.29  faço questão de te atender.
+
+6 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 25 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

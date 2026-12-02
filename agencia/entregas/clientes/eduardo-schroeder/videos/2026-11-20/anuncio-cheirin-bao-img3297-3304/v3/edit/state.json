@@ -1,0 +1,8 @@
+{
+  "phase": "cut",
+  "awaiting": null,
+  "message": "Corte renderizado. Conferindo antes de mostrar...",
+  "cut_video": "cut.mp4",
+  "cut_timeline": "cut_timeline.json",
+  "updated_at": "2026-11-20T20:36:45-03:00"
+}

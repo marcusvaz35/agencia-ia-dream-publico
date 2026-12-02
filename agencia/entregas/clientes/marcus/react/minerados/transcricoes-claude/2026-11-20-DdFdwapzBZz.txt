@@ -1,0 +1,40 @@
+
+[00:00:00.000 --> 00:00:03.420]   Galera, vocês viram a confusão que está rolando no Twitter hoje?
+[00:00:03.920 --> 00:00:06.240]   Estava dando uma lidinha, algumas coisas hoje mais cedo,
+[00:00:06.380 --> 00:00:11.060]   acabei me deparando com um post de um cara que trabalhou na Antropic e na OpenAI,
+[00:00:11.600 --> 00:00:14.280]   as empresas criadoras do Cloud e do ChatGPT.
+[00:00:14.960 --> 00:00:19.160]   Ele disse que ele pediu demissão depois de vários anos trabalhando com essas empresas.
+[00:00:19.760 --> 00:00:24.020]   Ele acha que nenhuma das duas está desenvolvendo essas IAs de alguma forma responsável.
+[00:00:24.620 --> 00:00:27.280]   Aí ele disse que tanto a Antropic como a OpenAI
+[00:00:27.280 --> 00:00:30.300]   está em uma corrida para criar uma IA super inteligente,
+[00:00:30.720 --> 00:00:33.700]   capaz de se auto aperfeiçoar sozinha,
+[00:00:34.240 --> 00:00:36.960]   sem depender mais de um ano nenhum para evoluir.
+[00:00:37.960 --> 00:00:39.300]   E vocês entenderam o tamanho disso?
+[00:00:39.440 --> 00:00:41.640]   Hoje, quando uma empresa quer melhorar o modelo de IA,
+[00:00:42.060 --> 00:00:43.780]   ela ainda precisa de muito trabalho humano.
+[00:00:44.300 --> 00:00:46.940]   Só que o argumento desse cara é que isso vai mudar em breve.
+[00:00:47.520 --> 00:00:52.180]   A ideia é que em algum momento a própria IA vai conseguir melhorar a si mesma,
+[00:00:52.600 --> 00:00:55.260]   sem precisar mais de ninguém no meio do caminho.
+[00:00:55.260 --> 00:00:57.900]   E aí o processo deixa de ser controlado por humano
+[00:00:57.900 --> 00:01:02.120]   e ele passa a acontecer em uma velocidade que a gente nem consegue acompanhar.
+[00:01:02.880 --> 00:01:06.140]   E quando eu vi esse post e eu comecei a ler os comentários da galera,
+[00:01:06.320 --> 00:01:09.320]   eu lembrei de um livro que eu li quase 10 anos atrás,
+[00:01:09.740 --> 00:01:13.520]   chamado 21 lições para o século XXI, do Yuval Harari.
+[00:01:14.040 --> 00:01:15.460]   Inclusive tem aula lá na Finclass.
+[00:01:15.980 --> 00:01:19.400]   Eu lembro que nesse livro, o Harari fala bastante sobre os avanços da IA,
+[00:01:19.900 --> 00:01:23.460]   que em algum momento as IAs vão ser mais eficientes que os seres humanos para trabalhar,
+[00:01:24.120 --> 00:01:28.460]   e que uma das saídas para esse problema é uma coisa chamada renda básica universal,
+[00:01:29.320 --> 00:01:33.940]   onde basicamente o governo vai pagar uma renda fixa para todo mundo que perdeu emprego para uma IA.
+[00:01:34.620 --> 00:01:38.460]   E eu sei que isso pode parecer meio distante, meio louco ao mesmo tempo,
+[00:01:38.960 --> 00:01:44.080]   só que o próprio Elon Musk, alguns meses atrás, disse que até 2036 isso vai acontecer.
+[00:01:44.880 --> 00:01:47.340]   E ele mesmo disse que a gente não vai mais precisar de dinheiro,
+[00:01:47.740 --> 00:01:52.560]   porque as IAs vão substituir completamente os nossos trabalhos até o fim da próxima década.
+[00:01:53.420 --> 00:01:58.480]   Inclusive, parece que já tem rolado alguns protestos pesados contra a IA lá em Londres,
+[00:01:58.980 --> 00:02:02.620]   bem na região onde ficam os escritórios da OpenAI e da Meta.
+[00:02:03.360 --> 00:02:09.820]   Milhares de pessoas pedindo para essas empresas desligarem essa tecnologia com medo de perder emprego.
+[00:02:10.340 --> 00:02:15.120]   E tem uma cena muito legal de um jogo chamado Detroit Become Human,
+[00:02:15.640 --> 00:02:17.260]   que é muito parecida.
+[00:02:17.880 --> 00:02:20.820]   Tem uma galera fazendo manifestação nas ruas contra as IAs,
+[00:02:20.820 --> 00:02:23.040]   porque elas estavam roubando o emprego de todo mundo.
+[00:02:23.420 --> 00:02:29.100]   Enfim, deixa aqui nos comentários se você acha que esse tipo de cena vai se tornar cada vez mais real a partir de agora.
+[00:02:29.620 --> 00:02:33.240]   E manda esse vídeo para o seu amigo que não vive mais sem o Cláudio e o Gepetto.

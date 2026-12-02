@@ -1,0 +1,31 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-23-empregado-feliz.mp4",
+  "source_sig": "48219698:1794748976520000000",
+  "stem": "16h-2026-11-23-empregado-feliz",
+  "duration": 32.19,
+  "noise_db": -20.4,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      32.19
+    ]
+  ],
+  "silences": [],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.6,
+      -16.6
+    ],
+    "mix_db": -16.6,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -32.8,
+    "noise_peak_db": -19.1,
+    "speech_db": -14.4,
+    "threshold_db": -20.4
+  }
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gerente 3D — final</title>
+<style>
+  :root { --fundo: #2b2d31; --painel: #1f2124; --texto: #eef0f3; --sub: #a9afb8; --acento: #f2b630; --borda: #3a3d42; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--fundo); color: var(--texto); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  #app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 34%); height: 100%; }
+  #palco { position: relative; min-height: 0; }
+  #palco canvas { display: block; width: 100%; height: 100%; outline: none; }
+  #lado { background: var(--painel); border-left: 1px solid var(--borda); padding: 14px 16px; overflow: auto; }
+  h1 { font-size: 17px; margin: 0 0 4px; } p { margin: 6px 0; color: var(--sub); font-size: 13px; line-height: 1.45; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--sub); margin: 16px 0 8px; }
+  .botoes { display: flex; flex-wrap: wrap; gap: 6px; }
+  button { font: inherit; font-size: 13px; padding: 7px 11px; border-radius: 8px; border: 1px solid var(--borda); background: #2a2d31; color: var(--texto); cursor: pointer; }
+  button:hover { border-color: #5a5f66; } button:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+  button[aria-pressed="true"] { background: var(--acento); color: #1b1b1b; border-color: var(--acento); font-weight: 600; }
+  #folha { width: 100%; border-radius: 8px; border: 1px solid var(--borda); display: block; }
+  #hud { position: absolute; left: 12px; top: 12px; background: #000a; padding: 6px 10px; border-radius: 8px; font-size: 12px; line-height: 1.5; pointer-events: none; }
+  #carregando { position: absolute; inset: 0; display: grid; place-items: center; color: var(--sub); font-size: 15px; }
+  label { font-size: 13px; color: var(--sub); display: inline-flex; gap: 6px; align-items: center; margin-right: 12px; }
+  @media (max-width: 760px) { #app { grid-template-columns: 1fr; grid-template-rows: 62vh auto; } #lado { border-left: 0; border-top: 1px solid var(--borda); } }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head><body>
+<div id="app">
+  <div id="palco"><div id="carregando">Carregando o gerente 3D…</div><div id="hud" hidden></div></div>
+  <aside id="lado">
+    <h1>Gerente-geral em 3D (teste)</h1>
+    <p id="desc">FINAL (20/11, decisão do CEO): base v2 <b>sem fone</b>, com orelhas; rosto do retrato grande encaixado no relevo por pontos; óculos em tubo arredondado com hastes até as orelhas; cabelo castanho com reflexos, topete com mechas grossas esculpidas e pintadas. Forma: Hunyuan3D-2mv (grátis); esqueleto e movimentos feitos no Blender. Arraste para girar, role para aproximar.</p>
+    <p><label>Versão: <select id="versao"><option value="5">FINAL (sem fone, atual)</option><option value="4">v4 (com fone, cabelo novo)</option><option value="3">v3 (com fone)</option><option value="2">v2 (sem fone)</option><option value="1">v1 (primeira)</option></select></label></p>
+    <h2>Movimentos</h2>
+    <div class="botoes" id="anims"></div>
+    <h2>Rosto (expressão)</h2>
+    <div class="botoes" id="rostos"></div>
+    <h2>Câmera</h2>
+    <div class="botoes" id="vistas"></div>
+    <p style="margin-top:10px"><button id="btDemo">Ver demonstração (17 s)</button></p>
+    <p style="margin-top:10px"><label><input type="checkbox" id="girar"> girar sozinho</label><label><input type="checkbox" id="circulo"> andar em círculo</label><label><input type="checkbox" id="moveis" checked> cadeira e mesa</label></p>
+    <h2>Folha original (para comparar)</h2>
+    <img id="folha" src="referencias-personagens/folhas-2026-11-19/09-gerente-geral.webp" alt="Folha de personagem do gerente-geral: frente, 3/4, perfil, costas, expressões e poses">
+    <p>Parâmetros na URL: <code>?anim=andando</code> · <code>&amp;vista=frente|tres_quartos|perfil|costas|rosto</code> · <code>&amp;girar</code> · <code>&amp;circulo</code> · <code>&amp;t=1.2</code> (congela no segundo 1,2).</p>
+  </aside>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const q0 = new URLSearchParams(location.search);
+const VERSAO = ['1', '2', '3', '4'].includes(q0.get('v')) ? +q0.get('v') : 5;
+const URL_GLB = { 1: 'modelos/3d-folhas/gerente-geral/gerente-geral-v1.glb', 2: 'modelos/3d-folhas/gerente-geral/gerente-geral-v2.glb', 3: 'modelos/3d-folhas/gerente-geral/gerente-geral-v3.glb', 4: 'modelos/3d-folhas/gerente-geral/gerente-geral-v4.glb', 5: 'modelos/3d-folhas/gerente-geral/gerente-geral.glb' }[VERSAO];
+const ROSTOS = { neutro: 'Neutro (retrato da folha)', sorrindo: 'Sorrindo (dentes)' };
+const q = new URLSearchParams(location.search);
+const NOMES = { parado: 'Parado (respirando)', andando: 'Andando', sentado: 'Sentado', sentado_digitando: 'Sentado digitando', acenando: 'Acenando', conversando: 'Conversando', comemorando: 'Comemorando' };
+const VISTAS = { frente: ['Frente', 0, 1.0, 0, 0.93], tres_quartos: ['3/4', 33, 1.0, 0, 0.93], perfil: ['Perfil', 90, 1.0, 0, 0.93], costas: ['Costas', 180, 1.0, 0, 0.93], rosto: ['Rosto', 12, 1.66, 1.35, 1.64] };
+
+const palco = document.getElementById('palco');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+palco.prepend(renderer.domElement);
+const cena = new THREE.Scene(); cena.background = new THREE.Color(0x2b2d31);
+cena.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+cena.environmentIntensity = 0.35;
+const camera = new THREE.PerspectiveCamera(30, 1, 0.05, 100);
+const ctl = new OrbitControls(camera, renderer.domElement); ctl.enableDamping = true; ctl.target.set(0, 0.92, 0);
+cena.add(new THREE.HemisphereLight(0xfff4e6, 0x30343a, 1.1));
+const sol = new THREE.DirectionalLight(0xffffff, 1.6); sol.position.set(2.2, 4, 3); sol.castShadow = true;
+sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -2, right: 2, top: 2, bottom: -2 }); sol.shadow.bias = -0.0004;
+cena.add(sol);
+const contra = new THREE.DirectionalLight(0x9db8ff, 0.7); contra.position.set(-3, 2.5, -3); cena.add(contra);
+const chao = new THREE.Mesh(new THREE.CircleGeometry(3.2, 64), new THREE.MeshStandardMaterial({ color: 0x3a3d42, roughness: 0.95 }));
+chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; cena.add(chao);
+
+// cadeira (assento a 0,49 m, igual ao escritório) e mesa com notebook — só aparecem nos movimentos sentados
+const moveis = new THREE.Group(); cena.add(moveis); moveis.visible = false;
+const mat = (c, r = 0.7) => new THREE.MeshStandardMaterial({ color: c, roughness: r });
+const caixa = (w, h, d, x, y, z, m) => { const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; moveis.add(o); return o; };
+caixa(0.5, 0.06, 0.48, 0, 0.46, -0.03, mat(0x1d1f22));          // assento (topo em 0,49 m)
+caixa(0.5, 0.55, 0.05, 0, 0.78, -0.29, mat(0x1d1f22));          // encosto
+caixa(0.06, 0.43, 0.06, 0, 0.215, -0.03, mat(0x55595f, 0.4));   // coluna
+caixa(1.3, 0.04, 0.7, 0, 0.72, 0.62, mat(0x8a6a4a, 0.6));       // mesa (topo 0,74 m; borda a 27 cm do quadril)
+caixa(0.34, 0.015, 0.24, 0, 0.748, 0.47, mat(0x9aa0a8, 0.3));   // notebook (base)
+const tela = caixa(0.34, 0.23, 0.012, 0, 0.865, 0.6, mat(0x9aa0a8, 0.3)); tela.rotation.x = -0.25;
+
+let mixer = null, acoes = {}, atual = null, modelo = null, raiz = new THREE.Group(); cena.add(raiz);
+const relogio = new THREE.Clock();
+const hud = document.getElementById('hud');
+
+function tamanho() { const r = palco.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); camera.aspect = r.width / Math.max(r.height, 1); camera.updateProjectionMatrix(); }
+new ResizeObserver(tamanho).observe(palco);
+
+function vista(nome) {
+  const [, ang, alt, d0, alvo] = VISTAS[nome]; const a = THREE.MathUtils.degToRad(ang);
+  // corpo inteiro: distância que cabe 2,1 m de altura e 1,3 m de largura na tela atual (celular ou computador)
+  const tg = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const dist = d0 || Math.max(1.05 / tg, 0.65 / (tg * camera.aspect)) * 1.08;
+  camera.position.set(Math.sin(a) * dist, alt, Math.cos(a) * dist); ctl.target.set(0, alvo, 0); ctl.update();
+  document.querySelectorAll('#vistas button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === nome));
+}
+function tocar(nome) {
+  const nova = acoes[nome]; if (!nova) return;
+  if (atual && atual !== nova) { nova.reset().play(); atual.crossFadeTo(nova, 0.35, false); } else nova.reset().play();
+  atual = nova;
+  moveis.visible = document.getElementById('moveis').checked && nome.startsWith('sentado');
+  document.querySelectorAll('#anims button').forEach(b => b.setAttribute('aria-pressed', b.dataset.a === nome));
+}
+
+new GLTFLoader().load(URL_GLB, (g) => {
+  document.getElementById('carregando').remove(); hud.hidden = false;
+  modelo = g.scene; raiz.add(modelo);
+  window.__dbg = { THREE, cena, renderer, camera, ctl, gltf: g, mixers: [] };   // usado só no teste de desempenho
+  let tris = 0;
+  modelo.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3; o.frustumCulled = false; } });
+  mixer = new THREE.AnimationMixer(modelo);
+  for (const c of g.animations) acoes[c.name] = mixer.clipAction(c);
+  const box = document.getElementById('anims');
+  for (const c of g.animations) {
+    const b = document.createElement('button'); b.textContent = NOMES[c.name] || c.name; b.dataset.a = c.name;
+    b.onclick = () => tocar(c.name); box.appendChild(b);
+  }
+  const vb = document.getElementById('vistas');
+  for (const [k, v] of Object.entries(VISTAS)) { const b = document.createElement('button'); b.textContent = v[0]; b.dataset.v = k; b.onclick = () => vista(k); vb.appendChild(b); }
+  // expressões: troca a textura do corpo (o rosto muda; o resto é igual)
+  let matPele = null;
+  modelo.traverse(o => { if (o.isMesh && o.material && o.material.map && !matPele) matPele = o.material; });
+  const rb = document.getElementById('rostos');
+  if (VERSAO === 5 && matPele) {
+    const original = matPele.map;
+    for (const [k, rot] of Object.entries(ROSTOS)) {
+      const b = document.createElement('button'); b.textContent = rot; b.dataset.r = k;
+      b.onclick = () => {
+        const marcar = () => rb.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x.dataset.r === k));
+        if (k === 'neutro') { matPele.map = original; matPele.needsUpdate = true; marcar(); return; }
+        new THREE.TextureLoader().load(`modelos/3d-folhas/gerente-geral/gerente-geral-rosto-${k}.jpg`, (t) => {
+          t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+          matPele.map = t; matPele.needsUpdate = true; marcar();
+        });
+      };
+      rb.appendChild(b);
+    }
+    rb.querySelector('button').setAttribute('aria-pressed', 'true');
+    window.rosto = (k) => rb.querySelector(`[data-r="${k}"]`)?.click();
+  } else rb.innerHTML = '<p>Só na versão atual (FINAL).</p>';
+  window.__info = { animacoes: g.animations.map(c => `${c.name} (${c.duration.toFixed(2)} s)`), triangulos: Math.round(tris), ossos: (() => { let n = 0; modelo.traverse(o => { if (o.isBone) n++; }); return n; })() };
+  tocar(q.get('anim') || 'parado');
+  vista(q.get('vista') || 'tres_quartos');
+  if (q.has('girar')) document.getElementById('girar').checked = true;
+  if (q.has('circulo')) document.getElementById('circulo').checked = true;
+  if (q.has('t')) { const t = parseFloat(q.get('t')); mixer.setTime(t); window.__congelado = true; }
+  window.__pronto = true;
+}, undefined, (e) => { document.getElementById('carregando').textContent = 'Erro ao carregar o modelo: ' + e.message; console.error(e); });
+
+document.getElementById('versao').value = String(VERSAO);
+document.getElementById('versao').onchange = (e) => { const u = new URL(location.href); u.searchParams.set('v', e.target.value); location.href = u.toString(); };
+document.getElementById('moveis').onchange = () => { if (atual) moveis.visible = document.getElementById('moveis').checked && atual.getClip().name.startsWith('sentado'); };
+
+// fps
+let quadros = 0, acc = 0, fps = 0, ang = 0;
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(relogio.getDelta(), 0.1);
+  if (mixer && !window.__congelado) mixer.update(dt);
+  if (window.__dbg) for (const m of window.__dbg.mixers) m.update(dt);
+  ctl.autoRotate = document.getElementById('girar').checked; ctl.autoRotateSpeed = 1.6;
+  // andar em círculo de 1,6 m a ~1,2 m/s (velocidade natural da animação "andando"); a câmera acompanha
+  const antes = raiz.position.clone();
+  if (document.getElementById('circulo').checked && atual && atual.getClip().name === 'andando') {
+    ang += dt * 1.2 / 1.6; raiz.position.set(Math.cos(ang) * 1.6 - 1.6, 0, Math.sin(ang) * 1.6); raiz.rotation.y = -ang;
+  } else { raiz.position.set(0, 0, 0); raiz.rotation.y = 0; ang = 0; }
+  const passo = raiz.position.clone().sub(antes);
+  if (passo.lengthSq() > 0 && passo.length() < 0.5) { camera.position.add(passo); ctl.target.add(passo); }
+  else if (passo.length() >= 0.5) { ctl.target.set(0, 0.93, 0); }
+  ctl.update(); renderer.render(cena, camera);
+  quadros++; acc += dt; if (acc >= 0.5) { fps = quadros / acc; quadros = 0; acc = 0;
+    if (window.__info) hud.innerHTML = `${fps.toFixed(0)} fps · ${window.__info.triangulos.toLocaleString('pt-BR')} triângulos · ${window.__info.ossos} ossos<br>${atual ? (NOMES[atual.getClip().name] || '') : ''}`; }
+  window.__fps = fps;
+});
+
+// demonstração (~17 s): anda em círculo -> senta e digita -> acena -> conversa -> comemora
+const espera = (s) => new Promise(r => setTimeout(r, s * 1000));
+window.demo = async () => {
+  const circ = document.getElementById('circulo');
+  vista('tres_quartos'); circ.checked = true; tocar('andando'); await espera(5);
+  circ.checked = false; tocar('sentado_digitando'); vista('tres_quartos'); await espera(4);
+  tocar('acenando'); vista('frente'); await espera(2.6);
+  tocar('conversando'); await espera(3);
+  tocar('comemorando'); await espera(2.4);
+  tocar('parado');
+};
+document.getElementById('btDemo').onclick = () => window.demo();
+// gravação do canvas: window.gravar(promessa) grava enquanto a promessa roda e devolve um Blob .webm
+window.gravar = async (enquanto, taxa = 30) => {
+  const fluxo = renderer.domElement.captureStream(taxa);
+  const tipo = MediaRecorder.isTypeSupported('video/webm;codecs=vp9') ? 'video/webm;codecs=vp9' : 'video/webm';
+  const rec = new MediaRecorder(fluxo, { mimeType: tipo, videoBitsPerSecond: 6e6 }); const partes = [];
+  rec.ondataavailable = e => e.data.size && partes.push(e.data);
+  const fim = new Promise(r => rec.onstop = r); rec.start(250);
+  await enquanto; rec.stop(); await fim;
+  return new Blob(partes, { type: 'video/webm' });
+};
+window.tocar = tocar; window.vista = vista;
+</script>
+</body></html>

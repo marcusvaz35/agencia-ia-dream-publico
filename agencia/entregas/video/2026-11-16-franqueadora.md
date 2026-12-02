@@ -1,0 +1,1 @@
+Franqueadora x franquia, 105 s, 15 cenas gráficas. Arquivo: entregas/clientes/eduardo-schroeder/videos/2026-11-16/franqueadora-o-que-e.mp4. Projeto: entregas/clientes/eduardo-schroeder/videos/2026-11-16/_fonte/vids/franqueadora-grafico

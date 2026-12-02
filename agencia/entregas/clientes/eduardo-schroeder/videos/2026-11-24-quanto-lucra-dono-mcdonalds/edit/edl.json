@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "sources": {
+    "eduardo-mcdonalds": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-quanto-lucra-dono-mcdonalds/bruto/eduardo-mcdonalds.mp4",
+    "presidente-mcdonalds-entrevista": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-quanto-lucra-dono-mcdonalds/bruto/presidente-mcdonalds-entrevista.mp4"
+  },
+  "output": {
+    "format": "vertical",
+    "width": 1080,
+    "height": 1920,
+    "fps": 25
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r001",
+      "source": "eduardo-mcdonalds",
+      "start": 0.82,
+      "end": 3.73,
+      "beat": "GANCHO",
+      "quote": "Quanto ganha um dono de McDonald's no Brasil?",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r002",
+      "source": "eduardo-mcdonalds",
+      "start": 4.0,
+      "end": 6.83,
+      "beat": "CONTEXTO",
+      "quote": "Quem respondeu foi o presidente do Mac no Brasil.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r003",
+      "source": "presidente-mcdonalds-entrevista",
+      "start": 1.4,
+      "end": 3.62,
+      "beat": "PROVA",
+      "quote": "Quanto custa uma franquia do McDonald's?",
+      "reason": "trecho real da entrevista; bordas medidas na onda (fundo com ruído de estúdio)",
+      "gain_db": -9.5,
+      "dry": false
+    },
+    {
+      "id": "r004",
+      "source": "presidente-mcdonalds-entrevista",
+      "start": 6.66,
+      "end": 8.38,
+      "beat": "PROVA",
+      "quote": "Mais ou menos, 600 mil dólares.",
+      "reason": "trecho real da entrevista; bordas medidas na onda (fundo com ruído de estúdio)",
+      "gain_db": -10.7,
+      "dry": false
+    },
+    {
+      "id": "r005",
+      "source": "eduardo-mcdonalds",
+      "start": 6.93,
+      "end": 9.07,
+      "beat": "CONTEXTO",
+      "quote": "600 mil dólares hoje, dá 3 milhões de reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r006",
+      "source": "eduardo-mcdonalds",
+      "start": 9.15,
+      "end": 10.99,
+      "beat": "CONTEXTO",
+      "quote": "600 mil dólares hoje, dá 3 milhões de reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r007",
+      "source": "eduardo-mcdonalds",
+      "start": 11.12,
+      "end": 14.3,
+      "beat": "CONTEXTO",
+      "quote": "Esse valor é uma média, pode ser maior ou pode ser menor.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r008",
+      "source": "eduardo-mcdonalds",
+      "start": 14.45,
+      "end": 17.38,
+      "beat": "CONTEXTO",
+      "quote": "Se é um Mac de rua, em cidade do interior, é um valor.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r009",
+      "source": "eduardo-mcdonalds",
+      "start": 17.48,
+      "end": 20.95,
+      "beat": "CONTEXTO",
+      "quote": "Se é um Mac em shopping, de luxo, numa capital, é outro.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r010",
+      "source": "eduardo-mcdonalds",
+      "start": 21.09,
+      "end": 22.71,
+      "beat": "VIRADA",
+      "quote": "Mas agora vamos ao que interessa.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r011",
+      "source": "eduardo-mcdonalds",
+      "start": 22.94,
+      "end": 24.85,
+      "beat": "VIRADA",
+      "quote": "Quanto dá de lucro por mês?",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r012",
+      "source": "eduardo-mcdonalds",
+      "start": 24.99,
+      "end": 28.42,
+      "beat": "VIRADA",
+      "quote": "Essa é a pergunta que o apresentador não fez para o presidente do Mac,",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r013",
+      "source": "eduardo-mcdonalds",
+      "start": 28.53,
+      "end": 30.72,
+      "beat": "VIRADA",
+      "quote": "então eu tive que ir atrás para descobrir.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r014",
+      "source": "eduardo-mcdonalds",
+      "start": 30.95,
+      "end": 31.8,
+      "beat": "NIVEL1",
+      "quote": "Nível 1,",
+      "reason": "ênfase forte: -3 dB para igualar aos outros trechos + corte por onda",
+      "gain_db": -3.0
+    },
+    {
+      "id": "r015",
+      "source": "eduardo-mcdonalds",
+      "start": 31.91,
+      "end": 37.7,
+      "beat": "NIVEL1",
+      "quote": "uma loja básica de rua numa cidade do interior do Brasil. Não é quiosque, não vai confundir, hein?",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r016",
+      "source": "eduardo-mcdonalds",
+      "start": 37.84,
+      "end": 38.92,
+      "beat": "NIVEL1",
+      "quote": "Vendas por mês, 400 mil reais. Aí,",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r017",
+      "source": "eduardo-mcdonalds",
+      "start": 39.02,
+      "end": 40.85,
+      "beat": "NIVEL1",
+      "quote": "Vendas por mês, 400 mil reais. Aí,",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r018",
+      "source": "eduardo-mcdonalds",
+      "start": 40.96,
+      "end": 44.15,
+      "beat": "NIVEL1",
+      "quote": "presta atenção em todas as despesas e custos aqui.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r019",
+      "source": "eduardo-mcdonalds",
+      "start": 44.28,
+      "end": 54.27,
+      "beat": "NIVEL1",
+      "quote": "Mercadorias, funcionários, royalties, marketing, aluguel. Eu coloquei os impostos tudo aglutinado ali com outras coisas, porque senão não ia caber tudo nesse quadrinho aqui.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r020",
+      "source": "eduardo-mcdonalds",
+      "start": 54.37,
+      "end": 56.3,
+      "beat": "NIVEL1",
+      "quote": "Mas o que importa é a última linha.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r021",
+      "source": "eduardo-mcdonalds",
+      "start": 56.4,
+      "end": 57.96,
+      "beat": "NIVEL1",
+      "quote": "Lucro líquido mensal, 32 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r022",
+      "source": "eduardo-mcdonalds",
+      "start": 58.09,
+      "end": 59.61,
+      "beat": "NIVEL1",
+      "quote": "Lucro líquido mensal, 32 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r023",
+      "source": "eduardo-mcdonalds",
+      "start": 60.08,
+      "end": 65.04,
+      "beat": "NIVEL2",
+      "quote": "Nível 2. Essa daqui é uma loja básica em capital ou um shopping padrão médio.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r024",
+      "source": "eduardo-mcdonalds",
+      "start": 65.19,
+      "end": 68.05,
+      "beat": "NIVEL2",
+      "quote": "Vendas por mês, 600 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r025",
+      "source": "eduardo-mcdonalds",
+      "start": 68.12,
+      "end": 70.76,
+      "beat": "NIVEL2",
+      "quote": "Aí você tira todos os custos e despesas.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r026",
+      "source": "eduardo-mcdonalds",
+      "start": 70.85,
+      "end": 74.06,
+      "beat": "NIVEL2",
+      "quote": "Lucro por mês, 69 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r027",
+      "source": "eduardo-mcdonalds",
+      "start": 74.18,
+      "end": 75.5,
+      "beat": "NIVEL3",
+      "quote": "E enfim, a última.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r028",
+      "source": "eduardo-mcdonalds",
+      "start": 75.61,
+      "end": 79.79,
+      "beat": "NIVEL3",
+      "quote": "Nível 3 de loja é uma loja em shopping chique ou dentro do aeroporto.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r029",
+      "source": "eduardo-mcdonalds",
+      "start": 79.92,
+      "end": 80.99,
+      "beat": "NIVEL3",
+      "quote": "Vendas por mês, 1 milhão e 100 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r030",
+      "source": "eduardo-mcdonalds",
+      "start": 81.09,
+      "end": 83.03,
+      "beat": "NIVEL3",
+      "quote": "Vendas por mês, 1 milhão e 100 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r031",
+      "source": "eduardo-mcdonalds",
+      "start": 83.1,
+      "end": 85.62,
+      "beat": "NIVEL3",
+      "quote": "Você vai tirar todos os custos e despesas.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r032",
+      "source": "eduardo-mcdonalds",
+      "start": 85.68,
+      "end": 88.96,
+      "beat": "NIVEL3",
+      "quote": "Lucro mensal, 131 mil reais.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r033",
+      "source": "eduardo-mcdonalds",
+      "start": 89.1,
+      "end": 93.15,
+      "beat": "CHAMADA",
+      "quote": "Agora me diz aqui nos comentários, pra você, vale ou não vale a pena?",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r034",
+      "source": "eduardo-mcdonalds",
+      "start": 93.25,
+      "end": 95.32,
+      "beat": "CHAMADA",
+      "quote": "E me segue pra mais conteúdos como esse.",
+      "reason": "tomada única, inteira + corte por onda",
+      "gain_db": 0
+    }
+  ]
+}

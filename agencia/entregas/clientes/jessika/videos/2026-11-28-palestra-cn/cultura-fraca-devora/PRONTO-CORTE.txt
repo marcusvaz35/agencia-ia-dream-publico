@@ -1,0 +1,3 @@
+Corte limpo pronto para o motion: corte-limpo_v01.mp4 (54,5 s), palavras.json, ganchos.md e _legenda-instagram.md.
+Portão do áudio: sem respiro de 0,25 s ou mais, −14,2 LUFS. Ela fica no quadro o corte inteiro.
+Alerta: em ~47 s ela diz o próprio nome na objeção (ver ganchos.md).

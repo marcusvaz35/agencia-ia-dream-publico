@@ -1,0 +1,1478 @@
+[
+  {
+    "text": "Cara,",
+    "start": 0.12,
+    "end": 0.49,
+    "id": "w0"
+  },
+  {
+    "text": "tava",
+    "start": 0.49,
+    "end": 0.82,
+    "id": "w1"
+  },
+  {
+    "text": "refletindo",
+    "start": 0.82,
+    "end": 1.52,
+    "id": "w2"
+  },
+  {
+    "text": "aqui",
+    "start": 1.63,
+    "end": 2,
+    "id": "w3"
+  },
+  {
+    "text": "sobre",
+    "start": 2.07,
+    "end": 2.3,
+    "id": "w4"
+  },
+  {
+    "text": "uma",
+    "start": 2.3,
+    "end": 2.48,
+    "id": "w5"
+  },
+  {
+    "text": "pergunta",
+    "start": 2.48,
+    "end": 2.94,
+    "id": "w6"
+  },
+  {
+    "text": "que",
+    "start": 2.96,
+    "end": 3.14,
+    "id": "w7"
+  },
+  {
+    "text": "me",
+    "start": 3.14,
+    "end": 3.26,
+    "id": "w8"
+  },
+  {
+    "text": "fizeram.",
+    "start": 3.26,
+    "end": 3.7,
+    "id": "w9"
+  },
+  {
+    "text": "Esse",
+    "start": 3.88,
+    "end": 4,
+    "id": "w10"
+  },
+  {
+    "text": "é",
+    "start": 4,
+    "end": 4.08,
+    "id": "w11"
+  },
+  {
+    "text": "o",
+    "start": 4.15,
+    "end": 4.18,
+    "id": "w12"
+  },
+  {
+    "text": "melhor",
+    "start": 4.18,
+    "end": 4.55,
+    "id": "w13"
+  },
+  {
+    "text": "momento",
+    "start": 4.55,
+    "end": 4.99,
+    "id": "w14"
+  },
+  {
+    "text": "pra",
+    "start": 5.01,
+    "end": 5.19,
+    "id": "w15"
+  },
+  {
+    "text": "empreender",
+    "start": 5.19,
+    "end": 5.84,
+    "id": "w16"
+  },
+  {
+    "text": "no",
+    "start": 5.87,
+    "end": 5.98,
+    "id": "w17"
+  },
+  {
+    "text": "Brasil",
+    "start": 6.04,
+    "end": 6.4,
+    "id": "w18"
+  },
+  {
+    "text": "ou",
+    "start": 6.4,
+    "end": 6.49,
+    "id": "w19"
+  },
+  {
+    "text": "é",
+    "start": 6.5,
+    "end": 6.6,
+    "id": "w20"
+  },
+  {
+    "text": "melhor",
+    "start": 6.6,
+    "end": 6.91,
+    "id": "w21"
+  },
+  {
+    "text": "esperar?",
+    "start": 6.91,
+    "end": 7.44,
+    "id": "w22"
+  },
+  {
+    "text": "Equando",
+    "start": 7.52,
+    "end": 8.01,
+    "id": "w23"
+  },
+  {
+    "text": "eu",
+    "start": 8.01,
+    "end": 8.17,
+    "id": "w24"
+  },
+  {
+    "text": "ouvi",
+    "start": 8.17,
+    "end": 8.49,
+    "id": "w25"
+  },
+  {
+    "text": "essa",
+    "start": 8.49,
+    "end": 8.82,
+    "id": "w26"
+  },
+  {
+    "text": "pergunta",
+    "start": 8.82,
+    "end": 9.41,
+    "id": "w27"
+  },
+  {
+    "text": "de",
+    "start": 9.47,
+    "end": 9.62,
+    "id": "w28"
+  },
+  {
+    "text": "um",
+    "start": 9.72,
+    "end": 9.8,
+    "id": "w29"
+  },
+  {
+    "text": "aluno",
+    "start": 9.8,
+    "end": 10.26,
+    "id": "w30"
+  },
+  {
+    "text": "que",
+    "start": 10.26,
+    "end": 10.61,
+    "id": "w31"
+  },
+  {
+    "text": "me",
+    "start": 10.61,
+    "end": 10.84,
+    "id": "w32"
+  },
+  {
+    "text": "fez,",
+    "start": 10.84,
+    "end": 11.28,
+    "id": "w33"
+  },
+  {
+    "text": "eu",
+    "start": 11.4,
+    "end": 11.43,
+    "id": "w34"
+  },
+  {
+    "text": "falei",
+    "start": 11.43,
+    "end": 11.82,
+    "id": "w35"
+  },
+  {
+    "text": "exatamente",
+    "start": 11.82,
+    "end": 12.53,
+    "id": "w36"
+  },
+  {
+    "text": "a",
+    "start": 12.65,
+    "end": 12.67,
+    "id": "w37"
+  },
+  {
+    "text": "mesma",
+    "start": 12.67,
+    "end": 13.05,
+    "id": "w38"
+  },
+  {
+    "text": "coisa.",
+    "start": 13.05,
+    "end": 13.48,
+    "id": "w39"
+  },
+  {
+    "text": "Nós",
+    "start": 13.6,
+    "end": 13.72,
+    "id": "w40"
+  },
+  {
+    "text": "que",
+    "start": 13.72,
+    "end": 13.9,
+    "id": "w41"
+  },
+  {
+    "text": "empreendemos,",
+    "start": 13.9,
+    "end": 14.73,
+    "id": "w42"
+  },
+  {
+    "text": "não",
+    "start": 14.85,
+    "end": 14.97,
+    "id": "w43"
+  },
+  {
+    "text": "dependemos",
+    "start": 14.97,
+    "end": 15.5,
+    "id": "w44"
+  },
+  {
+    "text": "de",
+    "start": 15.5,
+    "end": 15.6,
+    "id": "w45"
+  },
+  {
+    "text": "mercado,",
+    "start": 15.71,
+    "end": 16.12,
+    "id": "w46"
+  },
+  {
+    "text": "não",
+    "start": 16.24,
+    "end": 16.35,
+    "id": "w47"
+  },
+  {
+    "text": "dependemos",
+    "start": 16.35,
+    "end": 16.93,
+    "id": "w48"
+  },
+  {
+    "text": "de",
+    "start": 16.93,
+    "end": 16.98,
+    "id": "w49"
+  },
+  {
+    "text": "circunstância,",
+    "start": 17.04,
+    "end": 18,
+    "id": "w50"
+  },
+  {
+    "text": "nós",
+    "start": 18,
+    "end": 18.25,
+    "id": "w51"
+  },
+  {
+    "text": "precisamos",
+    "start": 18.35,
+    "end": 18.86,
+    "id": "w52"
+  },
+  {
+    "text": "depender",
+    "start": 18.86,
+    "end": 19.3,
+    "id": "w53"
+  },
+  {
+    "text": "de",
+    "start": 19.37,
+    "end": 19.49,
+    "id": "w54"
+  },
+  {
+    "text": "Deus.",
+    "start": 19.49,
+    "end": 19.96,
+    "id": "w55"
+  },
+  {
+    "text": "Como",
+    "start": 20.08,
+    "end": 20.11,
+    "id": "w56"
+  },
+  {
+    "text": "assim,",
+    "start": 20.11,
+    "end": 20.37,
+    "id": "w57"
+  },
+  {
+    "text": "Leonardo?",
+    "start": 20.37,
+    "end": 20.8,
+    "id": "w58"
+  },
+  {
+    "text": "Claro",
+    "start": 20.92,
+    "end": 21.01,
+    "id": "w59"
+  },
+  {
+    "text": "que",
+    "start": 21.01,
+    "end": 21.12,
+    "id": "w60"
+  },
+  {
+    "text": "a",
+    "start": 21.12,
+    "end": 21.19,
+    "id": "w61"
+  },
+  {
+    "text": "gente",
+    "start": 21.19,
+    "end": 21.38,
+    "id": "w62"
+  },
+  {
+    "text": "depende",
+    "start": 21.38,
+    "end": 21.65,
+    "id": "w63"
+  },
+  {
+    "text": "do",
+    "start": 21.72,
+    "end": 21.75,
+    "id": "w64"
+  },
+  {
+    "text": "mercado,",
+    "start": 21.75,
+    "end": 22.05,
+    "id": "w65"
+  },
+  {
+    "text": "sim,",
+    "start": 22.17,
+    "end": 22.32,
+    "id": "w66"
+  },
+  {
+    "text": "nós",
+    "start": 22.36,
+    "end": 22.55,
+    "id": "w67"
+  },
+  {
+    "text": "dependemos",
+    "start": 22.55,
+    "end": 22.93,
+    "id": "w68"
+  },
+  {
+    "text": "do",
+    "start": 22.93,
+    "end": 22.98,
+    "id": "w69"
+  },
+  {
+    "text": "mercado.",
+    "start": 23.08,
+    "end": 23.32,
+    "id": "w70"
+  },
+  {
+    "text": "Claro,",
+    "start": 23.52,
+    "end": 23.69,
+    "id": "w71"
+  },
+  {
+    "text": "Leonardo,",
+    "start": 23.69,
+    "end": 24.05,
+    "id": "w72"
+  },
+  {
+    "text": "a",
+    "start": 24.12,
+    "end": 24.15,
+    "id": "w73"
+  },
+  {
+    "text": "gente",
+    "start": 24.15,
+    "end": 24.36,
+    "id": "w74"
+  },
+  {
+    "text": "depende",
+    "start": 24.36,
+    "end": 24.65,
+    "id": "w75"
+  },
+  {
+    "text": "da",
+    "start": 24.65,
+    "end": 24.77,
+    "id": "w76"
+  },
+  {
+    "text": "economia.",
+    "start": 24.77,
+    "end": 25.24,
+    "id": "w77"
+  },
+  {
+    "text": "A",
+    "start": 25.24,
+    "end": 25.36,
+    "id": "w78"
+  },
+  {
+    "text": "economia",
+    "start": 25.36,
+    "end": 25.66,
+    "id": "w79"
+  },
+  {
+    "text": "pode",
+    "start": 25.66,
+    "end": 25.85,
+    "id": "w80"
+  },
+  {
+    "text": "acelerar",
+    "start": 25.85,
+    "end": 26.22,
+    "id": "w81"
+  },
+  {
+    "text": "ou",
+    "start": 26.22,
+    "end": 26.31,
+    "id": "w82"
+  },
+  {
+    "text": "diminuir",
+    "start": 26.31,
+    "end": 26.69,
+    "id": "w83"
+  },
+  {
+    "text": "o",
+    "start": 26.69,
+    "end": 26.73,
+    "id": "w84"
+  },
+  {
+    "text": "pódio.",
+    "start": 26.73,
+    "end": 27.12,
+    "id": "w85"
+  },
+  {
+    "text": "Mas",
+    "start": 27.24,
+    "end": 27.28,
+    "id": "w86"
+  },
+  {
+    "text": "quem",
+    "start": 27.28,
+    "end": 27.45,
+    "id": "w87"
+  },
+  {
+    "text": "tem",
+    "start": 27.51,
+    "end": 27.66,
+    "id": "w88"
+  },
+  {
+    "text": "um",
+    "start": 27.66,
+    "end": 27.76,
+    "id": "w89"
+  },
+  {
+    "text": "negócio",
+    "start": 27.76,
+    "end": 28.21,
+    "id": "w90"
+  },
+  {
+    "text": "de",
+    "start": 28.21,
+    "end": 28.32,
+    "id": "w91"
+  },
+  {
+    "text": "propósito,",
+    "start": 28.32,
+    "end": 28.97,
+    "id": "w92"
+  },
+  {
+    "text": "quem",
+    "start": 28.97,
+    "end": 29.19,
+    "id": "w93"
+  },
+  {
+    "text": "tem",
+    "start": 29.19,
+    "end": 29.35,
+    "id": "w94"
+  },
+  {
+    "text": "sangue",
+    "start": 29.4,
+    "end": 29.64,
+    "id": "w95"
+  },
+  {
+    "text": "no",
+    "start": 29.73,
+    "end": 29.79,
+    "id": "w96"
+  },
+  {
+    "text": "olho",
+    "start": 29.79,
+    "end": 30.07,
+    "id": "w97"
+  },
+  {
+    "text": "pra",
+    "start": 30.08,
+    "end": 30.27,
+    "id": "w98"
+  },
+  {
+    "text": "fazer",
+    "start": 30.27,
+    "end": 30.58,
+    "id": "w99"
+  },
+  {
+    "text": "acontecer,",
+    "start": 30.59,
+    "end": 31.2,
+    "id": "w100"
+  },
+  {
+    "text": "ele",
+    "start": 31.32,
+    "end": 31.37,
+    "id": "w101"
+  },
+  {
+    "text": "pode,",
+    "start": 31.37,
+    "end": 31.71,
+    "id": "w102"
+  },
+  {
+    "text": "de",
+    "start": 31.71,
+    "end": 31.82,
+    "id": "w103"
+  },
+  {
+    "text": "acordo",
+    "start": 31.82,
+    "end": 32.17,
+    "id": "w104"
+  },
+  {
+    "text": "com",
+    "start": 32.17,
+    "end": 32.34,
+    "id": "w105"
+  },
+  {
+    "text": "um",
+    "start": 32.34,
+    "end": 32.43,
+    "id": "w106"
+  },
+  {
+    "text": "cenário",
+    "start": 32.45,
+    "end": 32.9,
+    "id": "w107"
+  },
+  {
+    "text": "micro-macro-econômico,",
+    "start": 32.9,
+    "end": 34.38,
+    "id": "w108"
+  },
+  {
+    "text": "ele",
+    "start": 34.52,
+    "end": 34.58,
+    "id": "w109"
+  },
+  {
+    "text": "passar",
+    "start": 34.58,
+    "end": 34.95,
+    "id": "w110"
+  },
+  {
+    "text": "por",
+    "start": 34.95,
+    "end": 35.13,
+    "id": "w111"
+  },
+  {
+    "text": "mais",
+    "start": 35.13,
+    "end": 35.38,
+    "id": "w112"
+  },
+  {
+    "text": "dificuldade.",
+    "start": 35.38,
+    "end": 36.28,
+    "id": "w113"
+  },
+  {
+    "text": "Mas",
+    "start": 36.4,
+    "end": 36.48,
+    "id": "w114"
+  },
+  {
+    "text": "a",
+    "start": 36.48,
+    "end": 36.54,
+    "id": "w115"
+  },
+  {
+    "text": "chance",
+    "start": 36.54,
+    "end": 36.94,
+    "id": "w116"
+  },
+  {
+    "text": "de",
+    "start": 37,
+    "end": 37.08,
+    "id": "w117"
+  },
+  {
+    "text": "vencer",
+    "start": 37.08,
+    "end": 37.48,
+    "id": "w118"
+  },
+  {
+    "text": "é",
+    "start": 37.48,
+    "end": 37.53,
+    "id": "w119"
+  },
+  {
+    "text": "sempre",
+    "start": 37.64,
+    "end": 38.02,
+    "id": "w120"
+  },
+  {
+    "text": "grande",
+    "start": 38.02,
+    "end": 38.47,
+    "id": "w121"
+  },
+  {
+    "text": "de",
+    "start": 38.51,
+    "end": 38.6,
+    "id": "w122"
+  },
+  {
+    "text": "quem",
+    "start": 38.6,
+    "end": 38.81,
+    "id": "w123"
+  },
+  {
+    "text": "tem",
+    "start": 38.89,
+    "end": 39.04,
+    "id": "w124"
+  },
+  {
+    "text": "um",
+    "start": 39.04,
+    "end": 39.15,
+    "id": "w125"
+  },
+  {
+    "text": "sonho",
+    "start": 39.17,
+    "end": 39.46,
+    "id": "w126"
+  },
+  {
+    "text": "grande",
+    "start": 39.53,
+    "end": 39.85,
+    "id": "w127"
+  },
+  {
+    "text": "pra",
+    "start": 39.88,
+    "end": 39.98,
+    "id": "w128"
+  },
+  {
+    "text": "fazer",
+    "start": 40.09,
+    "end": 40.28,
+    "id": "w129"
+  },
+  {
+    "text": "acontecer.",
+    "start": 40.28,
+    "end": 40.88,
+    "id": "w130"
+  },
+  {
+    "text": "Eo",
+    "start": 40.93,
+    "end": 40.98,
+    "id": "w131"
+  },
+  {
+    "text": "Brasil,",
+    "start": 41,
+    "end": 41.43,
+    "id": "w132"
+  },
+  {
+    "text": "quando",
+    "start": 41.43,
+    "end": 41.73,
+    "id": "w133"
+  },
+  {
+    "text": "você",
+    "start": 41.8,
+    "end": 42.05,
+    "id": "w134"
+  },
+  {
+    "text": "olha",
+    "start": 42.05,
+    "end": 42.28,
+    "id": "w135"
+  },
+  {
+    "text": "pra",
+    "start": 42.28,
+    "end": 42.4,
+    "id": "w136"
+  },
+  {
+    "text": "fora,",
+    "start": 42.44,
+    "end": 42.84,
+    "id": "w137"
+  },
+  {
+    "text": "Estados",
+    "start": 43.11,
+    "end": 43.24,
+    "id": "w138"
+  },
+  {
+    "text": "Unidos",
+    "start": 43.24,
+    "end": 43.59,
+    "id": "w139"
+  },
+  {
+    "text": "e",
+    "start": 43.61,
+    "end": 43.64,
+    "id": "w140"
+  },
+  {
+    "text": "outras",
+    "start": 43.64,
+    "end": 43.99,
+    "id": "w141"
+  },
+  {
+    "text": "grandes",
+    "start": 43.99,
+    "end": 44.38,
+    "id": "w142"
+  },
+  {
+    "text": "potências,",
+    "start": 44.38,
+    "end": 44.96,
+    "id": "w143"
+  },
+  {
+    "text": "são",
+    "start": 45.08,
+    "end": 45.24,
+    "id": "w144"
+  },
+  {
+    "text": "países",
+    "start": 45.24,
+    "end": 45.73,
+    "id": "w145"
+  },
+  {
+    "text": "mais",
+    "start": 45.73,
+    "end": 46.01,
+    "id": "w146"
+  },
+  {
+    "text": "maduros.",
+    "start": 46.01,
+    "end": 46.72,
+    "id": "w147"
+  },
+  {
+    "text": "Países",
+    "start": 46.84,
+    "end": 47.14,
+    "id": "w148"
+  },
+  {
+    "text": "onde",
+    "start": 47.14,
+    "end": 47.38,
+    "id": "w149"
+  },
+  {
+    "text": "o",
+    "start": 47.38,
+    "end": 47.44,
+    "id": "w150"
+  },
+  {
+    "text": "empreendedorismo",
+    "start": 47.44,
+    "end": 48.4,
+    "id": "w151"
+  },
+  {
+    "text": "já",
+    "start": 48.4,
+    "end": 48.58,
+    "id": "w152"
+  },
+  {
+    "text": "funciona",
+    "start": 48.95,
+    "end": 49.12,
+    "id": "w153"
+  },
+  {
+    "text": "e",
+    "start": 49.12,
+    "end": 49.16,
+    "id": "w154"
+  },
+  {
+    "text": "funciona",
+    "start": 49.16,
+    "end": 49.52,
+    "id": "w155"
+  },
+  {
+    "text": "há",
+    "start": 49.52,
+    "end": 49.65,
+    "id": "w156"
+  },
+  {
+    "text": "muitos",
+    "start": 49.65,
+    "end": 49.89,
+    "id": "w157"
+  },
+  {
+    "text": "anos.",
+    "start": 49.97,
+    "end": 50.12,
+    "id": "w158"
+  },
+  {
+    "text": "Eo",
+    "start": 50.18,
+    "end": 50.24,
+    "id": "w159"
+  },
+  {
+    "text": "Brasil",
+    "start": 50.24,
+    "end": 50.63,
+    "id": "w160"
+  },
+  {
+    "text": "tem",
+    "start": 50.63,
+    "end": 50.77,
+    "id": "w161"
+  },
+  {
+    "text": "espaço",
+    "start": 50.84,
+    "end": 51.27,
+    "id": "w162"
+  },
+  {
+    "text": "pra",
+    "start": 51.28,
+    "end": 51.37,
+    "id": "w163"
+  },
+  {
+    "text": "muita",
+    "start": 51.48,
+    "end": 51.8,
+    "id": "w164"
+  },
+  {
+    "text": "oportunidade,",
+    "start": 51.8,
+    "end": 52.64,
+    "id": "w165"
+  },
+  {
+    "text": "oportunidade",
+    "start": 52.73,
+    "end": 53.3,
+    "id": "w166"
+  },
+  {
+    "text": "de",
+    "start": 53.37,
+    "end": 53.4,
+    "id": "w167"
+  },
+  {
+    "text": "tecnologia,",
+    "start": 53.4,
+    "end": 54,
+    "id": "w168"
+  },
+  {
+    "text": "oportunidade",
+    "start": 54.12,
+    "end": 54.58,
+    "id": "w169"
+  },
+  {
+    "text": "na",
+    "start": 54.58,
+    "end": 54.65,
+    "id": "w170"
+  },
+  {
+    "text": "área",
+    "start": 54.72,
+    "end": 54.92,
+    "id": "w171"
+  },
+  {
+    "text": "de",
+    "start": 54.92,
+    "end": 55.03,
+    "id": "w172"
+  },
+  {
+    "text": "serviços,",
+    "start": 55.03,
+    "end": 55.52,
+    "id": "w173"
+  },
+  {
+    "text": "oportunidade",
+    "start": 55.72,
+    "end": 56.57,
+    "id": "w174"
+  },
+  {
+    "text": "na",
+    "start": 56.57,
+    "end": 56.73,
+    "id": "w175"
+  },
+  {
+    "text": "área,",
+    "start": 56.73,
+    "end": 57.31,
+    "id": "w176"
+  },
+  {
+    "text": "até",
+    "start": 57.31,
+    "end": 57.58,
+    "id": "w177"
+  },
+  {
+    "text": "de",
+    "start": 57.58,
+    "end": 57.71,
+    "id": "w178"
+  },
+  {
+    "text": "se",
+    "start": 57.71,
+    "end": 57.84,
+    "id": "w179"
+  },
+  {
+    "text": "trazer",
+    "start": 57.88,
+    "end": 58.24,
+    "id": "w180"
+  },
+  {
+    "text": "alguma",
+    "start": 58.24,
+    "end": 58.64,
+    "id": "w181"
+  },
+  {
+    "text": "coisa",
+    "start": 58.64,
+    "end": 58.97,
+    "id": "w182"
+  },
+  {
+    "text": "boa",
+    "start": 58.97,
+    "end": 59.17,
+    "id": "w183"
+  },
+  {
+    "text": "que",
+    "start": 59.2,
+    "end": 59.3,
+    "id": "w184"
+  },
+  {
+    "text": "funciona",
+    "start": 59.41,
+    "end": 59.71,
+    "id": "w185"
+  },
+  {
+    "text": "lá",
+    "start": 59.71,
+    "end": 59.85,
+    "id": "w186"
+  },
+  {
+    "text": "fora",
+    "start": 59.85,
+    "end": 60.03,
+    "id": "w187"
+  },
+  {
+    "text": "pra",
+    "start": 60.03,
+    "end": 60.17,
+    "id": "w188"
+  },
+  {
+    "text": "cá.",
+    "start": 60.17,
+    "end": 60.44,
+    "id": "w189"
+  },
+  {
+    "text": "Então",
+    "start": 60.6,
+    "end": 60.79,
+    "id": "w190"
+  },
+  {
+    "text": "sempre",
+    "start": 60.79,
+    "end": 61.1,
+    "id": "w191"
+  },
+  {
+    "text": "será",
+    "start": 61.1,
+    "end": 61.33,
+    "id": "w192"
+  },
+  {
+    "text": "um",
+    "start": 61.4,
+    "end": 61.46,
+    "id": "w193"
+  },
+  {
+    "text": "bom",
+    "start": 61.46,
+    "end": 61.61,
+    "id": "w194"
+  },
+  {
+    "text": "momento",
+    "start": 61.61,
+    "end": 61.97,
+    "id": "w195"
+  },
+  {
+    "text": "pra",
+    "start": 61.97,
+    "end": 62,
+    "id": "w196"
+  },
+  {
+    "text": "empreender",
+    "start": 62.11,
+    "end": 62.67,
+    "id": "w197"
+  },
+  {
+    "text": "num",
+    "start": 62.76,
+    "end": 62.9,
+    "id": "w198"
+  },
+  {
+    "text": "país",
+    "start": 62.9,
+    "end": 63.28,
+    "id": "w199"
+  },
+  {
+    "text": "que",
+    "start": 63.28,
+    "end": 63.6,
+    "id": "w200"
+  },
+  {
+    "text": "tem",
+    "start": 63.6,
+    "end": 63.76,
+    "id": "w201"
+  },
+  {
+    "text": "um",
+    "start": 63.76,
+    "end": 63.85,
+    "id": "w202"
+  },
+  {
+    "text": "monte",
+    "start": 63.85,
+    "end": 64.08,
+    "id": "w203"
+  },
+  {
+    "text": "de",
+    "start": 64.08,
+    "end": 64.18,
+    "id": "w204"
+  },
+  {
+    "text": "coisa",
+    "start": 64.29,
+    "end": 64.42,
+    "id": "w205"
+  },
+  {
+    "text": "faltando.",
+    "start": 64.42,
+    "end": 64.84,
+    "id": "w206"
+  },
+  {
+    "text": "Ese",
+    "start": 64.89,
+    "end": 64.99,
+    "id": "w207"
+  },
+  {
+    "text": "tem",
+    "start": 64.99,
+    "end": 65.15,
+    "id": "w208"
+  },
+  {
+    "text": "um",
+    "start": 65.15,
+    "end": 65.25,
+    "id": "w209"
+  },
+  {
+    "text": "monte",
+    "start": 65.25,
+    "end": 65.5,
+    "id": "w210"
+  },
+  {
+    "text": "de",
+    "start": 65.56,
+    "end": 65.61,
+    "id": "w211"
+  },
+  {
+    "text": "coisa",
+    "start": 65.61,
+    "end": 65.87,
+    "id": "w212"
+  },
+  {
+    "text": "faltando,",
+    "start": 65.87,
+    "end": 66.36,
+    "id": "w213"
+  },
+  {
+    "text": "é",
+    "start": 66.4,
+    "end": 66.53,
+    "id": "w214"
+  },
+  {
+    "text": "sinal",
+    "start": 66.53,
+    "end": 66.76,
+    "id": "w215"
+  },
+  {
+    "text": "de",
+    "start": 66.76,
+    "end": 66.85,
+    "id": "w216"
+  },
+  {
+    "text": "que",
+    "start": 66.85,
+    "end": 66.99,
+    "id": "w217"
+  },
+  {
+    "text": "tem",
+    "start": 67.07,
+    "end": 67.13,
+    "id": "w218"
+  },
+  {
+    "text": "negócio.",
+    "start": 67.13,
+    "end": 67.68,
+    "id": "w219"
+  },
+  {
+    "text": "Ese",
+    "start": 67.72,
+    "end": 67.81,
+    "id": "w220"
+  },
+  {
+    "text": "tem",
+    "start": 67.81,
+    "end": 67.94,
+    "id": "w221"
+  },
+  {
+    "text": "negócio,",
+    "start": 67.94,
+    "end": 68.33,
+    "id": "w222"
+  },
+  {
+    "text": "tem",
+    "start": 68.4,
+    "end": 68.52,
+    "id": "w223"
+  },
+  {
+    "text": "oportunidade.",
+    "start": 68.52,
+    "end": 69.2,
+    "id": "w224"
+  },
+  {
+    "text": "Então,",
+    "start": 69.36,
+    "end": 69.72,
+    "id": "w225"
+  },
+  {
+    "text": "qual",
+    "start": 69.72,
+    "end": 69.89,
+    "id": "w226"
+  },
+  {
+    "text": "o",
+    "start": 69.96,
+    "end": 70.02,
+    "id": "w227"
+  },
+  {
+    "text": "melhor",
+    "start": 70.02,
+    "end": 70.38,
+    "id": "w228"
+  },
+  {
+    "text": "momento",
+    "start": 70.38,
+    "end": 70.75,
+    "id": "w229"
+  },
+  {
+    "text": "pra",
+    "start": 70.8,
+    "end": 70.98,
+    "id": "w230"
+  },
+  {
+    "text": "empreender",
+    "start": 70.98,
+    "end": 71.58,
+    "id": "w231"
+  },
+  {
+    "text": "hoje,",
+    "start": 71.58,
+    "end": 71.92,
+    "id": "w232"
+  },
+  {
+    "text": "agora,",
+    "start": 71.92,
+    "end": 72.72,
+    "id": "w233"
+  },
+  {
+    "text": "onde",
+    "start": 72.84,
+    "end": 72.89,
+    "id": "w234"
+  },
+  {
+    "text": "você",
+    "start": 72.89,
+    "end": 73.04,
+    "id": "w235"
+  },
+  {
+    "text": "tem",
+    "start": 73.11,
+    "end": 73.22,
+    "id": "w236"
+  },
+  {
+    "text": "um",
+    "start": 73.22,
+    "end": 73.3,
+    "id": "w237"
+  },
+  {
+    "text": "propósito",
+    "start": 73.3,
+    "end": 73.71,
+    "id": "w238"
+  },
+  {
+    "text": "muito",
+    "start": 73.71,
+    "end": 73.92,
+    "id": "w239"
+  },
+  {
+    "text": "claro",
+    "start": 73.92,
+    "end": 74.13,
+    "id": "w240"
+  },
+  {
+    "text": "daquilo",
+    "start": 74.13,
+    "end": 74.41,
+    "id": "w241"
+  },
+  {
+    "text": "que",
+    "start": 74.41,
+    "end": 74.53,
+    "id": "w242"
+  },
+  {
+    "text": "você",
+    "start": 74.53,
+    "end": 74.74,
+    "id": "w243"
+  },
+  {
+    "text": "quer",
+    "start": 74.74,
+    "end": 74.9,
+    "id": "w244"
+  },
+  {
+    "text": "fazer?",
+    "start": 75,
+    "end": 75.24,
+    "id": "w245"
+  }
+]

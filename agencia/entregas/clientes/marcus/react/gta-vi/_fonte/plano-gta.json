@@ -1,0 +1,12 @@
+{"videos":{
+"loud":{"src":"2026-11-19-Df43lBog_dp.mp4","crop":["caber",0,0,1080,1920],"gancho":["Gabe achou um evento","raro no GTA 6"],"tema":"evento-raro-loud","fala":true,"r0":6},
+"eagle":{"src":"2026-11-19-DfxlySbJ9Tf.mp4","crop":["caber",0,0,1080,1920],"gancho":["Quanto você pagou","no seu primeiro GTA?"],"tema":"primeiro-gta-camelo","fala":true,"r0":14},
+"lovefunk":{"src":"2026-11-19-Df4m8zbtEXJ.mp4","crop":["caber",0,0,1080,1920],"gancho":["Atestado pra jogar","GTA 6?"],"tema":"atestado-gta6","fala":true,"r0":22,"desfoque":[[0,1100,1080,70]]},
+"preorder":{"src":"2026-11-19-DZum0cIgpUN.mp4","crop":["caber",0,0,1080,1080],"gancho":["Foi assim que anunciaram","a pré-venda do GTA 6"],"tema":"preorder-25-junho","fala":true,"r0":30},
+"netflix":{"src":"2026-11-19-Dbsqkosgj3y.mp4","crop":["caber",0,0,1080,1350],"gancho":["A Rockstar levou o","GTA 6 pra Netflix"],"tema":"extended-look-netflix","fala":true,"r0":38},
+"launch":{"src":"2026-11-19-DehBEbwgV1d.mp4","crop":["caber",0,0,1916,1078],"gancho":["O trailer de lançamento","do GTA 6"],"tema":"trailer-lancamento","fala":true,"r0":4},
+"extended":{"src":"2026-11-19-DcjfDQOgcZv.mp4","crop":["caber",0,0,1080,1350],"gancho":["Olha o que a Rockstar","mostrou do GTA 6"],"tema":"extended-look-agora","fala":true,"r0":46},
+"preload":{"src":"2026-11-19-DfkEaKvgeLz.mp4","crop":["caber",0,0,1080,1080],"gancho":["Já dá pra pré-carregar","o GTA 6"],"tema":"pre-carregamento","fala":true,"r0":20},
+"heat":{"src":"2026-11-19-Df4z7XiqxGN.mp4","crop":["caber",0,0,1916,1080],"gancho":["Quando o basquete","vira Vice City"],"tema":"miami-heat-vice-city","fala":true,"r0":52},
+"arrepio":{"src":"2026-11-19-DcmuKhJAe3I.mp4","crop":["caber",0,0,1080,1920],"gancho":["Esse trailer do GTA 6","te deu arrepio?"],"tema":"extended-look-musica","fala":true,"r0":60}
+}}

@@ -1,0 +1,308 @@
+{
+ "version": 1,
+ "sources": {
+  "jess": "/Users/marcusbrito/Movies/agencia-4hs/brutos/jess.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "m01",
+   "source": "jess",
+   "start": 0.72,
+   "end": 3.88,
+   "beat": "GANCHO",
+   "quote": "Todo líder precisa desenvolver 4 Hs.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m02",
+   "source": "jess",
+   "start": 3.92,
+   "end": 5.14,
+   "beat": "GANCHO",
+   "quote": "Você sabe quais são?",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m03",
+   "source": "jess",
+   "start": 5.45,
+   "end": 10.4,
+   "beat": "CORPO",
+   "quote": "E o mais curioso é que muita gente acredita que o último é o mais importante,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m04",
+   "source": "jess",
+   "start": 10.65,
+   "end": 13.81,
+   "beat": "CORPO",
+   "quote": "mas a liderança começa muito antes da habilidade.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m05",
+   "source": "jess",
+   "start": 14.15,
+   "end": 16.48,
+   "beat": "CORPO",
+   "quote": "O primeiro H é humildade.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m06",
+   "source": "jess",
+   "start": 16.62,
+   "end": 19.62,
+   "beat": "CORPO",
+   "quote": "É ter consciência de que você nunca sabe tudo.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m07",
+   "source": "jess",
+   "start": 19.75,
+   "end": 21.61,
+   "beat": "CORPO",
+   "quote": "É estar disposto a ensinar,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m08",
+   "source": "jess",
+   "start": 21.64,
+   "end": 25.44,
+   "beat": "CORPO",
+   "quote": "mas também ter maturidade para aprender com qualquer pessoa.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m09",
+   "source": "jess",
+   "start": 25.72,
+   "end": 27.47,
+   "beat": "CORPO",
+   "quote": "O segundo é humor.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m10",
+   "source": "jess",
+   "start": 27.71,
+   "end": 31.09,
+   "beat": "CORPO",
+   "quote": "Um líder que sabe sorrir, que tem leveza e bom humor,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m11",
+   "source": "jess",
+   "start": 31.13,
+   "end": 32.95,
+   "beat": "CORPO",
+   "quote": "consegue conquistar sua equipe,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m12",
+   "source": "jess",
+   "start": 32.95,
+   "end": 38.68,
+   "beat": "CORPO",
+   "quote": "gerar conexão e motivar pessoas sem precisar recorrer à pressão ou à autoridade",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m13",
+   "source": "jess",
+   "start": 38.88,
+   "end": 41.17,
+   "beat": "CORPO",
+   "quote": "O terceiro é honestidade.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m14",
+   "source": "jess",
+   "start": 41.22,
+   "end": 43.55,
+   "beat": "CORPO",
+   "quote": "E aqui não existe negociação.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m15",
+   "source": "jess",
+   "start": 43.66,
+   "end": 47.83,
+   "beat": "CORPO",
+   "quote": "Um líder precisa ser transparente, verdadeiro e coerente",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m16",
+   "source": "jess",
+   "start": 47.95,
+   "end": 50.66,
+   "beat": "CORPO",
+   "quote": "Honestidade não é qualidade extraordinária.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m17",
+   "source": "jess",
+   "start": 50.66,
+   "end": 52.95,
+   "beat": "CORPO",
+   "quote": "É o mínimo esperado de quem lidera",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m18",
+   "source": "jess",
+   "start": 53.07,
+   "end": 55.47,
+   "beat": "CORPO",
+   "quote": "E o quarto H é habilidade,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m19",
+   "source": "jess",
+   "start": 55.54,
+   "end": 60.88,
+   "beat": "CORPO",
+   "quote": "é o conhecimento, a experiência e a capacidade de fazer aquilo que você está liderando",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m20",
+   "source": "jess",
+   "start": 60.91,
+   "end": 62.08,
+   "beat": "CORPO",
+   "quote": "Mas preste atenção,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m21",
+   "source": "jess",
+   "start": 62.29,
+   "end": 64.16,
+   "beat": "CORPO",
+   "quote": "não adianta ter MBA,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m22",
+   "source": "jess",
+   "start": 64.18,
+   "end": 67.31,
+   "beat": "CORPO",
+   "quote": "mestrado em Harvard ou um currículo impressionante",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m23",
+   "source": "jess",
+   "start": 67.33,
+   "end": 69.72,
+   "beat": "CORPO",
+   "quote": "se você não sabe tratar as pessoas",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m24",
+   "source": "jess",
+   "start": 69.81,
+   "end": 72.97,
+   "beat": "CORPO",
+   "quote": "Você pode ser o profissional mais capacitado da sala,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m25",
+   "source": "jess",
+   "start": 73.03,
+   "end": 76.28,
+   "beat": "CORPO",
+   "quote": "mas se entra em um ambiente sem cumprimentar ninguém,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m26",
+   "source": "jess",
+   "start": 76.47,
+   "end": 79.64,
+   "beat": "CORPO",
+   "quote": "vive de cara fechada e trata os outros com arrogância,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m27",
+   "source": "jess",
+   "start": 79.66,
+   "end": 81.89,
+   "beat": "CORPO",
+   "quote": "ninguém vai querer caminhar ao seu lado.",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m28",
+   "source": "jess",
+   "start": 81.95,
+   "end": 85.7,
+   "beat": "CORPO",
+   "quote": "Porque liderança não é apenas sobre o quanto você sabe fazer,",
+   "reason": "tomada única",
+   "gain_db": 0
+  },
+  {
+   "id": "m29",
+   "source": "jess",
+   "start": 85.83,
+   "end": 89.26,
+   "beat": "CORPO",
+   "quote": "é sobre como as pessoas se sentem trabalhando com você.",
+   "reason": "tomada única",
+   "gain_db": 0
+  }
+ ]
+}

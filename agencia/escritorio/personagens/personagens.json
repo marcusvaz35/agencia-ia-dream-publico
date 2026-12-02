@@ -1,0 +1,263 @@
+{
+  "_multivista": "Entrada para o gerador 3D (multi-vista): em escritorio/personagens/<slug>/ estão frente.png, tres_quartos.png, perfil.png (só o lado DIREITO existe na folha), costas.png, tres_quartos_costas.png e retrato.png, com fundo transparente na resolução original da folha. altura_rel = altura da figura dividida pela altura em pé (vistas ≈ 1,0). O retrato é um busto ampliado (escala própria).",
+  "_ajuda": "Manifesto dos personagens do Escritório 3D feitos a partir das FOLHAS do CEO (19/11/2026). Cada chave em 'personagens' é o slug do agente (nome do arquivo em .claude/agents/, sem .md). Para trocar quem é quem, troque a chave (ex.: a folha 01 é do especialista-instagram; para dar a outro agente, mude a chave). ret = [x, y, largura, altura] em pixels da folha (1536x1024). assento = ponto [x, y] da folha onde o bumbum encosta (vai na altura do assento da cadeira). altura_m = altura real do personagem em pé, com chapéu/cabelo. altura_px = altura do personagem em pé, em pixels, na linha de cima (corpo; se faltar, mede a vista 'frente') e na linha de baixo (acoes: número ou nome de uma pose EM PÉ). apagar = polígonos [[x,y],...] da folha que somem (cubo, bola, cavalete). foco = [x,y,w,h] onde está o corpo (o Vision fica só com o que encosta nele). olha = para que lado a pose está virada na folha ('direita' é o padrão). Depois de editar, rode: bash ferramentas/recortar-personagens.sh  — e recarregue o escritório. Detalhes: escritorio/LEIA-ME-PERSONAGENS-FOLHAS.md",
+  "estados": {
+    "trabalhando": "sentado",
+    "andando": "andando",
+    "terminou": "comemorando",
+    "rosto_trabalhando": "pensando",
+    "rosto_terminou": "rindo",
+    "rosto_parado": "neutro"
+  },
+  "personagens": {
+    "especialista-instagram": {
+      "folha": "referencias-personagens/folhas-2026-11-19/01-especialista-instagram.webp",
+      "altura_m": 1.78,
+      "altura_px": { "acoes": "bracos_cruzados" },
+      "vistas": {
+        "frente": { "ret": [69, 18, 174, 410], "altura_rel": 1 },
+        "tres_quartos": { "ret": [318, 19, 161, 410], "altura_rel": 1.005 },
+        "perfil": { "ret": [569, 21, 125, 407], "altura_rel": 0.997 },
+        "costas": { "ret": [733, 19, 167, 408], "altura_rel": 1 },
+        "tres_quartos_costas": { "ret": [946, 26, 148, 401], "altura_rel": 0.98 }
+      },
+      "retrato": { "ret": [1156, 30, 345, 395] },
+      "expressoes": {
+        "neutro": { "ret": [48, 456, 201, 213] },
+        "rindo": { "ret": [288, 456, 189, 213] },
+        "surpreso": { "ret": [502, 456, 188, 213] },
+        "bravo": { "ret": [726, 458, 188, 211] },
+        "pensando": { "ret": [953, 456, 200, 223] }
+      },
+      "poses": {
+        "bracos_cruzados": { "ret": [63, 693, 128, 297] },
+        "apontando": { "ret": [210, 692, 188, 300] },
+        "acenando": { "ret": [449, 691, 140, 300] },
+        "sentado": { "ret": [645, 728, 127, 264], "assento": [715, 899], "espelhavel": false },
+        "comemorando": { "ret": [1031, 710, 145, 282], "altura_px": 254, "espelhavel": false },
+        "andando": { "ret": [1326, 740, 166, 260], "altura_px": 265 }
+      }
+    },
+    "web-designer": {
+      "folha": "referencias-personagens/folhas-2026-11-19/02-web-designer.webp",
+      "altura_m": 1.64,
+      "altura_px": { "acoes": "em_pe_camera" },
+      "vistas": {
+        "frente": { "ret": [77, 13, 138, 386], "altura_rel": 1 },
+        "tres_quartos": { "ret": [315, 15, 121, 385], "altura_rel": 0.997 },
+        "perfil": { "ret": [544, 14, 111, 385], "altura_rel": 0.997 },
+        "costas": { "ret": [735, 12, 133, 387], "altura_rel": 1.003 },
+        "tres_quartos_costas": { "ret": [962, 15, 113, 384], "altura_rel": 0.997 }
+      },
+      "retrato": { "ret": [1165, 4, 370, 404] },
+      "expressoes": {
+        "rindo": { "ret": [32, 418, 204, 217] },
+        "surpreso": { "ret": [256, 419, 232, 216] },
+        "pensando": { "ret": [540, 418, 208, 216] },
+        "piscando": { "ret": [761, 418, 244, 216] },
+        "animada": { "ret": [1040, 418, 240, 217] },
+        "neutro": { "ret": [1291, 419, 207, 215] }
+      },
+      "poses": {
+        "agachada_foto": { "ret": [36, 700, 190, 286] },
+        "andando": { "ret": [256, 642, 232, 345] },
+        "sentado": { "ret": [475, 704, 220, 285], "assento": [575, 968], "espelhavel": false },
+        "em_pe_camera": { "ret": [755, 642, 145, 345] },
+        "comemorando": { "ret": [964, 645, 141, 342], "espelhavel": false }
+      }
+    },
+    "editor-de-palestras": {
+      "folha": "referencias-personagens/folhas-2026-11-19/03-editor-de-palestras.webp",
+      "altura_m": 1.82,
+      "altura_px": { "acoes": "selfie" },
+      "vistas": {
+        "frente": { "ret": [70, 11, 152, 373], "altura_rel": 1 },
+        "tres_quartos": { "ret": [296, 13, 133, 372], "altura_rel": 0.995 },
+        "perfil": { "ret": [537, 12, 84, 373], "altura_rel": 1 },
+        "costas": { "ret": [713, 12, 151, 372], "altura_rel": 0.995 },
+        "tres_quartos_costas": { "ret": [938, 12, 131, 373], "altura_rel": 1 }
+      },
+      "retrato": { "ret": [1128, 2, 408, 430] },
+      "expressoes": {
+        "neutro": { "ret": [15, 405, 255, 232] },
+        "rindo": { "ret": [272, 405, 240, 232] },
+        "surpreso": { "ret": [512, 405, 228, 232] },
+        "bravo": { "ret": [742, 405, 258, 232] },
+        "pensando": { "ret": [1003, 405, 252, 232] }
+      },
+      "poses": {
+        "driblando": { "ret": [12, 688, 260, 304] },
+        "selfie": { "ret": [306, 650, 133, 344] },
+        "girando_bola": { "ret": [495, 646, 166, 348] },
+        "sentado": { "ret": [672, 730, 217, 266], "assento": [785, 905], "espelhavel": false, "apagar": [[[768, 932], [828, 932], [828, 992], [768, 992]]] },
+        "comemorando": { "ret": [899, 662, 195, 334], "espelhavel": false }
+      }
+    },
+    "social-media": {
+      "folha": "referencias-personagens/folhas-2026-11-19/04-social-media.webp",
+      "altura_m": 1.62,
+      "altura_px": { "acoes": "tablet" },
+      "vistas": {
+        "frente": { "ret": [56, 14, 180, 396], "altura_rel": 1 },
+        "tres_quartos": { "ret": [297, 14, 155, 403], "altura_rel": 1 },
+        "perfil": { "ret": [538, 15, 128, 397], "altura_rel": 1 },
+        "costas": { "ret": [734, 14, 179, 397], "altura_rel": 1 },
+        "tres_quartos_costas": { "ret": [974, 16, 132, 396], "altura_rel": 0.997 }
+      },
+      "retrato": { "ret": [1140, 4, 392, 428] },
+      "expressoes": {
+        "neutro": { "ret": [30, 430, 230, 210] },
+        "rindo": { "ret": [276, 427, 234, 213] },
+        "surpreso": { "ret": [521, 427, 218, 214] },
+        "bravo": { "ret": [760, 427, 226, 213] },
+        "pensando": { "ret": [990, 427, 232, 213] }
+      },
+      "poses": {
+        "tablet": { "ret": [20, 648, 166, 365] },
+        "cafe": { "ret": [231, 652, 152, 362] },
+        "caneta": { "ret": [408, 650, 179, 360] },
+        "sentado": { "ret": [593, 706, 199, 305], "assento": [685, 930], "espelhavel": false, "apagar": [[[594, 928], [663, 930], [667, 944], [690, 947], [702, 939], [713, 937], [719, 948], [757, 953], [759, 1016], [592, 1016]]] },
+        "comemorando": { "ret": [813, 648, 173, 364], "espelhavel": false },
+        "andando": { "ret": [1008, 652, 213, 360], "olha": "esquerda" }
+      }
+    },
+    "especialista-ganchos": {
+      "folha": "referencias-personagens/folhas-2026-11-19/05-especialista-ganchos.webp",
+      "altura_m": 1.72,
+      "altura_px": { "acoes": "caderno" },
+      "vistas": {
+        "frente": { "ret": [75, 12, 148, 406], "altura_rel": 1 },
+        "tres_quartos": { "ret": [317, 14, 123, 404], "altura_rel": 0.995 },
+        "perfil": { "ret": [545, 12, 92, 407], "altura_rel": 1.002 },
+        "costas": { "ret": [730, 12, 133, 406], "altura_rel": 1.002 },
+        "tres_quartos_costas": { "ret": [951, 10, 115, 409], "altura_rel": 1.007 }
+      },
+      "retrato": { "ret": [1165, 0, 371, 438] },
+      "expressoes": {
+        "neutro": { "ret": [32, 442, 222, 226] },
+        "rindo": { "ret": [301, 438, 214, 230] },
+        "surpreso": { "ret": [553, 444, 213, 224] },
+        "bravo": { "ret": [798, 440, 236, 228] },
+        "pensando": { "ret": [1062, 440, 232, 228] },
+        "sorrindo": { "ret": [1317, 449, 201, 219] }
+      },
+      "poses": {
+        "caderno": { "ret": [45, 676, 133, 329] },
+        "bracos_cruzados": { "ret": [247, 682, 103, 323] },
+        "apontando": { "ret": [389, 686, 165, 319] },
+        "sentado": { "ret": [600, 729, 169, 281], "assento": [700, 930], "espelhavel": false },
+        "comemorando": { "ret": [804, 670, 146, 334], "espelhavel": false },
+        "agachado": { "ret": [979, 739, 183, 269] }
+      }
+    },
+    "editor-de-video": {
+      "folha": "referencias-personagens/folhas-2026-11-19/06-editor-de-video.webp",
+      "altura_m": 1.76,
+      "altura_px": { "acoes": "mapa" },
+      "vistas": {
+        "frente": { "ret": [63, 14, 172, 390], "altura_rel": 1 },
+        "tres_quartos": { "ret": [303, 18, 161, 387], "altura_rel": 0.997 },
+        "perfil": { "ret": [553, 17, 125, 387], "altura_rel": 0.995 },
+        "costas": { "ret": [728, 13, 163, 390], "altura_rel": 1.002 },
+        "tres_quartos_costas": { "ret": [938, 17, 150, 386], "altura_rel": 0.995 }
+      },
+      "retrato": { "ret": [1144, 6, 387, 430] },
+      "expressoes": {
+        "neutro": { "ret": [20, 427, 230, 222] },
+        "rindo": { "ret": [272, 427, 206, 223] },
+        "surpreso": { "ret": [493, 426, 212, 224] },
+        "bravo": { "ret": [719, 427, 216, 222] },
+        "pensando": { "ret": [953, 427, 221, 223] },
+        "olhando": { "ret": [1198, 452, 224, 198] }
+      },
+      "poses": {
+        "camera": { "ret": [30, 665, 187, 330] },
+        "andando": { "ret": [258, 665, 173, 331] },
+        "mapa": { "ret": [464, 666, 180, 329] },
+        "sentado": { "ret": [618, 707, 301, 289], "assento": [760, 908], "espelhavel": false, "apagar": [[[612, 856], [722, 856], [736, 873], [737, 908], [728, 915], [724, 998], [612, 998]], [[722, 914], [812, 914], [810, 942], [805, 962], [803, 998], [722, 998]], [[880, 968], [912, 966], [912, 998], [882, 998]]] },
+        "comemorando": { "ret": [933, 661, 214, 338], "espelhavel": false, "apagar": [[[1000, 929], [1145, 924], [1148, 1000], [995, 1000]], [[930, 983], [1002, 983], [1002, 1000], [930, 1000]]] }
+      }
+    },
+    "especialista-frases": {
+      "folha": "referencias-personagens/folhas-2026-11-19/07-especialista-frases.webp",
+      "altura_m": 1.78,
+      "altura_px": { "acoes": 338 },
+      "vistas": {
+        "frente": { "ret": [66, 15, 132, 367], "altura_rel": 1 },
+        "tres_quartos": { "ret": [297, 14, 119, 371], "altura_rel": 1.011 },
+        "perfil": { "ret": [538, 13, 86, 371], "altura_rel": 1.011 },
+        "costas": { "ret": [717, 13, 135, 371], "altura_rel": 1.003 },
+        "tres_quartos_costas": { "ret": [935, 13, 113, 371], "altura_rel": 1.005 }
+      },
+      "retrato": { "ret": [1148, 5, 357, 415] },
+      "expressoes": {
+        "neutro": { "ret": [25, 404, 219, 226] },
+        "rindo": { "ret": [273, 404, 219, 225] },
+        "surpreso": { "ret": [505, 407, 211, 222] },
+        "bravo": { "ret": [746, 405, 212, 224] },
+        "pensando": { "ret": [978, 410, 232, 222] }
+      },
+      "poses": {
+        "pintando": { "ret": [6, 639, 245, 349], "foco": [150, 645, 95, 160], "apagar": [[[0, 630], [118, 630], [126, 700], [132, 850], [136, 1000], [0, 1000]]] },
+        "andando": { "ret": [282, 637, 210, 351] },
+        "sentado": { "ret": [509, 704, 182, 284], "assento": [600, 897], "espelhavel": false, "apagar": [[[509, 895], [565, 895], [565, 921], [570, 925], [580, 925], [596, 916], [612, 911], [640, 913], [662, 916], [667, 916], [668, 992], [505, 992]]] },
+        "comemorando": { "ret": [674, 650, 259, 338], "espelhavel": false },
+        "skate": { "ret": [908, 696, 235, 284] }
+      }
+    },
+    "editor-viral-podcast": {
+      "folha": "referencias-personagens/folhas-2026-11-19/08-editor-viral-podcast.webp",
+      "altura_m": 1.76,
+      "altura_px": { "acoes": "caderno" },
+      "vistas": {
+        "frente": { "ret": [67, 15, 155, 392], "altura_rel": 1 },
+        "tres_quartos": { "ret": [308, 17, 142, 391], "altura_rel": 1.002 },
+        "perfil": { "ret": [557, 16, 101, 391], "altura_rel": 1.002 },
+        "costas": { "ret": [743, 16, 155, 392], "altura_rel": 1 },
+        "tres_quartos_costas": { "ret": [969, 16, 135, 391], "altura_rel": 1 }
+      },
+      "retrato": { "ret": [1172, 7, 364, 412] },
+      "expressoes": {
+        "neutro": { "ret": [38, 423, 245, 221] },
+        "rindo": { "ret": [290, 423, 234, 221] },
+        "surpreso": { "ret": [552, 423, 220, 221] },
+        "bravo": { "ret": [778, 423, 230, 221] },
+        "pensando": { "ret": [1031, 423, 256, 221] }
+      },
+      "poses": {
+        "caderno": { "ret": [50, 654, 137, 351] },
+        "andando": { "ret": [240, 653, 202, 352] },
+        "sentado": { "ret": [483, 708, 206, 303], "assento": [575, 900], "espelhavel": false },
+        "apresentando": { "ret": [698, 654, 198, 352] },
+        "comemorando": { "ret": [963, 656, 170, 350], "espelhavel": false }
+      }
+    },
+    "gerente-geral": {
+      "folha": "referencias-personagens/folhas-2026-11-19/09-gerente-geral.webp",
+      "altura_m": 1.82,
+      "altura_px": { "acoes": 341 },
+      "vistas": {
+        "frente": { "ret": [78, 16, 154, 393], "altura_rel": 1 },
+        "tres_quartos": { "ret": [320, 16, 138, 393], "altura_rel": 1.002 },
+        "perfil": { "ret": [573, 16, 80, 393], "altura_rel": 0.997 },
+        "costas": { "ret": [740, 17, 149, 391], "altura_rel": 0.995 },
+        "tres_quartos_costas": { "ret": [953, 20, 122, 388], "altura_rel": 0.985 }
+      },
+      "retrato": { "ret": [1139, 7, 397, 418] },
+      "expressoes": {
+        "neutro": { "ret": [39, 424, 230, 208] },
+        "rindo": { "ret": [299, 424, 204, 209] },
+        "surpreso": { "ret": [527, 424, 223, 209] },
+        "bravo": { "ret": [781, 428, 213, 204] },
+        "pensando": { "ret": [1017, 426, 212, 206] }
+      },
+      "poses": {
+        "andando": { "ret": [24, 646, 208, 353], "olha": "esquerda" },
+        "apresentando": { "ret": [258, 648, 160, 347], "foco": [290, 655, 90, 150] },
+        "sentado": { "ret": [498, 688, 250, 309], "assento": [630, 860], "espelhavel": false, "apagar": [[[546, 846], [581, 846], [584, 868], [581, 889], [546, 889]], [[545, 886], [666, 886], [684, 915], [692, 932], [687, 950], [687, 995], [545, 995]]] },
+        "comemorando": { "ret": [751, 643, 155, 354], "espelhavel": false },
+        "alongando": { "ret": [937, 692, 247, 304] }
+      }
+    }
+  }
+}

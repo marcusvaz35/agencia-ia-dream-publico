@@ -1,0 +1,29 @@
+[
+ {
+  "id": "A",
+  "i": 45,
+  "j": 54,
+  "ini": 16.495,
+  "dur": 4.6,
+  "texto": "Como assim você tirou ele da equação da sua vida?",
+  "score": 3.5
+ },
+ {
+  "id": "B",
+  "i": 59,
+  "j": 85,
+  "ini": 22.695,
+  "dur": 8.5,
+  "texto": "Qual foi o momento que você achou que a história que você escreve é maior do que a história que ele já escreveu para a sua vida?",
+  "score": 3.5
+ },
+ {
+  "id": "C",
+  "i": 24,
+  "j": 36,
+  "ini": 8.44,
+  "dur": 4.6,
+  "texto": "Como assim, cara, você fala com essa naturalidade e você entrega dessa maneira?",
+  "score": 3
+ }
+]

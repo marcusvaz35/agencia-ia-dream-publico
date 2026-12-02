@@ -1,0 +1,14 @@
+[00:00:00.000 --> 00:00:04.020]   Novos códigos do chat GPT atualizados do mês de setembro.
+[00:00:04.180 --> 00:00:08.560]   Número 1. Se você carregar a sua foto no chat GPT e digitar barra expand,
+[00:00:09.060 --> 00:00:14.460]   a área que está fora da foto será expandida naturalmente, completando o restante da imagem.
+[00:00:14.680 --> 00:00:18.980]   Número 2. Se você carregar a sua foto e escrever barra detail zoom,
+[00:00:19.400 --> 00:00:25.060]   os pequenos detalhes do rosto, da roupa e da foto ficarão ainda mais nítidos e claros.
+[00:00:25.060 --> 00:00:29.420]   Número 3. Se você carregar a sua foto e digitar barra pose fix,
+[00:00:29.760 --> 00:00:35.720]   a sua pose corporal e a posição das mãos podem ficar ainda mais naturais e bem ajustadas.
+[00:00:35.900 --> 00:00:41.060]   Número 4. Se você carregar a sua foto no chat GPT e digitar contact sheet,
+[00:00:41.400 --> 00:00:47.240]   ele transforma uma foto comum em uma espécie de folha de contato de um ensaio fotográfico profissional,
+[00:00:47.660 --> 00:00:50.400]   com várias poses e enquadramentos diferentes.
+[00:00:50.400 --> 00:00:55.060]   Número 5. Se você carregar a sua foto e digitar barra reflection room,
+[00:00:55.400 --> 00:01:01.180]   o chat GPT transforma a imagem em uma cena cinematográfica dentro de uma sala de espelhos,
+[00:01:01.740 --> 00:01:05.460]   criando reflexos e um visual muito mais impactante.
+[00:01:05.620 --> 00:01:09.220]   E para mais códigos do chat GPT como esses, já me segue aqui.

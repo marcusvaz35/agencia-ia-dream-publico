@@ -1,0 +1,218 @@
+[
+ {
+  "bloco": "gancho-empresa-sem-voce",
+  "fonte": "F670",
+  "fonte_ini": 92.767,
+  "fonte_fim": 96.133,
+  "saida_ini": 0.0,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "gancho-empresa-sem-voce",
+  "fonte": "F670",
+  "fonte_ini": 96.767,
+  "fonte_fim": 97.6,
+  "saida_ini": 3.367,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "vai-la-no-legendario",
+  "fonte": "F670",
+  "fonte_ini": 99.833,
+  "fonte_fim": 101.033,
+  "saida_ini": 4.2,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "achei-que-nao-sobreviviam",
+  "fonte": "F670",
+  "fonte_ini": 102.2,
+  "fonte_fim": 104.867,
+  "saida_ini": 5.4,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "achei-que-nao-sobreviviam",
+  "fonte": "F670",
+  "fonte_ini": 104.933,
+  "fonte_fim": 105.767,
+  "saida_ini": 8.067,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "achei-que-nao-sobreviviam",
+  "fonte": "F670",
+  "fonte_ini": 106.333,
+  "fonte_fim": 107.2,
+  "saida_ini": 8.9,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "achei-que-nao-sobreviviam",
+  "fonte": "F670",
+  "fonte_ini": 107.267,
+  "fonte_fim": 107.833,
+  "saida_ini": 9.767,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "achei-que-nao-sobreviviam",
+  "fonte": "F670",
+  "fonte_ini": 108.167,
+  "fonte_fim": 110.133,
+  "saida_ini": 10.333,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 111.2,
+  "fonte_fim": 112.933,
+  "saida_ini": 12.3,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 113.433,
+  "fonte_fim": 114.4,
+  "saida_ini": 14.033,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 115.1,
+  "fonte_fim": 117.0,
+  "saida_ini": 15.0,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 117.667,
+  "fonte_fim": 118.5,
+  "saida_ini": 16.9,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 120.967,
+  "fonte_fim": 122.0,
+  "saida_ini": 17.733,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 122.967,
+  "fonte_fim": 124.967,
+  "saida_ini": 18.767,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 125.7,
+  "fonte_fim": 126.667,
+  "saida_ini": 20.767,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 127.7,
+  "fonte_fim": 128.7,
+  "saida_ini": 21.733,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 129.567,
+  "fonte_fim": 130.667,
+  "saida_ini": 22.733,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ninguem-precisou-de-mim",
+  "fonte": "F670",
+  "fonte_ini": 131.633,
+  "fonte_fim": 132.267,
+  "saida_ini": 23.833,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 148.9,
+  "fonte_fim": 151.967,
+  "saida_ini": 24.467,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 152.567,
+  "fonte_fim": 155.2,
+  "saida_ini": 27.533,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 155.533,
+  "fonte_fim": 158.4,
+  "saida_ini": 30.167,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 158.833,
+  "fonte_fim": 162.367,
+  "saida_ini": 33.033,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 163.567,
+  "fonte_fim": 165.267,
+  "saida_ini": 36.567,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 166.267,
+  "fonte_fim": 168.433,
+  "saida_ini": 38.267,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 168.467,
+  "fonte_fim": 170.067,
+  "saida_ini": 40.433,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 170.133,
+  "fonte_fim": 171.433,
+  "saida_ini": 42.033,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "larga-o-celular-e-prova",
+  "fonte": "F670",
+  "fonte_ini": 171.667,
+  "fonte_fim": 172.5,
+  "saida_ini": 43.333,
+  "zoom": 2.0
+ }
+]

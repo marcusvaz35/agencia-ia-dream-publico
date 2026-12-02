@@ -1,0 +1,22 @@
+#0-5 (0.5s) Quando foi que o mundo mudou?
+#6-21 (2.8s) Que o empresário passou a ser o opressor e o governo passou a ser o protetor?
+#22-31 (10.5s) [É] isso mesmo, as coisas estão muito estranhas no Brasil.
+#32-47 (16.5s) O empresário é aquele que gera o emprego, que gera a renda, que gera o imposto.
+#48-69 (22.3s) Esse cara tem sido colocado numa posição de opressor, de tomador, numa posição quase de um cara que está escravizando as pessoas.
+#70-91 (35.2s) Já aquele cara que está lá no governo, que toma boa parte do seu salário em impostos, está sendo colocado na posição...
+#92-93 (45.9s) De protetor.
+#94-98 (47.5s) Me conta quando isso mudou.
+#99-110 (49.4s) Porque o empresário é aquele cara que é o último a receber.
+#111-122 (53.4s) Que na grande maioria das vezes, sequer tem o seu décimo terceiro.
+#123-129 (58.7s) Na verdade, eu nessa posição nunca tive.
+#130-139 (63.1s) Mas faço questão de garantir daqueles que trabalham pra mim.
+#140-148 (68.9s) Ninguém que trabalha pra mim nunca deixou de ter.
+#149-159 (71.9s) Porque essa é a minha função, é esse o meu papel.
+#160-175 (75.8s) Já aquele governo lá, ele faz questão de tomar a parte mais importante do seu dinheiro.
+#176-182 (81.9s) Aquilo que te falta, sobra para ele.
+#183-193 (85.4s) Só que muitas pessoas passaram a colocar o empresário como vilão.
+#194-202 (92.3s) E o governo como seu protetor ou seu bonzinho.
+#203-209 (96.1s) Comece a avaliar melhor essa sua decisão.
+
+[entre colchetes] = cortado automaticamente (muleta ou começo falso repetido)
+{entre chaves} = talvez repetição/correção — decidir (cortar_extra) ou deixar

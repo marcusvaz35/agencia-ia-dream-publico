@@ -1,0 +1,46 @@
+{
+ "projeto": "cheirin-bao-sults",
+ "perfil": "agencia",
+ "tipo": "reel",
+ "cliente": "eduardo-schroeder",
+ "criado": "2026-11-18",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "pendente",
+  "cortes": "pendente",
+  "motion_mapa": "pendente",
+  "assets": "nao_precisa",
+  "motion_render": "pendente",
+  "camera": "pendente",
+  "sfx": "pendente",
+  "entrega": "pendente"
+ },
+ "pendencias": [],
+ "midia": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-18/cheirin-bao-sults/Brutos/bruto.mp4",
+  "duracao": 228.812,
+  "tem_audio": true,
+  "largura": 1920,
+  "altura": 1080,
+  "fps": 23.976,
+  "codec": "h264",
+  "color_transfer": "bt709",
+  "vfr": false,
+  "alertas": []
+ },
+ "transcricao": {
+  "palavras": "_CLAUDE/transcricao/palavras.json",
+  "frases": "_CLAUDE/transcricao/frases.txt",
+  "n_palavras": 711,
+  "n_frases": 45,
+  "silencios": [
+   {
+    "ini": 226.56,
+    "fim": 228.76
+   }
+  ],
+  "buracos_para_retranscrever": [],
+  "modelo": "ggml-large-v3-turbo-q5_0.bin"
+ },
+ "notas_edicao": []
+}

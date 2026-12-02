@@ -1,0 +1,75 @@
+{
+ "fonte": "/Users/marcusbrito/Movies/agencia-carro/eduardo-whatsapp-1443/eduardo-whatsapp-1443-sdr.mp4",
+ "palavras_de": "/Users/marcusbrito/Movies/agencia-carro/eduardo-whatsapp-1443/plano.json",
+ "trocar": {
+  "170": "explica,"
+ },
+ "cortar": [
+  "91-94"
+ ],
+ "headline": "Por mais que você corra,\nEle sempre vai estar\nali te esperando.",
+ "headline_ate_bloco": 1,
+ "hl_bottom": 1240,
+ "hl_size": 52,
+ "hl_largura": 940,
+ "leg_y_com_headline": 905,
+ "leg_y": 1150,
+ "leg_size": 96,
+ "rosto_y": 0.22,
+ "onda_mais_db": 3,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "blocos": [
+  {
+   "nome": "gancho",
+   "palavras": "164-172",
+   "zoom": 1.25,
+   "a": 65.96
+  },
+  {
+   "nome": "deus-espera",
+   "palavras": "4-31",
+   "zoom": 1.0,
+   "a": 1.84
+  },
+  {
+   "nome": "proximo",
+   "palavras": "32-53",
+   "zoom": 1.12
+  },
+  {
+   "nome": "decisao-dele",
+   "palavras": "54-80",
+   "zoom": 1.25
+  },
+  {
+   "nome": "negocios",
+   "palavras": "84-108",
+   "zoom": 1.0,
+   "a": 34.325
+  },
+  {
+   "nome": "formula",
+   "palavras": "111-137",
+   "zoom": 1.12
+  },
+  {
+   "nome": "sem-explicacao",
+   "palavras": "150-163",
+   "zoom": 1.0
+  },
+  {
+   "nome": "ancora",
+   "palavras": "164-172",
+   "zoom": 1.25,
+   "a": 65.96
+  },
+  {
+   "nome": "decisao",
+   "palavras": "173-194",
+   "zoom": 1.12,
+   "b": 78.94
+  }
+ ]
+}

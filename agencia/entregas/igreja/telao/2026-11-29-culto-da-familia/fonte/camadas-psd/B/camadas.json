@@ -1,0 +1,34 @@
+{
+ "central": [
+  [
+   "central-00-fundo.png",
+   "Fundo (Magnific, cor ajustada)"
+  ],
+  [
+   "central-01-peq.png",
+   "Texto - culto da"
+  ],
+  [
+   "central-02-gig.png",
+   "Texto - FAMILIA"
+  ],
+  [
+   "central-03-pomba.png",
+   "Pomba (recorte Vision)"
+  ]
+ ],
+ "laterais": [
+  [
+   "laterais-00-fundo.png",
+   "Fundo (Magnific, cor ajustada)"
+  ],
+  [
+   "laterais-01-peq.png",
+   "Texto - culto da"
+  ],
+  [
+   "laterais-02-gig.png",
+   "Texto - FAMILIA"
+  ]
+ ]
+}

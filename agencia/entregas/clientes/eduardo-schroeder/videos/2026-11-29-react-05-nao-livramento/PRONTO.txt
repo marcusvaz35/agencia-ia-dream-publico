@@ -1,0 +1,16 @@
+REACT 05 · nao-livramento · PRONTO (v01) · 29/11/2026
+
+Arquivo: entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-05-nao-livramento/react-nao-livramento_v01.mp4
+Duração: 42,7 s (gancho 3,4 s + minerado 35,1 s + CTA 4,1 s) · 1080x1920 · 30 fps
+Volume: -14,0 LUFS · pico -1,3 dBTP · respiros.py: nenhum silêncio de 0,25 s ou mais
+Gancho: G46 "Esse foi o vídeo que mais me fez pensar nos últimos dias." (alt. G31)
+Topo: "encaixe", ya = 200, yb = 1400 (minerado 720p; as caixas brancas de texto vão de y≈706 a 924 no original, ou seja até ≈1387 depois de ampliar; com "cheio" cortaria a caixa ou o boné. Laterais com o próprio vídeo desfocado.)
+Faixas: [[0.0, 38.52]] (vídeo inteiro). A onda tirou 6 pausas (~3,4 s), que eram só música, entre as frases.
+Legenda do minerado: as frases já estão na tela em caixas brancas do começo ao fim -> minerado_sem_legenda = []
+Desfoque: nenhum (não há @ nem marca na imagem; conferido na folha de quadros).
+Legenda do post: legenda-instagram.md
+
+DÚVIDAS:
+1. Não é "sem fala": tem uma NARRAÇÃO EM INGLÊS ("The hardest prayer that you will ever pray...") por baixo da música, e as caixas em português são a tradução dela. Não pus legenda nossa (a tradução já está na tela).
+2. Nas 6 emendas onde a onda tirou as pausas, a música de fundo dá um pulo (ela é baixa, a voz fica por cima). Se o CEO quiser a música contínua, a ferramenta precisaria de uma opção para não tirar as pausas neste tipo de vídeo (texto + música). Hoje o plano não tem como desligar isso.
+3. Direitos: a mineração já avisou que a música é de terceiros (risco de bloqueio do áudio) e que as imagens não são da criadora. A narração em inglês provavelmente também é de terceiros.

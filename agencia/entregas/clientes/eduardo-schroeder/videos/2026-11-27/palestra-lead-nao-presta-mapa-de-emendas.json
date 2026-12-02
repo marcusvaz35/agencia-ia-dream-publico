@@ -1,0 +1,242 @@
+[
+ {
+  "bloco": "gancho-disposto-a-repetir",
+  "fonte": "F758",
+  "fonte_ini": 146.6,
+  "fonte_fim": 148.133,
+  "saida_ini": 0.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ligou-30-dias",
+  "fonte": "F758",
+  "fonte_ini": 92.567,
+  "fonte_fim": 94.5,
+  "saida_ini": 1.533,
+  "zoom": 1.002
+ },
+ {
+  "bloco": "ligou-30-dias",
+  "fonte": "F758",
+  "fonte_ini": 94.533,
+  "fonte_fim": 95.9,
+  "saida_ini": 3.467,
+  "zoom": 1.002
+ },
+ {
+  "bloco": "ligou-30-dias",
+  "fonte": "F758",
+  "fonte_ini": 96.167,
+  "fonte_fim": 96.9,
+  "saida_ini": 4.833,
+  "zoom": 1.002
+ },
+ {
+  "bloco": "ligou-30-dias",
+  "fonte": "F758",
+  "fonte_ini": 96.933,
+  "fonte_fim": 99.233,
+  "saida_ini": 5.567,
+  "zoom": 1.002
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 100.833,
+  "fonte_fim": 104.267,
+  "saida_ini": 7.867,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 104.967,
+  "fonte_fim": 105.733,
+  "saida_ini": 11.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 105.733,
+  "fonte_fim": 107.533,
+  "saida_ini": 12.067,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 108.267,
+  "fonte_fim": 109.433,
+  "saida_ini": 13.867,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 109.6,
+  "fonte_fim": 111.9,
+  "saida_ini": 15.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 112.067,
+  "fonte_fim": 112.767,
+  "saida_ini": 17.333,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 112.8,
+  "fonte_fim": 113.567,
+  "saida_ini": 18.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 113.7,
+  "fonte_fim": 115.2,
+  "saida_ini": 18.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 116.033,
+  "fonte_fim": 116.233,
+  "saida_ini": 20.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 116.267,
+  "fonte_fim": 117.433,
+  "saida_ini": 20.5,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 117.7,
+  "fonte_fim": 120.3,
+  "saida_ini": 21.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cadencia-meses",
+  "fonte": "F758",
+  "fonte_ini": 120.333,
+  "fonte_fim": 122.933,
+  "saida_ini": 24.267,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "direito-de-falar",
+  "fonte": "F758",
+  "fonte_ini": 123.867,
+  "fonte_fim": 125.467,
+  "saida_ini": 26.867,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "direito-de-falar",
+  "fonte": "F758",
+  "fonte_ini": 125.933,
+  "fonte_fim": 126.867,
+  "saida_ini": 28.467,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "direito-de-falar",
+  "fonte": "F758",
+  "fonte_ini": 127.233,
+  "fonte_fim": 131.067,
+  "saida_ini": 29.4,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "direito-de-falar",
+  "fonte": "F758",
+  "fonte_ini": 131.333,
+  "fonte_fim": 133.2,
+  "saida_ini": 33.233,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "direito-de-falar",
+  "fonte": "F758",
+  "fonte_ini": 133.267,
+  "fonte_fim": 134.167,
+  "saida_ini": 35.1,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "direito-de-falar",
+  "fonte": "F758",
+  "fonte_ini": 134.267,
+  "fonte_fim": 134.967,
+  "saida_ini": 36.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "realidade-da-venda",
+  "fonte": "F758",
+  "fonte_ini": 136.6,
+  "fonte_fim": 138.533,
+  "saida_ini": 36.7,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "realidade-da-venda",
+  "fonte": "F758",
+  "fonte_ini": 138.833,
+  "fonte_fim": 140.333,
+  "saida_ini": 38.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "realidade-da-venda",
+  "fonte": "F758",
+  "fonte_ini": 140.667,
+  "fonte_fim": 141.833,
+  "saida_ini": 40.133,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "realidade-da-venda",
+  "fonte": "F758",
+  "fonte_ini": 143.8,
+  "fonte_fim": 145.4,
+  "saida_ini": 41.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "disposto-a-repetir",
+  "fonte": "F758",
+  "fonte_ini": 146.433,
+  "fonte_fim": 148.133,
+  "saida_ini": 42.9,
+  "zoom": 1.039
+ },
+ {
+  "bloco": "ironman-repetir",
+  "fonte": "F758",
+  "fonte_ini": 158.733,
+  "fonte_fim": 160.8,
+  "saida_ini": 44.6,
+  "zoom": 1.028
+ },
+ {
+  "bloco": "ironman-repetir",
+  "fonte": "F758",
+  "fonte_ini": 161.533,
+  "fonte_fim": 163.8,
+  "saida_ini": 46.667,
+  "zoom": 1.028
+ }
+]

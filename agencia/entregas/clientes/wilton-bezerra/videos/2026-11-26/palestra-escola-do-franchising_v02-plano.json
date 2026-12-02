@@ -1,0 +1,74 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corteF698v2",
+ "fontes": {
+  "F698": {
+   "video": "/Users/marcusbrito/Downloads/A001_11261532_F698.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F698.json"
+  }
+ },
+ "trocar": {
+  "F698": {
+   "206": "perguntar.",
+   "357": "troca.",
+   "655": "vocês.",
+   "251": ""
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-nunca-tinha-visto",
+   "fonte": "F698",
+   "palavras": "138-143",
+   "b": 45.56
+  },
+  {
+   "nome": "revolucionario",
+   "fonte": "F698",
+   "palavras": "151-158"
+  },
+  {
+   "nome": "era-dificil",
+   "fonte": "F698",
+   "palavras": "159-178"
+  },
+  {
+   "nome": "olhar-pro-lado",
+   "fonte": "F698",
+   "palavras": "199-206"
+  },
+  {
+   "nome": "nao-ta-disponivel",
+   "fonte": "F698",
+   "palavras": "251-274"
+  },
+  {
+   "nome": "ecossistema",
+   "fonte": "F698",
+   "palavras": "316-357"
+  },
+  {
+   "nome": "cresce-com-voces",
+   "fonte": "F698",
+   "palavras": "643-655"
+  }
+ ],
+ "cortar": {
+  "F698": []
+ },
+ "headline": "Ela nunca tinha visto nada como a Escola do Franchising.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "rosto_preferir": "esquerda",
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

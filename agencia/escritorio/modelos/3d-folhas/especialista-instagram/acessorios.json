@@ -1,0 +1,258 @@
+{
+  "_ajuda": "especialista-instagram: óculos pretos grossos retangulares (px de entradas/frente_hd.png) + fone com 'W' amarelo (decalque vetorial, como o 'M' do gerente).",
+  "oculos": {
+    "lentes": [
+      [
+        437,
+        151,
+        495,
+        197
+      ],
+      [
+        518,
+        151,
+        582,
+        197
+      ]
+    ],
+    "espessura": 6.0,
+    "raio": 9,
+    "ponte": [
+      156,
+      163
+    ],
+    "hastes_x": [
+      425,
+      595
+    ],
+    "hastes_y": [
+      152,
+      158
+    ],
+    "estilo": "tubo",
+    "raio_tubo_m": 0.0042,
+    "raio_haste_m": 0.0024,
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.008,
+    "cor": [
+      0.015,
+      0.015,
+      0.017
+    ],
+    "rugosidade": 0.6,
+    "lentes_desenho": [
+      [
+        437,
+        151,
+        495,
+        197
+      ],
+      [
+        518,
+        151,
+        582,
+        197
+      ]
+    ]
+  },
+  "fone": {
+    "letra": "W",
+    "altura_m": 0.045,
+    "cor": [
+      247,
+      186,
+      40
+    ],
+    "contorno": [
+      160,
+      105,
+      10
+    ],
+    "zona": {
+      "z": [
+        1.42,
+        1.62
+      ],
+      "y": [
+        -0.13,
+        0.07
+      ],
+      "x_min": 0.19,
+      "relativa_a_altura": false
+    },
+    "_zona": "medida na malha dele (concha de fora: x 0,237, z 1,47-1,57, y -0,07-0,01)"
+  },
+  "rosto_mascara": {
+    "poligono": [
+      [
+        445,
+        112
+      ],
+      [
+        580,
+        112
+      ],
+      [
+        592,
+        150
+      ],
+      [
+        590,
+        215
+      ],
+      [
+        570,
+        255
+      ],
+      [
+        512,
+        272
+      ],
+      [
+        452,
+        255
+      ],
+      [
+        432,
+        215
+      ],
+      [
+        432,
+        150
+      ]
+    ]
+  },
+  "cabelo_cor": {
+    "amostra": [
+      90,
+      25,
+      190,
+      55
+    ],
+    "dist_max": 24,
+    "detalhe": 0.5,
+    "z_min_rel": 0.8
+  },
+  "barba_cor": {
+    "amostra": [
+      90,
+      225,
+      170,
+      255
+    ],
+    "dist_max": 24,
+    "detalhe": 0.45,
+    "z_min_rel": 0.75
+  },
+  "marcos_malha": {
+    "_ajuda": "malha -> folha: a MALHA é deformada (olhos, nariz, boca esculpidos sobem para o lugar do desenho)",
+    "malha": [
+      [
+        470,
+        198
+      ],
+      [
+        552,
+        198
+      ],
+      [
+        511,
+        212
+      ],
+      [
+        511,
+        238
+      ],
+      [
+        511,
+        268
+      ],
+      [
+        512,
+        100
+      ],
+      [
+        440,
+        110
+      ],
+      [
+        585,
+        110
+      ],
+      [
+        425,
+        160
+      ],
+      [
+        598,
+        160
+      ],
+      [
+        440,
+        285
+      ],
+      [
+        585,
+        285
+      ],
+      [
+        512,
+        300
+      ]
+    ],
+    "folha": [
+      [
+        467,
+        170
+      ],
+      [
+        553,
+        170
+      ],
+      [
+        511,
+        195
+      ],
+      [
+        511,
+        228
+      ],
+      [
+        511,
+        270
+      ],
+      [
+        512,
+        100
+      ],
+      [
+        440,
+        110
+      ],
+      [
+        585,
+        110
+      ],
+      [
+        425,
+        160
+      ],
+      [
+        598,
+        160
+      ],
+      [
+        440,
+        285
+      ],
+      [
+        585,
+        285
+      ],
+      [
+        512,
+        300
+      ]
+    ]
+  }
+}

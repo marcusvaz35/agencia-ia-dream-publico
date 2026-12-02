@@ -1,0 +1,1686 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-quanto-lucra-dono-mcdonalds/bruto/eduardo-mcdonalds.mp4",
+  "source_sig": "129502911:1795529242100000000",
+  "stem": "eduardo-mcdonalds",
+  "duration": 96.085,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Quanto",
+      "start": 0.886,
+      "end": 1.16,
+      "prob": 0.909
+    },
+    {
+      "text": "ganha",
+      "start": 1.16,
+      "end": 1.6,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 1.6,
+      "end": 1.84,
+      "prob": 0.99
+    },
+    {
+      "text": "dono",
+      "start": 1.84,
+      "end": 2.28,
+      "prob": 0.998
+    },
+    {
+      "text": "de",
+      "start": 2.28,
+      "end": 2.36,
+      "prob": 0.998
+    },
+    {
+      "text": "McDonald's",
+      "start": 2.36,
+      "end": 3.18,
+      "prob": 0.845
+    },
+    {
+      "text": "no",
+      "start": 3.18,
+      "end": 3.28,
+      "prob": 0.996
+    },
+    {
+      "text": "Brasil?",
+      "start": 3.28,
+      "end": 3.605,
+      "prob": 0.989
+    },
+    {
+      "text": "Quem",
+      "start": 4.069,
+      "end": 4.16,
+      "prob": 0.993
+    },
+    {
+      "text": "respondeu",
+      "start": 4.16,
+      "end": 4.68,
+      "prob": 1.0
+    },
+    {
+      "text": "foi",
+      "start": 4.68,
+      "end": 4.86,
+      "prob": 0.991
+    },
+    {
+      "text": "o",
+      "start": 4.86,
+      "end": 5.02,
+      "prob": 0.997
+    },
+    {
+      "text": "presidente",
+      "start": 5.02,
+      "end": 5.58,
+      "prob": 0.968
+    },
+    {
+      "text": "do",
+      "start": 5.58,
+      "end": 5.96,
+      "prob": 0.996
+    },
+    {
+      "text": "Mac",
+      "start": 5.96,
+      "end": 6.16,
+      "prob": 0.388
+    },
+    {
+      "text": "no",
+      "start": 6.16,
+      "end": 6.32,
+      "prob": 0.989
+    },
+    {
+      "text": "Brasil.",
+      "start": 6.32,
+      "end": 6.68,
+      "prob": 0.998
+    },
+    {
+      "text": "600",
+      "start": 7.16,
+      "end": 7.6,
+      "prob": 0.926
+    },
+    {
+      "text": "mil",
+      "start": 7.6,
+      "end": 8.02,
+      "prob": 0.989
+    },
+    {
+      "text": "dólares",
+      "start": 8.02,
+      "end": 8.48,
+      "prob": 0.999
+    },
+    {
+      "text": "hoje,",
+      "start": 8.48,
+      "end": 8.934,
+      "prob": 0.997
+    },
+    {
+      "text": "dá",
+      "start": 9.25,
+      "end": 9.32,
+      "prob": 0.967
+    },
+    {
+      "text": "3",
+      "start": 9.32,
+      "end": 9.72,
+      "prob": 0.948
+    },
+    {
+      "text": "milhões",
+      "start": 9.72,
+      "end": 10.18,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 10.18,
+      "end": 10.4,
+      "prob": 0.999
+    },
+    {
+      "text": "reais.",
+      "start": 10.4,
+      "end": 10.72,
+      "prob": 1.0
+    },
+    {
+      "text": "Esse",
+      "start": 11.182,
+      "end": 11.3,
+      "prob": 0.996
+    },
+    {
+      "text": "valor",
+      "start": 11.3,
+      "end": 11.58,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 11.58,
+      "end": 11.74,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 11.74,
+      "end": 11.86,
+      "prob": 0.999
+    },
+    {
+      "text": "média,",
+      "start": 11.86,
+      "end": 12.28,
+      "prob": 1.0
+    },
+    {
+      "text": "pode",
+      "start": 12.48,
+      "end": 12.6,
+      "prob": 1.0
+    },
+    {
+      "text": "ser",
+      "start": 12.6,
+      "end": 12.76,
+      "prob": 1.0
+    },
+    {
+      "text": "maior",
+      "start": 12.76,
+      "end": 13.1,
+      "prob": 0.999
+    },
+    {
+      "text": "ou",
+      "start": 13.1,
+      "end": 13.46,
+      "prob": 0.991
+    },
+    {
+      "text": "pode",
+      "start": 13.46,
+      "end": 13.68,
+      "prob": 0.997
+    },
+    {
+      "text": "ser",
+      "start": 13.68,
+      "end": 13.84,
+      "prob": 1.0
+    },
+    {
+      "text": "menor.",
+      "start": 13.84,
+      "end": 14.14,
+      "prob": 1.0
+    },
+    {
+      "text": "Se",
+      "start": 14.515,
+      "end": 14.6,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 14.6,
+      "end": 14.68,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 14.68,
+      "end": 14.74,
+      "prob": 0.987
+    },
+    {
+      "text": "Mac",
+      "start": 14.74,
+      "end": 14.94,
+      "prob": 0.993
+    },
+    {
+      "text": "de",
+      "start": 14.94,
+      "end": 15.08,
+      "prob": 0.999
+    },
+    {
+      "text": "rua,",
+      "start": 15.08,
+      "end": 15.44,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 15.46,
+      "end": 15.66,
+      "prob": 0.997
+    },
+    {
+      "text": "cidade",
+      "start": 15.66,
+      "end": 15.86,
+      "prob": 0.884
+    },
+    {
+      "text": "do",
+      "start": 15.86,
+      "end": 16.08,
+      "prob": 1.0
+    },
+    {
+      "text": "interior,",
+      "start": 16.08,
+      "end": 16.4,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 16.74,
+      "end": 16.88,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 16.88,
+      "end": 16.96,
+      "prob": 1.0
+    },
+    {
+      "text": "valor.",
+      "start": 16.96,
+      "end": 17.2,
+      "prob": 1.0
+    },
+    {
+      "text": "Se",
+      "start": 17.552,
+      "end": 17.64,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 17.64,
+      "end": 17.72,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 17.72,
+      "end": 17.78,
+      "prob": 0.999
+    },
+    {
+      "text": "Mac",
+      "start": 17.78,
+      "end": 18.02,
+      "prob": 0.999
+    },
+    {
+      "text": "em",
+      "start": 18.02,
+      "end": 18.16,
+      "prob": 0.933
+    },
+    {
+      "text": "shopping,",
+      "start": 18.16,
+      "end": 18.66,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 18.7,
+      "end": 18.92,
+      "prob": 1.0
+    },
+    {
+      "text": "luxo,",
+      "start": 18.92,
+      "end": 19.44,
+      "prob": 1.0
+    },
+    {
+      "text": "numa",
+      "start": 19.5,
+      "end": 19.6,
+      "prob": 0.992
+    },
+    {
+      "text": "capital,",
+      "start": 19.6,
+      "end": 19.98,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 20.4,
+      "end": 20.5,
+      "prob": 1.0
+    },
+    {
+      "text": "outro.",
+      "start": 20.5,
+      "end": 20.82,
+      "prob": 1.0
+    },
+    {
+      "text": "Mas",
+      "start": 21.162,
+      "end": 21.24,
+      "prob": 1.0
+    },
+    {
+      "text": "agora",
+      "start": 21.24,
+      "end": 21.48,
+      "prob": 0.999
+    },
+    {
+      "text": "vamos",
+      "start": 21.48,
+      "end": 21.78,
+      "prob": 0.994
+    },
+    {
+      "text": "ao",
+      "start": 21.78,
+      "end": 21.94,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 21.94,
+      "end": 22.06,
+      "prob": 1.0
+    },
+    {
+      "text": "interessa.",
+      "start": 22.06,
+      "end": 22.584,
+      "prob": 1.0
+    },
+    {
+      "text": "Quanto",
+      "start": 22.972,
+      "end": 23.325,
+      "prob": 0.888
+    },
+    {
+      "text": "dá",
+      "start": 23.325,
+      "end": 23.505,
+      "prob": 0.986
+    },
+    {
+      "text": "de",
+      "start": 23.505,
+      "end": 23.685,
+      "prob": 0.995
+    },
+    {
+      "text": "lucro",
+      "start": 23.685,
+      "end": 24.165,
+      "prob": 0.998
+    },
+    {
+      "text": "por",
+      "start": 24.165,
+      "end": 24.325,
+      "prob": 0.998
+    },
+    {
+      "text": "mês?",
+      "start": 24.325,
+      "end": 24.665,
+      "prob": 1.0
+    },
+    {
+      "text": "Essa",
+      "start": 25.05,
+      "end": 25.325,
+      "prob": 0.985
+    },
+    {
+      "text": "é",
+      "start": 25.325,
+      "end": 25.405,
+      "prob": 0.994
+    },
+    {
+      "text": "a",
+      "start": 25.405,
+      "end": 25.465,
+      "prob": 0.995
+    },
+    {
+      "text": "pergunta",
+      "start": 25.465,
+      "end": 25.825,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 25.825,
+      "end": 25.965,
+      "prob": 0.338
+    },
+    {
+      "text": "apresentador",
+      "start": 25.965,
+      "end": 26.545,
+      "prob": 0.998
+    },
+    {
+      "text": "não",
+      "start": 26.545,
+      "end": 26.785,
+      "prob": 0.993
+    },
+    {
+      "text": "fez",
+      "start": 26.785,
+      "end": 27.205,
+      "prob": 0.998
+    },
+    {
+      "text": "para",
+      "start": 27.205,
+      "end": 27.345,
+      "prob": 0.805
+    },
+    {
+      "text": "o",
+      "start": 27.345,
+      "end": 27.445,
+      "prob": 0.998
+    },
+    {
+      "text": "presidente",
+      "start": 27.445,
+      "end": 27.785,
+      "prob": 0.968
+    },
+    {
+      "text": "do",
+      "start": 27.785,
+      "end": 27.985,
+      "prob": 0.998
+    },
+    {
+      "text": "MEC,",
+      "start": 27.985,
+      "end": 28.305,
+      "prob": 0.975
+    },
+    {
+      "text": "então",
+      "start": 28.591,
+      "end": 28.865,
+      "prob": 0.996
+    },
+    {
+      "text": "eu",
+      "start": 28.865,
+      "end": 29.245,
+      "prob": 0.868
+    },
+    {
+      "text": "tive",
+      "start": 29.245,
+      "end": 29.485,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 29.485,
+      "end": 29.625,
+      "prob": 0.993
+    },
+    {
+      "text": "ir",
+      "start": 29.625,
+      "end": 29.705,
+      "prob": 0.999
+    },
+    {
+      "text": "atrás",
+      "start": 29.705,
+      "end": 30.025,
+      "prob": 0.997
+    },
+    {
+      "text": "para",
+      "start": 30.025,
+      "end": 30.185,
+      "prob": 0.945
+    },
+    {
+      "text": "descobrir.",
+      "start": 30.185,
+      "end": 30.585,
+      "prob": 0.998
+    },
+    {
+      "text": "Nível",
+      "start": 31.018,
+      "end": 31.325,
+      "prob": 0.976
+    },
+    {
+      "text": "1,",
+      "start": 31.325,
+      "end": 31.644,
+      "prob": 0.891
+    },
+    {
+      "text": "uma",
+      "start": 31.977,
+      "end": 32.085,
+      "prob": 0.995
+    },
+    {
+      "text": "loja",
+      "start": 32.085,
+      "end": 32.385,
+      "prob": 1.0
+    },
+    {
+      "text": "básica",
+      "start": 32.385,
+      "end": 33.065,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 33.065,
+      "end": 33.285,
+      "prob": 0.849
+    },
+    {
+      "text": "rua",
+      "start": 33.285,
+      "end": 33.645,
+      "prob": 1.0
+    },
+    {
+      "text": "numa",
+      "start": 33.645,
+      "end": 33.925,
+      "prob": 0.937
+    },
+    {
+      "text": "cidade",
+      "start": 33.925,
+      "end": 34.285,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 34.285,
+      "end": 34.465,
+      "prob": 0.993
+    },
+    {
+      "text": "interior",
+      "start": 34.465,
+      "end": 34.825,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 34.825,
+      "end": 35.045,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil.",
+      "start": 35.045,
+      "end": 35.385,
+      "prob": 0.996
+    },
+    {
+      "text": "Não",
+      "start": 35.666,
+      "end": 35.845,
+      "prob": 0.998
+    },
+    {
+      "text": "é",
+      "start": 35.845,
+      "end": 35.945,
+      "prob": 0.999
+    },
+    {
+      "text": "quiosque,",
+      "start": 35.945,
+      "end": 36.384,
+      "prob": 0.84
+    },
+    {
+      "text": "não",
+      "start": 36.689,
+      "end": 36.765,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 36.765,
+      "end": 36.905,
+      "prob": 0.999
+    },
+    {
+      "text": "confundir,",
+      "start": 36.905,
+      "end": 37.425,
+      "prob": 1.0
+    },
+    {
+      "text": "hein?",
+      "start": 37.465,
+      "end": 37.585,
+      "prob": 0.996
+    },
+    {
+      "text": "Vendas",
+      "start": 37.909,
+      "end": 38.195,
+      "prob": 0.942
+    },
+    {
+      "text": "por",
+      "start": 38.195,
+      "end": 38.415,
+      "prob": 0.999
+    },
+    {
+      "text": "mês,",
+      "start": 38.415,
+      "end": 38.715,
+      "prob": 1.0
+    },
+    {
+      "text": "R$400",
+      "start": 38.935,
+      "end": 39.695,
+      "prob": 0.547
+    },
+    {
+      "text": "mil",
+      "start": 39.695,
+      "end": 40.135,
+      "prob": 0.719
+    },
+    {
+      "text": "Aí,",
+      "start": 40.135,
+      "end": 40.759,
+      "prob": 0.005
+    },
+    {
+      "text": "presta",
+      "start": 41.135,
+      "end": 41.515,
+      "prob": 0.996
+    },
+    {
+      "text": "atenção",
+      "start": 41.515,
+      "end": 41.815,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 41.815,
+      "end": 42.055,
+      "prob": 0.993
+    },
+    {
+      "text": "todas",
+      "start": 42.055,
+      "end": 42.415,
+      "prob": 0.999
+    },
+    {
+      "text": "as",
+      "start": 42.415,
+      "end": 42.655,
+      "prob": 0.999
+    },
+    {
+      "text": "despesas",
+      "start": 42.655,
+      "end": 43.235,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 43.235,
+      "end": 43.355,
+      "prob": 0.998
+    },
+    {
+      "text": "custos",
+      "start": 43.355,
+      "end": 43.775,
+      "prob": 1.0
+    },
+    {
+      "text": "aqui",
+      "start": 43.775,
+      "end": 44.015,
+      "prob": 0.998
+    },
+    {
+      "text": "Mercadorias,",
+      "start": 44.349,
+      "end": 45.095,
+      "prob": 0.952
+    },
+    {
+      "text": "funcionários,",
+      "start": 45.275,
+      "end": 46.055,
+      "prob": 1.0
+    },
+    {
+      "text": "royalties,",
+      "start": 46.275,
+      "end": 46.795,
+      "prob": 0.989
+    },
+    {
+      "text": "marketing,",
+      "start": 47.015,
+      "end": 47.435,
+      "prob": 0.999
+    },
+    {
+      "text": "aluguel",
+      "start": 47.615,
+      "end": 48.195,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 48.195,
+      "end": 48.515,
+      "prob": 0.976
+    },
+    {
+      "text": "coloquei",
+      "start": 48.515,
+      "end": 48.855,
+      "prob": 1.0
+    },
+    {
+      "text": "os",
+      "start": 48.855,
+      "end": 48.975,
+      "prob": 1.0
+    },
+    {
+      "text": "impostos",
+      "start": 48.975,
+      "end": 49.575,
+      "prob": 1.0
+    },
+    {
+      "text": "tudo",
+      "start": 49.575,
+      "end": 49.835,
+      "prob": 0.728
+    },
+    {
+      "text": "aglutinado",
+      "start": 49.835,
+      "end": 50.555,
+      "prob": 1.0
+    },
+    {
+      "text": "ali",
+      "start": 50.555,
+      "end": 50.715,
+      "prob": 0.962
+    },
+    {
+      "text": "com",
+      "start": 50.715,
+      "end": 50.915,
+      "prob": 0.997
+    },
+    {
+      "text": "outras",
+      "start": 50.915,
+      "end": 51.175,
+      "prob": 1.0
+    },
+    {
+      "text": "coisas",
+      "start": 51.175,
+      "end": 51.635,
+      "prob": 1.0
+    },
+    {
+      "text": "Porque",
+      "start": 51.635,
+      "end": 51.895,
+      "prob": 0.777
+    },
+    {
+      "text": "senão",
+      "start": 51.895,
+      "end": 52.295,
+      "prob": 0.9
+    },
+    {
+      "text": "não",
+      "start": 52.295,
+      "end": 52.495,
+      "prob": 0.577
+    },
+    {
+      "text": "ia",
+      "start": 52.495,
+      "end": 52.635,
+      "prob": 0.988
+    },
+    {
+      "text": "caber",
+      "start": 52.635,
+      "end": 52.995,
+      "prob": 0.999
+    },
+    {
+      "text": "tudo",
+      "start": 52.995,
+      "end": 53.295,
+      "prob": 1.0
+    },
+    {
+      "text": "nesse",
+      "start": 53.295,
+      "end": 53.535,
+      "prob": 0.998
+    },
+    {
+      "text": "quadrinho",
+      "start": 53.535,
+      "end": 53.935,
+      "prob": 1.0
+    },
+    {
+      "text": "aqui",
+      "start": 53.935,
+      "end": 54.155,
+      "prob": 1.0
+    },
+    {
+      "text": "Mas",
+      "start": 54.446,
+      "end": 54.515,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 54.515,
+      "end": 54.615,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 54.615,
+      "end": 54.695,
+      "prob": 1.0
+    },
+    {
+      "text": "importa",
+      "start": 54.695,
+      "end": 55.155,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 55.155,
+      "end": 55.395,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 55.395,
+      "end": 55.535,
+      "prob": 1.0
+    },
+    {
+      "text": "última",
+      "start": 55.535,
+      "end": 55.815,
+      "prob": 1.0
+    },
+    {
+      "text": "linha",
+      "start": 55.815,
+      "end": 56.109,
+      "prob": 1.0
+    },
+    {
+      "text": "Lucro",
+      "start": 56.465,
+      "end": 56.915,
+      "prob": 0.956
+    },
+    {
+      "text": "líquido",
+      "start": 56.915,
+      "end": 57.375,
+      "prob": 0.99
+    },
+    {
+      "text": "mensal,",
+      "start": 57.375,
+      "end": 57.852,
+      "prob": 1.0
+    },
+    {
+      "text": "R$32",
+      "start": 58.151,
+      "end": 58.715,
+      "prob": 0.994
+    },
+    {
+      "text": "mil",
+      "start": 58.715,
+      "end": 59.255,
+      "prob": 0.998
+    },
+    {
+      "text": "Nível",
+      "start": 60.151,
+      "end": 60.435,
+      "prob": 0.98
+    },
+    {
+      "text": "2.",
+      "start": 60.435,
+      "end": 60.775,
+      "prob": 0.896
+    },
+    {
+      "text": "Essa",
+      "start": 61.115,
+      "end": 61.415,
+      "prob": 0.976
+    },
+    {
+      "text": "daqui",
+      "start": 61.415,
+      "end": 61.675,
+      "prob": 0.98
+    },
+    {
+      "text": "é",
+      "start": 61.675,
+      "end": 61.815,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 61.815,
+      "end": 61.935,
+      "prob": 1.0
+    },
+    {
+      "text": "loja",
+      "start": 61.935,
+      "end": 62.215,
+      "prob": 1.0
+    },
+    {
+      "text": "básica",
+      "start": 62.215,
+      "end": 62.735,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 62.735,
+      "end": 62.875,
+      "prob": 1.0
+    },
+    {
+      "text": "capital",
+      "start": 62.875,
+      "end": 63.255,
+      "prob": 0.993
+    },
+    {
+      "text": "ou",
+      "start": 63.255,
+      "end": 63.655,
+      "prob": 0.991
+    },
+    {
+      "text": "um",
+      "start": 63.655,
+      "end": 63.795,
+      "prob": 0.996
+    },
+    {
+      "text": "shopping",
+      "start": 63.795,
+      "end": 64.135,
+      "prob": 0.993
+    },
+    {
+      "text": "padrão",
+      "start": 64.135,
+      "end": 64.555,
+      "prob": 0.999
+    },
+    {
+      "text": "médio.",
+      "start": 64.555,
+      "end": 64.931,
+      "prob": 0.999
+    },
+    {
+      "text": "Vendas",
+      "start": 65.257,
+      "end": 65.515,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 65.515,
+      "end": 65.715,
+      "prob": 1.0
+    },
+    {
+      "text": "mês,",
+      "start": 65.715,
+      "end": 66.035,
+      "prob": 1.0
+    },
+    {
+      "text": "600",
+      "start": 66.255,
+      "end": 66.935,
+      "prob": 0.557
+    },
+    {
+      "text": "mil",
+      "start": 66.935,
+      "end": 67.355,
+      "prob": 0.994
+    },
+    {
+      "text": "reais.",
+      "start": 67.355,
+      "end": 67.735,
+      "prob": 1.0
+    },
+    {
+      "text": "Aí",
+      "start": 68.115,
+      "end": 68.275,
+      "prob": 0.996
+    },
+    {
+      "text": "você",
+      "start": 68.275,
+      "end": 68.475,
+      "prob": 0.998
+    },
+    {
+      "text": "tira",
+      "start": 68.475,
+      "end": 68.755,
+      "prob": 1.0
+    },
+    {
+      "text": "todos",
+      "start": 68.755,
+      "end": 69.215,
+      "prob": 1.0
+    },
+    {
+      "text": "os",
+      "start": 69.215,
+      "end": 69.455,
+      "prob": 1.0
+    },
+    {
+      "text": "custos",
+      "start": 69.455,
+      "end": 69.895,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 69.895,
+      "end": 69.995,
+      "prob": 1.0
+    },
+    {
+      "text": "despesas.",
+      "start": 69.995,
+      "end": 70.655,
+      "prob": 1.0
+    },
+    {
+      "text": "Lucro",
+      "start": 70.855,
+      "end": 71.255,
+      "prob": 0.998
+    },
+    {
+      "text": "por",
+      "start": 71.255,
+      "end": 71.395,
+      "prob": 1.0
+    },
+    {
+      "text": "mês,",
+      "start": 71.395,
+      "end": 71.695,
+      "prob": 1.0
+    },
+    {
+      "text": "69",
+      "start": 72.035,
+      "end": 72.655,
+      "prob": 1.0
+    },
+    {
+      "text": "mil",
+      "start": 72.655,
+      "end": 73.355,
+      "prob": 1.0
+    },
+    {
+      "text": "reais.",
+      "start": 73.355,
+      "end": 73.715,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 74.244,
+      "end": 74.305,
+      "prob": 0.893
+    },
+    {
+      "text": "enfim,",
+      "start": 74.305,
+      "end": 74.585,
+      "prob": 0.787
+    },
+    {
+      "text": "a",
+      "start": 74.929,
+      "end": 75.025,
+      "prob": 0.997
+    },
+    {
+      "text": "última.",
+      "start": 75.025,
+      "end": 75.325,
+      "prob": 0.994
+    },
+    {
+      "text": "Nível",
+      "start": 75.673,
+      "end": 75.945,
+      "prob": 0.994
+    },
+    {
+      "text": "3",
+      "start": 75.945,
+      "end": 76.265,
+      "prob": 0.943
+    },
+    {
+      "text": "de",
+      "start": 76.265,
+      "end": 76.465,
+      "prob": 0.999
+    },
+    {
+      "text": "loja",
+      "start": 76.465,
+      "end": 76.865,
+      "prob": 0.99
+    },
+    {
+      "text": "é",
+      "start": 76.865,
+      "end": 77.045,
+      "prob": 0.939
+    },
+    {
+      "text": "uma",
+      "start": 77.045,
+      "end": 77.185,
+      "prob": 1.0
+    },
+    {
+      "text": "loja",
+      "start": 77.185,
+      "end": 77.445,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 77.445,
+      "end": 77.545,
+      "prob": 0.993
+    },
+    {
+      "text": "shopping",
+      "start": 77.545,
+      "end": 77.845,
+      "prob": 0.993
+    },
+    {
+      "text": "chique",
+      "start": 77.845,
+      "end": 78.405,
+      "prob": 0.997
+    },
+    {
+      "text": "ou",
+      "start": 78.405,
+      "end": 78.705,
+      "prob": 0.998
+    },
+    {
+      "text": "dentro",
+      "start": 78.705,
+      "end": 79.025,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 79.025,
+      "end": 79.185,
+      "prob": 1.0
+    },
+    {
+      "text": "aeroporto.",
+      "start": 79.185,
+      "end": 79.58,
+      "prob": 1.0
+    },
+    {
+      "text": "Vendas",
+      "start": 79.993,
+      "end": 80.285,
+      "prob": 0.999
+    },
+    {
+      "text": "por",
+      "start": 80.285,
+      "end": 80.485,
+      "prob": 1.0
+    },
+    {
+      "text": "mês,",
+      "start": 80.485,
+      "end": 80.805,
+      "prob": 1.0
+    },
+    {
+      "text": "R$",
+      "start": 81.005,
+      "end": 81.245,
+      "prob": 0.719
+    },
+    {
+      "text": "1.100.000.",
+      "start": 81.245,
+      "end": 82.325,
+      "prob": 0.705
+    },
+    {
+      "text": "Você",
+      "start": 82.765,
+      "end": 83.285,
+      "prob": 0.976
+    },
+    {
+      "text": "vai",
+      "start": 83.285,
+      "end": 83.425,
+      "prob": 1.0
+    },
+    {
+      "text": "tirar",
+      "start": 83.425,
+      "end": 83.665,
+      "prob": 1.0
+    },
+    {
+      "text": "todos",
+      "start": 83.665,
+      "end": 84.105,
+      "prob": 1.0
+    },
+    {
+      "text": "os",
+      "start": 84.105,
+      "end": 84.345,
+      "prob": 1.0
+    },
+    {
+      "text": "custos",
+      "start": 84.345,
+      "end": 84.785,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 84.785,
+      "end": 84.885,
+      "prob": 1.0
+    },
+    {
+      "text": "despesas.",
+      "start": 84.885,
+      "end": 85.505,
+      "prob": 0.999
+    },
+    {
+      "text": "Lucro",
+      "start": 85.745,
+      "end": 86.045,
+      "prob": 0.998
+    },
+    {
+      "text": "mensal,",
+      "start": 86.045,
+      "end": 86.505,
+      "prob": 1.0
+    },
+    {
+      "text": "R$",
+      "start": 86.745,
+      "end": 87.545,
+      "prob": 0.999
+    },
+    {
+      "text": "131.000.",
+      "start": 87.545,
+      "end": 88.265,
+      "prob": 0.998
+    },
+    {
+      "text": "Agora",
+      "start": 89.162,
+      "end": 89.325,
+      "prob": 0.966
+    },
+    {
+      "text": "me",
+      "start": 89.325,
+      "end": 89.545,
+      "prob": 0.975
+    },
+    {
+      "text": "diz",
+      "start": 89.545,
+      "end": 89.705,
+      "prob": 0.997
+    },
+    {
+      "text": "aqui",
+      "start": 89.705,
+      "end": 89.845,
+      "prob": 1.0
+    },
+    {
+      "text": "nos",
+      "start": 89.845,
+      "end": 90.005,
+      "prob": 1.0
+    },
+    {
+      "text": "comentários,",
+      "start": 90.005,
+      "end": 90.525,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 90.805,
+      "end": 90.985,
+      "prob": 0.199
+    },
+    {
+      "text": "você,",
+      "start": 90.985,
+      "end": 91.385,
+      "prob": 1.0
+    },
+    {
+      "text": "vale",
+      "start": 91.585,
+      "end": 92.085,
+      "prob": 1.0
+    },
+    {
+      "text": "ou",
+      "start": 92.085,
+      "end": 92.345,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 92.345,
+      "end": 92.465,
+      "prob": 1.0
+    },
+    {
+      "text": "vale",
+      "start": 92.465,
+      "end": 92.685,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 92.685,
+      "end": 92.825,
+      "prob": 1.0
+    },
+    {
+      "text": "pena?",
+      "start": 92.825,
+      "end": 92.977,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 93.317,
+      "end": 93.365,
+      "prob": 0.999
+    },
+    {
+      "text": "me",
+      "start": 93.365,
+      "end": 93.505,
+      "prob": 1.0
+    },
+    {
+      "text": "segue",
+      "start": 93.505,
+      "end": 93.785,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 93.785,
+      "end": 93.965,
+      "prob": 0.793
+    },
+    {
+      "text": "mais",
+      "start": 93.965,
+      "end": 94.225,
+      "prob": 1.0
+    },
+    {
+      "text": "conteúdos",
+      "start": 94.225,
+      "end": 94.705,
+      "prob": 1.0
+    },
+    {
+      "text": "como",
+      "start": 94.705,
+      "end": 94.885,
+      "prob": 1.0
+    },
+    {
+      "text": "esse.",
+      "start": 94.885,
+      "end": 95.205,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.886,
+      "end": 3.605,
+      "text": "Quanto ganha um dono de McDonald's no Brasil?"
+    },
+    {
+      "start": 4.069,
+      "end": 6.68,
+      "text": "Quem respondeu foi o presidente do Mac no Brasil."
+    },
+    {
+      "start": 7.16,
+      "end": 10.72,
+      "text": "600 mil dólares hoje, dá 3 milhões de reais."
+    },
+    {
+      "start": 11.182,
+      "end": 14.14,
+      "text": "Esse valor é uma média, pode ser maior ou pode ser menor."
+    },
+    {
+      "start": 14.515,
+      "end": 17.2,
+      "text": "Se é um Mac de rua, em cidade do interior, é um valor."
+    },
+    {
+      "start": 17.552,
+      "end": 20.82,
+      "text": "Se é um Mac em shopping, de luxo, numa capital, é outro."
+    },
+    {
+      "start": 21.162,
+      "end": 22.584,
+      "text": "Mas agora vamos ao que interessa."
+    },
+    {
+      "start": 22.972,
+      "end": 30.585,
+      "text": "Quanto dá de lucro por mês? Essa é a pergunta o apresentador não fez para o presidente do MEC, então eu tive que ir atrás para descobrir."
+    },
+    {
+      "start": 31.018,
+      "end": 37.585,
+      "text": "Nível 1, uma loja básica de rua numa cidade do interior do Brasil. Não é quiosque, não vai confundir, hein?"
+    },
+    {
+      "start": 37.909,
+      "end": 40.135,
+      "text": "Vendas por mês, R$400 mil"
+    },
+    {
+      "start": 40.135,
+      "end": 44.015,
+      "text": "Aí, presta atenção em todas as despesas e custos aqui"
+    },
+    {
+      "start": 44.349,
+      "end": 48.195,
+      "text": "Mercadorias, funcionários, royalties, marketing, aluguel"
+    },
+    {
+      "start": 48.195,
+      "end": 51.635,
+      "text": "Eu coloquei os impostos tudo aglutinado ali com outras coisas"
+    },
+    {
+      "start": 51.635,
+      "end": 54.155,
+      "text": "Porque senão não ia caber tudo nesse quadrinho aqui"
+    },
+    {
+      "start": 54.446,
+      "end": 56.109,
+      "text": "Mas o que importa é a última linha"
+    },
+    {
+      "start": 56.465,
+      "end": 59.255,
+      "text": "Lucro líquido mensal, R$32 mil"
+    },
+    {
+      "start": 60.151,
+      "end": 73.715,
+      "text": "Nível 2. Essa daqui é uma loja básica em capital ou um shopping padrão médio. Vendas por mês, 600 mil reais. Aí você tira todos os custos e despesas. Lucro por mês, 69 mil reais."
+    },
+    {
+      "start": 74.244,
+      "end": 95.205,
+      "text": "E enfim, a última. Nível 3 de loja é uma loja em shopping chique ou dentro do aeroporto. Vendas por mês, R$ 1.100.000. Você vai tirar todos os custos e despesas. Lucro mensal, R$ 131.000. Agora me diz aqui nos comentários, pra você, vale ou não vale a pena? E me segue pra mais conteúdos como esse."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? McDonald's, Mac, royalties, CMV, drive-thru, Arcos Dourados, quiosque, franquia",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -27.5,
+      -27.5
+    ],
+    "mix_db": -27.5,
+    "used": "mix",
+    "noise_db": -33.7,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 38
+  },
+  "timing": {
+    "audio_s": 0.54,
+    "whisper_s": 12.84,
+    "total_s": 13.38
+  },
+  "voz_s": 85.48
+}

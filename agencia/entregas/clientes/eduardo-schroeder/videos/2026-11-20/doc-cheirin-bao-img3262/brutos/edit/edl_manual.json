@@ -1,0 +1,428 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3262-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/IMG_3262-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "r01",
+   "source": "IMG_3262-sdr",
+   "start": 108.26,
+   "end": 114.46,
+   "beat": "GANCHO",
+   "quote": "Tá chegando muito público americano, a gente focou, falou, vai ser brasileiro, brasileiro e tá enchendo de americano na loja, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r02",
+   "source": "IMG_3262-sdr",
+   "start": 125.76,
+   "end": 130.44,
+   "beat": "GANCHO",
+   "quote": "Porque as marcas aqui mais comuns, elas não têm um café tão bom assim",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r03",
+   "source": "IMG_3262-sdr",
+   "start": 2.66,
+   "end": 6.94,
+   "beat": "ABERTURA",
+   "quote": "Nós estamos aqui em Ashland, na região de Boston, aqui inaugurando nossa primeira Cheirin Bão nos Estados Unidos,",
+   "reason": "segunda tomada (a primeira começa cortada)",
+   "gain_db": -6.5
+  },
+  {
+   "id": "r04",
+   "source": "IMG_3262-sdr",
+   "start": 7.16,
+   "end": 8.0,
+   "beat": "ABERTURA",
+   "quote": "olha só a loja,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -5
+  },
+  {
+   "id": "r05",
+   "source": "IMG_3262-sdr",
+   "start": 17.3,
+   "end": 21.86,
+   "beat": "ANNY",
+   "quote": "nós estamos aqui com uma pessoa muito especial pra nós, que é a Anny, nossa franqueada no Brasil,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -6.5
+  },
+  {
+   "id": "r06",
+   "source": "IMG_3262-sdr",
+   "start": 22.0,
+   "end": 27.95,
+   "beat": "ANNY",
+   "quote": "a Anny é nossa franqueada de duas lojas em Belo Horizonte, que é do Lourdes e do Shopping da Cidade",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -5.4
+  },
+  {
+   "id": "r07",
+   "source": "IMG_3262-sdr",
+   "start": 28.45,
+   "end": 32.5,
+   "beat": "ANNY",
+   "quote": "Acertei as duas, hein, Anny? Cabeça, eu sei tudo, Shopping Cidade no centro de Belo Horizonte",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -5.4
+  },
+  {
+   "id": "r08",
+   "source": "IMG_3262-sdr",
+   "start": 33.15,
+   "end": 34.3,
+   "beat": "ANNY",
+   "quote": "Já quantos anos, Anny, com a gente?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -7.5
+  },
+  {
+   "id": "r09",
+   "source": "IMG_3262-sdr",
+   "start": 34.76,
+   "end": 35.8,
+   "beat": "ANNY",
+   "quote": "Quatro anos",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r10",
+   "source": "IMG_3262-sdr",
+   "start": 35.96,
+   "end": 42.86,
+   "beat": "ANNY",
+   "quote": "Quatro anos como franqueada, e adivinha o que a Anny veio fazer aqui? A Anny veio treinar a nossa primeira loja nos Estados Unidos",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -6
+  },
+  {
+   "id": "r11",
+   "source": "IMG_3262-sdr",
+   "start": 43.3,
+   "end": 46.02,
+   "beat": "FAMILIA",
+   "quote": "E é o que a gente faz, né? A gente, de Cheirin Bão, é uma família",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r12",
+   "source": "IMG_3262-sdr",
+   "start": 46.48,
+   "end": 49.52,
+   "beat": "FAMILIA",
+   "quote": "Então, por que a gente buscaria gente de fora,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r13",
+   "source": "IMG_3262-sdr",
+   "start": 50.17,
+   "end": 55.14,
+   "beat": "FAMILIA",
+   "quote": "A gente trouxe a Anny, a Anny se dispôs a vir auxiliar nessa inauguração,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r14",
+   "source": "IMG_3262-sdr",
+   "start": 58.1,
+   "end": 60.7,
+   "beat": "PERGUNTA 1",
+   "quote": "Anny, primeiro, qual que foi a sensação de ver,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -8
+  },
+  {
+   "id": "r15",
+   "source": "IMG_3262-sdr",
+   "start": 62.74,
+   "end": 65.24,
+   "beat": "PERGUNTA 1",
+   "quote": "a primeira Cheirin Bão inaugurando fora do Brasil?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -6
+  },
+  {
+   "id": "r16",
+   "source": "IMG_3262-sdr",
+   "start": 66.08,
+   "end": 78.55,
+   "beat": "RESPOSTA 1",
+   "quote": "Realmente é um sucesso, viu, gente? Eu tô encantada, assim, o maquinário, tudo, muito bacana, é uma realização. Acho bacana pra marca, muito importante pra todos nós",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r18",
+   "source": "IMG_3262-sdr",
+   "start": 79.22,
+   "end": 84.88,
+   "beat": "PERGUNTA 2",
+   "quote": "Como que tá sendo a reação da galera na hora que prova os produtos? Porque a gente fez um cardápio muito parecido com o do Brasil, a gente adaptou pouca coisa, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -6
+  },
+  {
+   "id": "r19",
+   "source": "IMG_3262-sdr",
+   "start": 88.35,
+   "end": 94.32,
+   "beat": "RESPOSTA 2",
+   "quote": "Nós já fizemos uma pré-inauguração aqui, uns dias atrás, e foi, assim, um sucesso total, o pessoal gosta muito,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r21",
+   "source": "IMG_3262-sdr",
+   "start": 94.65,
+   "end": 99.92,
+   "beat": "RESPOSTA 2",
+   "quote": "e não só do sabor, mas também do atendimento, que é diferenciado, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 4
+  },
+  {
+   "id": "r21b",
+   "source": "IMG_3262-sdr",
+   "start": 102.84,
+   "end": 104.3,
+   "beat": "RESPOSTA 2",
+   "quote": "Eu acho que é muito diferente aqui.",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 4
+  },
+  {
+   "id": "r23",
+   "source": "IMG_3262-sdr",
+   "start": 114.48,
+   "end": 116.76,
+   "beat": "AMERICANOS",
+   "quote": "E o pessoal tá gostando também, falando muito do café, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r24",
+   "source": "IMG_3262-sdr",
+   "start": 117.66,
+   "end": 124.32,
+   "beat": "AMERICANOS",
+   "quote": "Com certeza, eu acho que o sabor do café, o pessoal, assim, talvez não tenha experimentado isso ainda,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r26",
+   "source": "IMG_3262-sdr",
+   "start": 131.22,
+   "end": 137.14,
+   "beat": "AMERICANOS",
+   "quote": "realmente os americanos, eu acho que eles vão sentir a diferença não só do sabor, mas essa história do atendimento,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r27",
+   "source": "IMG_3262-sdr",
+   "start": 137.78,
+   "end": 140.63,
+   "beat": "AMERICANOS",
+   "quote": "do como que a gente chega no cliente",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r28",
+   "source": "IMG_3262-sdr",
+   "start": 141.06,
+   "end": 143.18,
+   "beat": "AMERICANOS",
+   "quote": "Então realmente hoje veio muito americano",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r29",
+   "source": "IMG_3262-sdr",
+   "start": 144.0,
+   "end": 149.7,
+   "beat": "TO GO",
+   "quote": "A gente abriu cedinho, eles vêm antes do trabalho, isso é muito legal, 7 da manhã... Diferente do Brasil, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r30",
+   "source": "IMG_3262-sdr",
+   "start": 151.47,
+   "end": 156.8,
+   "beat": "TO GO",
+   "quote": "já trazendo um monte de trabalhador que tá passando aqui pra ir, a gente recebeu muito pedido to go,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r31",
+   "source": "IMG_3262-sdr",
+   "start": 159.7,
+   "end": 162.28,
+   "beat": "TO GO",
+   "quote": "É verdade, porque essa é uma característica muito local, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r32",
+   "source": "IMG_3262-sdr",
+   "start": 162.54,
+   "end": 167.74,
+   "beat": "TO GO",
+   "quote": "A gente tem a área aqui de atendimento nas mesas, mas muita gente vai direto no balcão, já pega e já leva",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r33",
+   "source": "IMG_3262-sdr",
+   "start": 168.07,
+   "end": 169.88,
+   "beat": "TO GO",
+   "quote": "Exatamente, muito to go.",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r34",
+   "source": "IMG_3262-sdr",
+   "start": 169.97,
+   "end": 179.02,
+   "beat": "TO GO",
+   "quote": "É uma história que aqui parece que a avenida, ela é muito de passagem, então o pessoal tá parando e tá passando aqui, pega um lanchinho e já vai pro trabalho.",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r35",
+   "source": "IMG_3262-sdr",
+   "start": 181.26,
+   "end": 184.25,
+   "beat": "AGRADECIMENTO",
+   "quote": "Queria agradecer você agora, publicamente, te honrar,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -7.5
+  },
+  {
+   "id": "r35b",
+   "source": "IMG_3262-sdr",
+   "start": 184.25,
+   "end": 186.78,
+   "beat": "AGRADECIMENTO",
+   "quote": "agradecer por você ter disponibilizado seu tempo,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": -1.2
+  },
+  {
+   "id": "r36",
+   "source": "IMG_3262-sdr",
+   "start": 186.91,
+   "end": 190.21,
+   "beat": "AGRADECIMENTO",
+   "quote": "você deixou suas lojas no Brasil e estar esses dias todos aqui com a gente,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r38",
+   "source": "IMG_3262-sdr",
+   "start": 196.45,
+   "end": 202.45,
+   "beat": "AGRADECIMENTO",
+   "quote": "E eu que agradeço a oportunidade, porque eu acho que a gente todo dia tem chance de aprender coisas novas, e estar aqui",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r39",
+   "source": "IMG_3262-sdr",
+   "start": 203.35,
+   "end": 216.78,
+   "beat": "AGRADECIMENTO",
+   "quote": "no aperto, né, e inaugurando uma nova loja, que eu já passei isso por duas vezes, é realmente sempre um desafio, mas a gente aprende muito, é muito gostoso, eu tive contato com pessoas, assim, diferentes, que eu já tô levando pro Brasil,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r40",
+   "source": "IMG_3262-sdr",
+   "start": 218.36,
+   "end": 220.64,
+   "beat": "AGRADECIMENTO",
+   "quote": "eu acho que sempre a gente tem oportunidade de crescer,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r40b",
+   "source": "IMG_3262-sdr",
+   "start": 222.66,
+   "end": 225.79,
+   "beat": "AGRADECIMENTO",
+   "quote": "eu já vi algumas coisas que eu já vou implantar aqui na minha loja,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r41",
+   "source": "IMG_3262-sdr",
+   "start": 228.36,
+   "end": 229.13,
+   "beat": "FECHO",
+   "quote": "Fantástico,",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r41b",
+   "source": "IMG_3262-sdr",
+   "start": 229.3,
+   "end": 232.96,
+   "beat": "FECHO",
+   "quote": "é uma delícia, muito obrigada pela oportunidade também. A gente que agradece, né?",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 0
+  },
+  {
+   "id": "r42",
+   "source": "IMG_3262-sdr",
+   "start": 233.2,
+   "end": 234.6,
+   "beat": "FECHO",
+   "quote": "Tamo junto, galera, vambora",
+   "reason": "melhor tomada; sem respiros e muletas",
+   "gain_db": 8
+  }
+ ]
+}

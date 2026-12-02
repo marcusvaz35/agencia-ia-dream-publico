@@ -1,0 +1,82 @@
+{
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-18/podcast-limpezaca-54-franquias/Brutos/podcast-limpezaca-completo.mp4",
+ "palavras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-18/podcast-limpezaca-54-franquias/_CLAUDE/transcricao/palavras.json",
+ "cameras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-18/podcast-limpezaca-54-franquias/_CLAUDE/transcricao/cameras.json",
+ "id": "C",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-18/podcast-limpezaca-54-franquias/Cortes/corte-C-prestadora-2-mil-para-4-a-6-mil_v01.mp4",
+ "gancho": [
+  "Ganhava R$ 2 mil.",
+  "Agora começa a ganhar",
+  "de R$ 4 a R$ 6 mil"
+ ],
+ "segs": [
+  {
+   "modo": "split",
+   "primeira": 2895.68,
+   "ultima": 2900.9,
+   "reacao": 4268.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 2901.58,
+   "ultima": 2906.59,
+   "cont": true
+  },
+  {
+   "modo": "split",
+   "primeira": 2930.83,
+   "ultima": 2935.84,
+   "reacao": 3852.4
+  },
+  {
+   "modo": "feed",
+   "primeira": 2936.52,
+   "ultima": 2947.64,
+   "cont": true
+  },
+  {
+   "modo": "split",
+   "primeira": 2949.56,
+   "ultima": 2955.21,
+   "reacao": 4274.6
+  },
+  {
+   "modo": "feed",
+   "primeira": 2955.88,
+   "ultima": 2963.51,
+   "cont": true
+  },
+  {
+   "modo": "split",
+   "primeira": 2964.18,
+   "ultima": 2967.68,
+   "cont": true,
+   "reacao": 3905.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 2968.42,
+   "ultima": 2978.38,
+   "cont": true
+  }
+ ],
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/pod/tC",
+ "correcoes": {
+  "R$160,00,": "R$ 160",
+  "R$160,00": "R$ 160",
+  "R$90,00": "R$ 90",
+  "R$100,00.": "R$ 100",
+  "R$90,00,": "R$ 90",
+  "R$100,00": "R$ 100",
+  "R$60,00.": "R$ 60",
+  "R$2.000,00": "R$ 2.000",
+  "R$1.600,00.": "R$ 1.600",
+  "R$4,00,": "R$ 4 a",
+  "R$6.000,00,": "6 mil",
+  "Maca": "Macalister",
+  "Alicer": "",
+  "comentou,": "comentou",
+  "Limpezaca": "Limpezaca",
+  "Páscoa,": "Páscoa"
+ }
+}

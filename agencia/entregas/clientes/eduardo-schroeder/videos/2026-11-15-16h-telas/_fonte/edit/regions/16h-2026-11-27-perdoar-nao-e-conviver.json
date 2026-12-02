@@ -1,0 +1,48 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-27-perdoar-nao-e-conviver.mp4",
+  "source_sig": "51222072:1794748659450000000",
+  "stem": "16h-2026-11-27-perdoar-nao-e-conviver",
+  "duration": 33.1,
+  "noise_db": -19.4,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      4.43
+    ],
+    [
+      4.758,
+      25.66
+    ],
+    [
+      25.922,
+      33.1
+    ]
+  ],
+  "silences": [
+    [
+      4.43,
+      4.758
+    ],
+    [
+      25.66,
+      25.922
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.6,
+      -17.5
+    ],
+    "mix_db": -17.7,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -30.2,
+    "noise_peak_db": -14.1,
+    "speech_db": -13.4,
+    "threshold_db": -19.4
+  }
+}

@@ -1,0 +1,147 @@
+[
+ {
+  "pico_s": 1.05,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 2.98,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 5.73,
+  "arquivo": "swish-whoosh-large.wav",
+  "dbfs_pico": -22
+ },
+ {
+  "pico_s": 8.59,
+  "arquivo": "pop-hand.wav",
+  "dbfs_pico": -22
+ },
+ {
+  "pico_s": 9.72,
+  "arquivo": "swish-whoosh-large.wav",
+  "dbfs_pico": -22
+ },
+ {
+  "pico_s": 12.03,
+  "arquivo": "pop-hand.wav",
+  "dbfs_pico": -20
+ },
+ {
+  "pico_s": 12.63,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 13.58,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 16.76,
+  "arquivo": "swish-whoosh-large.wav",
+  "dbfs_pico": -22
+ },
+ {
+  "pico_s": 22.535,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 25.265,
+  "arquivo": "pop-hand.wav",
+  "dbfs_pico": -20
+ },
+ {
+  "pico_s": 26.56,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 28.405,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 29.98,
+  "arquivo": "swish-whoosh-large.wav",
+  "dbfs_pico": -22
+ },
+ {
+  "pico_s": 31.69,
+  "arquivo": "pop-hand.wav",
+  "dbfs_pico": -22
+ },
+ {
+  "pico_s": 37.23,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 38.64,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -26
+ },
+ {
+  "pico_s": 55.83,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 57.82,
+  "arquivo": "bass-impact.wav",
+  "dbfs_pico": -14
+ },
+ {
+  "pico_s": 64.18,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -26
+ },
+ {
+  "pico_s": 69.96,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 70.74,
+  "arquivo": "bass-impact.wav",
+  "dbfs_pico": -14
+ },
+ {
+  "pico_s": 72.84,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 78.1,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -26
+ },
+ {
+  "pico_s": 84.0,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 84.66,
+  "arquivo": "bass-impact.wav",
+  "dbfs_pico": -11
+ },
+ {
+  "pico_s": 86.99,
+  "arquivo": "fast-whoosh.wav",
+  "dbfs_pico": -24
+ },
+ {
+  "pico_s": 89.45,
+  "arquivo": "pop-hand.wav",
+  "dbfs_pico": -20
+ },
+ {
+  "pico_s": 91.19,
+  "arquivo": "tick-sound.wav",
+  "dbfs_pico": -20
+ }
+]

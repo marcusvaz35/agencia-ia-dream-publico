@@ -1,0 +1,44 @@
+{
+  "_ajuda": "social-media: medidas em px de entradas/frente_hd.png (grade). Óculos tipo gatinho de aro fino -> óculos em tubo fino.",
+  "oculos": {
+    "lentes": [
+      [
+        455,
+        132,
+        509,
+        175
+      ],
+      [
+        519,
+        131,
+        572,
+        176
+      ]
+    ],
+    "espessura": 3.0,
+    "raio": 12,
+    "ponte": [
+      139,
+      144
+    ],
+    "hastes_x": [
+      446,
+      580
+    ],
+    "hastes_y": [
+      131,
+      137
+    ],
+    "estilo": "tubo",
+    "raio_tubo_m": 0.0022,
+    "raio_haste_m": 0.0015,
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.006,
+    "cor": [
+      0.02,
+      0.015,
+      0.015
+    ],
+    "rugosidade": 0.5
+  }
+}

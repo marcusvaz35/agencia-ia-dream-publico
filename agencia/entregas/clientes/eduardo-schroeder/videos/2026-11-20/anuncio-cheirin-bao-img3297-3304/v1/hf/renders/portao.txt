@@ -1,0 +1,7 @@
+portão · anuncio-b-v1-gancho-identificacao.mp4 · 30.6 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.5 LUFS, pico -1.5 dBTP
+  respiros de 0,25 s ou mais: nenhum
+  texto fora da zona segura ou na borda: nenhum (leitor vision); sem ler as telas gravadas em 00:00.00-00:11.58, 00:12.83-00:18.45, 00:22.03-00:28.22
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v1/hf/renders/portao.png
+PASSOU

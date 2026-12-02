@@ -1,0 +1,20 @@
+---
+tipo: decisao
+projetos: [Agencia IA Dream]
+tags: [radar, tendencias, ganchos, eduardo, noticias]
+criado: 2026-11-13
+resumo: Radar diário de assuntos em alta (portais de notícia/negócios, Instagram de notícia/fofoca/empresas, Google Trends) filtrado por segurança para sugerir ao Eduardo o tema do momento (opção B do pacote do carro)
+---
+# Radar de assuntos em alta para o Eduardo
+
+- Pedido do CEO (13/11/2026): avaliar notícias, sites e Instagram de fofoca para saber o que está em alta e, se condizente com o que o Edu fala, trazer o tema; depois acrescentou sites e Instagram de EMPRESAS e NEGÓCIOS.
+- Implementado pelo `especialista-ganchos`: saídas `entregas/clientes/eduardo-schroeder/radar/AAAA-MM-DD-radar.md` + `historico-radar.csv` (coluna `bloco`: Negócios, Franquias, Comportamento/Família/Fé; origem marcada); pacote diário do carro ganha "TEMA DO MOMENTO (opção B)"; `/gancho-do-dia` atualizado (roda ~17:00 da véspera via tarefa agendada `gancho-do-dia-eduardo`).
+- Filtros de segurança (USAR / ADAPTAR / EVITAR): só fato confirmado em fonte confiável (link+data); fofoca só como lição/princípio, nunca repetir boato; fora: vida privada/saúde/luto/tragédia, menores, processos/acusações sem decisão, empresa/pessoa nomeada em crise (falência, escândalo, demissão), política partidária, religião×religião, promessa de ganho.
+- 1ª edição (13/11): 17 assuntos; lidos InfoMoney, CNN Brasil, Exame, Forbes, Neofeed, Brazil Journal, Startse, Money Times, Sebrae, ABF, Metrópoles, Google Trends BR 24 h, Instagram @choquei e @exame (só a grade, sem 429/login); NÃO lidos: G1, UOL, Quem (ferramenta de leitura bloqueou), Valor, Folha, Estadão, PEGN, Mercado&Consumo, Bloomberg Línea, Distrito, Endeavor, E-Commerce Brasil, Contigo, Purepeople, Hugo Gloss, Leo Dias, X, YouTube, Instagram de marcas/empresários (a mensagem de ampliação chegou depois). Conclusão: fofoca rende pouco (quase tudo EVITAR); serve o que vem de portais de negócios, Sebrae/ABF e Trends.
+- Recomendados: (1) apagão global da Microsoft >12 h (InfoMoney 13/11 9h33; Trends "outlook fora do ar" 500 mil+; @exame) — Empresário/Negócios, baixo risco, gancho "O sistema caiu por mais de 12 horas e muita empresa parou. A sua para se um ponto só falhar?" (escrito: "SE O SISTEMA CAIR HOJE, SUA EMPRESA FUNCIONA?"); (2) Black Friday + "ressaca de janeiro" (Exame/Sebrae) — reservado para 17/11 (caixa); (3) ranking ABF das 30 cidades que mais crescem em franquias (conferir texto antes de citar números). Descartados: Banco do Brasil (crise), investigações/política, Moro, cantora morta (luto, sem portal), Grammy/Anitta (religião), ciclone, boato do "apagão dia 17" (não repetir), rede de chás reduzindo lojas, saída do CEO da Nvidia (motivo não conferido), vagas cortadas por IA em companhia aérea.
+- Enviei ao celular o pacote de 14/11 (Família, com opção B = apagão da Microsoft) e o radar. Decisão pendente do CEO: trocar o tema principal de amanhã pelo apagão? Próximas rodadas: ampliar fontes (Instagram de marcas e empresários, Valor, PEGN, G1/UOL por outro caminho).
+- Relacionado: [[Gancho e tema diario do video do carro]], [[Especialista em ganchos virais]].
+
+Projetos: [[Agencia IA Dream]]
+- **01/12/2026, lição do radar avulso:** assunto de entretenimento rende quando vira princípio de negócio ou família e o fato é só o gancho (show com venda antecipada → saudade não pede desconto; retrospectiva de música → retrospectiva do filho). Notícia de economia do dia (PIB, orçamento, ministro) quase sempre cai em política. Feeds de G1, CNN, PEGN e StartSe não devolvem itens; Exame, Times Brasil e TechRadar abrem no navegador. Entregar 3 textos já com o dia sugerido, respeitando o rodízio de pilares.
+- **01/12/2026, notícia política a pedido do CEO:** o filtro continua fora de política partidária, mas quando o CEO pede o assunto o texto sai assim: só o fato conferido (dizer o que o plano NÃO faz), sem nome de político nem ataque, e a notícia vira espelho para o empresário ("prometer picanha e servir inseto"). Avisar o CEO do risco de comentário dividido.

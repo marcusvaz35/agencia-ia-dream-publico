@@ -1,0 +1,20 @@
+REACT 10 · recomecar · PRONTO para conferir (29/11/2026)
+
+Arquivo: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-10-recomecar/react-recomecar_v01.mp4
+Duração: 61,2 s (gancho 3,1 s + minerado 54,0 s + CTA 4,1 s) · 1080x1920 · 30 fps
+Volume: -14,0 LUFS, pico -2,0 dB · respiros.py: nenhum silêncio >= 0,25 s (minerado sem fala, só música)
+Gancho: G38 "A verdade é que quase ninguém tem coragem de falar isso." (alt. G49)
+Topo: "encaixe" ya=255, yb=1495 (coordenadas do quadro já em 1080 de largura; o original é 720x1280): da frase do topo até a faixa laranja "A JORNADA DE EMPREENDER / Quem disse que seria fácil?", inteiras; 836 px de largura, laterais com o próprio vídeo desfocado.
+Faixas: cada frase do minerado dura 9 s exatos (trocas em 9,03 / 18,03 / 27,03 / 36,03 / 45,03 / 54,03 / 63,03 / 72,03). Fiz uma CÓPIA _fonte/minerado-corte.mp4 (original intacto) com as emendas no quadro exato da troca de frase (a onda não serve aqui: só música), e fade de 0,7 s na música no fim. Plano: [[0, 54.03]] dessa cópia.
+  Ficaram as frases: 1 "Quantas vezes você já recomeçou em silêncio?" · 2 "Todo mundo admira quem chega ao topo." · 3 "Poucos conhecem as quedas do caminho." · 4 "Empreender é cair e escolher levantar." · 7 "Um passo de cada vez. Mas continue." · 8 "Uma queda não escreve o final da sua história." (termina nela, completa).
+  Saíram: 5 "Às vezes, o maior desafio é não perder a si mesmo", 6 "Nem toda conquista recebe aplausos" e 9 "Seu próximo nível pode começar aqui" (CTA do criador).
+  Ficou com 54 s (pedido: ~50 s); para chegar a 45 s teria que tirar o "Um passo de cada vez", que faz a ponte para a frase final.
+Legenda do minerado: [] (não tem fala; as frases já estão na tela). Gancho e CTA com legenda.
+Desfoque: @flordelis.cnbox, x=250 y=1150 w=222 h=52 (pixels do original 720). ATENÇÃO: a mineração dizia "sem @ visto", mas o @ está gravado embaixo da imagem o vídeo todo. Ele já fica fora do quadro no encaixe e ainda foi desfocado (vale também para o fundo desfocado). Conferido: não aparece.
+Legenda do post: legenda-instagram.md
+
+Dúvidas / avisos:
+- Bug da ferramenta (não mexi): o "borrar" quebra quando a região tem altura ou largura menor que 50 px (o boxblur usa raio de croma 12, que precisa ser menor que 1/4 do lado). Com h=44 deu erro; usei h=52.
+- Imagens de evento de terceiros e música do próprio vídeo (aviso da mineração).
+- O comentário mais curtido do post original é político (aviso da mineração).
+- Na emenda das frases 4 -> 7 a música dá um pulo (corte seco no compasso da troca de frase).

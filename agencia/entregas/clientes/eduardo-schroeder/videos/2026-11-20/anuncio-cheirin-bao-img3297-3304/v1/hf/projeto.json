@@ -1,0 +1,29 @@
+{
+ "titulo": "Anúncio B Cheirin Bão v1",
+ "formato": "9:16",
+ "blocos": [
+  {
+   "cena": "contida",
+   "de": 0.0,
+   "ate": 11.583,
+   "nota": "gravação: placa da loja Cheirin Bão (texto da gravação)"
+  },
+  {
+   "cena": "contida",
+   "de": 12.833,
+   "ate": 18.45,
+   "nota": "gravação: placa da loja Cheirin Bão (texto da gravação)"
+  },
+  {
+   "cena": "contida",
+   "de": 22.033,
+   "ate": 28.217,
+   "nota": "gravação: placa da loja Cheirin Bão (texto da gravação)"
+  }
+ ],
+ "segura_fim": 0,
+ "cartao_final": {
+  "ligado": true,
+  "segundos": 2.8
+ }
+}

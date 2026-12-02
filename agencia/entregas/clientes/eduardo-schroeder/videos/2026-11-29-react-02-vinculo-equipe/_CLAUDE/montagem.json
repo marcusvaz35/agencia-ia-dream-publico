@@ -1,0 +1,51 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-02-vinculo-equipe/react-vinculo-equipe_v02.mp4",
+ "gancho": {
+  "id": "G27",
+  "ini": 69.06,
+  "fim": 71.62,
+  "texto": "Faz tempo que eu não vejo alguém explicar isso tão bem."
+ },
+ "gancho_pedacos": [
+  [
+   68.95,
+   71.76
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.06,
+   2.48
+  ],
+  [
+   2.56,
+   6.43
+  ],
+  [
+   6.63,
+   11.66
+  ],
+  [
+   11.72,
+   24.22
+  ],
+  [
+   24.29,
+   35.47
+  ]
+ ],
+ "split_dur": 35.0,
+ "reacao_partes": [
+  [
+   0,
+   35.2
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 41.97
+}

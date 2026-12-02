@@ -1,0 +1,4 @@
+  lidos 132 de 132 quadros (17 s)
+conferir_dados: 132 quadros lidos (4 por segundo) de maquina-auto-servico_v01.mp4, 02:05.00 a 02:38.00, leitor vision · 0 achado(s)
+  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.
+dados exit 0

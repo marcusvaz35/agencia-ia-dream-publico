@@ -1,0 +1,53 @@
+=== Transcrição do corte (transcribe) · 9 s
+cut: 95 palavras, 28.9s de áudio, 8.4s (17.5s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v2/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -31 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 6 s
+Verificação do corte · cut.mp4
+Duração: 28.93s (868 quadros) · áudio 28.93s · timeline 28.93s
+Loudness: -15.1 LUFS · pico real -1.28 dBTP · LRA 6.0 · amostras estouradas 0
+Junções: 14 · estalos 0 · pior 2.9x
+Bordas dos trechos: 30 · dentro da fala 2 · no meio de palavra 1
+Nível dos trechos: de -1.7 a +3.4 dB da referência (-18.3 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (3):
+  00:00.00  EDGE-IN-SPEECH  r001 começa com som ainda saindo (fonte 2.12s, -28/-28 dB): ajuste o start para uma pausa
+  00:01.77  EDGE-IN-SPEECH  r002 começa com som ainda saindo na palavra "e" (fonte 4.55s, -31/-33 dB): ajuste o start para uma pausa
+  00:06.87  EDGE-IN-WORD    r004 começa no meio da palavra "mas" (fonte 10.26s, palavra 10.02-10.42s): mova o start para perto de 10.02s e confira no speech_regions.py
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v2/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 6 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v2/edit/verify/contact_cut.png (56 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Cheirin Bão chegou nos Estados Unidos"  ≠ confira: a mais "e"
+  00:00.00  Cheirin Bão chegou nos Estados Unidos e
+00:01.77  CONTEXTO · escrito: "você que é aí do Brasil, eu quero que você saiba de uma coisa,"  ≠ confira: a mais "e"
+  00:01.86  você que é aí do Brasil,
+  00:03.26  eu quero que você saiba de uma coisa É
+00:04.77  VIRADA · escrito: "é possível empreender aqui nos Estados Unidos,"  ≠ confira: falta "e"
+  00:04.86  possível empreender aqui nos Estados Unidos,
+00:06.87  VIRADA · escrito: "mas o Brasil ainda continua sendo um lugar incrível para empreender e a Cheirin Bão continua crescendo em todo o Brasil."  ≠ confira: falta "para", a mais "pra nos"
+  00:06.94  mas o Brasil ainda continua sendo um lugar incrível pra empreender E
+  00:11.24  a Cheirin Bão continua crescendo em todo o Brasil Nós
+00:13.63  PROVA · escrito: "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,"  ≠ confira: falta "nos", a mais "mas"
+  00:13.78  temos, obviamente,
+  00:14.80  centenas já de franquias espalhadas em mais de 300 cidades do país
+  00:18.74  Mas
+00:18.90  OFERTA · escrito: "mas existe oportunidade para você ainda,"  ≠ confira: falta "mas para", a mais "pra se"
+  00:19.30  existe oportunidade pra você ainda, se
+00:21.13  OFERTA · escrito: "se você quiser fazer parte desse time campeão, de uma marca brasileira e agora multinacional,"  ≠ confira: falta "se"
+  00:21.22  você quiser fazer parte desse time campeão,
+  00:23.55  de uma marca brasileira e agora multinacional.
+00:26.20  CTA · escrito: "chama aqui o nosso time e vem fazer parte"
+  00:26.27  Chama aqui o nosso time e vem fazer parte.
+00:28.60  CTA · escrito: "bora!"
+  00:28.64  Bora!
+
+7 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 9 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

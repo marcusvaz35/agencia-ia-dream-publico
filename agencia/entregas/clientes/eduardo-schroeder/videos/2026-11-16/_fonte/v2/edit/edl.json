@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "sources": {
+    "franqueadora": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-16/_fonte/v2/franqueadora.mp4"
+  },
+  "output": {
+    "format": "vertical",
+    "width": 1080,
+    "height": 1920
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r001",
+      "source": "franqueadora",
+      "start": 160.23,
+      "end": 163.95,
+      "beat": "GANCHO",
+      "quote": "E a grande maioria dos caras que foram aqui, eles não sabem estruturar essas duas coisas",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r002",
+      "source": "franqueadora",
+      "start": 164.24,
+      "end": 165.6,
+      "beat": "GANCHO",
+      "quote": "E a grande maioria dos caras que foram aqui, eles não sabem estruturar essas duas coisas",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r003",
+      "source": "franqueadora",
+      "start": 75.61,
+      "end": 78.28,
+      "beat": "PONTE",
+      "quote": "Então são duas estruturas numa formatação",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r004",
+      "source": "franqueadora",
+      "start": 2.29,
+      "end": 5.72,
+      "beat": "FRANQUEADORA",
+      "quote": "O que é a franqueadora? A franqueadora é a estrutura comercial",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r005",
+      "source": "franqueadora",
+      "start": 6.49,
+      "end": 7.65,
+      "beat": "FRANQUEADORA",
+      "quote": "é a estrutura de busca de ponto",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r006",
+      "source": "franqueadora",
+      "start": 7.76,
+      "end": 8.67,
+      "beat": "FRANQUEADORA",
+      "quote": "é a estrutura de busca de ponto",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r007",
+      "source": "franqueadora",
+      "start": 13.15,
+      "end": 15.76,
+      "beat": "FRANQUEADORA",
+      "quote": "é a estrutura de suporte ao franqueado, é a estrutura de marketing",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r008",
+      "source": "franqueadora",
+      "start": 16.2,
+      "end": 17.22,
+      "beat": "FRANQUEADORA",
+      "quote": "estrutura jurídica",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r009",
+      "source": "franqueadora",
+      "start": 17.41,
+      "end": 18.56,
+      "beat": "FRANQUEADORA",
+      "quote": "administrativa",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r010",
+      "source": "franqueadora",
+      "start": 19.69,
+      "end": 21.28,
+      "beat": "EMPRESA",
+      "quote": "É a empresa que vai nascer com o processo de formatação",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r011",
+      "source": "franqueadora",
+      "start": 21.44,
+      "end": 23.06,
+      "beat": "EMPRESA",
+      "quote": "É a empresa que vai nascer com o processo de formatação",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r012",
+      "source": "franqueadora",
+      "start": 28.58,
+      "end": 29.56,
+      "beat": "EMPRESA",
+      "quote": "Essa empresa é do zero",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r013",
+      "source": "franqueadora",
+      "start": 29.78,
+      "end": 32.37,
+      "beat": "EMPRESA",
+      "quote": "essa empresa não pode ser confundida com a loja física que ele tem lá na ponta",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r014",
+      "source": "franqueadora",
+      "start": 32.54,
+      "end": 33.46,
+      "beat": "EMPRESA",
+      "quote": "essa empresa não pode ser confundida com a loja física que ele tem lá na ponta",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r015",
+      "source": "franqueadora",
+      "start": 33.46,
+      "end": 35.01,
+      "beat": "EMPRESA",
+      "quote": "essa empresa não pode ser confundida com a loja física que ele tem lá na ponta",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r016",
+      "source": "franqueadora",
+      "start": 35.53,
+      "end": 36.43,
+      "beat": "EMPRESA",
+      "quote": "essa empresa não pode ser confundida com a loja física que ele tem lá na ponta",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r017",
+      "source": "franqueadora",
+      "start": 37.84,
+      "end": 38.73,
+      "beat": "EMPRESA",
+      "quote": "é uma outra coisa",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 5
+    },
+    {
+      "id": "r018",
+      "source": "franqueadora",
+      "start": 39.19,
+      "end": 41.91,
+      "beat": "FRANQUIA",
+      "quote": "Já do outro lado, ele tem um negócio chamado franquia",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r019",
+      "source": "franqueadora",
+      "start": 42.5,
+      "end": 43.85,
+      "beat": "FRANQUIA",
+      "quote": "O que é a franquia?",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r020",
+      "source": "franqueadora",
+      "start": 44.3,
+      "end": 46.69,
+      "beat": "FRANQUIA",
+      "quote": "A franquia já é a loja dele",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r021",
+      "source": "franqueadora",
+      "start": 48.13,
+      "end": 50.67,
+      "beat": "FRANQUIA",
+      "quote": "Já é o modelo de negócio da loja",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r022",
+      "source": "franqueadora",
+      "start": 62.36,
+      "end": 63.28,
+      "beat": "FRANQUIA",
+      "quote": "público-alvo, sistemas",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r023",
+      "source": "franqueadora",
+      "start": 63.48,
+      "end": 64.32,
+      "beat": "FRANQUIA",
+      "quote": "público-alvo, sistemas",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r024",
+      "source": "franqueadora",
+      "start": 64.55,
+      "end": 65.88,
+      "beat": "FRANQUIA",
+      "quote": "processo de implantação",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r025",
+      "source": "franqueadora",
+      "start": 71.72,
+      "end": 72.69,
+      "beat": "FRANQUIA",
+      "quote": "marketing de fundo de publicidade e tudo que precisa",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r026",
+      "source": "franqueadora",
+      "start": 72.82,
+      "end": 74.39,
+      "beat": "FRANQUIA",
+      "quote": "marketing de fundo de publicidade e tudo que precisa",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r027",
+      "source": "franqueadora",
+      "start": 74.53,
+      "end": 75.61,
+      "beat": "FRANQUIA",
+      "quote": "marketing de fundo de publicidade e tudo que precisa",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r028",
+      "source": "franqueadora",
+      "start": 83.22,
+      "end": 84.02,
+      "beat": "COF",
+      "quote": "o que a gente faz?",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r029",
+      "source": "franqueadora",
+      "start": 84.31,
+      "end": 87.08,
+      "beat": "COF",
+      "quote": "A gente pega isso aqui tudo e joga dentro de um COF",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r030",
+      "source": "franqueadora",
+      "start": 103.83,
+      "end": 106.03,
+      "beat": "COF",
+      "quote": "Com essa COF feita, o que eu faço? Eu devolvo esse modelo de negócio pra onde? Pro primeiro departamento",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r031",
+      "source": "franqueadora",
+      "start": 106.27,
+      "end": 110.14,
+      "beat": "COF",
+      "quote": "Com essa COF feita, o que eu faço? Eu devolvo esse modelo de negócio pra onde? Pro primeiro departamento",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r032",
+      "source": "franqueadora",
+      "start": 110.39,
+      "end": 111.77,
+      "beat": "COF",
+      "quote": "Com essa COF feita, o que eu faço? Eu devolvo esse modelo de negócio pra onde? Pro primeiro departamento",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r033",
+      "source": "franqueadora",
+      "start": 111.83,
+      "end": 112.58,
+      "beat": "COF",
+      "quote": "que é o de expansão",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 7
+    },
+    {
+      "id": "r034",
+      "source": "franqueadora",
+      "start": 112.83,
+      "end": 113.64,
+      "beat": "COF",
+      "quote": "que é o de expansão",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 7
+    },
+    {
+      "id": "r035",
+      "source": "franqueadora",
+      "start": 142.08,
+      "end": 145.46,
+      "beat": "CHEIRIN",
+      "quote": "O que é o meu negócio? É Cheirin Bão. O que é a franquia Cheirin Bão?",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r036",
+      "source": "franqueadora",
+      "start": 148.1,
+      "end": 150.47,
+      "beat": "CHEIRIN",
+      "quote": "Essa lojinha aberta que vocês veem toma café",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r037",
+      "source": "franqueadora",
+      "start": 151.17,
+      "end": 153.72,
+      "beat": "CHEIRIN",
+      "quote": "O que é a franqueadora Cheirin Bão?",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r038",
+      "source": "franqueadora",
+      "start": 154.39,
+      "end": 155.77,
+      "beat": "CHEIRIN",
+      "quote": "gestão de marcas e patentes",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 7
+    },
+    {
+      "id": "r039",
+      "source": "franqueadora",
+      "start": 156.42,
+      "end": 158.02,
+      "beat": "CHEIRIN",
+      "quote": "Que eu faça a gestão dessas lojas",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r040",
+      "source": "franqueadora",
+      "start": 158.36,
+      "end": 159.09,
+      "beat": "CHEIRIN",
+      "quote": "Que eu faça a gestão dessas lojas",
+      "reason": "v2 gancho + corte por onda",
+      "gain_db": 0
+    }
+  ]
+}

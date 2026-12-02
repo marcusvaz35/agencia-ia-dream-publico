@@ -1,0 +1,223 @@
+{
+ "id": "06-fundo-de-publicidade-fixo",
+ "nome_saida": "fundo-de-publicidade-fixo",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_590.mp4",
+   "ini": 62.52,
+   "fim": 65.33,
+   "texto": "Você tem ideia? Meu fundo de publicidade, chuta, quanto que é?",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:10:53"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_590.mp4",
+   "ini": 69.05,
+   "fim": 72.19,
+   "texto": "É nada de uma operação, é 680 reais.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:10:59"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_590.mp4",
+   "ini": 72.91,
+   "fim": 76.17,
+   "texto": "É muito pouco o que a gente cobra pra fazer o marketing.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:11:03"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_590.mp4",
+   "ini": 80.4,
+   "fim": 90.4,
+   "texto": "Eu tô em canal de televisão e aí você fala, como é que você chega a isso, Eduardo? Com experiência de produto. As pessoas querem a Cheirin Bão nos lugares, nos eventos.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:11:10"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_590.mp4",
+   "ini": 95.86,
+   "fim": 102.27,
+   "texto": "Eu entrei nesse mundo do influenciador, eu virei um influenciador também. Só que um influenciador do meu negócio.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:11:26"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_590.mp4",
+   "ini": 109.26,
+   "fim": 111.27,
+   "texto": "e eu me envolvi com influenciadores,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:11:39"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_1720.mp4",
+   "ini": 26.26,
+   "fim": 36.98,
+   "texto": "nós criamos um MBA de franqueados. São 14 franqueados professores. E esses caras dão aula pros outros caras, então o cara tá com dificuldade,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:29:06"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_1720.mp4",
+   "ini": 38.6,
+   "fim": 40.96,
+   "texto": "Ele faz uma imersão dentro da loja.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:29:19"
+  },
+  {
+   "bruto": "bruto/7WxXUFU_Q9E_2210.mp4",
+   "ini": 25.13,
+   "fim": 27.12,
+   "texto": "franqueado é mão dada.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:37:15"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "CHUTA: QUANTO CUSTA",
+    "O MARKETING DA REDE?"
+   ],
+   "sub": "o *fundo de publicidade* da Cheirin Bão"
+  },
+  {
+   "tipo": "numero",
+   "fala": 1,
+   "palavra": "680",
+   "titulo": "FUNDO DE PUBLICIDADE",
+   "num": "R$ 680",
+   "sub": "valor dito em *2025*",
+   "meta": false
+  },
+  {
+   "tipo": "caixa",
+   "fala": 2,
+   "texto": "Cobra *muito pouco*",
+   "sub": "para fazer o marketing"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 3,
+   "texto": "Marca *na televisão*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "palavra": "experiência",
+   "texto": "Como? *Experiência de produto*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "palavra": "querem",
+   "texto": "Querem a Cheirin Bão *nos eventos*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 4,
+   "texto": "Ele virou *influenciador do próprio negócio*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 5,
+   "texto": "Marca *com influenciadores*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 6,
+   "texto": "*MBA* de franqueados"
+  },
+  {
+   "tipo": "numero",
+   "fala": 6,
+   "palavra": "14",
+   "titulo": "MBA DE FRANQUEADOS",
+   "num": "14",
+   "sub": "franqueados *professores*",
+   "meta": false
+  },
+  {
+   "tipo": "frase",
+   "fala": 6,
+   "palavra": "aula",
+   "texto": "Franqueado *ensina franqueado*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 7,
+   "texto": "Imersão *dentro da loja*",
+   "sub": "para quem está com dificuldade"
+  },
+  {
+   "tipo": "citacao",
+   "fala": 8,
+   "rotulo": "EDUARDO SCHROEDER · COFUNDADOR",
+   "texto": "“Franqueado é *mão dada*”"
+  }
+ ],
+ "aviso": {
+  "texto": "Fala do fundador. Não é promessa de ganho.",
+  "nas_cenas": []
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 1,
+   "palavra": "680"
+  }
+ ],
+ "cta": {
+  "frase": "Quer a marca trabalhando com você?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "familia": "taxonomia 2 (pergunta direta ao público, em forma de desafio: \"chuta\") com lacuna (taxonomia 3), fala real do Eduardo [0:10:53]; a resposta (R$ 680) vem 4 s depois. Precedente mais próximo: G001 (pergunta, 4,6 mi · 140 mil · 36,3 mil); sem precedente validado de franquia no banco.",
+  "alternativas": [
+   "Escrito, taxonomia 2: \"QUEM PAGA O MARKETING DA SUA LOJA?\", com a mesma abertura falada.",
+   "Falado, taxonomia 11 (verdade dura): abrir com \"franqueado é mão dada\" [0:37:15] e texto \"FRANQUIA NÃO É ANDAR SOZINHO\"; fechar com \"É muito pouco o que a gente cobra pra fazer o marketing\"."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Flávio Augusto",
+  "Joel Jota",
+  "Caio Carneiro",
+  "Clex Club",
+  "Ambev",
+  "Pedro Henrique",
+  "Jundiaí",
+  "Guarulhos",
+  "Pimentas",
+  "avião",
+  "10 milhões",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

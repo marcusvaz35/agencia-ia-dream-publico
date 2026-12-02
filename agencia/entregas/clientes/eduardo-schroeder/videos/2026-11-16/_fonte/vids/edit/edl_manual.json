@@ -1,0 +1,518 @@
+{
+ "version": 1,
+ "sources": {
+  "franqueadora": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-16/_fonte/vids/franqueadora.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "m01",
+   "source": "franqueadora",
+   "start": 160.23,
+   "end": 161.39,
+   "beat": "GANCHO",
+   "quote": "a grande maioria",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m02",
+   "source": "franqueadora",
+   "start": 162.69,
+   "end": 163.91,
+   "beat": "GANCHO",
+   "quote": "eles não sabem",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m03",
+   "source": "franqueadora",
+   "start": 164.22,
+   "end": 165.59,
+   "beat": "GANCHO",
+   "quote": "estruturar essas duas coisas",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m04",
+   "source": "franqueadora",
+   "start": 2.26,
+   "end": 5.52,
+   "beat": "FRANQUEADORA",
+   "quote": "O que é a franqueadora? A franqueadora é a estrutura comercial",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m05",
+   "source": "franqueadora",
+   "start": 6.48,
+   "end": 8.64,
+   "beat": "FRANQUEADORA",
+   "quote": "é a estrutura de busca de ponto",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m06",
+   "source": "franqueadora",
+   "start": 9.7,
+   "end": 11.58,
+   "beat": "FRANQUEADORA",
+   "quote": "é a estrutura de implantação",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m07",
+   "source": "franqueadora",
+   "start": 11.86,
+   "end": 12.92,
+   "beat": "FRANQUEADORA",
+   "quote": "é a estrutura técnica",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m08",
+   "source": "franqueadora",
+   "start": 13.12,
+   "end": 15.88,
+   "beat": "FRANQUEADORA",
+   "quote": "é a estrutura de suporte ao franqueado, é a estrutura de marketing",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m09",
+   "source": "franqueadora",
+   "start": 16.17,
+   "end": 17.22,
+   "beat": "FRANQUEADORA",
+   "quote": "estrutura jurídica",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m10",
+   "source": "franqueadora",
+   "start": 17.28,
+   "end": 18.56,
+   "beat": "FRANQUEADORA",
+   "quote": "administrativa",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m11",
+   "source": "franqueadora",
+   "start": 18.76,
+   "end": 19.34,
+   "beat": "FRANQUEADORA",
+   "quote": "contábil",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m12",
+   "source": "franqueadora",
+   "start": 19.61,
+   "end": 21.28,
+   "beat": "FRANQUEADORA",
+   "quote": "É a empresa que vai nascer",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m13",
+   "source": "franqueadora",
+   "start": 21.5,
+   "end": 23.01,
+   "beat": "FRANQUEADORA",
+   "quote": "com o processo de formatação",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m14",
+   "source": "franqueadora",
+   "start": 24.95,
+   "end": 27.78,
+   "beat": "FRANQUEADORA",
+   "quote": "essa empresa é construída no processo de formatação",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m15",
+   "source": "franqueadora",
+   "start": 28.58,
+   "end": 29.56,
+   "beat": "FRANQUEADORA",
+   "quote": "Essa empresa é do zero",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m16",
+   "source": "franqueadora",
+   "start": 29.71,
+   "end": 32.36,
+   "beat": "NAO CONFUNDIR",
+   "quote": "essa empresa não pode ser confundida com",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m17",
+   "source": "franqueadora",
+   "start": 32.54,
+   "end": 38.73,
+   "beat": "NAO CONFUNDIR",
+   "quote": "a loja física que ele tem lá na ponta, ela não pode ser confundida com isso, é uma outra coisa",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m18",
+   "source": "franqueadora",
+   "start": 39.19,
+   "end": 40.27,
+   "beat": "FRANQUIA",
+   "quote": "Já do outro lado",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m19",
+   "source": "franqueadora",
+   "start": 40.37,
+   "end": 41.91,
+   "beat": "FRANQUIA",
+   "quote": "ele tem um negócio chamado franquia",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m20",
+   "source": "franqueadora",
+   "start": 42.48,
+   "end": 43.85,
+   "beat": "FRANQUIA",
+   "quote": "O que é a franquia?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m21",
+   "source": "franqueadora",
+   "start": 44.26,
+   "end": 46.76,
+   "beat": "FRANQUIA",
+   "quote": "A franquia já é a loja dele",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m22",
+   "source": "franqueadora",
+   "start": 47.95,
+   "end": 50.67,
+   "beat": "FRANQUIA",
+   "quote": "Já é o modelo de negócio da loja",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m23",
+   "source": "franqueadora",
+   "start": 52.68,
+   "end": 54.57,
+   "beat": "FRANQUIA",
+   "quote": "ou serviço que ele presta",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m24",
+   "source": "franqueadora",
+   "start": 56.36,
+   "end": 58.53,
+   "beat": "FRANQUIA",
+   "quote": "devidamente formatada",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m25",
+   "source": "franqueadora",
+   "start": 60.36,
+   "end": 61.8,
+   "beat": "FRANQUIA",
+   "quote": "para o franqueado. Que é o quê?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m26",
+   "source": "franqueadora",
+   "start": 62.36,
+   "end": 64.27,
+   "beat": "FRANQUIA",
+   "quote": "público-alvo, sistemas",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m27",
+   "source": "franqueadora",
+   "start": 64.53,
+   "end": 65.88,
+   "beat": "FRANQUIA",
+   "quote": "processo de implantação",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m28",
+   "source": "franqueadora",
+   "start": 66.09,
+   "end": 67.64,
+   "beat": "FRANQUIA",
+   "quote": "processo de captação de cliente",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m29",
+   "source": "franqueadora",
+   "start": 67.73,
+   "end": 69.36,
+   "beat": "FRANQUIA",
+   "quote": "processo de atendimento de cliente",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m30",
+   "source": "franqueadora",
+   "start": 69.93,
+   "end": 71.46,
+   "beat": "FRANQUIA",
+   "quote": "fornecimento de produto",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m31",
+   "source": "franqueadora",
+   "start": 71.7,
+   "end": 72.58,
+   "beat": "FRANQUIA",
+   "quote": "marketing",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m32",
+   "source": "franqueadora",
+   "start": 72.89,
+   "end": 75.6,
+   "beat": "FRANQUIA",
+   "quote": "de fundo de publicidade e tudo que precisa",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m33",
+   "source": "franqueadora",
+   "start": 75.61,
+   "end": 78.33,
+   "beat": "FRANQUIA",
+   "quote": "Então são duas estruturas numa formatação",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m34",
+   "source": "franqueadora",
+   "start": 83.2,
+   "end": 84.02,
+   "beat": "PROCESSO",
+   "quote": "o que a gente faz?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m35",
+   "source": "franqueadora",
+   "start": 84.09,
+   "end": 87.16,
+   "beat": "PROCESSO",
+   "quote": "A gente pega isso aqui tudo e joga dentro de um COF",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m36",
+   "source": "franqueadora",
+   "start": 89.2,
+   "end": 91.77,
+   "beat": "PROCESSO",
+   "quote": "isso aqui tem que estar dando lucro, tem que ser escalável",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m37",
+   "source": "franqueadora",
+   "start": 92.89,
+   "end": 95.5,
+   "beat": "PROCESSO",
+   "quote": "tem que ser atraente",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m38",
+   "source": "franqueadora",
+   "start": 103.8,
+   "end": 105.97,
+   "beat": "PROCESSO",
+   "quote": "Com essa COF feita, o que eu faço?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m39",
+   "source": "franqueadora",
+   "start": 106.0,
+   "end": 110.07,
+   "beat": "PROCESSO",
+   "quote": "Eu devolvo esse modelo de negócio pra onde?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m40",
+   "source": "franqueadora",
+   "start": 110.14,
+   "end": 111.7,
+   "beat": "PROCESSO",
+   "quote": "Pro primeiro departamento",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m41",
+   "source": "franqueadora",
+   "start": 111.83,
+   "end": 113.64,
+   "beat": "PROCESSO",
+   "quote": "que é o de expansão",
+   "reason": "versão certa",
+   "gain_db": 5.0
+  },
+  {
+   "id": "m42",
+   "source": "franqueadora",
+   "start": 115.72,
+   "end": 120.41,
+   "beat": "PROCESSO",
+   "quote": "Aí o departamento de expansão da franqueadora vai vender isso",
+   "reason": "versão certa",
+   "gain_db": -5.8
+  },
+  {
+   "id": "m43",
+   "source": "franqueadora",
+   "start": 121.63,
+   "end": 124.59,
+   "beat": "PROCESSO",
+   "quote": "à medida que isso é vendido, passa para a implantação",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m44",
+   "source": "franqueadora",
+   "start": 127.51,
+   "end": 128.87,
+   "beat": "PROCESSO",
+   "quote": "para o técnico",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m45",
+   "source": "franqueadora",
+   "start": 129.05,
+   "end": 133.37,
+   "beat": "PROCESSO",
+   "quote": "para o suporte, para o marketing, para o jurídico, para todos os outros setores aqui embaixo",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m46",
+   "source": "franqueadora",
+   "start": 142.04,
+   "end": 145.51,
+   "beat": "EXEMPLO",
+   "quote": "O que é o meu negócio? É Cheirin Bão. O que é a franquia Cheirin Bão?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m47",
+   "source": "franqueadora",
+   "start": 147.97,
+   "end": 150.47,
+   "beat": "EXEMPLO",
+   "quote": "Essa lojinha aberta que vocês veem toma café",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m48",
+   "source": "franqueadora",
+   "start": 150.9,
+   "end": 153.71,
+   "beat": "EXEMPLO",
+   "quote": "O que é a franqueadora Cheirin Bão?",
+   "reason": "versão certa",
+   "gain_db": 0
+  },
+  {
+   "id": "m49",
+   "source": "franqueadora",
+   "start": 154.39,
+   "end": 156.01,
+   "beat": "EXEMPLO",
+   "quote": "gestão de marcas e patentes",
+   "reason": "versão certa",
+   "gain_db": 7.6
+  },
+  {
+   "id": "m50",
+   "source": "franqueadora",
+   "start": 156.36,
+   "end": 159.25,
+   "beat": "EXEMPLO",
+   "quote": "Que eu faça a gestão dessas lojas",
+   "reason": "versão certa",
+   "gain_db": 0
+  }
+ ]
+}

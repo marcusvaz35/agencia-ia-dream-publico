@@ -1,0 +1,377 @@
+[
+{
+"t": 0.06,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 0.83,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 2.01,
+"tipo": "boom",
+"som": "pack-41"
+},
+{
+"t": 3.95,
+"tipo": "whoosh",
+"som": "pack-35"
+},
+{
+"t": 4.41,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 5.22,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 7.14,
+"tipo": "hit",
+"som": "pack-23"
+},
+{
+"t": 7.51,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 9.18,
+"tipo": "hit",
+"som": "pack-29"
+},
+{
+"t": 9.65,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 10.97,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 11.78,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 13.0,
+"tipo": "hit",
+"som": "pack-23"
+},
+{
+"t": 14.05,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 17.97,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 16.95,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 20.34,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 18.46,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 22.14,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 23.16,
+"tipo": "hit",
+"som": "pack-29"
+},
+{
+"t": 24.29,
+"tipo": "whoosh",
+"som": "pack-43"
+},
+{
+"t": 24.61,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 25.45,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 26.26,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 27.19,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 29.04,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 30.11,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 30.89,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 32.42,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 32.95,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 33.85,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 34.1,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 35.15,
+"tipo": "hit",
+"som": "pack-23"
+},
+{
+"t": 36.27,
+"tipo": "whoosh",
+"som": "pack-35"
+},
+{
+"t": 36.63,
+"tipo": "boom",
+"som": "cinematic-boom-sound-effect"
+},
+{
+"t": 37.55,
+"tipo": "hit",
+"som": "pack-29"
+},
+{
+"t": 36.27,
+"tipo": "riser",
+"som": "riser-1"
+},
+{
+"t": 39.57,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 40.46,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 42.12,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 38.38,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 43.01,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 44.19,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 44.62,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 45.17,
+"tipo": "hit",
+"som": "pack-23"
+},
+{
+"t": 46.98,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 48.27,
+"tipo": "hit",
+"som": "pack-29"
+},
+{
+"t": 49.33,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 50.56,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 51.71,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 54.27,
+"tipo": "whoosh",
+"som": "pack-43"
+},
+{
+"t": 55.38,
+"tipo": "swell",
+"som": "pack-12"
+},
+{
+"t": 55.38,
+"tipo": "whoosh",
+"som": "pack-35"
+},
+{
+"t": 56.41,
+"tipo": "hit",
+"som": "pack-23"
+},
+{
+"t": 57.22,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 59.02,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 61.31,
+"tipo": "boom",
+"som": "pack-41"
+},
+{
+"t": 62.46,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 64.28,
+"tipo": "hit",
+"som": "pack-29"
+},
+{
+"t": 65.56,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 67.06,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 69.05,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 71.19,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 71.7,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 72.71,
+"tipo": "hit",
+"som": "pack-23"
+},
+{
+"t": 73.64,
+"tipo": "whoosh",
+"som": "pack-43"
+},
+{
+"t": 75.64,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 77.0,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 77.26,
+"tipo": "swish",
+"som": "swoosh"
+},
+{
+"t": 78.03,
+"tipo": "swell",
+"som": "pack-12"
+},
+{
+"t": 78.03,
+"tipo": "boom",
+"som": "cinematic-boom-sound-effect"
+},
+{
+"t": 13.3,
+"tipo": "swish",
+"som": "pack-38"
+},
+{
+"t": 23.4,
+"tipo": "swish",
+"som": "pack-27"
+},
+{
+"t": 35.45,
+"tipo": "swish",
+"som": "pack-44"
+},
+{
+"t": 48.55,
+"tipo": "swish",
+"som": "swoosh"
+}
+]

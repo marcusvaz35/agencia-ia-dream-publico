@@ -1,0 +1,118 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3281-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/brutos/IMG_3281-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "v5_01_cafe_a",
+   "source": "IMG_3281-sdr",
+   "start": 225.34,
+   "end": 230.0,
+   "beat": "TESE",
+   "quote": "O brasileiro pode até cortar algumas coisas, mas o cafezinho ele nunca vai cortar.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_02_crescer",
+   "source": "IMG_3281-sdr",
+   "start": 230.0,
+   "end": 230.47,
+   "beat": "TESE",
+   "quote": "Por isso que",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_03_crescer2",
+   "source": "IMG_3281-sdr",
+   "start": 230.8,
+   "end": 232.56,
+   "beat": "TESE",
+   "quote": "nós não paramos de crescer.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_04_cheirin",
+   "source": "IMG_3281-sdr",
+   "start": 187.69,
+   "end": 188.36,
+   "beat": "PROVA",
+   "quote": "Cheirin Bão.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": -4.5
+  },
+  {
+   "id": "v5_05_marca300",
+   "source": "IMG_3281-sdr",
+   "start": 47.06,
+   "end": 52.0,
+   "beat": "PROVA",
+   "quote": "A marca que está em mais de 300 cidades no Brasil e acaba de chegar aqui nos Estados Unidos",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_06_convite",
+   "source": "IMG_3281-sdr",
+   "start": 54.59,
+   "end": 59.72,
+   "beat": "VIRADA",
+   "quote": "Mas eu quero te convidar ainda para investir aí no Brasil, porque ainda cabe muita unidade",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_07_perto",
+   "source": "IMG_3281-sdr",
+   "start": 280.94,
+   "end": 287.98,
+   "beat": "OFERTA",
+   "quote": "Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_08_fundador1",
+   "source": "IMG_3281-sdr",
+   "start": 72.53,
+   "end": 78.79,
+   "beat": "CTA",
+   "quote": "Eu sou o fundador e eu faço questão de atender todo mundo que chega pra ser um dos nossos franqueados.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_09_proxima",
+   "source": "IMG_3281-sdr",
+   "start": 59.75,
+   "end": 61.72,
+   "beat": "OFERTA",
+   "quote": "E a próxima pode ser a sua,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_10_vem",
+   "source": "IMG_3281-sdr",
+   "start": 304.48,
+   "end": 305.16,
+   "beat": "CTA",
+   "quote": "Vem pra cá!",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  }
+ ]
+}

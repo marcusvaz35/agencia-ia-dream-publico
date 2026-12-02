@@ -1,0 +1,6 @@
+[{"t":0.23,"type":"whoosh","len":0.4},
+ {"t":0.78,"type":"hit"},
+ {"t":2.95,"type":"whoosh","len":0.4},
+ {"t":5.28,"type":"hit"},
+ {"t":8.9,"type":"riser","len":1.2},
+ {"t":9.9,"type":"chime"}]

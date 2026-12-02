@@ -1,0 +1,18 @@
+feature,area,priority,original,clone,notes
+Topo com promessa e exemplo de código,página,must,yes,yes,texto próprio
+Como usar em 3 passos,página,must,yes,yes,texto próprio
+Aviso de que não são comandos nativos,página,must,yes,yes,texto próprio
+Biblioteca com mais de 50 códigos,biblioteca,must,yes,yes,54 códigos escritos do zero
+Busca por palavra,biblioteca,must,yes,yes,ignora acentos
+Filtro por categoria,biblioteca,must,yes,yes,6 categorias
+Copiar código com um clique,biblioteca,must,yes,yes,com alternativa se o navegador bloquear
+Funcionar no celular,página,must,yes,yes,
+Completar os campos antes de copiar,biblioteca,could,unknown,no,removido a pedido do CEO; o texto completo aparece na ficha
+Mensagem de busca sem resultado,biblioteca,should,unknown,yes,
+Aviso visual de código copiado,biblioteca,should,unknown,yes,
+Formulário de captura de leads,captura,could,yes,no,depende de decisão do CEO e de texto de privacidade (LGPD)
+Liberar a biblioteca só após o formulário,captura,could,yes,no,depende da captura de leads
+Bloco de oferta com link externo,oferta,could,yes,no,precisa de uma oferta do próprio CEO
+Os 50 códigos originais,conteúdo,skip,yes,skip,conteúdo do autor
+Marca Xquads e assinatura do autor,marca,skip,yes,skip,marca de terceiro
+Oferta do curso do site original,oferta,skip,yes,skip,produto de terceiro

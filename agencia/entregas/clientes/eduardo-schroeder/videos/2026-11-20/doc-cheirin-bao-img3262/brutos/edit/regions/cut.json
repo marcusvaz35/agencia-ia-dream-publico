@@ -1,0 +1,40 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/edit/cut.mp4",
+  "source_sig": "206783179:1795195385170000000",
+  "stem": "cut",
+  "duration": 170.5,
+  "noise_db": -22.2,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      135.768
+    ],
+    [
+      136.135,
+      170.5
+    ]
+  ],
+  "silences": [
+    [
+      135.768,
+      136.135
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.2,
+      -18.2
+    ],
+    "mix_db": -18.2,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -34.4,
+    "noise_peak_db": -17.3,
+    "speech_db": -16.2,
+    "threshold_db": -22.2
+  }
+}

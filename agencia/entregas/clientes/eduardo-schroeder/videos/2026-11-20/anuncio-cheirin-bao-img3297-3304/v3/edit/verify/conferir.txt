@@ -1,0 +1,47 @@
+=== Transcrição do corte (transcribe) · 8 s
+cut: 99 palavras, 26.9s de áudio, 7.5s (16.7s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v3/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 6 s
+Verificação do corte · cut.mp4
+Duração: 26.93s (808 quadros) · áudio 26.93s · timeline 26.93s
+Loudness: -14.5 LUFS · pico real -1.26 dBTP · LRA 2.8 · amostras estouradas 0
+Junções: 10 · estalos 0 · pior 0.3x
+Bordas dos trechos: 22 · dentro da fala 1 · no meio de palavra 0
+Nível dos trechos: de -0.6 a +3.4 dB da referência (-18.0 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (1):
+  00:03.10  EDGE-IN-SPEECH  r001 termina com som ainda saindo (fonte 4.58s, -25/-34 dB): ajuste o end para uma pausa
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v3/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 5 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v3/edit/verify/contact_cut.png (40 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "os clientes estavam acostumados a tomar café ruim, ser atendido de qualquer jeito."  ≠ confira: a mais "e"
+  00:00.00  Os clientes estavam acostumados a tomar café ruim e ser atendido de
+  00:02.58  qualquer jeito.
+00:03.10  GANCHO · escrito: "Quando a Cheirin Bão entrou no mercado, o que ela fez?"
+  00:03.10  Quando a Cheirin Bão entrou no mercado, o que ela fez?
+00:05.50  PROVA · escrito: "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente."  ≠ confira: falta "o"
+  00:05.50  Trouxe uma experiência que o cliente não tinha,
+  00:07.34  um café especial que o cliente nunca tinha tomado e uma forma
+  00:10.18  de atender que não tinha no mercado brasileiro.
+  00:12.40  Isso fez com que a marca crescesse, fidelizasse cliente.
+00:15.40  PROVA · escrito: "Não é por acaso, tem uma metodologia por trás,"
+  00:15.40  Não é por acaso, tem uma metodologia por trás.
+00:17.77  PROVA · escrito: "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,"
+  00:17.80  Nós temos, obviamente,
+  00:18.94  centenas já de franquias espalhadas em mais de 300 cidades do país.
+00:23.03  OFERTA · escrito: "mas existe oportunidade para você ainda,"  ≠ confira: falta "para", a mais "pra"
+  00:23.12  Mas existe oportunidade pra você ainda.
+00:25.27  CTA · escrito: "clica aqui, nós vamos falar com você"
+  00:25.28  Clica aqui, nós vamos falar com você.
+
+3 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 8 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

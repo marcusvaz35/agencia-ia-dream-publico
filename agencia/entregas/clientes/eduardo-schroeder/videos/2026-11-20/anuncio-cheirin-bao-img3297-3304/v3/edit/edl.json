@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "sources": {
+    "IMG_3297-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3297-sdr.mp4",
+    "IMG_3301-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3301-sdr.mp4",
+    "IMG_3304-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3304-sdr.mp4"
+  },
+  "output": {
+    "format": "vertical",
+    "width": 1080,
+    "height": 1920
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r001",
+      "source": "IMG_3301-sdr",
+      "start": 1.48,
+      "end": 4.59,
+      "beat": "GANCHO",
+      "quote": "os clientes estavam acostumados a tomar café ruim, ser atendido de qualquer jeito.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r002",
+      "source": "IMG_3301-sdr",
+      "start": 4.63,
+      "end": 7.02,
+      "beat": "GANCHO",
+      "quote": "Quando a Cheirin Bão entrou no mercado, o que ela fez?",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r003",
+      "source": "IMG_3301-sdr",
+      "start": 7.28,
+      "end": 9.14,
+      "beat": "PROVA",
+      "quote": "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r004",
+      "source": "IMG_3301-sdr",
+      "start": 9.35,
+      "end": 12.89,
+      "beat": "PROVA",
+      "quote": "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r005",
+      "source": "IMG_3301-sdr",
+      "start": 13.19,
+      "end": 17.69,
+      "beat": "PROVA",
+      "quote": "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r006",
+      "source": "IMG_3301-sdr",
+      "start": 30.59,
+      "end": 32.98,
+      "beat": "PROVA",
+      "quote": "Não é por acaso, tem uma metodologia por trás,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r007",
+      "source": "IMG_3297-sdr",
+      "start": 18.22,
+      "end": 20.21,
+      "beat": "PROVA",
+      "quote": "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r008",
+      "source": "IMG_3297-sdr",
+      "start": 20.31,
+      "end": 23.56,
+      "beat": "PROVA",
+      "quote": "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r009",
+      "source": "IMG_3297-sdr",
+      "start": 24.0,
+      "end": 26.23,
+      "beat": "OFERTA",
+      "quote": "mas existe oportunidade para você ainda,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r010",
+      "source": "IMG_3304-sdr",
+      "start": 6.9,
+      "end": 7.56,
+      "beat": "CTA",
+      "quote": "clica aqui, nós vamos falar com você",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r011",
+      "source": "IMG_3304-sdr",
+      "start": 7.7,
+      "end": 8.7,
+      "beat": "CTA",
+      "quote": "clica aqui, nós vamos falar com você",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    }
+  ]
+}

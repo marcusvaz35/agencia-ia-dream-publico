@@ -1,0 +1,63 @@
+portão · pare-de-defender-o-seu-preco_v01.mp4 · 103.4 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.1 LUFS, pico -1.2 dBTP
+  respiros de 0,25 s ou mais: nenhum
+  texto fora da zona segura ou na borda: 55 (leitor vision)
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-pare-de-defender-o-seu-preco/_CLAUDE/portao-projeto/renders/portao.png
+REPROVOU:
+  - texto fora da zona segura: "Quem rendevence" em 00:00.00 a 00:00.33
+  - texto fora da zona segura: "Quem renderence" em 00:01.67
+  - texto fora da zona segura: "Quem rendeence" em 00:02.00
+  - texto fora da zona segura: "Quem renderence" em 00:02.33
+  - texto fora da zona segura: "Quem vende" em 00:03.00
+  - texto fora da zona segura: "Quem rendevence" em 00:04.67
+  - texto fora da zona segura: "Quem rendeence" em 00:05.33
+  - texto fora da zona segura: "Quem renderence" em 00:06.00
+  - texto fora da zona segura: "Quem rendevence" em 00:07.00
+  - texto fora da zona segura: "Quem renderence" em 00:07.67
+  - texto fora da zona segura: "ence" em 00:08.33
+  - texto encostado na borda: "Quem vendevence" em 00:09.00
+  - texto fora da zona segura: "Quem rendevence" em 00:10.33
+  - texto fora da zona segura: "Quem rendvence" em 00:11.67
+  - texto fora da zona segura: "Quem rendirence" em 00:12.67
+  - texto fora da zona segura: "Quem rendivence" em 00:13.00
+  - texto fora da zona segura: "Quem rendevence" em 00:14.67
+  - texto fora da zona segura: "Quem endevence" em 00:15.33
+  - texto fora da zona segura: "Quem iendevence" em 00:17.33
+  - texto fora da zona segura: "Quem rendevence" em 00:17.67 a 00:18.00
+  - texto encostado na borda: "Quem rendevence" em 00:20.33
+  - texto encostado na borda: "Quem renderence" em 00:22.33
+  - texto encostado na borda: "Quem rendevence" em 00:22.67
+  - texto fora da zona segura: "nce" em 00:23.33
+  - texto fora da zona segura: "Quem renderence" em 00:27.67
+  - texto fora da zona segura: "Quem" em 00:31.33
+  - texto fora da zona segura: "vence" em 00:31.33
+  - texto fora da zona segura: "ence" em 00:35.33
+  - texto fora da zona segura: "vence" em 00:36.00
+  - texto fora da zona segura: "Quem endevence" em 00:36.33
+  - texto fora da zona segura: "Quem rendevence" em 00:39.33
+  - texto encostado na borda: "Quen rendevence" em 00:40.33
+  - texto fora da zona segura: "Quem rendevence" em 00:40.67
+  - texto fora da zona segura: "ence" em 00:41.00
+  - texto encostado na borda: "Quem" em 00:41.33
+  - texto fora da zona segura: "nce" em 00:44.00
+  - texto fora da zona segura: "Quem" em 00:44.33
+  - texto fora da zona segura: "Qu" em 00:46.00
+  - texto fora da zona segura: "rence" em 00:48.33
+  - texto fora da zona segura: "Que" em 00:56.00
+  - texto fora da zona segura: "Quem" em 00:56.33
+  - texto encostado na borda: "Quem rendevence" em 00:57.00
+  - texto fora da zona segura: "Quen" em 01:01.33
+  - texto fora da zona segura: "endivence" em 01:06.33
+  - texto fora da zona segura: "ndeve" em 01:06.67
+  - texto fora da zona segura: "Quem rendevence" em 01:08.33
+  - texto fora da zona segura: "nce" em 01:11.67
+  - texto fora da zona segura: "Quem rendivence" em 01:13.00
+  - texto fora da zona segura: "Quem renderence" em 01:13.33
+  - texto fora da zona segura: "Quem renderence" em 01:14.00
+  - texto fora da zona segura: "Quem vendevence" em 01:16.00
+  - texto encostado na borda: "Quem renderence" em 01:28.33
+  - texto fora da zona segura: "Quem rendivence" em 01:35.33 a 01:35.67
+  - texto fora da zona segura: "Quem rendirence" em 01:37.00
+  - texto encostado na borda: "enderence" em 01:42.33
+Conserte o que está acima, renderize de novo e rode o portão outra vez. Não entregue assim.

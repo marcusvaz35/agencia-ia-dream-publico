@@ -1,0 +1,229 @@
+{
+ "id": "07-contrato-sem-taxa-de-renovacao",
+ "nome_saida": "contrato-sem-taxa-de-renovacao",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 961.28,
+   "fim": 965.4,
+   "texto": "mas eu não te cobro nada para renovar, desde que você esteja em dia com as obrigações aqui do contrato.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:16:01"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 958.17,
+   "fim": 960.37,
+   "texto": "Ele prevê também que o contrato é de cinco anos,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:15:58"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 927.33,
+   "fim": 930.0,
+   "texto": "imagina só, a sua loja, ela vai atender ali,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:15:27"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 933.28,
+   "fim": 935.31,
+   "texto": "ela vai estar atendendo 2 mil clientes, mais ou menos.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:15:33"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 942.08,
+   "fim": 944.83,
+   "texto": "Só que sua cidade tem 100 mil, o que eu faço com os outros 98?",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:15:42"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 946.7,
+   "fim": 958.03,
+   "texto": "Não tem jeito, sua unidade não consegue atender mais do que isso, então precisa ter mais unidades. Ah, Eduardo, mas eu gostaria, você pode adquirir. Então o contrato, ele prevê isso, que a gente pode colocar mais unidades.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:15:46"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 389.6,
+   "fim": 397.99,
+   "texto": "você consegue ir lá e visitar no centro de distribuição onde saem todos os produtos, o café que você leva aí pra sua loja, nós é que produzimos.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:06:29"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 401.69,
+   "fim": 404.84,
+   "texto": "O franqueado empresário sabe de onde ele está comprando",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:06:41"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 418.65,
+   "fim": 424.59,
+   "texto": "A gente tem por trás também a distribuição que garante pra ele qualidade, preço, prazo.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:06:58"
+  },
+  {
+   "bruto": "bruto/R5gsiwWiVrM_0.mp4",
+   "ini": 966.51,
+   "fim": 975.06,
+   "texto": "Então, o contrato, na realidade, ele é uma proteção para o modelo de negócio.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:16:06"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "ANTES DE ASSINAR",
+    "UMA FRANQUIA,",
+    "OLHE A RENOVAÇÃO."
+   ],
+   "sub": "Renovação *sem cobrança*, estando em dia"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 1,
+   "palavra": "cinco",
+   "texto": "Contrato de *5 anos*",
+   "sub": "e renovação sem cobrança"
+  },
+  {
+   "tipo": "frase",
+   "fala": 2,
+   "palavra": "loja",
+   "texto": "Uma loja *tem limite*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 4,
+   "palavra": "cidade",
+   "texto": "A cidade é *maior que uma loja*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 5,
+   "palavra": "unidades",
+   "texto": "A cidade pede *mais unidades*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 5,
+   "palavra": "adquirir",
+   "texto": "Você pode *abrir mais unidades*",
+   "sub": "o contrato prevê"
+  },
+  {
+   "tipo": "lista",
+   "fala": 6,
+   "palavra": "centro",
+   "titulo": "ESTRUTURA PRÓPRIA DA REDE",
+   "itens": [
+    {
+     "texto": "Centro de distribuição",
+     "palavra": "centro"
+    },
+    {
+     "texto": "Café produzido pela rede",
+     "palavra": "produzimos"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fala": 7,
+   "texto": "Você sabe *de onde vem* o que compra"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 8,
+   "palavra": "qualidade",
+   "texto": "*Qualidade, preço e prazo*",
+   "sub": "pela distribuição da rede"
+  },
+  {
+   "tipo": "citacao",
+   "fala": 9,
+   "rotulo": "EDUARDO SCHROEDER · CO-FUNDADOR",
+   "texto": "“O contrato é uma *proteção para o modelo de negócio*”"
+  }
+ ],
+ "aviso": {
+  "texto": "Condições do contrato de franquia. Confira na COF.",
+  "nas_cenas": [
+   0,
+   1,
+   5
+  ]
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 0,
+   "palavra": "nada"
+  }
+ ],
+ "cta": {
+  "frase": "Quer conhecer o contrato?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "usado": "misto: fala real “mas eu não te cobro nada para renovar…” [0:16:01] + caixa “ANTES DE ASSINAR UMA FRANQUIA, OLHE A RENOVAÇÃO.”",
+  "familia": "psicologia, molde 1 (“Quando alguém te oferecer X, faça isso antes”), adaptado à franquia; a fala do Eduardo responde à caixa",
+  "alternativas": [
+   "Taxonomia 2 (pergunta de dor): caixa “QUANTO CUSTA RENOVAR / A SUA FRANQUIA?” com a mesma fala de abertura.",
+   "Taxonomia 11 (verdade dura, tom de manchete): caixa “CONTRATO DE 5 ANOS. / RENOVAÇÃO SEM COBRANÇA.” abrindo com “Ele prevê também que o contrato é de cinco anos” [0:15:58] seguido da fala da renovação."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Wilton",
+  "Alberto",
+  "garoto propaganda",
+  "maior do Brasil",
+  "maior rede",
+  "única rede",
+  "ganhando muito dinheiro",
+  "segurança",
+  "dezenas de milhões",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

@@ -1,0 +1,272 @@
+portão · maquina-auto-servico_v01.mp4 · 209.5 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.0 LUFS, pico -1.2 dBTP
+  respiros de 0,25 s ou mais: 1
+  texto fora da zona segura ou na borda: 263 (leitor vision)
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-maquina-auto-servico/_CLAUDE/portao.png
+REPROVOU:
+  - respiro: 03:28.10 (1.43 s)
+  - texto encostado na borda: "CHEIRIN" em 00:01.33
+  - texto encostado na borda: "RIN" em 00:02.00
+  - texto fora da zona segura: "CHEIRIN" em 00:02.33
+  - texto fora da zona segura: "CAFE" em 00:03.33
+  - texto encostado na borda: "TRADIÇÃO" em 00:03.33
+  - texto fora da zona segura: "cheirin" em 00:03.33
+  - texto fora da zona segura: "FRANQUEADO" em 00:08.00
+  - texto fora da zona segura: "JUEADO" em 00:08.67
+  - texto fora da zona segura: "FRANQUEADO" em 00:10.33
+  - texto fora da zona segura: "cheirin" em 00:10.33
+  - texto fora da zona segura: "bão" em 00:10.67 a 00:11.33
+  - texto fora da zona segura: "SEJA" em 00:11.00 a 00:11.33
+  - texto fora da zona segura: "cheirin" em 00:11.00 a 00:11.33
+  - texto fora da zona segura: "FRANQUEADO" em 00:12.33
+  - texto fora da zona segura: "cheirin" em 00:13.00 a 00:13.67
+  - texto fora da zona segura: "bao" em 00:13.33
+  - texto encostado na borda: "bão" em 00:14.00
+  - texto encostado na borda: "cheirn" em 00:14.00
+  - texto encostado na borda: "che" em 00:17.33
+  - texto encostado na borda: "FRANQUEA" em 00:18.33
+  - texto fora da zona segura: "heirin" em 00:18.33
+  - texto encostado na borda: "FRANQUEAD" em 00:18.67
+  - texto fora da zona segura: "FRANQUEADO" em 00:19.00
+  - texto fora da zona segura: "SEJA" em 00:19.00
+  - texto fora da zona segura: "PESSOAS" em 00:19.33
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:20.33
+  - texto fora da zona segura: "FRANQUEADO" em 00:24.00
+  - texto fora da zona segura: "ADICÃO" em 00:24.33
+  - texto fora da zona segura: "EADO" em 00:25.00
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:25.33
+  - texto fora da zona segura: "TRADIÇÃO" em 00:25.33
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:27.00
+  - texto fora da zona segura: "SEJA" em 00:27.00 a 00:27.33
+  - texto fora da zona segura: "TRADIÇÃO" em 00:27.67
+  - texto fora da zona segura: "eirin" em 00:27.67
+  - texto fora da zona segura: "FRANQUEADO" em 00:29.00 a 00:29.33
+  - texto fora da zona segura: "TRADICÃO" em 00:29.00 a 00:29.33
+  - texto fora da zona segura: "PESSOAS" em 00:29.33
+  - texto fora da zona segura: "CAFE" em 00:29.67 a 00:30.00
+  - texto fora da zona segura: "TRADIÇÃO." em 00:30.00
+  - texto fora da zona segura: "cheirin" em 00:30.00
+  - texto encostado na borda: "FRANQUEA" em 00:30.33
+  - texto encostado na borda: "FR" em 00:31.67
+  - texto fora da zona segura: "cherrbão" em 00:38.00
+  - texto encostado na borda: "FRANQUEA" em 00:41.00
+  - texto fora da zona segura: "bao" em 00:41.00
+  - texto fora da zona segura: "cheirin" em 00:41.00 a 00:41.67
+  - texto encostado na borda: "FRANQUEADC" em 00:41.33
+  - texto encostado na borda: "PESSOA" em 00:41.33
+  - texto encostado na borda: "TRADIC" em 00:41.33
+  - texto fora da zona segura: "bão" em 00:41.33 a 00:41.67
+  - texto fora da zona segura: "CAFE" em 00:41.67
+  - texto encostado na borda: "FRÁNQUEADO" em 00:41.67
+  - texto encostado na borda: "TRADIÇÃO" em 00:41.67
+  - texto fora da zona segura: "UM" em 00:41.67
+  - texto fora da zona segura: "TRADICÃO" em 00:42.00
+  - texto fora da zona segura: "cheirn" em 00:42.00
+  - texto fora da zona segura: "cheirin" em 00:42.33
+  - texto fora da zona segura: "cheirn" em 00:42.67
+  - texto fora da zona segura: "cheirin" em 00:43.00 a 00:45.00
+  - texto fora da zona segura: "PESSOAS" em 00:43.33
+  - texto fora da zona segura: "TRADIÇÃO" em 00:43.33
+  - texto fora da zona segura: "FRANQUEADO" em 00:43.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:44.00
+  - texto fora da zona segura: "MINAS" em 00:44.00
+  - texto fora da zona segura: "PESSOAS" em 00:44.00
+  - texto fora da zona segura: "TRADIÇÃO" em 00:44.00
+  - texto fora da zona segura: "FRANQUEADO" em 00:44.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:45.00
+  - texto fora da zona segura: "FRANQUEADO" em 00:46.00
+  - texto fora da zona segura: "SEJA UM" em 00:46.00
+  - texto fora da zona segura: "FRANQUEADO" em 00:47.00
+  - texto fora da zona segura: "FRÁNQUEADO" em 00:47.67
+  - texto fora da zona segura: "TRADIÇÃO." em 00:48.33
+  - texto fora da zona segura: "CAFE" em 00:48.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:48.67
+  - texto fora da zona segura: "TRADIÇÃO" em 00:48.67 a 00:49.00
+  - texto encostado na borda: "FRANQUE" em 00:49.33
+  - texto fora da zona segura: "SEJA" em 00:49.33
+  - texto fora da zona segura: "cheirn" em 00:49.33
+  - texto encostado na borda: "che" em 00:49.67
+  - texto encostado na borda: "FR" em 00:50.00
+  - texto fora da zona segura: "eirin" em 00:51.00
+  - texto fora da zona segura: "SEJA" em 00:51.33
+  - texto encostado na borda: "FRANQUEA" em 00:51.67
+  - texto fora da zona segura: "bão" em 00:51.67
+  - texto encostado na borda: "CAFE" em 00:52.00
+  - texto encostado na borda: "FRÅNQUEADC" em 00:52.00
+  - texto encostado na borda: "PESSOA" em 00:52.00
+  - texto fora da zona segura: "UM" em 00:52.00
+  - texto fora da zona segura: "FRANQUEADO" em 00:52.67
+  - texto fora da zona segura: "CAFE" em 00:53.00
+  - texto fora da zona segura: "PESSOAS." em 00:53.00
+  - texto fora da zona segura: "bão" em 00:53.33
+  - texto fora da zona segura: "cheirin" em 00:53.33 a 00:53.67
+  - texto fora da zona segura: "bao" em 00:53.67
+  - texto fora da zona segura: "'FRANQUEADO" em 00:54.00
+  - texto fora da zona segura: "TRADICÃO." em 00:54.00
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:54.33
+  - texto fora da zona segura: "FRANQUEADO" em 00:55.67 a 00:56.00
+  - texto encostado na borda: "FRANQUEADO" em 00:56.67
+  - texto fora da zona segura: "eirin" em 00:56.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:57.33
+  - texto fora da zona segura: "FRÅNQUEADO" em 00:58.00
+  - texto fora da zona segura: "bão" em 00:58.67
+  - texto fora da zona segura: "cheirin" em 00:58.67
+  - texto fora da zona segura: "FRANQUEADO" em 00:59.00
+  - texto encostado na borda: "FRANQUEAD" em 01:02.33
+  - texto encostado na borda: "TRAD" em 01:02.33
+  - texto fora da zona segura: "bão" em 01:02.33 a 01:02.67
+  - texto fora da zona segura: "cheirn" em 01:02.33
+  - texto encostado na borda: "FRANOT:" em 01:02.67
+  - texto encostado na borda: "cheirin" em 01:02.67
+  - texto encostado na borda: "che" em 01:03.00
+  - texto encostado na borda: "FR" em 01:03.33
+  - texto encostado na borda: "FR" em 01:04.33
+  - texto encostado na borda: "FRÅI" em 01:04.67
+  - texto encostado na borda: "bãc" em 01:05.00
+  - texto encostado na borda: "cheir" em 01:05.00
+  - texto encostado na borda: "cheirir" em 01:05.33
+  - texto fora da zona segura: "bão" em 01:05.67 a 01:06.00
+  - texto encostado na borda: "cheirin" em 01:05.67 a 01:06.00
+  - texto fora da zona segura: "FRA" em 01:06.67
+  - texto fora da zona segura: "bão" em 01:06.67 a 01:07.00
+  - texto fora da zona segura: "cheirin" em 01:06.67 a 01:07.00
+  - texto encostado na borda: "FRANQUE" em 01:07.00
+  - texto encostado na borda: "FRÅNQUEAD" em 01:07.67
+  - texto fora da zona segura: "bão" em 01:07.67
+  - texto fora da zona segura: "cheirin" em 01:07.67
+  - texto encostado na borda: "FRÅNQUEADO" em 01:08.67
+  - texto fora da zona segura: "VII-XI-MMXTV" em 01:08.67
+  - texto encostado na borda: "X-V-MMXIX" em 01:08.67
+  - texto fora da zona segura: "CAFETERIAI" em 01:09.00
+  - texto encostado na borda: "Che" em 01:09.33
+  - texto encostado na borda: "cheir" em 01:09.33
+  - texto encostado na borda: "FR" em 01:09.67
+  - texto fora da zona segura: "FRANQUEADO" em 01:14.00
+  - texto fora da zona segura: "TRADICÃO" em 01:14.00
+  - texto fora da zona segura: "FRÅNQUEADO" em 01:14.33
+  - texto fora da zona segura: "TRADIÇÃO" em 01:14.33
+  - texto fora da zona segura: "FRANQUEADO" em 01:15.33
+  - texto fora da zona segura: "TRADICÃO." em 01:15.33 a 01:15.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 01:15.67
+  - texto fora da zona segura: "FRANQUEADO" em 01:17.00
+  - texto fora da zona segura: "TRADIÇÃO" em 01:19.33
+  - texto fora da zona segura: "Aproxime aqui" em 01:26.00 a 01:26.33
+  - texto encostado na borda: "bão" em 01:31.00 a 01:33.00
+  - texto encostado na borda: "cheirir" em 01:31.00
+  - texto fora da zona segura: "cheirin" em 01:31.33 a 01:32.00
+  - texto encostado na borda: "PESSOAS" em 01:32.00
+  - texto fora da zona segura: "cheirr" em 01:32.67
+  - texto fora da zona segura: "cheirin" em 01:33.00 a 01:33.67
+  - texto fora da zona segura: "cheirin" em 01:35.67 a 01:36.00
+  - texto fora da zona segura: "bão" em 01:36.00 a 01:36.67
+  - texto fora da zona segura: "cheirin" em 01:36.67
+  - texto encostado na borda: "CAFE" em 01:42.67
+  - texto fora da zona segura: "bão" em 01:47.00
+  - texto fora da zona segura: "cheinn" em 01:47.00
+  - texto encostado na borda: "cheiri" em 01:47.67
+  - texto encostado na borda: "bãc" em 01:48.33
+  - texto encostado na borda: "cheir" em 01:48.33
+  - texto encostado na borda: "FRAN" em 01:48.67 a 01:49.00
+  - texto encostado na borda: "che" em 01:48.67
+  - texto encostado na borda: "bãc" em 01:49.00
+  - texto encostado na borda: "chell" em 01:49.00
+  - texto encostado na borda: "FRÅI" em 01:52.00
+  - texto encostado na borda: "che" em 01:52.00
+  - texto fora da zona segura: "bão" em 01:52.33 a 01:53.33
+  - texto encostado na borda: "FRANQUEAD" em 01:52.67
+  - texto fora da zona segura: "SEJ" em 01:52.67
+  - texto fora da zona segura: "cheirn" em 01:53.00
+  - texto fora da zona segura: "cheirin" em 01:53.33 a 01:54.33
+  - texto fora da zona segura: "bao" em 01:53.67 a 01:54.00
+  - texto encostado na borda: "FRÅNQUE" em 01:54.00
+  - texto fora da zona segura: "bão" em 01:54.33 a 01:54.67
+  - texto encostado na borda: "cheirir" em 01:54.67
+  - texto encostado na borda: "FRA" em 01:55.33
+  - texto encostado na borda: "FRÅ" em 01:55.67
+  - texto encostado na borda: "ch" em 01:55.67
+  - texto encostado na borda: "bão" em 01:56.00 a 01:56.67
+  - texto encostado na borda: "cheiri" em 01:56.67
+  - texto encostado na borda: "FRA" em 02:01.67
+  - texto encostado na borda: "Che" em 02:02.00
+  - texto encostado na borda: "che" em 02:02.00
+  - texto encostado na borda: "FR" em 02:03.00
+  - texto encostado na borda: "FRÅN" em 02:04.33
+  - texto encostado na borda: "el" em 02:04.33
+  - texto encostado na borda: "FRANOI" em 02:05.00
+  - texto encostado na borda: "SEJL" em 02:05.00
+  - texto encostado na borda: "FRANOU" em 02:05.33
+  - texto fora da zona segura: "bão" em 02:05.33 a 02:06.00
+  - texto encostado na borda: "cheirin" em 02:05.33 a 02:06.00
+  - texto encostado na borda: "FRANQU" em 02:05.67
+  - texto encostado na borda: "SEJA" em 02:05.67
+  - texto encostado na borda: "FRANOU" em 02:06.00
+  - texto encostado na borda: "FRANOTEA" em 02:06.33
+  - texto fora da zona segura: "bão" em 02:07.33
+  - texto fora da zona segura: "FRÅNQUEADO" em 02:08.67
+  - texto fora da zona segura: "FRANQUEADO" em 02:09.00
+  - texto fora da zona segura: "FRÅNQUEADO" em 02:11.67 a 02:12.00
+  - texto fora da zona segura: "Cheirinbão" em 02:12.67
+  - texto fora da zona segura: "cheirin" em 02:13.00
+  - texto fora da zona segura: "CAFE" em 02:14.00
+  - texto fora da zona segura: "TRADICAD" em 02:14.00
+  - texto fora da zona segura: "FRANQUEADO" em 02:14.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 02:15.00
+  - texto encostado na borda: "FRANQUEADO" em 02:16.00 a 02:16.33
+  - texto fora da zona segura: "FRANQUEADO" em 02:17.33
+  - texto fora da zona segura: "FRANQUEADO" em 02:18.00
+  - texto fora da zona segura: "eirin" em 02:18.33
+  - texto fora da zona segura: "RANQUEADO" em 02:19.33
+  - texto fora da zona segura: "FRANQUEADO" em 02:20.67
+  - texto fora da zona segura: "FRÅNQUEADO" em 02:22.00
+  - texto fora da zona segura: "bão" em 02:25.67 a 02:27.33
+  - texto encostado na borda: "FRÅNQUEAD" em 02:26.00
+  - texto fora da zona segura: "cheirn" em 02:26.00
+  - texto encostado na borda: "FRANQI" em 02:26.33
+  - texto encostado na borda: "SEJA" em 02:26.33 a 02:26.67
+  - texto encostado na borda: "cheirin" em 02:26.33 a 02:26.67
+  - texto encostado na borda: "FRANOU" em 02:26.67
+  - texto encostado na borda: "FRANQUEA" em 02:27.00
+  - texto fora da zona segura: "cheirn" em 02:27.00
+  - texto encostado na borda: "TRADICÃO" em 02:27.67
+  - texto fora da zona segura: "eirin" em 02:27.67
+  - texto fora da zona segura: "NQUEADO" em 02:28.33
+  - texto fora da zona segura: "FRÁNQUEADO" em 02:29.00 a 02:29.33
+  - texto fora da zona segura: "FRANQUEADO" em 02:29.67 a 02:30.00
+  - texto fora da zona segura: "FRÅNQUEADO" em 02:32.67 a 02:33.00
+  - texto fora da zona segura: "FRANQUEADO" em 02:34.00 a 02:35.00
+  - texto encostado na borda: "ch" em 02:46.33
+  - texto encostado na borda: "bã" em 02:46.67
+  - texto encostado na borda: "FRÅ" em 02:48.33
+  - texto fora da zona segura: "bao" em 02:48.67
+  - texto encostado na borda: "cheirin" em 02:48.67
+  - texto fora da zona segura: "bão" em 02:49.33 a 02:50.33
+  - texto encostado na borda: "cheirin" em 02:50.00
+  - texto encostado na borda: "cheirir" em 02:50.33
+  - texto encostado na borda: "bãc" em 02:50.67 a 02:51.00
+  - texto encostado na borda: "cheir" em 02:50.67 a 02:51.00
+  - texto encostado na borda: "neirin" em 02:51.33
+  - texto fora da zona segura: "bão" em 02:51.67
+  - texto fora da zona segura: "cheirin" em 02:51.67
+  - texto fora da zona segura: "TRADICÃO" em 02:52.00
+  - texto fora da zona segura: "TRADICÃO" em 02:59.00
+  - texto fora da zona segura: "eirin" em 03:07.00
+  - texto fora da zona segura: "bão" em 03:07.33 a 03:07.67
+  - texto encostado na borda: "heirin" em 03:07.33
+  - texto encostado na borda: "cheirin" em 03:07.67 a 03:09.67
+  - texto fora da zona segura: "bão" em 03:08.33 a 03:08.67
+  - texto fora da zona segura: "bão" em 03:09.67 a 03:10.33
+  - texto encostado na borda: "TRA" em 03:10.00
+  - texto fora da zona segura: "bão" em 03:11.33 a 03:12.33
+  - texto fora da zona segura: "cheirin" em 03:11.33 a 03:12.33
+  - texto fora da zona segura: "TRADIÇÃO" em 03:15.33
+  - texto fora da zona segura: "heirin" em 03:19.67
+  - texto fora da zona segura: "cheirin" em 03:22.67 a 03:23.00
+  - texto fora da zona segura: "MINAS" em 03:23.00
+  - texto fora da zona segura: "cheirn" em 03:23.33
+  - texto fora da zona segura: "bão" em 03:26.00 a 03:26.67
+  - texto fora da zona segura: "cheirn" em 03:26.00
+  - texto fora da zona segura: "cheirin" em 03:26.33 a 03:26.67
+  - texto encostado na borda: "Cheirinb" em 03:26.67
+  - texto encostado na borda: "FRÅNQUE" em 03:26.67
+Conserte o que está acima, renderize de novo e rode o portão outra vez. Não entregue assim.

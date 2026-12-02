@@ -1,0 +1,31 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-25-cliente-11-da-noite.mp4",
+  "source_sig": "57450547:1794749001680000000",
+  "stem": "16h-2026-11-25-cliente-11-da-noite",
+  "duration": 37.833,
+  "noise_db": -22.7,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      37.833
+    ]
+  ],
+  "silences": [],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -36.6,
+    "noise_peak_db": -21.9,
+    "speech_db": -16.7,
+    "threshold_db": -22.7
+  }
+}

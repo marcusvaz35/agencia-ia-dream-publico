@@ -1,0 +1,60 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/c-cultura-fraca-devora",
+ "fontes": {
+  "J": {
+   "video": "/Users/marcusbrito/Desktop/jessica completo.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/palavras-jessika.json"
+  }
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "blocos": [
+  {
+   "nome": "gancho-cultura-fraca-devora",
+   "fonte": "J",
+   "palavras": "1757-1789"
+  },
+  {
+   "nome": "trabalhando-ate-tarde",
+   "fonte": "J",
+   "palavras": "1790-1816"
+  },
+  {
+   "nome": "o-que-e-cultura",
+   "fonte": "J",
+   "palavras": "1739-1742"
+  },
+  {
+   "nome": "cultura-e-o-dna",
+   "fonte": "J",
+   "palavras": "973-1024"
+  },
+  {
+   "nome": "define-tudo",
+   "fonte": "J",
+   "palavras": "1102-1133"
+  },
+  {
+   "nome": "cultura-pequena-comeca-certo",
+   "fonte": "J",
+   "palavras": "1831-1868"
+  }
+ ],
+ "cortar": {
+  "J": []
+ },
+ "trocar": {
+  "J": {}
+ }
+}

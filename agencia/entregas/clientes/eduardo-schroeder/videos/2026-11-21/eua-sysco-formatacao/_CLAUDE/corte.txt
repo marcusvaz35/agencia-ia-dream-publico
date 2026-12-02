@@ -1,0 +1,25 @@
+gancho     src   9.20- 10.97 → out   0.00 | Muita@0.04 gente@0.28 aí@0.46 faz@0.60 formatação@0.82 de@1.38 franquia,@1.58
+gancho     src  13.70- 15.33 → out   1.77 | pega,@1.81 formata@2.17 um@2.49 papel,@2.62
+gancho     src  17.50- 18.33 → out   3.40 | e@3.45 fala@3.53 vai.@3.76
+gancho     src  19.10- 20.40 → out   4.23 | Vai@4.23 pra@4.38 onde?@4.55 Vai@4.90 como?@5.05
+gancho     src  20.80- 22.70 → out   5.53 | Nós@5.58 não.@5.90 Nossa@6.28 formatação@6.52 a@7.18 gente@7.28
+gancho     src  22.83- 26.40 → out   7.43 | prepara.@7.48 Então@8.05 você@8.42 precisa@8.50 de@8.76 qual@8.93 fornecedor@9.03 logístico?@9.58 Nós@10.12 vamos@10.24 entender,@10.37
+gancho     src  26.70- 28.47 → out  11.00 | nós@11.06 vamos@11.16 trazer.@11.28 No@11.70 caso@11.78 aqui@12.10 nos@12.18 Estados@12.26 Unidos,@12.41
+gancho     src  28.83- 29.73 → out  12.77 | nós@12.80 estamos@12.96 com@13.10 a@13.22 Sysco.@13.36
+ponto1     src   1.00-  4.20 → out  13.67 | Um@13.71 dos@13.82 pontos@13.95 fundamentais@14.25 na@15.02 formatação@15.27 de@15.98 uma@16.13 franquia@16.24
+ponto1     src   4.60-  5.17 → out  16.87 | é@16.92 esse@17.00 aqui.@17.19
+ponto1     src   7.00-  8.13 → out  17.43 | Distribuidor@17.46 logístico.@18.02
+ponto2     src  39.53- 41.20 → out  18.57 | Segundo@18.60 ponto@18.90 fundamental:@19.12 a@19.76 gente@19.84
+ponto2     src  41.27- 44.07 → out  20.23 | constrói@20.27 seu@20.96 plano@21.20 estratégico@21.51 de@22.25 expansão.@22.36
+ponto2     src  44.37- 49.00 → out  23.03 | Você@23.10 não@23.18 sai@23.27 expandindo@23.46 como@23.97 eu@24.29 faço?@24.45 recebo@24.74 aquele@24.99 papel@25.13 e@25.47 vai@25.61 pra@25.73 onde@25.88 agora?@26.16 Não.@26.48 Você@26.75 vai@26.83 pra@27.01 onde@27.18
+ponto2     src  49.27- 49.60 → out  27.67 | a@27.73 gente@27.84
+ponto2     src  49.73- 51.63 → out  28.00 | te@28.04 direciona,@28.21 você@28.95 vai@29.03 pra@29.20 onde@29.38
+ponto2     src  51.83- 53.03 → out  29.90 | a@29.96 gente@30.04 te@30.20 orienta,@30.43
+ponto2     src  53.30- 55.77 → out  31.10 | porque@31.15 saber@31.36 o@31.89 conceito@32.07 de@32.35 expansão@32.43 é@32.77 fundamental.@32.88
+ponto2     src  56.17- 57.23 → out  33.57 | Tá@33.60 aqui@33.68 na@33.81 sua@33.95 loja:@34.12
+ponto2     src  57.33- 58.27 → out  34.63 | isso@34.66 aqui@34.90 o@35.03 dia@35.14 inteiro.@35.24
+ponto2     src  58.67- 59.43 → out  35.57 | O@35.60 dia@35.73 inteiro@36.16
+ponto2     src  59.43- 60.07 → out  36.33 | é@36.59
+ponto2     src  60.33- 60.93 → out  36.97 | isso@37.06 aqui.@37.26
+fala 37.57 s · total 38.07 s · 23 trechos
+voz do corte: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/eua-sysco-formatacao/_CLAUDE/corte-voz.wav

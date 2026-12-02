@@ -1,0 +1,274 @@
+[
+ {
+  "bloco": "gancho-mudar-o-padrao",
+  "fonte": "F698",
+  "fonte_ini": 173.067,
+  "fonte_fim": 173.667,
+  "saida_ini": 0.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-mudar-o-padrao",
+  "fonte": "F698",
+  "fonte_ini": 174.1,
+  "fonte_fim": 176.133,
+  "saida_ini": 0.6,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-mudar-o-padrao",
+  "fonte": "F698",
+  "fonte_ini": 176.7,
+  "fonte_fim": 177.4,
+  "saida_ini": 2.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "pergunta-escola",
+  "fonte": "F698",
+  "fonte_ini": 39.833,
+  "fonte_fim": 42.8,
+  "saida_ini": 3.333,
+  "zoom": 1.135
+ },
+ {
+  "bloco": "nunca-tinha-visto",
+  "fonte": "F698",
+  "fonte_ini": 44.033,
+  "fonte_fim": 45.567,
+  "saida_ini": 6.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "revolucionario",
+  "fonte": "F698",
+  "fonte_ini": 47.033,
+  "fonte_fim": 47.833,
+  "saida_ini": 7.833,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "revolucionario",
+  "fonte": "F698",
+  "fonte_ini": 47.867,
+  "fonte_fim": 49.567,
+  "saida_ini": 8.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "era-dificil",
+  "fonte": "F698",
+  "fonte_ini": 50.733,
+  "fonte_fim": 56.2,
+  "saida_ini": 10.333,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "olhar-pro-lado",
+  "fonte": "F698",
+  "fonte_ini": 62.3,
+  "fonte_fim": 64.367,
+  "saida_ini": 15.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 76.433,
+  "fonte_fim": 78.5,
+  "saida_ini": 17.867,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 78.867,
+  "fonte_fim": 81.033,
+  "saida_ini": 19.933,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 81.733,
+  "fonte_fim": 82.3,
+  "saida_ini": 22.1,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 82.633,
+  "fonte_fim": 84.4,
+  "saida_ini": 22.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 84.867,
+  "fonte_fim": 85.033,
+  "saida_ini": 24.433,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 85.1,
+  "fonte_fim": 85.533,
+  "saida_ini": 24.6,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "encantada",
+  "fonte": "F698",
+  "fonte_ini": 85.9,
+  "fonte_fim": 87.833,
+  "saida_ini": 25.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 98.067,
+  "fonte_fim": 101.1,
+  "saida_ini": 26.967,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 101.467,
+  "fonte_fim": 103.833,
+  "saida_ini": 30.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 104.8,
+  "fonte_fim": 105.967,
+  "saida_ini": 32.367,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 106.0,
+  "fonte_fim": 108.2,
+  "saida_ini": 33.533,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 108.5,
+  "fonte_fim": 111.567,
+  "saida_ini": 35.733,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "trabalho-da-x",
+  "fonte": "F698",
+  "fonte_ini": 166.767,
+  "fonte_fim": 167.5,
+  "saida_ini": 38.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "trabalho-da-x",
+  "fonte": "F698",
+  "fonte_ini": 167.667,
+  "fonte_fim": 169.833,
+  "saida_ini": 39.533,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "trabalho-da-x",
+  "fonte": "F698",
+  "fonte_ini": 169.967,
+  "fonte_fim": 171.033,
+  "saida_ini": 41.7,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "trabalho-da-x",
+  "fonte": "F698",
+  "fonte_ini": 171.6,
+  "fonte_fim": 173.667,
+  "saida_ini": 42.767,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "trabalho-da-x",
+  "fonte": "F698",
+  "fonte_ini": 174.1,
+  "fonte_fim": 176.133,
+  "saida_ini": 44.833,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "trabalho-da-x",
+  "fonte": "F698",
+  "fonte_ini": 176.7,
+  "fonte_fim": 177.4,
+  "saida_ini": 46.867,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "aprendi-hoje",
+  "fonte": "F698",
+  "fonte_ini": 182.8,
+  "fonte_fim": 183.933,
+  "saida_ini": 47.567,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "aprendi-hoje",
+  "fonte": "F698",
+  "fonte_ini": 184.867,
+  "fonte_fim": 190.0,
+  "saida_ini": 48.7,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "aprendi-hoje",
+  "fonte": "F698",
+  "fonte_ini": 190.4,
+  "fonte_fim": 192.867,
+  "saida_ini": 53.833,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "futuro-brilhante",
+  "fonte": "F698",
+  "fonte_ini": 193.3,
+  "fonte_fim": 194.7,
+  "saida_ini": 56.3,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "futuro-brilhante",
+  "fonte": "F698",
+  "fonte_ini": 195.267,
+  "fonte_fim": 195.933,
+  "saida_ini": 57.7,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "cresce-com-voces",
+  "fonte": "F698",
+  "fonte_ini": 210.233,
+  "fonte_fim": 211.967,
+  "saida_ini": 58.367,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "cresce-com-voces",
+  "fonte": "F698",
+  "fonte_ini": 211.967,
+  "fonte_fim": 213.033,
+  "saida_ini": 60.1,
+  "zoom": 2.0
+ }
+]

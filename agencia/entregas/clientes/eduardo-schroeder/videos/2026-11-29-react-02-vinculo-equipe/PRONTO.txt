@@ -1,0 +1,15 @@
+REACT 02 · vinculo-equipe · PRONTO (v01) · 29/11/2026
+
+Arquivo: entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-02-vinculo-equipe/react-vinculo-equipe_v01.mp4
+Duração: 42,0 s (gancho 2,8 s + minerado 35,0 s + CTA 4,1 s) · 1080x1920 · 30 fps
+Volume: -14,0 LUFS · pico -1,4 dBTP · respiros.py: nenhum silêncio de 0,25 s ou mais
+Gancho: G27 "Faz tempo que eu não vejo alguém explicar isso tão bem." (alt. G29)
+Topo: "encaixe", ya = 190, yb = 1300 (o texto grande dela desce até y≈1264, ex.: "Tudo isso é um percentual muito grande"; com "cheio" ficaria cortado na emenda). Laterais com o próprio vídeo desfocado.
+Faixas: [[0.06, 35.54]] (vídeo inteiro; começa em 0,06 s porque o quadro 0 é um clarão bege e ele seria o quadro congelado do gancho)
+Legenda do minerado: tem legenda queimada em toda a fala -> minerado_sem_legenda = []
+Desfoque: nenhum (não há @ nem marca do criador na imagem; conferido na folha de quadros).
+Legenda do post: legenda-instagram.md
+
+DÚVIDAS:
+1. Na tela do minerado aparecem "de 8% para 56%" (aos 15–18 s) e "É de 96%" (aos 25 s), sem fonte. A legenda do post não repete nenhum dos dois. O "96%" não estava no aviso da mineração.
+2. O quadro congelado do gancho tem o brilho quente (vazamento de luz) da abertura do próprio minerado, com a legenda "Se uma pessoa não" visível. A imagem limpa só aparece em 0,25 s, mas a fala dela começa em 0,1 s e eu não quis cortar o "Se".

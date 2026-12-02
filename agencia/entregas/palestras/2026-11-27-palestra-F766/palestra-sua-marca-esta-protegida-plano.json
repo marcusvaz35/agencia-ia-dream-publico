@@ -1,0 +1,91 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF766",
+ "fontes": {
+  "F766": {
+   "video": "/Users/marcusbrito/Downloads/A001_11271340_F766.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F766.json"
+  }
+ },
+ "trocar": {
+  "F766": {
+   "348": "personalizada.",
+   "440": "diz,",
+   "469": "ar.",
+   "512": "investem",
+   "513": "uma",
+   "334": "amigo,",
+   "522": "investem"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-melhor-ou-mais-conhecido",
+   "fonte": "F766",
+   "palavras": "2-13"
+  },
+  {
+   "nome": "mais-conhecido-sempre",
+   "fonte": "F766",
+   "palavras": "14-21"
+  },
+  {
+   "nome": "vence-do-melhor",
+   "fonte": "F766",
+   "palavras": "22-57",
+   "a": 11.9
+  },
+  {
+   "nome": "ja-tenho-marca-registrada",
+   "fonte": "F766",
+   "palavras": "198-210"
+  },
+  {
+   "nome": "amigo-embalagem",
+   "fonte": "F766",
+   "palavras": "333-348"
+  },
+  {
+   "nome": "oficial-de-justica",
+   "fonte": "F766",
+   "palavras": "427-469"
+  },
+  {
+   "nome": "concorrente-processou",
+   "fonte": "F766",
+   "palavras": "479-509"
+  },
+  {
+   "nome": "45-classes-franquia",
+   "fonte": "F766",
+   "palavras": "257-304"
+  },
+  {
+   "nome": "voces-investem",
+   "fonte": "F766",
+   "palavras": "510-542"
+  }
+ ],
+ "cortar": {
+  "F766": [
+   "335-336",
+   "441",
+   "523",
+   "540"
+  ]
+ },
+ "headline": "Sua marca está protegida de verdade?",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

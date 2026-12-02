@@ -1,0 +1,35 @@
+{
+  "_leia": "Padrões da Fase 1 da Máquina das 4:00. O CEO muda aqui sem mexer em código.",
+  "perfil": "eduardo-schroeder",
+  "nicho_busca": "empresário cristão, franquias, fé e negócios",
+  "quantos_reels_buscar": 30,
+  "janela_dias": 30,
+  "criterio_minimo": {
+    "views": 1000000,
+    "comentarios": 5000,
+    "compartilhamentos": 130000,
+    "_nota": "mesmo critério da mineração; se faltar métrica, marcar 'não conferida'"
+  },
+  "voz": {
+    "tipo": "provisoria-macos",
+    "comando": "say -v Luciana",
+    "_nota": "voz clonada do CEO só com OK dele (serviço pago)"
+  },
+  "duracao_alvo_segundos": [
+    30,
+    60
+  ],
+  "entrega": {
+    "pasta": "entregas/projetos/maquina-4h/AAAA-MM-DD/",
+    "aviso": "node ferramentas/video-pronto.mjs",
+    "celular": "A DEFINIR PELO CEO (Drive + aviso, e-mail ou outro)"
+  },
+  "regras": [
+    "nada vai ao ar sem OK do CEO",
+    "reels de terceiros só como referência de estrutura",
+    "não inventar números",
+    "IA generativa/voz paga só com OK"
+  ],
+  "estilo_visual": "livre — escolher o formato que serve ao assunto; 3D só se o CEO pedir (o protótipo 3D foi só um teste de estilo)",
+  "objetivo": "Máquina das 4:00 = processo automático diário: buscar virais → desmontar → roteiro novo no estilo do CEO → voz → vídeo → conferir → entregar no celular para aprovar"
+}

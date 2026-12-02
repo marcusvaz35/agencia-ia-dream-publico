@@ -1,0 +1,32 @@
+{
+ "minerado": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-10-recomecar/_fonte/minerado-corte.mp4",
+ "minerado_original": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-10-recomecar/_fonte/minerado.mp4",
+ "obs": "sem fala (frases na tela + música). Cada frase dura 9 s exatos (trocas em 9,03 / 18,03 / 27,03 / 36,03 / 45,03 / 54,03 / 63,03 / 72,03). Cópia minerado-corte.mp4 = frases 1-4 (0-36,02) + frases 7-8 (54,03-72,02), emendas no quadro exato da troca de frase, fade de 0,7 s na música no fim. Saíram 'Às vezes, o maior desafio é não perder a si mesmo', 'Nem toda conquista recebe aplausos' e 'Seu próximo nível pode começar aqui'. Topo em coordenadas da imagem já em 1080 de largura (original 720x1280); borrar em pixels do original 720",
+ "faixas": [
+  [
+   0.0,
+   54.03
+  ]
+ ],
+ "gancho": "G38",
+ "topo": {
+  "modo": "encaixe",
+  "ya": 255,
+  "yb": 1495
+ },
+ "borrar": [
+  {
+   "x": 250,
+   "y": 1150,
+   "w": 222,
+   "h": 52
+  }
+ ],
+ "gancho_y": 360,
+ "minerado_sem_legenda": [],
+ "reacao_ini": 0,
+ "reacao_y": 940,
+ "reacao_zoom": 1.15,
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-10-recomecar/react-recomecar_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/react/build-B-10"
+}

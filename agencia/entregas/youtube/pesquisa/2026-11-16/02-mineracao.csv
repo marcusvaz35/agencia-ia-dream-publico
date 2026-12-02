@@ -1,0 +1,106 @@
+# MINERAÇÃO 1 - coletado no navegador (Chrome do Mac, YouTube público, só leitura, sem login) em 2026-11-16
+# Método: 20 buscas (inglês, espanhol, português) com filtro "Vídeo" + ordenar por visualizações + "este ano" do YouTube; 357 vídeos únicos lidos; 242 com >= 500.000 views; inscritos e data lidos na página de cada vídeo.
+# URL do vídeo = https://www.youtube.com/watch?v=<id> ; thumbnail = https://i.ytimg.com/vi/<id>/maxresdefault.jpg ; data de coleta de todas as linhas = 2026-11-16
+# indice = views / inscritos HOJE (não na data da publicação). views_dia = views / dias desde a publicação (média simples, sem curva).
+# ATENÇÃO: o YouTube traduziu automaticamente alguns títulos para português (o navegador está em PT-BR): "titulo_exibido" pode NÃO ser o título original. Para os 7 selecionados o título original foi conferido (ver 03-sete-oportunidades.md).
+# Filtros aplicados: >= 500 mil views, publicado em 2026, inscritos legíveis, indice > 1 -> 97 passaram; destes, 59 são "relevante=SIM" (tema de mistério/suspense/sobrenatural/terror narrado); 38 descartados por tema (filme, trailer, true crime de celebridade, relato local hindi, etc.).
+# Campos de análise (gancho, thumbnail, adaptação, riscos, nota) estão só para os 7 selecionados, em 03-sete-oportunidades.md e 02b-selecionados-detalhe.csv.
+rank;id;titulo_exibido;canal;data_pub;views;inscritos;indice;views_dia;duracao;relevante;motivo
+1;1mK3B2HLLg0;Eles foram deixados em uma ilha por 15 anos: uma história real de ;Atlas One;2026-09-08;3132791;9230;339.41;45403;21:39;SIM;
+2;JQ2NTS8kcYo;The Dark Mystery of Jujalarim Viral Song (1959);Sualex;2026-10-16;799363;2670;299.39;25786;12:23;SIM;
+3;tdSXwuRft_0;Macabre | Full Movie Psychological Thriller | English Dubbed HD;Film Sphere TV;2026-08-20;2707403;12600;214.87;30766;1:24:32;NAO;filme
+4;G8FqGh102nc;8 Disturbing Paranormal Police Encounters No One Can Explain;Warrior Mind;2026-07-21;3437079;16600;207.05;29128;45:30;SIM;
+5;2nXAD-0KGZs;10 SCARY Videos Caught On Security Camera!!;Mr Horror;2026-02-01;4831409;53500;90.31;16776;30:17;SIM;
+6;7igC2RDmMK8;Kaliya Naag Vs Bal Krishna;KATHA SAGAR;2026-08-18;8215154;96800;84.87;91279;28:35;NAO;mitologia indiana
+7;B3fpVbLLico;Her Husband Wanted Her Dead, but She Fought Back | True Crime;Crime Stories TV;2026-03-13;2460998;33800;72.81;9923;1:37:32;NAO;true crime longo
+8;chhfQClXmKA;Six Sisters vs The Ghost Thief! | Midnight Pizza Party;AB Toon Tv;2026-11-13;916179;12700;72.14;305393;8:01;NAO;infantil
+9;jMPVbdGc038;TABOOT - Part 1 | Hindi Horror Stories | Skull Towns | Mature Animated Horror;Skull Towns;2026-05-01;15932199;262000;60.81;80061;21:23;SIM;
+10;4gkN95Kipyw;La desaparición | Historias perronas;Historias perronas;2026-05-29;1677956;30300;55.38;9813;7:27;SIM;(thumb: animais falantes estilo meme; fraco para adulto)
+11;8g5x1OOsoXI;1 Hour of the CRAZIEST Stories From Ancient Times;Professor Historian;2026-07-17;2823696;53700;52.58;23145;1:08:03;SIM;
+12;cUc3uz9RmCA;Scientists Finally Solved The Roanoke Colony Mystery - After 400 Years;First Humans;2026-04-15;2500547;48400;51.66;11630;8:48;SIM;
+13;VWmq4ECnbqU;4 CASOS ATROCES en que EL NARCO SUPERO a la FICCION Vol. 04;Hardy Graves;2026-03-01;3221121;62400;51.62;12389;27:53;NAO;narcotrafico
+14;kSaVaN-Y-dU;He Married a Female Jinn at 3 AM, and Now She Won't Leave Him;Bloody Suraj Dark;2026-10-23;978410;20800;47.04;40767;22:02;SIM;
+15;wM5s444sFS0;I Solved The Mystery Of Ryker Webb The Skin-Walker;Punchmade;2026-11-11;5349146;118000;45.33;1069829;37:54;SIM;
+16;ip56CsaKgi4;MAIS historias de TERROR FEVEREIRO (storytime; descrição: fofoca/infidelidade);Lunita Storytime;2026-02-08;1789091;41200;43.42;6367;14:27;SIM;
+17;EBkLiiRox4A;Crorepati Mangetar Part 1 | Micro Drama Story;Silent Bloom Stories;2026-08-30;1041435;24300;42.86;13352;12:18;NAO;microdrama
+18;H6rDH-UHfl0;One-Sided Love Part 1 | Studio Ghibli Style;OpenVerse Studio;2026-07-11;1293722;31200;41.47;10107;4:22;NAO;microdrama
+19;HF8abGT-Oe8;The Real Gabbar of Bikru - Vikas Dubey;AniInvox;2026-07-25;506935;13500;37.55;4447;19:29;NAO;biografia
+20;cuOeEm9jhE4;The Dark Secrets of the Devil's Bible | Forbidden History | S7E2;Forbidden Mysteries;2026-02-24;1066045;42400;25.14;4023;44:08;SIM;
+21;1Nf31RmR-8I;KARAAL - Hindi Horror Story for 16+ | Animated Horror Short;Horror Tales;2026-10-28;3005271;125000;24.04;158172;9:10;SIM;
+22;w9nEpwfZrgk;3 HISTORIAS de TERROR MACABRAS en PUEBLOS y RANCHOS de MEXICO;Relatos en la Oscuridad;2026-04-14;859317;36700;23.41;3978;1:17:06;SIM;
+23;84PpWwMhz0c;Crorepati Mangetar Part 2 | Micro Drama Story;Silent Bloom Stories;2026-09-02;542696;24300;22.33;7236;11:07;NAO;microdrama
+24;73-ljNRNtYA;O iceberg DEFINITIVO de casos SOBRENATURAIS;Velumbra;2026-06-14;888980;41900;21.22;5735;1:26:42;SIM;
+25;fGrBAF6dHQA;Nina desaparece... 29 anos depois, a policia revisa estas imagens;Unseen Espanol;2026-03-26;3896674;205000;19.01;16582;32:50;SIM;
+26;ZSSVpz124gc;El asesino que volvia a la escena cada dia | Discovery Investigacion;Discovery Investigacion;2026-02-14;2028077;108000;18.78;7375;43:52;NAO;true crime TV
+27;VznaQeRE8Ho;Desapareceram, 2a parte historia de terror completa;purodesmadre;2026-09-14;755359;44800;16.86;11990;8:18;SIM;
+28;LzhHNt1K0Ng;TABOOT - Part 7 | Hindi Horror Stories | Skull Towns;Skull Towns;2026-06-27;4113426;262000;15.7;28968;25:30;SIM;
+29;crGUhOzxP3E;El caso Atacama 1974 - el hombre que volvio sin haber envejecido (FICCION declarada);Evidencia Incompleta;2026-06-07;559094;35600;15.7;3451;31:31;SIM;
+30;q0pHTBYNcDo;Thankanum Pankanum (animated comedy thriller, malaiala);Vegetable Gang;2026-10-01;622001;40500;15.36;13522;13:19;NAO;comedia
+31;vlZ1sCDXJHg;Eterno | FILME COMPLETO | Terror de Vampiros;Great Free Movies;2026-08-27;2932373;210000;13.96;36202;1:42:31;NAO;filme
+32;5Az3aqShRaE;Birbal Death mystery;Wari;2026-05-07;1111794;92000;12.08;5761;9:08;NAO;historia indiana
+33;SdKuHhHyqx4;Os alemaes do Vale da Morte: uma familia de quatro pessoas desaparece;America's Strangest History;2026-05-01;1333862;113000;11.8;6703;55:43;SIM;
+34;DJyqZxX_L9c;TABOOT - Part 6 | Hindi Horror Stories | Skull Towns;Skull Towns;2026-06-05;3002922;262000;11.46;18311;19:55;SIM;
+35;ScSGTK5Brjo;El Avion Que Desaparecio y Aterrizo 37 Anos Despues | Pan Am 914;Detras del Enigma;2026-02-06;6562794;595000;11.03;23190;16:32;SIM;
+36;TD_RuLniwtA;Red Sea Dark Secrets (hindi);Deep Sea Rahasya;2026-04-03;2461371;232000;10.61;10843;21:30;NAO;documentario hindi
+37;xdPMKhjMSFs;Verity | Official Trailer;Amazon MGM Studios;2026-08-11;19694826;1860000;10.59;203039;2:25;NAO;trailer
+38;rPqz675vFpo;AAKHRI UMEED Hindi Dubbed Movie;RDC Bollywood Dhamal;2026-10-27;2844677;276000;10.31;142234;1:54:17;NAO;filme
+39;4O6Z-xK-oDY;Pacific Ocean Dark Secrets (hindi);Deep Sea Rahasya;2026-04-01;2357380;232000;10.16;10294;22:01;NAO;documentario hindi
+40;ANHrumVheok;Jantar Mantar Horror Story | A Dark Secret;Horror Homies;2026-06-12;1923314;230000;8.36;12250;21:53;SIM;
+41;TLBMLYq-zYw;Aterradoras Nuevas HISTORIAS de TERROR con fondo de maquillaje;Elisa Storytime;2026-01-10;1069391;130000;8.23;3450;13:22;SIM;
+42;VrwMZ5OllUo;5 HISTORIAS DE TERROR ocurridas en PUEBLOS RURALES vol.5;Estacion Siniestra;2026-02-01;898225;111000;8.09;3119;47:39;SIM;
+43;PCxUOlYBR6E;No debi salir de noche;El campo es vida;2026-03-06;2237294;277000;8.08;8774;6:28;SIM;
+44;EKw7RBQDS0E;REAL MASTERMIND: Story of Major Mohit Sharma;Hidden Ops India;2026-09-25;876473;115000;7.62;16855;39:46;NAO;biografia militar
+45;LKP3dVMLkoU;1 HORA DE HISTORIAS DE TERROR ANIMADAS;Elivanvilla2;2026-04-25;762636;101000;7.55;3720;1:03:44;SIM;
+46;JqIUlyMffr0;90s Childhood Horror Story (hindi);Story Baatli;2026-11-11;786884;105000;7.49;157377;18:41;NAO;hindi fora do tema
+47;G4AlpyKCYZo;6 Casos Mas PERTURBADORES Resueltos por Camaras de Seguridad;Penguinator;2026-03-04;1616640;223000;7.25;6290;44:04;SIM;
+48;kL1PDqzqhM4;O Misterio do Lorem Ipsum;Rabbit Hole;2026-05-30;2452597;373000;6.58;14427;26:58;SIM;
+49;H3FiIpyah-k;Truck Driver | Aadhi Raat Ki Sawari | Hindi Horror;Skull Tales;2026-05-11;4187442;656000;6.38;22156;18:59;SIM;
+50;104PPVnoKt8;Os Horrores das Montanhas Apalaches;poi;2026-03-28;2793041;449000;6.22;11987;1:07:12;SIM;
+51;FNA3903pmsM;3 Historias de TERROR en WALLMART | Arandano 13;Arandano 13 (Animado);2026-07-28;868963;148000;5.87;7828;25:55;SIM;
+52;fgHQVhhuJf8;3 Historias de TERROR en OMEGLE (Animadas) | Arandano 13;Arandano 13 (Animado);2026-08-26;861743;148000;5.82;10509;24:58;SIM;
+53;rAA8Qv4z9b0;TABOOT - Part 12 | Hindi Horror Stories | Skull Towns;Skull Towns;2026-07-31;1466901;262000;5.6;13582;21:04;SIM;
+54;uW1eKjVJENA;Mystery of Konark Sun Temple | The Real History;Divya Katha;2026-01-20;2615230;508000;5.15;8717;31:36;NAO;historia indiana
+55;dCYWYGUSuJU;TABOOT - Part 13 | Hindi Horror Stories | Skull Towns;Skull Towns;2026-09-25;1331307;262000;5.08;25602;21:27;SIM;
+56;cF1zLeRgUaE;El Lugar Mas Peligroso Del Mundo | El Triangulo de las Bermudas;Detras del Enigma;2026-04-11;2914918;595000;4.9;13310;27:43;SIM;
+57;OzvdLeiwpJo;Misterios Del Internet Antiguo...;clubernaut;2026-03-14;2186815;455000;4.81;8854;23:34;SIM;
+58;KXI-e7W5Zuo;TABOOT - Part 11 | Hindi Horror Stories | Skull Towns;Skull Towns;2026-07-24;1225827;262000;4.68;10659;20:00;SIM;
+59;Qoejqo9F-kQ;3 Historias de terror (ANIMADAS) | Arandano 13;Arandano 13 (Animado);2026-04-26;688098;148000;4.65;3373;30:50;SIM;
+60;XQHeeY2P3VI;5 historias de terror en la DEP WEEB (Animadas) | Arandano 13;Arandano 13 (Animado);2026-03-07;618136;148000;4.18;2434;49:46;SIM;
+61;gFUtjcAFYwY;CRIMES IMPERFEITOS - O HOMEM NA ARVORE - DOCUMENTARIO COMPLETO;Crimenes Imperfectos;2026-07-23;1651358;400000;4.13;14236;34:13;SIM;
+62;2btwRRx1Bp8;3 Historias Reais de Terror com Skinwalkers Animadas;SSG Animations;2026-01-03;792043;194000;4.08;2499;25:44;SIM;
+63;5H-QYrzWl1E;Delhi School Teachers New Year Trip Ruined by Ghosts;Maroon Files;2026-03-26;2810738;721000;3.9;11961;24:35;NAO;relato hindi local
+64;FA-USEXzpJk;Three Steps in the Dark (1953) | Misterio britanico classico;Babel Movies;2026-01-11;718299;192000;3.74;2325;56:31;NAO;filme
+65;dEAxc9Howrw;3+ Hours | TRUE Dead of Night Horror Stories to Fall Asleep to;Whispered Diaries;2026-02-04;1029938;287000;3.59;3614;3:11:57;SIM;
+66;x6KKcRkl69I;1970s Female Student Ragging Triggered Paranormal Incidents;Maroon Files;2026-04-01;2468285;721000;3.42;10779;44:31;NAO;relato hindi local
+67;-XetggwiGP4;Murieron Huyendo de Algo... Pero de Que? | El Paso Dyatlov;Detras del Enigma;2026-01-17;1688722;595000;2.84;5573;28:28;SIM;
+68;a0vbczDuRks;Jharkhand Family Kali Mela Visit Turned DARK;Maroon Files;2026-04-09;1912521;721000;2.65;8654;29:57;NAO;relato hindi local
+69;cnZT9QMiJx4;The Most Disturbing Scientific Anomalies We Can't Find An Explanation For;The Paint Explainer;2026-04-15;5096733;2020000;2.52;23706;15:32;SIM;
+70;lKc_FGgjHUU;Subscriber Chilling Ghost Encounter During Rath Yatra;Maroon Files;2026-02-11;1732441;721000;2.4;6232;25:50;NAO;relato hindi local
+71;oohR0iq1Ih8;30 MINUTOS de historias de TERROR da escola;Gastroteacher;2026-05-08;673084;282000;2.39;3506;28:05;SIM;
+72;OgCJ1beZQ40;Investiguei os Casos Mais Estranhos de Pessoas Desaparecidas;GroovyGavin;2026-02-27;7772527;3280000;2.37;29666;31:25;SIM;
+73;JvqnLfb_YHI;Hindi Sahitya Teachers New Corporate Job Trip Paranormal Night;Maroon Files;2026-05-19;1652187;721000;2.29;9128;30:28;NAO;relato hindi local
+74;oE5UnIvYAY8;Surat Housing Society Hauntings;Maroon Files;2026-03-21;1505490;721000;2.09;6273;32:51;NAO;relato hindi local
+75;isC4l3hCcvk;Pretkotha (bengali);Gourab Tapadar Vlogs;2026-07-04;1693443;844000;2.01;12544;52:20;NAO;bengali
+76;k0_nRjSTRfY;Guwahati Dance Group Haunted by the Ghost of Aarey Colony;Maroon Files;2026-03-11;1320972;721000;1.83;5284;32:10;NAO;relato hindi local
+77;ANAHgAwgSp4;31 Minutos de Incidentes Inexplicaveis;Chilling Scares;2026-10-26;5310357;2910000;1.82;252874;31:46;SIM;
+78;VdK95BPY3EU;Himachali Couples Midnight Mountain Drive;Maroon Files;2026-05-09;1271999;721000;1.76;6660;20:49;NAO;relato hindi local
+79;Bfi4dZbGNyQ;LA HORA DEL DIABLO: Relatos macabros que te van a destrozar;INSOMNIO;2026-05-14;1601267;927000;1.73;8609;1:38:58;SIM;
+80;omjgEZIP7nc;Friends Wedding Trip to Pogal Paristan Ruined by Ghosts;Maroon Files;2026-03-18;1221295;721000;1.69;5026;20:56;NAO;relato hindi local
+81;mNPAKRq0mno;Namak Mangnewali Chudail | Hindi Horror Stories;Scary Pumpkin;2026-10-23;6249360;3820000;1.64;260390;23:13;SIM;
+82;3laD0C4FG3Q;A Mysterious Possession Case that Haunted Una Village;Maroon Files;2026-03-07;1156446;721000;1.6;4553;32:43;NAO;relato hindi local
+83;m3_Ha9pcaVE;FIESTA HORROR STORIES | TAGALOG ANIMATED;Araw na Itim;2026-02-07;995141;629000;1.58;3529;12:32;NAO;tagalog
+84;eBWMSWPiCTY;Fall Asleep To A Cozy Sherlock Holmes Stories : 3 HOURS;Good Knights Sleep;2026-01-21;539264;351000;1.54;1804;3:17:11;NAO;sono/relax
+85;R10XtqBGdiU;Leviathan, Kraken or A Prehistoric Animal? The Deep Sea Sound Mystery;Gaurav Katare;2026-07-28;3032983;2020000;1.5;27324;16:07;SIM;
+86;uArNkxZuV9M;Voce nao devia ter visto de perto | 9 Casos de Terror para NAO Dormir;FabriML;2026-09-12;3728985;2520000;1.48;57369;12:44;SIM;
+87;gYCmoZCSqkI;The Most Disturbing Events in Space;The Paint Explainer;2026-02-12;2723647;2020000;1.35;9833;20:54;SIM;
+88;7Diut0h2ryM;The Disturbing Disappearance of the Beaumont Children;Wendigang;2026-03-09;1320707;991000;1.33;5241;45:14;SIM;
+89;w85Q2rBVRsc;Diwali wali Chudail | Hindi Horror Stories | Scary Pumpkin;Scary Pumpkin;2026-11-06;4773569;3820000;1.25;477357;19:24;SIM;
+90;s_qpMMkvHYE;Toy Story 5 | Trailer Oficial | Doblado;Disney Studios LA;2026-02-19;5733531;4620000;1.24;21235;2:24;NAO;trailer
+91;Ayg6t9iaI4o;Maran Kriya | Hindi Horror Stories | Scary Pumpkin;Scary Pumpkin;2026-08-14;4716787;3820000;1.23;50179;22:37;SIM;
+92;CspFMkqydV8;Creepiest Internet Mysteries That Were Finally Solved (Pt. 3);The Paint Explainer;2026-04-22;2374632;2020000;1.18;11417;13:40;SIM;
+93;HxyJHoSaAzI;Mussoorie Road Trip Midnight Camping Plan;Maroon Files;2026-11-11;813210;721000;1.13;162642;27:18;NAO;relato hindi local
+94;zy6ZN1qM3sY;The Unsolved Murder in Room 1046;fern;2026-08-19;6360791;5690000;1.12;71470;35:33;NAO;true crime celebridade
+95;EFGQAow7kA8;UNA PAYASITA MUERTA QUISO LLEVARME CON ELLA | Historias REALES;INSOMNIO;2026-08-13;1028577;927000;1.11;10827;1:43:09;SIM;
+96;P5XC0bf7sjk;D4vd 50TB of Evidence;Rotten Mango;2026-05-24;7235153;6990000;1.04;41109;2:08:15;NAO;true crime celebridade
+97;Srhw4fT2tQ0;LAS HISTORIAS MAS ATERRADORAS DE RELATOS DE LA NOCHE EN 2025;Relatos de la Noche;2026-01-02;2514873;2420000;1.04;7908;2:58:30;SIM;
+#DESCARTADOS_PELO_FILTRO (145 vídeos com >=500 mil views): 111 com índice <= 1 (canais grandes: MrBallen, Mr. Nightmare, Scary Pumpkin (parte), Rotten Mango, DrossRotzank, Farid Dieck, Podcast Extra Anormal, Horror Shorts Party, etc.), 21 com índice > 1 mas publicados antes de 2026 (o filtro "este ano" do YouTube parece incluir os últimos 12 meses) e 13 com inscritos não lidos/ocultos (índice "desconhecido", não estimado). Lista completa só nos registros brutos da sessão (não salva em arquivo); ids de exemplo sem inscritos lidos: zhtHEDOQVSw (Scary Town Hindi), 4napQvgrWk8 (Criminally Obsessed), S-URIvEd0xo (MrBallen), mytGAhD4Z6I (Ty Notts), Hrt7qwUJXWs (The Tape Library).

@@ -1,0 +1,958 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-21-ouca-sua-mulher.mp4",
+  "source_sig": "53574580:1794748004400000000",
+  "stem": "16h-2026-11-21-ouca-sua-mulher",
+  "duration": 35.367,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Ouça",
+      "start": 0.0,
+      "end": 0.62,
+      "prob": 0.804
+    },
+    {
+      "text": "a",
+      "start": 0.62,
+      "end": 0.88,
+      "prob": 0.974
+    },
+    {
+      "text": "sua",
+      "start": 0.88,
+      "end": 1.34,
+      "prob": 0.988
+    },
+    {
+      "text": "mulher.",
+      "start": 1.34,
+      "end": 1.88,
+      "prob": 0.983
+    },
+    {
+      "text": "Você",
+      "start": 2.0,
+      "end": 2.14,
+      "prob": 0.789
+    },
+    {
+      "text": "tem",
+      "start": 2.14,
+      "end": 2.34,
+      "prob": 0.999
+    },
+    {
+      "text": "noção?",
+      "start": 2.34,
+      "end": 2.92,
+      "prob": 1.0
+    },
+    {
+      "text": "O",
+      "start": 3.06,
+      "end": 3.28,
+      "prob": 0.993
+    },
+    {
+      "text": "ângulo",
+      "start": 3.28,
+      "end": 3.78,
+      "prob": 0.999
+    },
+    {
+      "text": "favorecido",
+      "start": 3.78,
+      "end": 4.58,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 4.58,
+      "end": 4.72,
+      "prob": 0.986
+    },
+    {
+      "text": "a",
+      "start": 4.72,
+      "end": 4.8,
+      "prob": 0.994
+    },
+    {
+      "text": "tua",
+      "start": 4.8,
+      "end": 4.88,
+      "prob": 0.916
+    },
+    {
+      "text": "mulher",
+      "start": 4.88,
+      "end": 5.12,
+      "prob": 1.0
+    },
+    {
+      "text": "tá,",
+      "start": 5.12,
+      "end": 5.34,
+      "prob": 0.775
+    },
+    {
+      "text": "ela",
+      "start": 5.48,
+      "end": 5.62,
+      "prob": 0.995
+    },
+    {
+      "text": "convive",
+      "start": 5.62,
+      "end": 6.12,
+      "prob": 0.999
+    },
+    {
+      "text": "muito",
+      "start": 6.12,
+      "end": 6.5,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 6.5,
+      "end": 6.66,
+      "prob": 1.0
+    },
+    {
+      "text": "você,",
+      "start": 6.66,
+      "end": 6.98,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 7.14,
+      "end": 7.28,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 7.28,
+      "end": 7.38,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 7.38,
+      "end": 7.48,
+      "prob": 1.0
+    },
+    {
+      "text": "você.",
+      "start": 7.48,
+      "end": 7.78,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 7.88,
+      "end": 7.98,
+      "prob": 0.996
+    },
+    {
+      "text": "ela",
+      "start": 7.98,
+      "end": 8.1,
+      "prob": 0.933
+    },
+    {
+      "text": "te",
+      "start": 8.1,
+      "end": 8.24,
+      "prob": 1.0
+    },
+    {
+      "text": "enxerga",
+      "start": 8.24,
+      "end": 8.8,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 8.8,
+      "end": 8.92,
+      "prob": 1.0
+    },
+    {
+      "text": "terceira",
+      "start": 8.92,
+      "end": 9.28,
+      "prob": 0.999
+    },
+    {
+      "text": "pessoa,",
+      "start": 9.28,
+      "end": 9.68,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 9.84,
+      "end": 9.92,
+      "prob": 0.999
+    },
+    {
+      "text": "conhece",
+      "start": 9.92,
+      "end": 10.36,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 10.36,
+      "end": 10.62,
+      "prob": 0.994
+    },
+    {
+      "text": "caramba.",
+      "start": 10.62,
+      "end": 11.2,
+      "prob": 1.0
+    },
+    {
+      "text": "Ela",
+      "start": 11.38,
+      "end": 11.48,
+      "prob": 1.0
+    },
+    {
+      "text": "sabe",
+      "start": 11.48,
+      "end": 11.72,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 11.72,
+      "end": 11.8,
+      "prob": 0.91
+    },
+    {
+      "text": "que",
+      "start": 11.8,
+      "end": 11.86,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 11.86,
+      "end": 12.12,
+      "prob": 0.997
+    },
+    {
+      "text": "gosta,",
+      "start": 12.12,
+      "end": 12.48,
+      "prob": 1.0
+    },
+    {
+      "text": "ela",
+      "start": 12.6,
+      "end": 12.62,
+      "prob": 0.988
+    },
+    {
+      "text": "sabe",
+      "start": 12.62,
+      "end": 12.76,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 12.76,
+      "end": 12.82,
+      "prob": 0.993
+    },
+    {
+      "text": "que",
+      "start": 12.82,
+      "end": 12.86,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 12.86,
+      "end": 12.94,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 12.94,
+      "end": 13.06,
+      "prob": 1.0
+    },
+    {
+      "text": "gosta,",
+      "start": 13.06,
+      "end": 13.46,
+      "prob": 1.0
+    },
+    {
+      "text": "ela",
+      "start": 13.84,
+      "end": 13.9,
+      "prob": 0.998
+    },
+    {
+      "text": "sabe",
+      "start": 13.9,
+      "end": 14.18,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 14.18,
+      "end": 14.32,
+      "prob": 0.986
+    },
+    {
+      "text": "suas",
+      "start": 14.32,
+      "end": 14.48,
+      "prob": 0.999
+    },
+    {
+      "text": "fortalezas,",
+      "start": 14.48,
+      "end": 15.06,
+      "prob": 0.999
+    },
+    {
+      "text": "mas",
+      "start": 15.16,
+      "end": 15.22,
+      "prob": 0.945
+    },
+    {
+      "text": "sabe",
+      "start": 15.22,
+      "end": 15.4,
+      "prob": 0.99
+    },
+    {
+      "text": "das",
+      "start": 15.4,
+      "end": 15.5,
+      "prob": 0.983
+    },
+    {
+      "text": "suas",
+      "start": 15.5,
+      "end": 15.66,
+      "prob": 0.998
+    },
+    {
+      "text": "fraquezas.",
+      "start": 15.66,
+      "end": 16.06,
+      "prob": 0.999
+    },
+    {
+      "text": "Ela",
+      "start": 16.2,
+      "end": 16.26,
+      "prob": 0.725
+    },
+    {
+      "text": "te",
+      "start": 16.26,
+      "end": 16.26,
+      "prob": 0.979
+    },
+    {
+      "text": "conhece",
+      "start": 16.26,
+      "end": 16.76,
+      "prob": 1.0
+    },
+    {
+      "text": "muito",
+      "start": 16.76,
+      "end": 17.06,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 17.06,
+      "end": 17.24,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 17.24,
+      "end": 17.36,
+      "prob": 0.981
+    },
+    {
+      "text": "a",
+      "start": 17.36,
+      "end": 17.44,
+      "prob": 0.993
+    },
+    {
+      "text": "tua",
+      "start": 17.44,
+      "end": 17.52,
+      "prob": 0.992
+    },
+    {
+      "text": "mãe,",
+      "start": 17.52,
+      "end": 17.88,
+      "prob": 1.0
+    },
+    {
+      "text": "bicho.",
+      "start": 18.0,
+      "end": 18.36,
+      "prob": 0.986
+    },
+    {
+      "text": "Ninguém",
+      "start": 18.5,
+      "end": 18.8,
+      "prob": 1.0
+    },
+    {
+      "text": "me",
+      "start": 18.8,
+      "end": 18.92,
+      "prob": 0.999
+    },
+    {
+      "text": "conhece",
+      "start": 18.92,
+      "end": 19.16,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 19.16,
+      "end": 19.3,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 19.3,
+      "end": 19.38,
+      "prob": 0.993
+    },
+    {
+      "text": "que",
+      "start": 19.38,
+      "end": 19.44,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 19.44,
+      "end": 19.48,
+      "prob": 0.999
+    },
+    {
+      "text": "minha",
+      "start": 19.48,
+      "end": 19.56,
+      "prob": 1.0
+    },
+    {
+      "text": "mulher.",
+      "start": 19.56,
+      "end": 19.8,
+      "prob": 1.0
+    },
+    {
+      "text": "Minha",
+      "start": 19.96,
+      "end": 20.14,
+      "prob": 0.998
+    },
+    {
+      "text": "mãe",
+      "start": 20.14,
+      "end": 20.28,
+      "prob": 1.0
+    },
+    {
+      "text": "conheceu",
+      "start": 20.28,
+      "end": 20.72,
+      "prob": 0.859
+    },
+    {
+      "text": "o",
+      "start": 20.72,
+      "end": 20.84,
+      "prob": 0.649
+    },
+    {
+      "text": "Caio",
+      "start": 20.84,
+      "end": 21.02,
+      "prob": 0.945
+    },
+    {
+      "text": "de",
+      "start": 21.02,
+      "end": 21.16,
+      "prob": 0.982
+    },
+    {
+      "text": "5",
+      "start": 21.16,
+      "end": 21.52,
+      "prob": 0.759
+    },
+    {
+      "text": "anos,",
+      "start": 21.52,
+      "end": 21.8,
+      "prob": 0.998
+    },
+    {
+      "text": "de",
+      "start": 21.88,
+      "end": 21.96,
+      "prob": 0.999
+    },
+    {
+      "text": "6,",
+      "start": 21.96,
+      "end": 22.2,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 22.3,
+      "end": 22.4,
+      "prob": 0.999
+    },
+    {
+      "text": "7,",
+      "start": 22.4,
+      "end": 22.62,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 22.76,
+      "end": 22.8,
+      "prob": 1.0
+    },
+    {
+      "text": "10,",
+      "start": 22.8,
+      "end": 23.12,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 23.3,
+      "end": 23.44,
+      "prob": 0.999
+    },
+    {
+      "text": "ela",
+      "start": 23.44,
+      "end": 23.6,
+      "prob": 1.0
+    },
+    {
+      "text": "conhece",
+      "start": 23.6,
+      "end": 24.1,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 24.1,
+      "end": 24.22,
+      "prob": 0.97
+    },
+    {
+      "text": "minha",
+      "start": 24.22,
+      "end": 24.28,
+      "prob": 1.0
+    },
+    {
+      "text": "forma",
+      "start": 24.28,
+      "end": 24.68,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 24.68,
+      "end": 25.0,
+      "prob": 1.0
+    },
+    {
+      "text": "atualizada.",
+      "start": 25.0,
+      "end": 25.7,
+      "prob": 1.0
+    },
+    {
+      "text": "Ela",
+      "start": 25.725,
+      "end": 26.005,
+      "prob": 0.685
+    },
+    {
+      "text": "conhece",
+      "start": 26.005,
+      "end": 26.285,
+      "prob": 0.996
+    },
+    {
+      "text": "o",
+      "start": 26.285,
+      "end": 26.425,
+      "prob": 0.987
+    },
+    {
+      "text": "Caio",
+      "start": 26.425,
+      "end": 26.625,
+      "prob": 0.942
+    },
+    {
+      "text": "de",
+      "start": 26.625,
+      "end": 26.745,
+      "prob": 0.984
+    },
+    {
+      "text": "hoje.",
+      "start": 26.745,
+      "end": 27.105,
+      "prob": 0.996
+    },
+    {
+      "text": "Então,",
+      "start": 27.225,
+      "end": 27.465,
+      "prob": 0.987
+    },
+    {
+      "text": "ouça",
+      "start": 27.545,
+      "end": 28.005,
+      "prob": 0.993
+    },
+    {
+      "text": "a",
+      "start": 28.005,
+      "end": 28.105,
+      "prob": 0.547
+    },
+    {
+      "text": "sua",
+      "start": 28.105,
+      "end": 28.185,
+      "prob": 0.999
+    },
+    {
+      "text": "mulher.",
+      "start": 28.185,
+      "end": 28.465,
+      "prob": 0.999
+    },
+    {
+      "text": "Outra",
+      "start": 28.803,
+      "end": 28.965,
+      "prob": 0.968
+    },
+    {
+      "text": "coisa,",
+      "start": 28.965,
+      "end": 29.105,
+      "prob": 1.0
+    },
+    {
+      "text": "dificilmente",
+      "start": 29.245,
+      "end": 29.685,
+      "prob": 0.998
+    },
+    {
+      "text": "ela",
+      "start": 29.685,
+      "end": 29.825,
+      "prob": 0.996
+    },
+    {
+      "text": "tá",
+      "start": 29.825,
+      "end": 29.925,
+      "prob": 0.808
+    },
+    {
+      "text": "errada.",
+      "start": 29.925,
+      "end": 30.205,
+      "prob": 0.998
+    },
+    {
+      "text": "E",
+      "start": 30.305,
+      "end": 30.385,
+      "prob": 0.997
+    },
+    {
+      "text": "quando",
+      "start": 30.385,
+      "end": 30.525,
+      "prob": 0.988
+    },
+    {
+      "text": "você",
+      "start": 30.525,
+      "end": 30.725,
+      "prob": 1.0
+    },
+    {
+      "text": "acha",
+      "start": 30.725,
+      "end": 30.885,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 30.885,
+      "end": 30.985,
+      "prob": 1.0
+    },
+    {
+      "text": "isso",
+      "start": 30.985,
+      "end": 31.125,
+      "prob": 0.582
+    },
+    {
+      "text": "tá",
+      "start": 31.125,
+      "end": 31.165,
+      "prob": 0.982
+    },
+    {
+      "text": "errada,",
+      "start": 31.165,
+      "end": 31.405,
+      "prob": 0.827
+    },
+    {
+      "text": "ela",
+      "start": 31.485,
+      "end": 31.545,
+      "prob": 0.995
+    },
+    {
+      "text": "não",
+      "start": 31.545,
+      "end": 31.645,
+      "prob": 1.0
+    },
+    {
+      "text": "tá",
+      "start": 31.645,
+      "end": 31.725,
+      "prob": 0.997
+    },
+    {
+      "text": "errada.",
+      "start": 31.725,
+      "end": 32.045,
+      "prob": 0.999
+    },
+    {
+      "text": "Sua",
+      "start": 32.145,
+      "end": 32.345,
+      "prob": 0.918
+    },
+    {
+      "text": "visão",
+      "start": 32.345,
+      "end": 32.605,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 32.605,
+      "end": 32.765,
+      "prob": 1.0
+    },
+    {
+      "text": "tá",
+      "start": 32.765,
+      "end": 32.885,
+      "prob": 0.995
+    },
+    {
+      "text": "totalmente",
+      "start": 32.885,
+      "end": 33.225,
+      "prob": 0.998
+    },
+    {
+      "text": "completa,",
+      "start": 33.225,
+      "end": 33.605,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 33.665,
+      "end": 33.805,
+      "prob": 0.998
+    },
+    {
+      "text": "certa",
+      "start": 33.805,
+      "end": 34.045,
+      "prob": 0.991
+    },
+    {
+      "text": "ela",
+      "start": 34.045,
+      "end": 34.165,
+      "prob": 0.98
+    },
+    {
+      "text": "tá.",
+      "start": 34.165,
+      "end": 34.265,
+      "prob": 0.999
+    },
+    {
+      "text": "Isso",
+      "start": 34.405,
+      "end": 34.525,
+      "prob": 0.987
+    },
+    {
+      "text": "é",
+      "start": 34.525,
+      "end": 34.585,
+      "prob": 1.0
+    },
+    {
+      "text": "sabedoria,",
+      "start": 34.585,
+      "end": 35.045,
+      "prob": 0.999
+    },
+    {
+      "text": "viu?",
+      "start": 35.125,
+      "end": 35.205,
+      "prob": 0.993
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.88,
+      "text": "Ouça a sua mulher."
+    },
+    {
+      "start": 2.0,
+      "end": 2.92,
+      "text": "Você tem noção?"
+    },
+    {
+      "start": 3.06,
+      "end": 7.78,
+      "text": "O ângulo favorecido que a tua mulher tá, ela convive muito com você, mas não é você."
+    },
+    {
+      "start": 7.88,
+      "end": 11.2,
+      "text": "Então ela te enxerga de terceira pessoa, te conhece pra caramba."
+    },
+    {
+      "start": 11.38,
+      "end": 16.06,
+      "text": "Ela sabe o que você gosta, ela sabe o que você não gosta, ela sabe das suas fortalezas, mas sabe das suas fraquezas."
+    },
+    {
+      "start": 16.2,
+      "end": 18.36,
+      "text": "Ela te conhece muito mais que a tua mãe, bicho."
+    },
+    {
+      "start": 18.5,
+      "end": 19.8,
+      "text": "Ninguém me conhece mais do que a minha mulher."
+    },
+    {
+      "start": 19.96,
+      "end": 25.7,
+      "text": "Minha mãe conheceu o Caio de 5 anos, de 6, de 7, de 10, e ela conhece a minha forma mais atualizada."
+    },
+    {
+      "start": 25.725,
+      "end": 27.105,
+      "text": "Ela conhece o Caio de hoje."
+    },
+    {
+      "start": 27.225,
+      "end": 28.465,
+      "text": "Então, ouça a sua mulher."
+    },
+    {
+      "start": 28.803,
+      "end": 30.205,
+      "text": "Outra coisa, dificilmente ela tá errada."
+    },
+    {
+      "start": 30.305,
+      "end": 32.045,
+      "text": "E quando você acha que isso tá errada, ela não tá errada."
+    },
+    {
+      "start": 32.145,
+      "end": 34.265,
+      "text": "Sua visão não tá totalmente completa, mas certa ela tá."
+    },
+    {
+      "start": 34.405,
+      "end": 35.205,
+      "text": "Isso é sabedoria, viu?"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.5,
+      -17.5
+    ],
+    "mix_db": -17.5,
+    "used": "mix",
+    "noise_db": -18.3,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 1
+  },
+  "timing": {
+    "audio_s": 0.32,
+    "whisper_s": 4.51,
+    "total_s": 4.83
+  },
+  "voz_s": 34.76
+}

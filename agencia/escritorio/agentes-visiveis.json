@@ -1,0 +1,14 @@
+{
+  "_ajuda": "Quais agentes aparecem no Escritório 3D (personagem, sala, lista, botão, pedido). Para REATIVAR um agente, acrescente o slug (nome do arquivo em .claude/agents/, sem .md) na lista 'visiveis'. Para ocultar, tire da lista. Nada em .claude/agents/ é apagado e o gerente-geral continua delegando a todos. Depois recarregue a página. Use ?todos na URL para ver todos os agentes uma vez, sem mexer neste arquivo.",
+  "visiveis": [
+    "gerente-geral",
+    "especialista-instagram",
+    "social-media",
+    "especialista-ganchos",
+    "especialista-frases",
+    "web-designer",
+    "editor-de-video",
+    "editor-de-palestras",
+    "editor-viral-podcast"
+  ]
+}

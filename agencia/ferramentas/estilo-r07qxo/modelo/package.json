@@ -1,0 +1,10 @@
+{
+  "name": "estilo-r07qxo-camada",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "npx --yes hyperframes@0.8.79 lint",
+    "check": "npx --yes hyperframes@0.8.79 check",
+    "render": "npx --yes hyperframes@0.8.79 render --format png-sequence"
+  }
+}

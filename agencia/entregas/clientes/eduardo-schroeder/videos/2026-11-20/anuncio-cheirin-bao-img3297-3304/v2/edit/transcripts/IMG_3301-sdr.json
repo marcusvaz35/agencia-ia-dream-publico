@@ -1,0 +1,818 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3301-sdr.mp4",
+  "source_sig": "77339606:1795217329720000000",
+  "stem": "IMG_3301-sdr",
+  "duration": 38.768,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Bom,",
+      "start": 0.874,
+      "end": 0.98,
+      "prob": 0.816
+    },
+    {
+      "text": "os",
+      "start": 1.52,
+      "end": 1.58,
+      "prob": 0.992
+    },
+    {
+      "text": "clientes",
+      "start": 1.58,
+      "end": 1.84,
+      "prob": 0.999
+    },
+    {
+      "text": "estavam",
+      "start": 1.84,
+      "end": 1.98,
+      "prob": 0.979
+    },
+    {
+      "text": "acostumados",
+      "start": 1.98,
+      "end": 2.4,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 2.4,
+      "end": 2.48,
+      "prob": 0.988
+    },
+    {
+      "text": "tomar",
+      "start": 2.48,
+      "end": 2.6,
+      "prob": 0.997
+    },
+    {
+      "text": "café",
+      "start": 2.6,
+      "end": 2.92,
+      "prob": 0.987
+    },
+    {
+      "text": "ruim,",
+      "start": 2.92,
+      "end": 3.28,
+      "prob": 0.997
+    },
+    {
+      "text": "ser",
+      "start": 3.46,
+      "end": 3.58,
+      "prob": 0.486
+    },
+    {
+      "text": "atendido",
+      "start": 3.58,
+      "end": 3.98,
+      "prob": 0.979
+    },
+    {
+      "text": "de",
+      "start": 3.98,
+      "end": 4.06,
+      "prob": 0.996
+    },
+    {
+      "text": "qualquer",
+      "start": 4.06,
+      "end": 4.24,
+      "prob": 1.0
+    },
+    {
+      "text": "jeito.",
+      "start": 4.24,
+      "end": 4.58,
+      "prob": 1.0
+    },
+    {
+      "text": "Quando",
+      "start": 4.62,
+      "end": 4.78,
+      "prob": 0.993
+    },
+    {
+      "text": "a",
+      "start": 4.78,
+      "end": 4.86,
+      "prob": 0.988
+    },
+    {
+      "text": "Cheirin",
+      "start": 4.86,
+      "end": 5.04,
+      "prob": 0.561
+    },
+    {
+      "text": "Bão",
+      "start": 5.04,
+      "end": 5.22,
+      "prob": 0.046
+    },
+    {
+      "text": "entrou",
+      "start": 5.22,
+      "end": 5.74,
+      "prob": 0.999
+    },
+    {
+      "text": "no",
+      "start": 5.74,
+      "end": 5.82,
+      "prob": 1.0
+    },
+    {
+      "text": "mercado,",
+      "start": 5.82,
+      "end": 6.18,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 6.36,
+      "end": 6.38,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 6.38,
+      "end": 6.4,
+      "prob": 0.995
+    },
+    {
+      "text": "ela",
+      "start": 6.4,
+      "end": 6.56,
+      "prob": 0.92
+    },
+    {
+      "text": "fez?",
+      "start": 6.56,
+      "end": 6.86,
+      "prob": 1.0
+    },
+    {
+      "text": "Trouxe",
+      "start": 7.322,
+      "end": 7.52,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 7.52,
+      "end": 7.62,
+      "prob": 1.0
+    },
+    {
+      "text": "experiência",
+      "start": 7.62,
+      "end": 8.02,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 8.02,
+      "end": 8.18,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 8.18,
+      "end": 8.24,
+      "prob": 0.998
+    },
+    {
+      "text": "cliente",
+      "start": 8.24,
+      "end": 8.52,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 8.52,
+      "end": 8.64,
+      "prob": 0.999
+    },
+    {
+      "text": "tinha,",
+      "start": 8.64,
+      "end": 8.98,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 9.18,
+      "end": 9.48,
+      "prob": 1.0
+    },
+    {
+      "text": "café",
+      "start": 9.48,
+      "end": 9.78,
+      "prob": 1.0
+    },
+    {
+      "text": "especial",
+      "start": 9.78,
+      "end": 10.24,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 10.24,
+      "end": 10.38,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 10.38,
+      "end": 10.44,
+      "prob": 0.996
+    },
+    {
+      "text": "cliente",
+      "start": 10.44,
+      "end": 10.7,
+      "prob": 1.0
+    },
+    {
+      "text": "nunca",
+      "start": 10.7,
+      "end": 10.88,
+      "prob": 1.0
+    },
+    {
+      "text": "tinha",
+      "start": 10.88,
+      "end": 11.06,
+      "prob": 0.999
+    },
+    {
+      "text": "tomado",
+      "start": 11.06,
+      "end": 11.42,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 11.42,
+      "end": 11.52,
+      "prob": 0.819
+    },
+    {
+      "text": "uma",
+      "start": 11.52,
+      "end": 11.66,
+      "prob": 1.0
+    },
+    {
+      "text": "forma",
+      "start": 11.66,
+      "end": 12.18,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 12.18,
+      "end": 12.32,
+      "prob": 1.0
+    },
+    {
+      "text": "atender",
+      "start": 12.32,
+      "end": 12.76,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 12.76,
+      "end": 12.839,
+      "prob": 0.995
+    },
+    {
+      "text": "não",
+      "start": 13.28,
+      "end": 13.44,
+      "prob": 1.0
+    },
+    {
+      "text": "tinha",
+      "start": 13.44,
+      "end": 13.74,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 13.74,
+      "end": 13.84,
+      "prob": 1.0
+    },
+    {
+      "text": "mercado",
+      "start": 13.84,
+      "end": 14.14,
+      "prob": 0.999
+    },
+    {
+      "text": "brasileiro.",
+      "start": 14.14,
+      "end": 14.64,
+      "prob": 1.0
+    },
+    {
+      "text": "Isso",
+      "start": 14.7,
+      "end": 14.84,
+      "prob": 0.994
+    },
+    {
+      "text": "fez",
+      "start": 14.84,
+      "end": 15.06,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 15.06,
+      "end": 15.22,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 15.22,
+      "end": 15.4,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 15.4,
+      "end": 15.64,
+      "prob": 1.0
+    },
+    {
+      "text": "marca",
+      "start": 15.64,
+      "end": 15.94,
+      "prob": 1.0
+    },
+    {
+      "text": "crescesse,",
+      "start": 15.94,
+      "end": 16.48,
+      "prob": 1.0
+    },
+    {
+      "text": "fidelizasse",
+      "start": 16.56,
+      "end": 17.04,
+      "prob": 0.991
+    },
+    {
+      "text": "o",
+      "start": 17.04,
+      "end": 17.18,
+      "prob": 0.611
+    },
+    {
+      "text": "cliente.",
+      "start": 17.18,
+      "end": 17.68,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 18.113,
+      "end": 18.195,
+      "prob": 0.77
+    },
+    {
+      "text": "isso",
+      "start": 18.195,
+      "end": 18.495,
+      "prob": 0.998
+    },
+    {
+      "text": "também",
+      "start": 18.495,
+      "end": 18.755,
+      "prob": 0.995
+    },
+    {
+      "text": "faz",
+      "start": 18.755,
+      "end": 19.075,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 19.075,
+      "end": 19.195,
+      "prob": 0.997
+    },
+    {
+      "text": "que",
+      "start": 19.195,
+      "end": 19.295,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 19.295,
+      "end": 19.375,
+      "prob": 1.0
+    },
+    {
+      "text": "cliente",
+      "start": 19.375,
+      "end": 19.675,
+      "prob": 1.0
+    },
+    {
+      "text": "consuma",
+      "start": 19.675,
+      "end": 20.235,
+      "prob": 0.998
+    },
+    {
+      "text": "mais",
+      "start": 20.235,
+      "end": 20.515,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 20.515,
+      "end": 20.635,
+      "prob": 0.999
+    },
+    {
+      "text": "loja,",
+      "start": 20.635,
+      "end": 20.995,
+      "prob": 1.0
+    },
+    {
+      "text": "fique",
+      "start": 21.135,
+      "end": 21.275,
+      "prob": 0.997
+    },
+    {
+      "text": "mais",
+      "start": 21.275,
+      "end": 21.535,
+      "prob": 1.0
+    },
+    {
+      "text": "tempo,",
+      "start": 21.535,
+      "end": 21.915,
+      "prob": 1.0
+    },
+    {
+      "text": "gaste",
+      "start": 22.355,
+      "end": 22.655,
+      "prob": 0.999
+    },
+    {
+      "text": "mais,",
+      "start": 22.655,
+      "end": 23.135,
+      "prob": 1.0
+    },
+    {
+      "text": "aumente",
+      "start": 23.575,
+      "end": 23.895,
+      "prob": 0.992
+    },
+    {
+      "text": "o",
+      "start": 23.895,
+      "end": 23.995,
+      "prob": 1.0
+    },
+    {
+      "text": "ticket",
+      "start": 23.995,
+      "end": 24.195,
+      "prob": 0.951
+    },
+    {
+      "text": "médio",
+      "start": 24.195,
+      "end": 24.615,
+      "prob": 0.999
+    },
+    {
+      "text": "Se",
+      "start": 24.615,
+      "end": 24.775,
+      "prob": 0.001
+    },
+    {
+      "text": "aumenta",
+      "start": 24.775,
+      "end": 25.095,
+      "prob": 0.97
+    },
+    {
+      "text": "o",
+      "start": 25.095,
+      "end": 25.155,
+      "prob": 0.997
+    },
+    {
+      "text": "ticket",
+      "start": 25.155,
+      "end": 25.335,
+      "prob": 0.998
+    },
+    {
+      "text": "médio,",
+      "start": 25.335,
+      "end": 25.895,
+      "prob": 0.999
+    },
+    {
+      "text": "aumenta",
+      "start": 26.166,
+      "end": 26.515,
+      "prob": 0.994
+    },
+    {
+      "text": "a",
+      "start": 26.515,
+      "end": 26.595,
+      "prob": 0.997
+    },
+    {
+      "text": "frequência",
+      "start": 26.595,
+      "end": 26.955,
+      "prob": 0.983
+    },
+    {
+      "text": "do",
+      "start": 26.955,
+      "end": 27.095,
+      "prob": 0.998
+    },
+    {
+      "text": "cliente",
+      "start": 27.095,
+      "end": 27.535,
+      "prob": 0.999
+    },
+    {
+      "text": "também",
+      "start": 27.535,
+      "end": 27.715,
+      "prob": 0.966
+    },
+    {
+      "text": "com",
+      "start": 27.715,
+      "end": 27.975,
+      "prob": 0.742
+    },
+    {
+      "text": "a",
+      "start": 27.975,
+      "end": 28.055,
+      "prob": 0.998
+    },
+    {
+      "text": "fidelização,",
+      "start": 28.055,
+      "end": 28.595,
+      "prob": 0.993
+    },
+    {
+      "text": "o",
+      "start": 29.089,
+      "end": 29.155,
+      "prob": 0.992
+    },
+    {
+      "text": "franqueado",
+      "start": 29.155,
+      "end": 29.595,
+      "prob": 0.99
+    },
+    {
+      "text": "ganha",
+      "start": 29.595,
+      "end": 29.795,
+      "prob": 0.997
+    },
+    {
+      "text": "mais",
+      "start": 29.795,
+      "end": 29.975,
+      "prob": 1.0
+    },
+    {
+      "text": "dinheiro",
+      "start": 29.975,
+      "end": 30.315,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 30.315,
+      "end": 30.38,
+      "prob": 0.84
+    },
+    {
+      "text": "é",
+      "start": 30.695,
+      "end": 30.795,
+      "prob": 0.999
+    },
+    {
+      "text": "por",
+      "start": 30.795,
+      "end": 30.935,
+      "prob": 0.998
+    },
+    {
+      "text": "acaso,",
+      "start": 30.935,
+      "end": 31.315,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 31.355,
+      "end": 31.455,
+      "prob": 0.998
+    },
+    {
+      "text": "uma",
+      "start": 31.455,
+      "end": 31.615,
+      "prob": 1.0
+    },
+    {
+      "text": "metodologia",
+      "start": 31.615,
+      "end": 32.515,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 32.515,
+      "end": 32.695,
+      "prob": 1.0
+    },
+    {
+      "text": "trás,",
+      "start": 32.695,
+      "end": 32.935,
+      "prob": 0.999
+    },
+    {
+      "text": "essa",
+      "start": 33.035,
+      "end": 33.155,
+      "prob": 0.674
+    },
+    {
+      "text": "metodologia",
+      "start": 33.155,
+      "end": 33.835,
+      "prob": 0.992
+    },
+    {
+      "text": "que",
+      "start": 33.835,
+      "end": 34.035,
+      "prob": 0.93
+    },
+    {
+      "text": "faz",
+      "start": 34.035,
+      "end": 34.315,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 34.315,
+      "end": 34.495,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 34.495,
+      "end": 34.715,
+      "prob": 0.999
+    },
+    {
+      "text": "centenas",
+      "start": 35.064,
+      "end": 35.455,
+      "prob": 0.917
+    },
+    {
+      "text": "de",
+      "start": 35.455,
+      "end": 35.555,
+      "prob": 0.999
+    },
+    {
+      "text": "franqueados",
+      "start": 35.555,
+      "end": 36.035,
+      "prob": 0.997
+    },
+    {
+      "text": "no",
+      "start": 36.035,
+      "end": 36.155,
+      "prob": 0.994
+    },
+    {
+      "text": "Brasil",
+      "start": 36.155,
+      "end": 36.435,
+      "prob": 0.992
+    },
+    {
+      "text": "hoje",
+      "start": 36.435,
+      "end": 36.715,
+      "prob": 0.986
+    },
+    {
+      "text": "tenham",
+      "start": 36.715,
+      "end": 36.995,
+      "prob": 0.984
+    },
+    {
+      "text": "tanto",
+      "start": 36.995,
+      "end": 37.155,
+      "prob": 0.996
+    },
+    {
+      "text": "resultado",
+      "start": 37.155,
+      "end": 37.615,
+      "prob": 0.999
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.874,
+      "end": 17.68,
+      "text": "Bom, os clientes estavam acostumados a tomar café ruim, ser atendido de qualquer jeito. Quando a Cheirin Bão entrou no mercado, o que ela fez? Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente."
+    },
+    {
+      "start": 18.113,
+      "end": 24.615,
+      "text": "E isso também faz com que o cliente consuma mais na loja, fique mais tempo, gaste mais, aumente o ticket médio"
+    },
+    {
+      "start": 24.615,
+      "end": 30.315,
+      "text": "Se aumenta o ticket médio, aumenta a frequência do cliente também com a fidelização, o franqueado ganha mais dinheiro"
+    },
+    {
+      "start": 30.315,
+      "end": 37.615,
+      "text": "Não é por acaso, tem uma metodologia por trás, essa metodologia que faz com que centenas de franqueados no Brasil hoje tenham tanto resultado"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Cheirin Bão, XFranchising, Ashland, Boston, Massachusetts, franquia, franqueado, pão de queijo, Empório Mineiro",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -24.4,
+      -24.4
+    ],
+    "mix_db": -24.4,
+    "used": "mix",
+    "noise_db": -36.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 9
+  },
+  "timing": {
+    "audio_s": 0.14,
+    "whisper_s": 2.08,
+    "total_s": 2.22
+  },
+  "voz_s": 33.55
+}

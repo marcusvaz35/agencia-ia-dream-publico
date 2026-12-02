@@ -1,0 +1,889 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-29-batalhas-que-deus-nao-pediu.mp4",
+  "source_sig": "84083045:1794748255620000000",
+  "stem": "16h-2026-11-29-batalhas-que-deus-nao-pediu",
+  "duration": 55.367,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Eu",
+      "start": 0.0,
+      "end": 0.3,
+      "prob": 0.961
+    },
+    {
+      "text": "declaro",
+      "start": 0.3,
+      "end": 0.94,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 0.94,
+      "end": 1.168,
+      "prob": 0.999
+    },
+    {
+      "text": "essa",
+      "start": 1.7,
+      "end": 1.94,
+      "prob": 0.803
+    },
+    {
+      "text": "semana",
+      "start": 1.94,
+      "end": 2.52,
+      "prob": 1.0
+    },
+    {
+      "text": "será",
+      "start": 3.115,
+      "end": 3.4,
+      "prob": 0.992
+    },
+    {
+      "text": "uma",
+      "start": 3.4,
+      "end": 3.64,
+      "prob": 1.0
+    },
+    {
+      "text": "semana",
+      "start": 3.64,
+      "end": 4.02,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 4.02,
+      "end": 4.18,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 4.18,
+      "end": 4.26,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 4.26,
+      "end": 4.54,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 4.54,
+      "end": 4.94,
+      "prob": 1.0
+    },
+    {
+      "text": "perderá",
+      "start": 4.94,
+      "end": 5.84,
+      "prob": 1.0
+    },
+    {
+      "text": "energia",
+      "start": 5.84,
+      "end": 6.54,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 6.54,
+      "end": 6.834,
+      "prob": 0.971
+    },
+    {
+      "text": "batalhas",
+      "start": 7.26,
+      "end": 7.98,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 7.98,
+      "end": 8.18,
+      "prob": 1.0
+    },
+    {
+      "text": "Deus",
+      "start": 8.18,
+      "end": 8.46,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 8.46,
+      "end": 8.84,
+      "prob": 1.0
+    },
+    {
+      "text": "pediu",
+      "start": 8.84,
+      "end": 9.64,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 9.64,
+      "end": 9.88,
+      "prob": 0.709
+    },
+    {
+      "text": "você",
+      "start": 9.88,
+      "end": 10.24,
+      "prob": 1.0
+    },
+    {
+      "text": "lutar.",
+      "start": 10.24,
+      "end": 10.64,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 11.0,
+      "end": 11.1,
+      "prob": 1.0
+    },
+    {
+      "text": "declaro",
+      "start": 11.1,
+      "end": 11.56,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 11.56,
+      "end": 11.66,
+      "prob": 1.0
+    },
+    {
+      "text": "essa",
+      "start": 11.66,
+      "end": 11.84,
+      "prob": 1.0
+    },
+    {
+      "text": "semana",
+      "start": 11.84,
+      "end": 12.42,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 12.42,
+      "end": 12.76,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 12.76,
+      "end": 12.92,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 12.92,
+      "end": 13.1,
+      "prob": 1.0
+    },
+    {
+      "text": "gastar",
+      "start": 13.1,
+      "end": 13.6,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 13.6,
+      "end": 13.74,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 13.74,
+      "end": 13.92,
+      "prob": 1.0
+    },
+    {
+      "text": "tempo",
+      "start": 13.92,
+      "end": 14.54,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 14.54,
+      "end": 15.08,
+      "prob": 1.0
+    },
+    {
+      "text": "defendendo",
+      "start": 15.08,
+      "end": 15.84,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 15.84,
+      "end": 16.02,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 16.02,
+      "end": 16.6,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 16.6,
+      "end": 16.94,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 16.94,
+      "end": 17.16,
+      "prob": 1.0
+    },
+    {
+      "text": "acreditam",
+      "start": 17.16,
+      "end": 17.92,
+      "prob": 1.0
+    },
+    {
+      "text": "naquilo",
+      "start": 17.92,
+      "end": 18.44,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 18.44,
+      "end": 18.62,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 18.62,
+      "end": 18.92,
+      "prob": 1.0
+    },
+    {
+      "text": "carrega.",
+      "start": 18.92,
+      "end": 19.6,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 19.72,
+      "end": 20.24,
+      "prob": 1.0
+    },
+    {
+      "text": "declaro",
+      "start": 20.24,
+      "end": 21.04,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 21.04,
+      "end": 21.22,
+      "prob": 1.0
+    },
+    {
+      "text": "essa",
+      "start": 21.22,
+      "end": 21.5,
+      "prob": 0.988
+    },
+    {
+      "text": "semana",
+      "start": 21.5,
+      "end": 22.18,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 22.18,
+      "end": 22.54,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 22.54,
+      "end": 22.76,
+      "prob": 1.0
+    },
+    {
+      "text": "gastar",
+      "start": 22.76,
+      "end": 23.26,
+      "prob": 1.0
+    },
+    {
+      "text": "cada",
+      "start": 23.26,
+      "end": 23.76,
+      "prob": 0.997
+    },
+    {
+      "text": "segundo...",
+      "start": 23.76,
+      "end": 24.32,
+      "prob": 0.871
+    },
+    {
+      "text": "Construindo",
+      "start": 25.113,
+      "end": 26.015,
+      "prob": 0.794
+    },
+    {
+      "text": "o",
+      "start": 26.015,
+      "end": 26.395,
+      "prob": 0.945
+    },
+    {
+      "text": "propósito",
+      "start": 26.395,
+      "end": 27.315,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 27.315,
+      "end": 27.515,
+      "prob": 0.689
+    },
+    {
+      "text": "Deus",
+      "start": 27.515,
+      "end": 27.755,
+      "prob": 1.0
+    },
+    {
+      "text": "chamou",
+      "start": 27.755,
+      "end": 28.315,
+      "prob": 0.998
+    },
+    {
+      "text": "você",
+      "start": 28.315,
+      "end": 28.735,
+      "prob": 0.992
+    },
+    {
+      "text": "para",
+      "start": 28.735,
+      "end": 29.035,
+      "prob": 0.979
+    },
+    {
+      "text": "construir",
+      "start": 29.035,
+      "end": 29.675,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 29.675,
+      "end": 30.415,
+      "prob": 0.313
+    },
+    {
+      "text": "se",
+      "start": 30.415,
+      "end": 30.575,
+      "prob": 0.999
+    },
+    {
+      "text": "vozes",
+      "start": 30.575,
+      "end": 31.055,
+      "prob": 0.999
+    },
+    {
+      "text": "altas",
+      "start": 31.055,
+      "end": 31.535,
+      "prob": 1.0
+    },
+    {
+      "text": "gritarem",
+      "start": 31.535,
+      "end": 32.175,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 32.175,
+      "end": 32.375,
+      "prob": 0.98
+    },
+    {
+      "text": "não",
+      "start": 32.375,
+      "end": 32.555,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 32.555,
+      "end": 32.715,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 32.715,
+      "end": 32.835,
+      "prob": 0.507
+    },
+    {
+      "text": "você",
+      "start": 32.835,
+      "end": 33.275,
+      "prob": 1.0
+    },
+    {
+      "text": "Que",
+      "start": 33.275,
+      "end": 33.855,
+      "prob": 0.98
+    },
+    {
+      "text": "você",
+      "start": 33.855,
+      "end": 34.135,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 34.135,
+      "end": 34.355,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 34.355,
+      "end": 34.515,
+      "prob": 1.0
+    },
+    {
+      "text": "conseguir,",
+      "start": 34.515,
+      "end": 35.015,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 35.335,
+      "end": 35.375,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 35.375,
+      "end": 35.635,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 35.635,
+      "end": 35.835,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 35.835,
+      "end": 35.995,
+      "prob": 1.0
+    },
+    {
+      "text": "terminar",
+      "start": 35.995,
+      "end": 36.455,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 36.455,
+      "end": 37.055,
+      "prob": 0.997
+    },
+    {
+      "text": "que",
+      "start": 37.055,
+      "end": 37.175,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 37.175,
+      "end": 37.315,
+      "prob": 1.0
+    },
+    {
+      "text": "haverá",
+      "start": 37.315,
+      "end": 37.675,
+      "prob": 1.0
+    },
+    {
+      "text": "sucesso",
+      "start": 37.675,
+      "end": 38.155,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 38.155,
+      "end": 38.335,
+      "prob": 1.0
+    },
+    {
+      "text": "jornada",
+      "start": 38.335,
+      "end": 38.795,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 38.795,
+      "end": 38.955,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 38.955,
+      "end": 39.215,
+      "prob": 1.0
+    },
+    {
+      "text": "está",
+      "start": 39.215,
+      "end": 39.515,
+      "prob": 1.0
+    },
+    {
+      "text": "caminhando",
+      "start": 39.515,
+      "end": 40.095,
+      "prob": 1.0
+    },
+    {
+      "text": "Lembre-se,",
+      "start": 40.095,
+      "end": 41.075,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 41.175,
+      "end": 41.355,
+      "prob": 0.994
+    },
+    {
+      "text": "não",
+      "start": 41.355,
+      "end": 41.515,
+      "prob": 1.0
+    },
+    {
+      "text": "está",
+      "start": 41.515,
+      "end": 41.735,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 41.735,
+      "end": 41.875,
+      "prob": 1.0
+    },
+    {
+      "text": "jornada",
+      "start": 41.875,
+      "end": 42.375,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 42.375,
+      "end": 42.635,
+      "prob": 0.999
+    },
+    {
+      "text": "queria",
+      "start": 42.635,
+      "end": 43.075,
+      "prob": 0.999
+    },
+    {
+      "text": "Você",
+      "start": 43.075,
+      "end": 43.675,
+      "prob": 0.992
+    },
+    {
+      "text": "não",
+      "start": 43.675,
+      "end": 44.375,
+      "prob": 0.997
+    },
+    {
+      "text": "está",
+      "start": 44.375,
+      "end": 44.615,
+      "prob": 1.0
+    },
+    {
+      "text": "nessa",
+      "start": 44.615,
+      "end": 44.815,
+      "prob": 0.994
+    },
+    {
+      "text": "construção",
+      "start": 44.815,
+      "end": 45.315,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 45.315,
+      "end": 45.555,
+      "prob": 1.0
+    },
+    {
+      "text": "desejou",
+      "start": 45.555,
+      "end": 46.095,
+      "prob": 1.0
+    },
+    {
+      "text": "Mas",
+      "start": 46.325,
+      "end": 46.565,
+      "prob": 0.534
+    },
+    {
+      "text": "porque",
+      "start": 46.565,
+      "end": 46.885,
+      "prob": 0.993
+    },
+    {
+      "text": "Deus",
+      "start": 46.885,
+      "end": 47.205,
+      "prob": 0.997
+    },
+    {
+      "text": "te",
+      "start": 47.205,
+      "end": 47.485,
+      "prob": 0.992
+    },
+    {
+      "text": "chamou",
+      "start": 47.485,
+      "end": 48.185,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 48.185,
+      "end": 48.405,
+      "prob": 0.153
+    },
+    {
+      "text": "este",
+      "start": 48.405,
+      "end": 48.745,
+      "prob": 0.999
+    },
+    {
+      "text": "lugar",
+      "start": 48.745,
+      "end": 49.165,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 49.165,
+      "end": 49.785,
+      "prob": 0.053
+    },
+    {
+      "text": "aquele",
+      "start": 49.785,
+      "end": 50.125,
+      "prob": 0.996
+    },
+    {
+      "text": "que",
+      "start": 50.125,
+      "end": 50.305,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 50.305,
+      "end": 50.465,
+      "prob": 1.0
+    },
+    {
+      "text": "chamou",
+      "start": 50.465,
+      "end": 51.005,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 51.005,
+      "end": 51.245,
+      "prob": 0.692
+    },
+    {
+      "text": "responsável",
+      "start": 51.245,
+      "end": 52.305,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 52.305,
+      "end": 52.545,
+      "prob": 0.795
+    },
+    {
+      "text": "que",
+      "start": 52.545,
+      "end": 52.725,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 52.725,
+      "end": 53.005,
+      "prob": 1.0
+    },
+    {
+      "text": "chegue",
+      "start": 53.005,
+      "end": 53.565,
+      "prob": 0.999
+    },
+    {
+      "text": "até",
+      "start": 54.026,
+      "end": 54.305,
+      "prob": 0.97
+    },
+    {
+      "text": "o",
+      "start": 54.305,
+      "end": 54.585,
+      "prob": 1.0
+    },
+    {
+      "text": "final",
+      "start": 54.585,
+      "end": 54.905,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.64,
+      "text": "Eu declaro que essa semana será uma semana em que você não perderá energia em batalhas que Deus não pediu pra você lutar."
+    },
+    {
+      "start": 11.0,
+      "end": 19.6,
+      "text": "Eu declaro que essa semana você não vai gastar o seu tempo se defendendo de pessoas que não acreditam naquilo que você carrega."
+    },
+    {
+      "start": 19.72,
+      "end": 24.32,
+      "text": "Eu declaro que essa semana você vai gastar cada segundo..."
+    },
+    {
+      "start": 25.113,
+      "end": 29.675,
+      "text": "Construindo o propósito que Deus chamou você para construir"
+    },
+    {
+      "start": 29.675,
+      "end": 33.275,
+      "text": "E se vozes altas gritarem que não é pra você"
+    },
+    {
+      "start": 33.275,
+      "end": 36.455,
+      "text": "Que você não vai conseguir, que você não vai terminar"
+    },
+    {
+      "start": 36.455,
+      "end": 40.095,
+      "text": "E que não haverá sucesso na jornada que você está caminhando"
+    },
+    {
+      "start": 40.095,
+      "end": 43.075,
+      "text": "Lembre-se, você não está na jornada porque queria"
+    },
+    {
+      "start": 43.075,
+      "end": 46.095,
+      "text": "Você não está nessa construção porque desejou"
+    },
+    {
+      "start": 46.325,
+      "end": 49.165,
+      "text": "Mas porque Deus te chamou pra este lugar"
+    },
+    {
+      "start": 49.165,
+      "end": 54.905,
+      "text": "E aquele que te chamou é responsável para que você chegue até o final"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.4,
+      -16.4
+    ],
+    "mix_db": -16.4,
+    "used": "mix",
+    "noise_db": -17.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 6
+  },
+  "timing": {
+    "audio_s": 0.49,
+    "whisper_s": 8.13,
+    "total_s": 8.62
+  },
+  "voz_s": 52.9
+}

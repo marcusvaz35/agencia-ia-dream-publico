@@ -1,0 +1,274 @@
+[
+ {
+  "bloco": "gancho-melhor-ou-mais-conhecido",
+  "fonte": "F766",
+  "fonte_ini": 2.133,
+  "fonte_fim": 4.533,
+  "saida_ini": 0.0,
+  "zoom": 1.421
+ },
+ {
+  "bloco": "gancho-melhor-ou-mais-conhecido",
+  "fonte": "F766",
+  "fonte_ini": 4.633,
+  "fonte_fim": 5.467,
+  "saida_ini": 2.4,
+  "zoom": 1.421
+ },
+ {
+  "bloco": "mais-conhecido-sempre",
+  "fonte": "F766",
+  "fonte_ini": 7.4,
+  "fonte_fim": 8.067,
+  "saida_ini": 3.233,
+  "zoom": 1.471
+ },
+ {
+  "bloco": "mais-conhecido-sempre",
+  "fonte": "F766",
+  "fonte_ini": 9.733,
+  "fonte_fim": 10.867,
+  "saida_ini": 3.9,
+  "zoom": 1.471
+ },
+ {
+  "bloco": "mais-conhecido-sempre",
+  "fonte": "F766",
+  "fonte_ini": 11.167,
+  "fonte_fim": 11.867,
+  "saida_ini": 5.033,
+  "zoom": 1.471
+ },
+ {
+  "bloco": "vence-do-melhor",
+  "fonte": "F766",
+  "fonte_ini": 11.9,
+  "fonte_fim": 12.933,
+  "saida_ini": 5.733,
+  "zoom": 1.339
+ },
+ {
+  "bloco": "vence-do-melhor",
+  "fonte": "F766",
+  "fonte_ini": 13.5,
+  "fonte_fim": 15.4,
+  "saida_ini": 6.767,
+  "zoom": 1.339
+ },
+ {
+  "bloco": "vence-do-melhor",
+  "fonte": "F766",
+  "fonte_ini": 15.967,
+  "fonte_fim": 17.933,
+  "saida_ini": 8.667,
+  "zoom": 1.339
+ },
+ {
+  "bloco": "vence-do-melhor",
+  "fonte": "F766",
+  "fonte_ini": 18.067,
+  "fonte_fim": 19.867,
+  "saida_ini": 10.633,
+  "zoom": 1.339
+ },
+ {
+  "bloco": "vence-do-melhor",
+  "fonte": "F766",
+  "fonte_ini": 20.167,
+  "fonte_fim": 21.767,
+  "saida_ini": 12.433,
+  "zoom": 1.339
+ },
+ {
+  "bloco": "ja-tenho-marca-registrada",
+  "fonte": "F766",
+  "fonte_ini": 72.467,
+  "fonte_fim": 75.133,
+  "saida_ini": 14.033,
+  "zoom": 1.129
+ },
+ {
+  "bloco": "amigo-embalagem",
+  "fonte": "F766",
+  "fonte_ini": 118.5,
+  "fonte_fim": 118.9,
+  "saida_ini": 16.7,
+  "zoom": 1.077
+ },
+ {
+  "bloco": "amigo-embalagem",
+  "fonte": "F766",
+  "fonte_ini": 119.867,
+  "fonte_fim": 123.433,
+  "saida_ini": 17.1,
+  "zoom": 1.077
+ },
+ {
+  "bloco": "oficial-de-justica",
+  "fonte": "F766",
+  "fonte_ini": 160.0,
+  "fonte_fim": 161.2,
+  "saida_ini": 20.667,
+  "zoom": 1.067
+ },
+ {
+  "bloco": "oficial-de-justica",
+  "fonte": "F766",
+  "fonte_ini": 161.233,
+  "fonte_fim": 161.833,
+  "saida_ini": 21.867,
+  "zoom": 1.067
+ },
+ {
+  "bloco": "oficial-de-justica",
+  "fonte": "F766",
+  "fonte_ini": 162.5,
+  "fonte_fim": 163.2,
+  "saida_ini": 22.467,
+  "zoom": 1.067
+ },
+ {
+  "bloco": "oficial-de-justica",
+  "fonte": "F766",
+  "fonte_ini": 163.967,
+  "fonte_fim": 164.9,
+  "saida_ini": 23.167,
+  "zoom": 1.067
+ },
+ {
+  "bloco": "oficial-de-justica",
+  "fonte": "F766",
+  "fonte_ini": 165.067,
+  "fonte_fim": 171.767,
+  "saida_ini": 24.1,
+  "zoom": 1.067
+ },
+ {
+  "bloco": "concorrente-processou",
+  "fonte": "F766",
+  "fonte_ini": 175.433,
+  "fonte_fim": 176.7,
+  "saida_ini": 30.8,
+  "zoom": 1.076
+ },
+ {
+  "bloco": "concorrente-processou",
+  "fonte": "F766",
+  "fonte_ini": 177.0,
+  "fonte_fim": 178.233,
+  "saida_ini": 32.067,
+  "zoom": 1.076
+ },
+ {
+  "bloco": "concorrente-processou",
+  "fonte": "F766",
+  "fonte_ini": 178.7,
+  "fonte_fim": 183.8,
+  "saida_ini": 33.3,
+  "zoom": 1.076
+ },
+ {
+  "bloco": "45-classes-franquia",
+  "fonte": "F766",
+  "fonte_ini": 90.133,
+  "fonte_fim": 91.733,
+  "saida_ini": 38.4,
+  "zoom": 1.153
+ },
+ {
+  "bloco": "45-classes-franquia",
+  "fonte": "F766",
+  "fonte_ini": 91.833,
+  "fonte_fim": 94.0,
+  "saida_ini": 40.0,
+  "zoom": 1.153
+ },
+ {
+  "bloco": "45-classes-franquia",
+  "fonte": "F766",
+  "fonte_ini": 95.333,
+  "fonte_fim": 98.867,
+  "saida_ini": 42.167,
+  "zoom": 1.153
+ },
+ {
+  "bloco": "45-classes-franquia",
+  "fonte": "F766",
+  "fonte_ini": 99.133,
+  "fonte_fim": 101.6,
+  "saida_ini": 45.7,
+  "zoom": 1.153
+ },
+ {
+  "bloco": "45-classes-franquia",
+  "fonte": "F766",
+  "fonte_ini": 101.6,
+  "fonte_fim": 104.267,
+  "saida_ini": 48.167,
+  "zoom": 1.153
+ },
+ {
+  "bloco": "45-classes-franquia",
+  "fonte": "F766",
+  "fonte_ini": 104.633,
+  "fonte_fim": 105.467,
+  "saida_ini": 50.833,
+  "zoom": 1.153
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 185.667,
+  "fonte_fim": 186.133,
+  "saida_ini": 51.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 186.567,
+  "fonte_fim": 187.433,
+  "saida_ini": 52.133,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 187.767,
+  "fonte_fim": 188.4,
+  "saida_ini": 53.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 188.467,
+  "fonte_fim": 192.0,
+  "saida_ini": 53.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 192.433,
+  "fonte_fim": 193.867,
+  "saida_ini": 57.167,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 194.5,
+  "fonte_fim": 197.2,
+  "saida_ini": 58.6,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voces-investem",
+  "fonte": "F766",
+  "fonte_ini": 197.467,
+  "fonte_fim": 198.467,
+  "saida_ini": 61.3,
+  "zoom": 1.0
+ }
+]

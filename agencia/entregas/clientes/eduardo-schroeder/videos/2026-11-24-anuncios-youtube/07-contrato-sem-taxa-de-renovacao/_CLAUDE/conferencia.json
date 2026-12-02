@@ -1,0 +1,329 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/07-contrato-sem-taxa-de-renovacao/Renders/contrato-sem-taxa-de-renovacao_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:15:13",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [],
+  "sem_aviso": []
+ },
+ "corte": {
+  "manual_sig": "917ddc6156f76eea",
+  "respiros_fechados": 15,
+  "respiros_sobrando": [
+   [
+    10.86,
+    11.18
+   ],
+   [
+    21.01,
+    21.36
+   ]
+  ],
+  "avisos_onda": [
+   "aviso: f00 ('mas eu não te cobro nada para renovar, d'): o começo em 961.28 s está em cima de fala; pode cortar palavra",
+   "aviso: f01 ('Ele prevê também que o contrato é de cin'): o fim em 960.37 s está em cima de fala; pode cortar palavra",
+   "aviso: f02 ('imagina só, a sua loja, ela vai atender '): o começo em 927.33 s está em cima de fala; pode cortar palavra",
+   "aviso: f05 ('Não tem jeito, sua unidade não consegue '): o começo em 946.70 s está em cima de fala; pode cortar palavra",
+   "aviso: f07 ('O franqueado empresário sabe de onde ele'): o fim em 404.84 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('A gente tem por trás também a distribuiç'): o começo em 418.65 s está em cima de fala; pode cortar palavra",
+   "aviso: f09 ('Então, o contrato, na realidade, ele é u'): o fim em 975.06 s está em cima de fala; pode cortar palavra",
+   "aviso: f02 ('imagina só, a sua loja, ela vai atender '): o fim estava colado na palavra seguinte; parou no vale entre as duas em 930.05 s (17 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo",
+   "aviso: f04 ('Só que sua cidade tem 100 mil, o que eu '): o fim está colado na palavra seguinte e não há vale entre as duas (só 3 dB): ficou em 944.91 s, no ponto mais baixo, e pode levar o começo da palavra seguinte. Use outra tomada, ou termine o trecho uma palavra depois",
+   "aviso: f06 ('você consegue ir lá e visitar no centro '): o fim está colado na palavra seguinte e não há vale entre as duas (só 5 dB): ficou em 397.96 s, no ponto mais baixo, e pode levar o começo da palavra seguinte. Use outra tomada, ou termine o trecho uma palavra depois"
+  ],
+  "fala_baixa_recuperada": [
+   {
+    "fala": "f00",
+    "de": 965.08,
+    "ate": 965.453,
+    "ganho_db": 12.0
+   },
+   {
+    "fala": "f03",
+    "de": 935.15,
+    "ate": 935.361,
+    "ganho_db": 12.0
+   },
+   {
+    "fala": "f05",
+    "de": 957.95,
+    "ate": 958.081,
+    "ganho_db": 12.0
+   },
+   {
+    "fala": "f09",
+    "de": 966.471,
+    "ate": 966.6,
+    "ganho_db": 12.0
+   }
+  ],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 49.13,
+  "trechos": 23
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 4.13,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 4.13,
+   "ate": 6.53,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 6.53,
+   "ate": 9.07,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 9.07,
+   "ate": 11.17,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 11.17,
+   "ate": 24.6,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 24.6,
+   "ate": 32.43,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 32.43,
+   "ate": 35.57,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 35.57,
+   "ate": 41.53,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  },
+  {
+   "de": 41.53,
+   "ate": 49.13,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false
+  }
+ ],
+ "som": {
+  "ganho_db": 7.6,
+  "tipo_normalizacao": "dynamic",
+  "entrada_lufs": -21.6,
+  "saida_lufs": -14.0,
+  "saida_pico": -1.6,
+  "nivel_voz_dbfs": -19.0,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 0.697,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-16",
+    "arquivo": "pack-16.wav",
+    "ganho_db": -24.9,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 0.53
+   },
+   {
+    "tipo": "cartao",
+    "t": 49.13333333333333,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-35",
+    "arquivo": "pack-35.wav",
+    "ganho_db": -21.7,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 0.88
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/07-contrato-sem-taxa-de-renovacao/editavel",
+  "arquivos": [
+   "contrato-sem-taxa-de-renovacao_v01.srt",
+   "contrato-sem-taxa-de-renovacao_v01.xml",
+   "contrato-sem-taxa-de-renovacao_v01_artes.mov",
+   "contrato-sem-taxa-de-renovacao_v01_corte-limpo.mp4",
+   "contrato-sem-taxa-de-renovacao_v01_efeitos.wav",
+   "contrato-sem-taxa-de-renovacao_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1564,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "contrato-sem-taxa-de-renovacao_v01_corte-limpo.mp4",
+     "quadros": 1564
+    },
+    "file-artes": {
+     "arquivo": "contrato-sem-taxa-de-renovacao_v01_artes.mov",
+     "quadros": 1564
+    },
+    "file-voz": {
+     "arquivo": "contrato-sem-taxa-de-renovacao_v01_voz.wav",
+     "quadros": 1564
+    },
+    "file-efeitos": {
+     "arquivo": "contrato-sem-taxa-de-renovacao_v01_efeitos.wav",
+     "quadros": 1564
+    }
+   }
+  },
+  "tamanho_mb": 92.3
+ },
+ "medidas": {
+  "formato": "1080x1920 30/1 bt709/None",
+  "duracao": 52.13,
+  "tamanho_mb": 16.6,
+  "lufs": -14.0,
+  "pico_dbtp": -1.6
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · contrato-sem-taxa-de-renovacao_v01.mp4 · 52.1 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -1.6 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/07-contrato-sem-taxa-de-renovacao/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1564 quadros (54 s)\n  lidos 400 de 1564 quadros (68 s)\n  lidos 600 de 1564 quadros (83 s)\n  lidos 800 de 1564 quadros (109 s)\n  lidos 1000 de 1564 quadros (130 s)\n  lidos 1200 de 1564 quadros (145 s)\n  lidos 1400 de 1564 quadros (170 s)\n  lidos 1564 de 1564 quadros (191 s)\nconferir_dados: 1564 quadros lidos (todos os quadros) de contrato-sem-taxa-de-renovacao_v01.mp4, 00:00.00 a 00:52.13, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/07-contrato-sem-taxa-de-renovacao/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "mas eu não te cobro nada para renovar, desde que você esteja em dia com as obrigações do contrato. Ele prevê também que o contrato é de 5 anos. Imagina só, a sua loja, ela vai atender ali, ela vai estar atendendo 2 mil clientes, mais ou menos. Só que sua cidade tem 100 mil. O que eu faço com os outros 91? Não tem jeito. Sua unidade não consegue atender mais do que isso, então precisa ter mais unidades. Ah, Eduardo, mas eu gostaria. Você pode adquirir. Então o contrato, ele prevê isso, que a gente pode colocar mais unidades. Então você consegue ir lá e visitar no centro de distribuição, onde saem todos os produtos. Aí para a sua loja, nós é que produzir. O franqueado empresário sabe de onde ele está comprando. A gente tem por trás também a distribuição que garante para ele qualidade, preço, prazo. Então o contrato, na realidade, ele é uma proteção para o modelo de negócio.",
+  "igual_pct": 96.4,
+  "diferencas": [
+   "aqui → —",
+   "98 → 91",
+   "— → então",
+   "o café que você leva → —",
+   "— → a",
+   "produzimos → produzir"
+  ],
+  "por_trecho": [
+   {
+    "fala": 0,
+    "roteiro": "mas eu não te cobro nada para renovar, desde que você esteja em dia com as obrigações aqui do contrato.",
+    "ouvido": "mas eu não te cobro nada para renovar, desde que você esteja em dia com as obrigações do contrato.",
+    "faltou": [
+     "aqui"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 4,
+    "roteiro": "Só que sua cidade tem 100 mil, o que eu faço com os outros 98?",
+    "ouvido": "Só que sua cidade tem 100 mil. O que eu faço com os outros 98?",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 6,
+    "roteiro": "você consegue ir lá e visitar no centro de distribuição onde saem todos os produtos, o café que você leva aí pra sua loja, nós é que produzimos.",
+    "ouvido": "Então você consegue ir lá e visitar no centro de distribuição, onde saem todos os produtos. O café que você leva aí para a sua loja, nós é que produzimos.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [
+   "fala 0: aqui"
+  ],
+  "muletas_nao_ouvidas": [],
+  "numeros_ditos": [
+   "100",
+   "2",
+   "98"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/07-contrato-sem-taxa-de-renovacao/Renders/contrato-sem-taxa-de-renovacao_v01-leve.mp4",
+  "tamanho_mb": 7.0
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 0.0,
+  "palavras": 0.0,
+  "recorte": 1.2,
+  "base": 0.0,
+  "cenas": 0.0,
+  "render_artes": 0.0,
+  "som": 8.8,
+  "final": 33.8,
+  "texto_no_final": 13.8,
+  "editavel": 0.8,
+  "conferencia": 191.7,
+  "leve (em paralelo)": 192.5,
+  "total": 250.2
+ },
+ "avisos": [
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 0: aqui']"
+ ]
+}

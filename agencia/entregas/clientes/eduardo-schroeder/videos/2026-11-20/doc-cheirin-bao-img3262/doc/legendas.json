@@ -1,0 +1,1611 @@
+[
+ {
+  "tipo": "dest",
+  "de": 0.0,
+  "ate": 2.0,
+  "topo": "Tá chegando muito público",
+  "grande": "americano,",
+  "baixo": "",
+  "t_topo": [
+   0.06,
+   0.25,
+   0.5,
+   0.85
+  ],
+  "t_gr": 1.77,
+  "t_bx": [],
+  "de_v": 0.0,
+  "ate_v": 1.98
+ },
+ {
+  "tipo": "linha",
+  "de": 2.04,
+  "de_v": 1.98,
+  "ate_v": 2.54,
+  "texto": "a gente"
+ },
+ {
+  "tipo": "linha",
+  "de": 2.6,
+  "de_v": 2.54,
+  "ate_v": 2.94,
+  "texto": "focou, falou,"
+ },
+ {
+  "tipo": "dest",
+  "de": 3.0,
+  "ate": 4.3,
+  "topo": "vai ser",
+  "grande": "brasileiro,",
+  "baixo": "brasileiro,",
+  "t_topo": [
+   3.01,
+   3.19
+  ],
+  "t_gr": 3.29,
+  "t_bx": [
+   3.78
+  ],
+  "de_v": 2.94,
+  "ate_v": 4.24
+ },
+ {
+  "tipo": "dest",
+  "de": 4.3,
+  "ate": 6.2,
+  "topo": "e tá enchendo de",
+  "grande": "americano",
+  "baixo": "na loja, né?",
+  "t_topo": [
+   4.32,
+   4.41,
+   4.66,
+   5.0
+  ],
+  "t_gr": 5.36,
+  "t_bx": [
+   5.46,
+   5.57,
+   6.0
+  ],
+  "de_v": 4.24,
+  "ate_v": 6.2
+ },
+ {
+  "tipo": "linha",
+  "de": 6.26,
+  "de_v": 6.2,
+  "ate_v": 7.03,
+  "texto": "Porque as"
+ },
+ {
+  "tipo": "linha",
+  "de": 7.09,
+  "de_v": 7.03,
+  "ate_v": 8.0,
+  "texto": "marcas aqui mais"
+ },
+ {
+  "tipo": "linha",
+  "de": 8.06,
+  "de_v": 8.0,
+  "ate_v": 8.49,
+  "texto": "comuns,"
+ },
+ {
+  "tipo": "dest",
+  "de": 8.55,
+  "ate": 10.57,
+  "topo": "elas não têm um café",
+  "grande": "tão bom",
+  "baixo": "assim.",
+  "t_topo": [
+   8.58,
+   8.89,
+   9.06,
+   9.16,
+   9.36
+  ],
+  "t_gr": 9.77,
+  "t_bx": [
+   10.3
+  ],
+  "de_v": 8.49,
+  "ate_v": 10.51
+ },
+ {
+  "tipo": "dest",
+  "de": 10.57,
+  "ate": 11.74,
+  "topo": "Nós estamos aqui em",
+  "grande": "Ashland,",
+  "baixo": "",
+  "t_topo": [
+   10.63,
+   10.87,
+   11.13,
+   11.2
+  ],
+  "t_gr": 11.3,
+  "t_bx": [],
+  "de_v": 10.51,
+  "ate_v": 11.68
+ },
+ {
+  "tipo": "dest",
+  "de": 11.74,
+  "ate": 12.6,
+  "topo": "na região de",
+  "grande": "Boston,",
+  "baixo": "",
+  "t_topo": [
+   11.74,
+   11.8,
+   11.98
+  ],
+  "t_gr": 12.12,
+  "t_bx": [],
+  "de_v": 11.68,
+  "ate_v": 12.54
+ },
+ {
+  "tipo": "dest",
+  "de": 12.6,
+  "ate": 14.8,
+  "topo": "aqui inaugurando nossa primeira",
+  "grande": "#LOGO",
+  "baixo": "nos Estados Unidos.",
+  "t_topo": [
+   12.6,
+   12.82,
+   12.98,
+   13.24
+  ],
+  "t_gr": 13.59,
+  "t_bx": [
+   13.92,
+   14.12,
+   14.37
+  ],
+  "de_v": 12.54,
+  "ate_v": 14.799999999999999
+ },
+ {
+  "tipo": "linha",
+  "de": 14.86,
+  "de_v": 14.799999999999999,
+  "ate_v": 15.69,
+  "texto": "Olha só a loja,"
+ },
+ {
+  "tipo": "linha",
+  "de": 15.75,
+  "de_v": 15.69,
+  "ate_v": 16.28,
+  "texto": "nós estamos aqui"
+ },
+ {
+  "tipo": "linha",
+  "de": 16.34,
+  "de_v": 16.28,
+  "ate_v": 16.55,
+  "texto": "com uma pessoa"
+ },
+ {
+  "tipo": "linha",
+  "de": 16.61,
+  "de_v": 16.55,
+  "ate_v": 17.89,
+  "texto": "muito especial pra nós,"
+ },
+ {
+  "tipo": "linha",
+  "de": 17.95,
+  "de_v": 17.89,
+  "ate_v": 18.55,
+  "texto": "que é a Anny,"
+ },
+ {
+  "tipo": "linha",
+  "de": 18.61,
+  "de_v": 18.55,
+  "ate_v": 19.59,
+  "texto": "nossa franqueada"
+ },
+ {
+  "tipo": "pill",
+  "de": 19.65,
+  "de_v": 19.59,
+  "ate_v": 20.310000000000002,
+  "texto": "no Brasil."
+ },
+ {
+  "tipo": "pill",
+  "de": 20.37,
+  "de_v": 20.310000000000002,
+  "ate_v": 20.91,
+  "texto": "A Anny é nossa"
+ },
+ {
+  "tipo": "linha",
+  "de": 20.97,
+  "de_v": 20.91,
+  "ate_v": 21.700000000000003,
+  "texto": "franqueada."
+ },
+ {
+  "tipo": "linha",
+  "de": 21.76,
+  "de_v": 21.700000000000003,
+  "ate_v": 22.5,
+  "texto": "de duas lojas"
+ },
+ {
+  "tipo": "pill",
+  "de": 22.56,
+  "de_v": 22.5,
+  "ate_v": 23.470000000000002,
+  "texto": "em Belo Horizonte,"
+ },
+ {
+  "tipo": "pill",
+  "de": 23.53,
+  "de_v": 23.470000000000002,
+  "ate_v": 24.53,
+  "texto": "que é do Lourdes"
+ },
+ {
+  "tipo": "pill",
+  "de": 24.59,
+  "de_v": 24.53,
+  "ate_v": 25.3,
+  "texto": "e do Shopping"
+ },
+ {
+  "tipo": "pill",
+  "de": 25.36,
+  "de_v": 25.3,
+  "ate_v": 26.0,
+  "texto": "da Cidade."
+ },
+ {
+  "tipo": "linha",
+  "de": 26.06,
+  "de_v": 26.0,
+  "ate_v": 26.755000000000003,
+  "texto": "Acertei as duas,"
+ },
+ {
+  "tipo": "linha",
+  "de": 26.815,
+  "de_v": 26.755000000000003,
+  "ate_v": 27.23,
+  "texto": "hein, Anny?"
+ },
+ {
+  "tipo": "linha",
+  "de": 27.29,
+  "de_v": 27.23,
+  "ate_v": 28.14,
+  "texto": "Cabeça, eu sei tudo."
+ },
+ {
+  "tipo": "dest",
+  "de": 28.2,
+  "ate": 30.03,
+  "topo": "Shopping Cidade no",
+  "grande": "centro",
+  "baixo": "de Belo Horizonte.",
+  "t_topo": [
+   28.22,
+   28.49,
+   28.73
+  ],
+  "t_gr": 28.96,
+  "t_bx": [
+   29.21,
+   29.36,
+   29.7
+  ],
+  "de_v": 28.14,
+  "ate_v": 30.03
+ },
+ {
+  "tipo": "linha",
+  "de": 30.09,
+  "de_v": 30.03,
+  "ate_v": 30.42,
+  "texto": "Já há quantos"
+ },
+ {
+  "tipo": "linha",
+  "de": 30.48,
+  "de_v": 30.42,
+  "ate_v": 30.75,
+  "texto": "anos, Anny,"
+ },
+ {
+  "tipo": "linha",
+  "de": 30.81,
+  "de_v": 30.75,
+  "ate_v": 31.15,
+  "texto": "com a gente?"
+ },
+ {
+  "tipo": "linha",
+  "de": 33.89,
+  "de_v": 33.83,
+  "ate_v": 34.335,
+  "texto": "E adivinha o que"
+ },
+ {
+  "tipo": "linha",
+  "de": 34.395,
+  "de_v": 34.335,
+  "ate_v": 34.739999999999995,
+  "texto": "a Anny veio"
+ },
+ {
+  "tipo": "linha",
+  "de": 34.8,
+  "de_v": 34.739999999999995,
+  "ate_v": 35.04,
+  "texto": "fazer aqui?"
+ },
+ {
+  "tipo": "dest",
+  "de": 35.1,
+  "ate": 36.3,
+  "topo": "A Anny veio",
+  "grande": "treinar",
+  "baixo": "",
+  "t_topo": [
+   35.175,
+   35.36,
+   35.375
+  ],
+  "t_gr": 35.56,
+  "t_bx": [],
+  "de_v": 35.04,
+  "ate_v": 36.3
+ },
+ {
+  "tipo": "pill",
+  "de": 36.36,
+  "de_v": 36.3,
+  "ate_v": 37.05,
+  "texto": "a nossa primeira"
+ },
+ {
+  "tipo": "pill",
+  "de": 37.11,
+  "de_v": 37.05,
+  "ate_v": 38.019999999999996,
+  "texto": "loja nos Estados"
+ },
+ {
+  "tipo": "pill",
+  "de": 38.08,
+  "de_v": 38.019999999999996,
+  "ate_v": 38.79,
+  "texto": "Unidos."
+ },
+ {
+  "tipo": "linha",
+  "de": 38.85,
+  "de_v": 38.79,
+  "ate_v": 39.205,
+  "texto": "E é o que"
+ },
+ {
+  "tipo": "linha",
+  "de": 39.265,
+  "de_v": 39.205,
+  "ate_v": 40.11,
+  "texto": "a gente faz, né?"
+ },
+ {
+  "tipo": "dest",
+  "de": 40.17,
+  "ate": 41.53,
+  "topo": "A gente, Cheirin Bão, é uma",
+  "grande": "família,",
+  "baixo": "",
+  "t_topo": [
+   40.185,
+   40.5,
+   40.61,
+   40.8,
+   40.865,
+   40.99
+  ],
+  "t_gr": 41.15,
+  "t_bx": [],
+  "de_v": 40.11,
+  "ate_v": 41.53
+ },
+ {
+  "tipo": "linha",
+  "de": 41.59,
+  "de_v": 41.53,
+  "ate_v": 42.089999999999996,
+  "texto": "então,"
+ },
+ {
+  "tipo": "dest",
+  "de": 42.15,
+  "ate": 44.4,
+  "topo": "por que que a gente buscaria",
+  "grande": "gente de fora?",
+  "baixo": "",
+  "t_topo": [
+   42.18,
+   42.32,
+   42.42,
+   42.465,
+   42.565,
+   42.92
+  ],
+  "t_gr": 43.63,
+  "t_bx": [],
+  "de_v": 42.089999999999996,
+  "ate_v": 44.379999999999995
+ },
+ {
+  "tipo": "linha",
+  "de": 44.44,
+  "de_v": 44.379999999999995,
+  "ate_v": 44.91,
+  "texto": "A gente trouxe"
+ },
+ {
+  "tipo": "linha",
+  "de": 44.97,
+  "de_v": 44.91,
+  "ate_v": 45.285,
+  "texto": "a Anny,"
+ },
+ {
+  "tipo": "linha",
+  "de": 45.345,
+  "de_v": 45.285,
+  "ate_v": 46.105,
+  "texto": "a Anny se dispôs"
+ },
+ {
+  "tipo": "linha",
+  "de": 46.165,
+  "de_v": 46.105,
+  "ate_v": 46.54,
+  "texto": "a vir,"
+ },
+ {
+  "tipo": "dest",
+  "de": 46.6,
+  "ate": 48.9,
+  "topo": "auxiliar nessa",
+  "grande": "inauguração.",
+  "baixo": "",
+  "t_topo": [
+   46.66,
+   47.145
+  ],
+  "t_gr": 47.88,
+  "t_bx": [],
+  "de_v": 46.54,
+  "ate_v": 48.9
+ },
+ {
+  "tipo": "linha",
+  "de": 48.96,
+  "de_v": 48.9,
+  "ate_v": 49.629999999999995,
+  "texto": "Anny, primeiro,"
+ },
+ {
+  "tipo": "linha",
+  "de": 49.69,
+  "de_v": 49.629999999999995,
+  "ate_v": 49.864999999999995,
+  "texto": "qual que foi"
+ },
+ {
+  "tipo": "linha",
+  "de": 49.925,
+  "de_v": 49.864999999999995,
+  "ate_v": 50.69,
+  "texto": "a sensação de ver"
+ },
+ {
+  "tipo": "dest",
+  "de": 50.75,
+  "ate": 53.43,
+  "topo": "a primeira Cheirin Bão inaugurando",
+  "grande": "fora do Brasil?",
+  "baixo": "",
+  "t_topo": [
+   50.805,
+   51.28,
+   51.62,
+   51.89,
+   52.34
+  ],
+  "t_gr": 52.74,
+  "t_bx": [],
+  "de_v": 50.69,
+  "ate_v": 53.73
+ },
+ {
+  "tipo": "dest",
+  "de": 54.1,
+  "ate": 55.63,
+  "topo": "Realmente é um",
+  "grande": "sucesso,",
+  "baixo": "",
+  "t_topo": [
+   54.19,
+   54.59,
+   54.785
+  ],
+  "t_gr": 55.17,
+  "t_bx": [],
+  "de_v": 54.04,
+  "ate_v": 55.89
+ },
+ {
+  "tipo": "linha",
+  "de": 55.95,
+  "de_v": 55.89,
+  "ate_v": 57.05,
+  "texto": "gente, eu tô"
+ },
+ {
+  "tipo": "linha",
+  "de": 57.11,
+  "de_v": 57.05,
+  "ate_v": 57.71,
+  "texto": "encantada, assim,"
+ },
+ {
+  "tipo": "linha",
+  "de": 57.77,
+  "de_v": 57.71,
+  "ate_v": 59.04,
+  "texto": "o maquinário,"
+ },
+ {
+  "tipo": "linha",
+  "de": 59.1,
+  "de_v": 59.04,
+  "ate_v": 59.8,
+  "texto": "tudo,"
+ },
+ {
+  "tipo": "linha",
+  "de": 59.86,
+  "de_v": 59.8,
+  "ate_v": 60.839999999999996,
+  "texto": "muito bacana,"
+ },
+ {
+  "tipo": "dest",
+  "de": 60.9,
+  "ate": 62.03,
+  "topo": "é uma",
+  "grande": "realização,",
+  "baixo": "",
+  "t_topo": [
+   60.98,
+   61.22
+  ],
+  "t_gr": 61.86,
+  "t_bx": [],
+  "de_v": 60.839999999999996,
+  "ate_v": 62.01
+ },
+ {
+  "tipo": "linha",
+  "de": 62.07,
+  "de_v": 62.01,
+  "ate_v": 63.8,
+  "texto": "acho bacana pra marca."
+ },
+ {
+  "tipo": "linha",
+  "de": 63.86,
+  "de_v": 63.8,
+  "ate_v": 65.25,
+  "texto": "Muito importante pra todos"
+ },
+ {
+  "tipo": "linha",
+  "de": 65.31,
+  "de_v": 65.25,
+  "ate_v": 65.57,
+  "texto": "nós."
+ },
+ {
+  "tipo": "linha",
+  "de": 65.63,
+  "de_v": 65.57,
+  "ate_v": 66.035,
+  "texto": "Como que tá sendo"
+ },
+ {
+  "tipo": "linha",
+  "de": 66.095,
+  "de_v": 66.035,
+  "ate_v": 66.955,
+  "texto": "a reação da galera"
+ },
+ {
+  "tipo": "linha",
+  "de": 67.015,
+  "de_v": 66.955,
+  "ate_v": 67.515,
+  "texto": "na hora que prova"
+ },
+ {
+  "tipo": "linha",
+  "de": 67.575,
+  "de_v": 67.515,
+  "ate_v": 67.82,
+  "texto": "os produtos?"
+ },
+ {
+  "tipo": "linha",
+  "de": 67.88,
+  "de_v": 67.82,
+  "ate_v": 68.14,
+  "texto": "Porque a gente fez"
+ },
+ {
+  "tipo": "dest",
+  "de": 68.2,
+  "ate": 69.7,
+  "topo": "um cardápio muito",
+  "grande": "parecido",
+  "baixo": "com o do Brasil.",
+  "t_topo": [
+   68.255,
+   68.36,
+   68.67
+  ],
+  "t_gr": 68.91,
+  "t_bx": [
+   69.32,
+   69.335,
+   69.415,
+   69.5
+  ],
+  "de_v": 68.14,
+  "ate_v": 69.67
+ },
+ {
+  "tipo": "linha",
+  "de": 69.73,
+  "de_v": 69.67,
+  "ate_v": 70.25999999999999,
+  "texto": "a gente"
+ },
+ {
+  "tipo": "linha",
+  "de": 70.32,
+  "de_v": 70.25999999999999,
+  "ate_v": 71.28,
+  "texto": "adaptou pouca coisa, né?"
+ },
+ {
+  "tipo": "linha",
+  "de": 71.34,
+  "de_v": 71.28,
+  "ate_v": 71.91499999999999,
+  "texto": "Nós já fizemos"
+ },
+ {
+  "tipo": "linha",
+  "de": 71.975,
+  "de_v": 71.91499999999999,
+  "ate_v": 73.14999999999999,
+  "texto": "uma pré-inauguração"
+ },
+ {
+  "tipo": "linha",
+  "de": 73.21,
+  "de_v": 73.14999999999999,
+  "ate_v": 73.81,
+  "texto": "aqui, uns dias"
+ },
+ {
+  "tipo": "linha",
+  "de": 73.87,
+  "de_v": 73.81,
+  "ate_v": 74.56,
+  "texto": "atrás e foi, assim,"
+ },
+ {
+  "tipo": "dest",
+  "de": 74.62,
+  "ate": 75.75,
+  "topo": "um sucesso",
+  "grande": "total,",
+  "baixo": "",
+  "t_topo": [
+   74.655,
+   74.8
+  ],
+  "t_gr": 75.61,
+  "t_bx": [],
+  "de_v": 74.56,
+  "ate_v": 75.73
+ },
+ {
+  "tipo": "linha",
+  "de": 75.79,
+  "de_v": 75.73,
+  "ate_v": 76.5,
+  "texto": "o pessoal gosta"
+ },
+ {
+  "tipo": "linha",
+  "de": 76.56,
+  "de_v": 76.5,
+  "ate_v": 77.27,
+  "texto": "muito, e"
+ },
+ {
+  "tipo": "dest",
+  "de": 82.13,
+  "ate": 83.4,
+  "topo": "Eu acho que é muito",
+  "grande": "diferente.",
+  "baixo": "",
+  "t_topo": [
+   82.14,
+   82.215,
+   82.45,
+   82.455,
+   82.535
+  ],
+  "t_gr": 82.97,
+  "t_bx": [],
+  "de_v": 82.07,
+  "ate_v": 83.39999999999999
+ },
+ {
+  "tipo": "linha",
+  "de": 83.46,
+  "de_v": 83.39999999999999,
+  "ate_v": 83.75,
+  "texto": "E o pessoal"
+ },
+ {
+  "tipo": "linha",
+  "de": 83.81,
+  "de_v": 83.75,
+  "ate_v": 84.44,
+  "texto": "tá gostando também,"
+ },
+ {
+  "tipo": "dest",
+  "de": 84.5,
+  "ate": 85.6,
+  "topo": "falando muito do",
+  "grande": "café,",
+  "baixo": "né?",
+  "t_topo": [
+   84.55,
+   84.635,
+   84.86
+  ],
+  "t_gr": 85.28,
+  "t_bx": [
+   85.435
+  ],
+  "de_v": 84.44,
+  "ate_v": 85.6
+ },
+ {
+  "tipo": "linha",
+  "de": 85.66,
+  "de_v": 85.6,
+  "ate_v": 86.07,
+  "texto": "Com"
+ },
+ {
+  "tipo": "linha",
+  "de": 86.13,
+  "de_v": 86.07,
+  "ate_v": 87.11,
+  "texto": "certeza, eu acho"
+ },
+ {
+  "tipo": "linha",
+  "de": 87.17,
+  "de_v": 87.11,
+  "ate_v": 88.11,
+  "texto": "que o sabor"
+ },
+ {
+  "tipo": "linha",
+  "de": 88.17,
+  "de_v": 88.11,
+  "ate_v": 88.92999999999999,
+  "texto": "do café,"
+ },
+ {
+  "tipo": "linha",
+  "de": 88.99,
+  "de_v": 88.92999999999999,
+  "ate_v": 89.61,
+  "texto": "o pessoal, assim,"
+ },
+ {
+  "tipo": "linha",
+  "de": 89.67,
+  "de_v": 89.61,
+  "ate_v": 90.59,
+  "texto": "talvez não tenha"
+ },
+ {
+  "tipo": "linha",
+  "de": 90.65,
+  "de_v": 90.59,
+  "ate_v": 91.64,
+  "texto": "experimentado isso"
+ },
+ {
+  "tipo": "linha",
+  "de": 91.7,
+  "de_v": 91.64,
+  "ate_v": 92.675,
+  "texto": "ainda, e realmente"
+ },
+ {
+  "tipo": "linha",
+  "de": 92.735,
+  "de_v": 92.675,
+  "ate_v": 93.67999999999999,
+  "texto": "os americanos,"
+ },
+ {
+  "tipo": "linha",
+  "de": 93.74,
+  "de_v": 93.67999999999999,
+  "ate_v": 94.34,
+  "texto": "eu acho"
+ },
+ {
+  "tipo": "dest",
+  "de": 94.4,
+  "ate": 95.6,
+  "topo": "eles vão sentir a",
+  "grande": "diferença,",
+  "baixo": "",
+  "t_topo": [
+   94.42,
+   94.435,
+   94.66,
+   94.88
+  ],
+  "t_gr": 94.99,
+  "t_bx": [
+   95.34
+  ],
+  "de_v": 94.34,
+  "ate_v": 95.62
+ },
+ {
+  "tipo": "linha",
+  "de": 95.68,
+  "de_v": 95.62,
+  "ate_v": 96.495,
+  "texto": "não só do sabor,"
+ },
+ {
+  "tipo": "linha",
+  "de": 96.555,
+  "de_v": 96.495,
+  "ate_v": 97.31,
+  "texto": "mas essa história"
+ },
+ {
+  "tipo": "linha",
+  "de": 97.37,
+  "de_v": 97.31,
+  "ate_v": 98.42,
+  "texto": "do atendimento,"
+ },
+ {
+  "tipo": "linha",
+  "de": 98.48,
+  "de_v": 98.42,
+  "ate_v": 98.91499999999999,
+  "texto": "de como que a"
+ },
+ {
+  "tipo": "linha",
+  "de": 98.975,
+  "de_v": 98.91499999999999,
+  "ate_v": 100.56,
+  "texto": "gente chega no cliente,"
+ },
+ {
+  "tipo": "dest",
+  "de": 100.62,
+  "ate": 102.77,
+  "topo": "então realmente hoje veio muito",
+  "grande": "americano,",
+  "baixo": "",
+  "t_topo": [
+   100.66,
+   100.86,
+   101.27,
+   101.61,
+   101.735
+  ],
+  "t_gr": 102.095,
+  "t_bx": [],
+  "de_v": 100.56,
+  "ate_v": 102.74
+ },
+ {
+  "tipo": "dest",
+  "de": 102.8,
+  "ate": 103.9,
+  "topo": "a gente abriu",
+  "grande": "cedinho,",
+  "baixo": "",
+  "t_topo": [
+   102.82,
+   102.895,
+   103.05
+  ],
+  "t_gr": 103.38,
+  "t_bx": [],
+  "de_v": 102.74,
+  "ate_v": 103.87
+ },
+ {
+  "tipo": "linha",
+  "de": 103.93,
+  "de_v": 103.87,
+  "ate_v": 104.67999999999999,
+  "texto": "eles vêm antes"
+ },
+ {
+  "tipo": "linha",
+  "de": 104.74,
+  "de_v": 104.67999999999999,
+  "ate_v": 105.295,
+  "texto": "do trabalho,"
+ },
+ {
+  "tipo": "linha",
+  "de": 105.355,
+  "de_v": 105.295,
+  "ate_v": 106.24,
+  "texto": "isso é muito legal,"
+ },
+ {
+  "tipo": "dest",
+  "de": 106.3,
+  "ate": 107.15,
+  "topo": "",
+  "grande": "7 da manhã.",
+  "baixo": "",
+  "t_topo": [],
+  "t_gr": 106.415,
+  "t_bx": [],
+  "de_v": 106.24,
+  "ate_v": 107.14999999999999
+ },
+ {
+  "tipo": "linha",
+  "de": 107.21,
+  "de_v": 107.14999999999999,
+  "ate_v": 108.28,
+  "texto": "Diferente do Brasil, né?"
+ },
+ {
+  "tipo": "linha",
+  "de": 108.34,
+  "de_v": 108.28,
+  "ate_v": 109.1,
+  "texto": "trazendo um monte"
+ },
+ {
+  "tipo": "linha",
+  "de": 109.16,
+  "de_v": 109.1,
+  "ate_v": 110.37,
+  "texto": "de trabalhador que tá"
+ },
+ {
+  "tipo": "linha",
+  "de": 110.43,
+  "de_v": 110.37,
+  "ate_v": 111.53999999999999,
+  "texto": "passando aqui pra ir,"
+ },
+ {
+  "tipo": "dest",
+  "de": 111.6,
+  "ate": 113.63,
+  "topo": "a gente recebeu muito pedido",
+  "grande": "to go.",
+  "baixo": "",
+  "t_topo": [
+   111.63,
+   111.735,
+   111.96,
+   112.335,
+   112.56
+  ],
+  "t_gr": 113.11,
+  "t_bx": [],
+  "de_v": 111.53999999999999,
+  "ate_v": 113.61
+ },
+ {
+  "tipo": "linha",
+  "de": 113.67,
+  "de_v": 113.61,
+  "ate_v": 114.50999999999999,
+  "texto": "Verdade, porque essa"
+ },
+ {
+  "tipo": "linha",
+  "de": 114.57,
+  "de_v": 114.50999999999999,
+  "ate_v": 115.09,
+  "texto": "é uma característica"
+ },
+ {
+  "tipo": "dest",
+  "de": 115.15,
+  "ate": 116.2,
+  "topo": "muito",
+  "grande": "local,",
+  "baixo": "né?",
+  "t_topo": [
+   115.22
+  ],
+  "t_gr": 115.46,
+  "t_bx": [
+   115.955
+  ],
+  "de_v": 115.09,
+  "ate_v": 116.17999999999999
+ },
+ {
+  "tipo": "linha",
+  "de": 116.24,
+  "de_v": 116.17999999999999,
+  "ate_v": 116.655,
+  "texto": "A gente tem"
+ },
+ {
+  "tipo": "linha",
+  "de": 116.715,
+  "de_v": 116.655,
+  "ate_v": 117.19,
+  "texto": "a área aqui"
+ },
+ {
+  "tipo": "linha",
+  "de": 117.25,
+  "de_v": 117.19,
+  "ate_v": 118.99,
+  "texto": "de atendimento nas mesas, mas"
+ },
+ {
+  "tipo": "dest",
+  "de": 119.05,
+  "ate": 121.43,
+  "topo": "muita gente vai direto no",
+  "grande": "balcão,",
+  "baixo": "já pega e já leva.",
+  "t_topo": [
+   119.12,
+   119.155,
+   119.38,
+   119.58,
+   119.82
+  ],
+  "t_gr": 120.2,
+  "t_bx": [
+   120.535,
+   120.79,
+   121.0,
+   121.08,
+   121.18
+  ],
+  "de_v": 118.99,
+  "ate_v": 121.38
+ },
+ {
+  "tipo": "linha",
+  "de": 121.44,
+  "de_v": 121.38,
+  "ate_v": 123.23,
+  "texto": "Exatamente, muito to go."
+ },
+ {
+  "tipo": "linha",
+  "de": 123.29,
+  "de_v": 123.23,
+  "ate_v": 123.83,
+  "texto": "É uma história"
+ },
+ {
+  "tipo": "linha",
+  "de": 123.89,
+  "de_v": 123.83,
+  "ate_v": 124.59,
+  "texto": "que aqui parece"
+ },
+ {
+  "tipo": "linha",
+  "de": 124.65,
+  "de_v": 124.59,
+  "ate_v": 125.44,
+  "texto": "que a avenida,"
+ },
+ {
+  "tipo": "dest",
+  "de": 125.5,
+  "ate": 127.25,
+  "topo": "ela é muito de",
+  "grande": "passagem.",
+  "baixo": "",
+  "t_topo": [
+   125.55,
+   125.855,
+   125.975,
+   126.21
+  ],
+  "t_gr": 126.46,
+  "t_bx": [],
+  "de_v": 125.44,
+  "ate_v": 127.23
+ },
+ {
+  "tipo": "linha",
+  "de": 127.29,
+  "de_v": 127.23,
+  "ate_v": 127.73,
+  "texto": "então o pessoal"
+ },
+ {
+  "tipo": "linha",
+  "de": 127.79,
+  "de_v": 127.73,
+  "ate_v": 128.85,
+  "texto": "tá parando e tá"
+ },
+ {
+  "tipo": "linha",
+  "de": 128.91,
+  "de_v": 128.85,
+  "ate_v": 129.54,
+  "texto": "passando aqui,"
+ },
+ {
+  "tipo": "dest",
+  "de": 129.6,
+  "ate": 131.95,
+  "topo": "pega um",
+  "grande": "lanchinho",
+  "baixo": "e já vai pro trabalho.",
+  "t_topo": [
+   129.64,
+   129.87
+  ],
+  "t_gr": 130.185,
+  "t_bx": [
+   130.985,
+   131.2,
+   131.35,
+   131.465,
+   131.63
+  ],
+  "de_v": 129.54,
+  "ate_v": 131.91
+ },
+ {
+  "tipo": "linha",
+  "de": 131.97,
+  "de_v": 131.91,
+  "ate_v": 133.01,
+  "texto": "Queria agradecer você"
+ },
+ {
+  "tipo": "linha",
+  "de": 133.07,
+  "de_v": 133.01,
+  "ate_v": 133.44,
+  "texto": "agora,"
+ },
+ {
+  "tipo": "dest",
+  "de": 133.5,
+  "ate": 134.87,
+  "topo": "publicamente, te",
+  "grande": "honrar,",
+  "baixo": "",
+  "t_topo": [
+   133.53,
+   134.17
+  ],
+  "t_gr": 134.56,
+  "t_bx": [],
+  "de_v": 133.44,
+  "ate_v": 134.88
+ },
+ {
+  "tipo": "linha",
+  "de": 134.94,
+  "de_v": 134.88,
+  "ate_v": 135.60999999999999,
+  "texto": "agradecer por você"
+ },
+ {
+  "tipo": "linha",
+  "de": 135.67,
+  "de_v": 135.60999999999999,
+  "ate_v": 136.07,
+  "texto": "ter"
+ },
+ {
+  "tipo": "linha",
+  "de": 136.13,
+  "de_v": 136.07,
+  "ate_v": 136.81,
+  "texto": "disponibilizado o seu"
+ },
+ {
+  "tipo": "linha",
+  "de": 136.87,
+  "de_v": 136.81,
+  "ate_v": 137.19,
+  "texto": "tempo."
+ },
+ {
+  "tipo": "linha",
+  "de": 137.25,
+  "de_v": 137.19,
+  "ate_v": 137.70499999999998,
+  "texto": "você deixou suas"
+ },
+ {
+  "tipo": "linha",
+  "de": 137.765,
+  "de_v": 137.70499999999998,
+  "ate_v": 138.42,
+  "texto": "lojas no Brasil"
+ },
+ {
+  "tipo": "linha",
+  "de": 138.48,
+  "de_v": 138.42,
+  "ate_v": 139.67,
+  "texto": "e estar esses"
+ },
+ {
+  "tipo": "linha",
+  "de": 139.73,
+  "de_v": 139.67,
+  "ate_v": 140.23,
+  "texto": "dias todos aqui"
+ },
+ {
+  "tipo": "linha",
+  "de": 140.29,
+  "de_v": 140.23,
+  "ate_v": 140.49,
+  "texto": "com a gente."
+ },
+ {
+  "tipo": "dest",
+  "de": 140.55,
+  "ate": 142.26,
+  "topo": "E eu que agradeço a",
+  "grande": "oportunidade,",
+  "baixo": "",
+  "t_topo": [
+   140.57,
+   140.665,
+   140.85,
+   141.02,
+   141.325
+  ],
+  "t_gr": 141.49,
+  "t_bx": [],
+  "de_v": 140.49,
+  "ate_v": 142.23
+ },
+ {
+  "tipo": "linha",
+  "de": 142.29,
+  "de_v": 142.23,
+  "ate_v": 142.69,
+  "texto": "porque eu acho"
+ },
+ {
+  "tipo": "linha",
+  "de": 142.75,
+  "de_v": 142.69,
+  "ate_v": 143.04,
+  "texto": "que a gente"
+ },
+ {
+  "tipo": "linha",
+  "de": 143.1,
+  "de_v": 143.04,
+  "ate_v": 143.91,
+  "texto": "todo dia tem"
+ },
+ {
+  "tipo": "linha",
+  "de": 143.97,
+  "de_v": 143.91,
+  "ate_v": 144.69,
+  "texto": "chance de aprender"
+ },
+ {
+  "tipo": "linha",
+  "de": 144.75,
+  "de_v": 144.69,
+  "ate_v": 145.59,
+  "texto": "coisas novas."
+ },
+ {
+  "tipo": "linha",
+  "de": 145.65,
+  "de_v": 145.59,
+  "ate_v": 146.31,
+  "texto": "E estar aqui,"
+ },
+ {
+  "tipo": "linha",
+  "de": 146.37,
+  "de_v": 146.31,
+  "ate_v": 147.425,
+  "texto": "no aperto,"
+ },
+ {
+  "tipo": "linha",
+  "de": 147.485,
+  "de_v": 147.425,
+  "ate_v": 148.54,
+  "texto": "né, e inaugurando"
+ },
+ {
+  "tipo": "linha",
+  "de": 148.6,
+  "de_v": 148.54,
+  "ate_v": 149.17,
+  "texto": "uma nova loja,"
+ },
+ {
+  "tipo": "linha",
+  "de": 149.23,
+  "de_v": 149.17,
+  "ate_v": 149.625,
+  "texto": "que eu já passei"
+ },
+ {
+  "tipo": "linha",
+  "de": 149.685,
+  "de_v": 149.625,
+  "ate_v": 150.27,
+  "texto": "isso por duas"
+ },
+ {
+  "tipo": "linha",
+  "de": 150.33,
+  "de_v": 150.27,
+  "ate_v": 150.74,
+  "texto": "vezes,"
+ },
+ {
+  "tipo": "dest",
+  "de": 150.8,
+  "ate": 152.35,
+  "topo": "é realmente sempre um",
+  "grande": "desafio,",
+  "baixo": "",
+  "t_topo": [
+   150.84,
+   151.08,
+   151.39,
+   151.66
+  ],
+  "t_gr": 151.81,
+  "t_bx": [],
+  "de_v": 150.74,
+  "ate_v": 152.29
+ },
+ {
+  "tipo": "dest",
+  "de": 152.35,
+  "ate": 154.1,
+  "topo": "mas a gente",
+  "grande": "aprende",
+  "baixo": "muito,",
+  "t_topo": [
+   152.39,
+   152.82,
+   152.925
+  ],
+  "t_gr": 153.25,
+  "t_bx": [
+   153.525
+  ],
+  "de_v": 152.29,
+  "ate_v": 154.16
+ },
+ {
+  "tipo": "linha",
+  "de": 154.22,
+  "de_v": 154.16,
+  "ate_v": 155.39,
+  "texto": "é muito gostoso,"
+ },
+ {
+  "tipo": "linha",
+  "de": 155.45,
+  "de_v": 155.39,
+  "ate_v": 156.59,
+  "texto": "eu tive contato"
+ },
+ {
+  "tipo": "linha",
+  "de": 156.65,
+  "de_v": 156.59,
+  "ate_v": 157.49,
+  "texto": "com pessoas,"
+ },
+ {
+  "tipo": "linha",
+  "de": 157.55,
+  "de_v": 157.49,
+  "ate_v": 157.85999999999999,
+  "texto": "assim,"
+ },
+ {
+  "tipo": "linha",
+  "de": 157.92,
+  "de_v": 157.85999999999999,
+  "ate_v": 158.84,
+  "texto": "diferentes, que eu já tô"
+ },
+ {
+  "tipo": "pill",
+  "de": 158.9,
+  "de_v": 158.84,
+  "ate_v": 159.76,
+  "texto": "levando pro Brasil,"
+ },
+ {
+  "tipo": "pill",
+  "de": 159.82,
+  "de_v": 159.76,
+  "ate_v": 160.14,
+  "texto": "eu acho que"
+ },
+ {
+  "tipo": "dest",
+  "de": 160.2,
+  "ate": 162.03,
+  "topo": "sempre a gente tem oportunidade de",
+  "grande": "crescer,",
+  "baixo": "",
+  "t_topo": [
+   160.27,
+   160.43,
+   160.545,
+   160.79,
+   160.96,
+   161.445
+  ],
+  "t_gr": 161.63,
+  "t_bx": [],
+  "de_v": 160.14,
+  "ate_v": 161.99
+ },
+ {
+  "tipo": "linha",
+  "de": 162.05,
+  "de_v": 161.99,
+  "ate_v": 162.69,
+  "texto": "eu já vi"
+ },
+ {
+  "tipo": "linha",
+  "de": 162.75,
+  "de_v": 162.69,
+  "ate_v": 163.39,
+  "texto": "algumas coisas que eu"
+ },
+ {
+  "tipo": "linha",
+  "de": 163.45,
+  "de_v": 163.39,
+  "ate_v": 164.32999999999998,
+  "texto": "já vou implantar"
+ },
+ {
+  "tipo": "linha",
+  "de": 164.39,
+  "de_v": 164.32999999999998,
+  "ate_v": 164.665,
+  "texto": "aqui na minha"
+ },
+ {
+  "tipo": "linha",
+  "de": 164.725,
+  "de_v": 164.665,
+  "ate_v": 165.10999999999999,
+  "texto": "loja,"
+ },
+ {
+  "tipo": "dest",
+  "de": 165.17,
+  "ate": 165.73,
+  "topo": "",
+  "grande": "Fantástico,",
+  "baixo": "",
+  "t_topo": [],
+  "t_gr": 165.41,
+  "t_bx": [],
+  "de_v": 165.10999999999999,
+  "ate_v": 165.73
+ },
+ {
+  "tipo": "linha",
+  "de": 165.79,
+  "de_v": 165.73,
+  "ate_v": 166.71,
+  "texto": "é uma delícia,"
+ },
+ {
+  "tipo": "linha",
+  "de": 166.77,
+  "de_v": 166.71,
+  "ate_v": 167.4,
+  "texto": "muito obrigada pela"
+ },
+ {
+  "tipo": "linha",
+  "de": 167.46,
+  "de_v": 167.4,
+  "ate_v": 168.25,
+  "texto": "oportunidade também."
+ },
+ {
+  "tipo": "linha",
+  "de": 168.31,
+  "de_v": 168.25,
+  "ate_v": 169.31,
+  "texto": "A gente que agradece, né?"
+ },
+ {
+  "tipo": "dest",
+  "de": 169.37,
+  "ate": 170.5,
+  "topo": "Tamo junto, galera,",
+  "grande": "vambora!",
+  "baixo": "",
+  "t_topo": [
+   169.38,
+   169.56,
+   169.76
+  ],
+  "t_gr": 170.105,
+  "t_bx": [],
+  "de_v": 169.31,
+  "ate_v": 170.5
+ }
+]

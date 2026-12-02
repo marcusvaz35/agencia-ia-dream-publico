@@ -1,0 +1,63 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-05-nao-livramento/react-nao-livramento_v02.mp4",
+ "gancho": {
+  "id": "G46",
+  "ini": 120.92,
+  "fim": 124.0,
+  "texto": "Esse foi o vídeo que mais me fez pensar nos últimos dias."
+ },
+ "gancho_pedacos": [
+  [
+   120.85,
+   124.22
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   2.28
+  ],
+  [
+   2.61,
+   5.47
+  ],
+  [
+   6.01,
+   10.28
+  ],
+  [
+   10.96,
+   14.84
+  ],
+  [
+   14.9,
+   17.58
+  ],
+  [
+   18.25,
+   21.02
+  ],
+  [
+   21.77,
+   33.87
+  ],
+  [
+   34.18,
+   38.47
+  ]
+ ],
+ "split_dur": 35.13,
+ "reacao_partes": [
+  [
+   0,
+   35.33
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 42.67
+}

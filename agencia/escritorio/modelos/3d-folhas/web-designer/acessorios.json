@@ -1,0 +1,48 @@
+{
+  "_ajuda": "web-designer: óculos redondos de aro fino (px de entradas/frente_hd.png, grade). Gorro vermelho, câmera e bolsa vêm da forma/textura.",
+  "oculos": {
+    "lentes": [
+      [
+        455,
+        158,
+        514,
+        211
+      ],
+      [
+        528,
+        158,
+        582,
+        212
+      ]
+    ],
+    "espessura": 3.0,
+    "raio": 26,
+    "ponte": [
+      179,
+      184
+    ],
+    "hastes_x": [
+      447,
+      590
+    ],
+    "hastes_y": [
+      176,
+      181
+    ],
+    "estilo": "tubo",
+    "raio_tubo_m": 0.0019,
+    "raio_haste_m": 0.0013,
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.005,
+    "cor": [
+      0.03,
+      0.02,
+      0.018
+    ],
+    "rugosidade": 0.45
+  },
+  "close_frente": false,
+  "_close_frente": "o close 'rosto_neutro' da folha dela está piscando: usa a frente da folha",
+  "detectar_abas": false,
+  "_detectar_abas": "sem aba (gorro): a detecção pegava cachos na testa"
+}

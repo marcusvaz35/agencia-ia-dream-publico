@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "sources": {
+    "IMG_3281-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/brutos/IMG_3281-sdr.mp4"
+  },
+  "output": {
+    "format": "vertical",
+    "width": 1080,
+    "height": 1920
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r001",
+      "source": "IMG_3281-sdr",
+      "start": 130.44,
+      "end": 136.66,
+      "beat": "GANCHO",
+      "quote": "Cheirin Bão, é isso mesmo, uma marca que já está presente em mais de 300 cidades acaba de aterrissar aonde? Aqui nos Estados Unidos.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r002",
+      "source": "IMG_3281-sdr",
+      "start": 136.76,
+      "end": 138.02,
+      "beat": "GANCHO",
+      "quote": "Cheirin Bão, é isso mesmo, uma marca que já está presente em mais de 300 cidades acaba de aterrissar aonde? Aqui nos Estados Unidos.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r003",
+      "source": "IMG_3281-sdr",
+      "start": 19.95,
+      "end": 21.47,
+      "beat": "PROVA",
+      "quote": "em Ashland, numa região de Boston.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r004",
+      "source": "IMG_3281-sdr",
+      "start": 21.69,
+      "end": 22.44,
+      "beat": "PROVA",
+      "quote": "em Ashland, numa região de Boston.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r005",
+      "source": "IMG_3281-sdr",
+      "start": 138.66,
+      "end": 141.53,
+      "beat": "PROVA",
+      "quote": "E a gente começa a nossa expansão aqui agora com muita força.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r006",
+      "source": "IMG_3281-sdr",
+      "start": 141.85,
+      "end": 142.73,
+      "beat": "PROVA",
+      "quote": "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r007",
+      "source": "IMG_3281-sdr",
+      "start": 142.8,
+      "end": 146.46,
+      "beat": "PROVA",
+      "quote": "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r008",
+      "source": "IMG_3281-sdr",
+      "start": 146.7,
+      "end": 147.93,
+      "beat": "PROVA",
+      "quote": "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r009",
+      "source": "IMG_3281-sdr",
+      "start": 148.1,
+      "end": 148.66,
+      "beat": "PROVA",
+      "quote": "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r010",
+      "source": "IMG_3281-sdr",
+      "start": 148.77,
+      "end": 150.33,
+      "beat": "PROVA",
+      "quote": "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r011",
+      "source": "IMG_3281-sdr",
+      "start": 150.34,
+      "end": 150.53,
+      "beat": "OFERTA",
+      "quote": "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r012",
+      "source": "IMG_3281-sdr",
+      "start": 150.65,
+      "end": 153.33,
+      "beat": "OFERTA",
+      "quote": "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r013",
+      "source": "IMG_3281-sdr",
+      "start": 153.71,
+      "end": 160.84,
+      "beat": "OFERTA",
+      "quote": "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r014",
+      "source": "IMG_3281-sdr",
+      "start": 161.12,
+      "end": 162.35,
+      "beat": "OFERTA",
+      "quote": "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r015",
+      "source": "IMG_3281-sdr",
+      "start": 162.56,
+      "end": 167.9,
+      "beat": "OFERTA",
+      "quote": "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r016",
+      "source": "IMG_3281-sdr",
+      "start": 168.91,
+      "end": 169.39,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r017",
+      "source": "IMG_3281-sdr",
+      "start": 169.62,
+      "end": 170.39,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r018",
+      "source": "IMG_3281-sdr",
+      "start": 170.55,
+      "end": 171.12,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r019",
+      "source": "IMG_3281-sdr",
+      "start": 171.22,
+      "end": 171.75,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r020",
+      "source": "IMG_3281-sdr",
+      "start": 171.85,
+      "end": 172.29,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r021",
+      "source": "IMG_3281-sdr",
+      "start": 172.42,
+      "end": 173.29,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r022",
+      "source": "IMG_3281-sdr",
+      "start": 173.38,
+      "end": 176.42,
+      "beat": "CTA",
+      "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    }
+  ]
+}

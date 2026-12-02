@@ -1,0 +1,779 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-27-perdoar-nao-e-conviver.mp4",
+  "source_sig": "51222072:1794748659450000000",
+  "stem": "16h-2026-11-27-perdoar-nao-e-conviver",
+  "duration": 33.1,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Perdoar",
+      "start": 0.0,
+      "end": 0.42,
+      "prob": 0.992
+    },
+    {
+      "text": "não",
+      "start": 0.42,
+      "end": 0.54,
+      "prob": 1.0
+    },
+    {
+      "text": "significa",
+      "start": 0.54,
+      "end": 0.88,
+      "prob": 1.0
+    },
+    {
+      "text": "conviver,",
+      "start": 0.88,
+      "end": 1.34,
+      "prob": 1.0
+    },
+    {
+      "text": "principalmente",
+      "start": 1.48,
+      "end": 1.88,
+      "prob": 1.0
+    },
+    {
+      "text": "quando",
+      "start": 1.88,
+      "end": 2.28,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 2.28,
+      "end": 2.56,
+      "prob": 1.0
+    },
+    {
+      "text": "convivência",
+      "start": 2.56,
+      "end": 3.32,
+      "prob": 1.0
+    },
+    {
+      "text": "abre",
+      "start": 3.32,
+      "end": 3.68,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 3.68,
+      "end": 3.8,
+      "prob": 1.0
+    },
+    {
+      "text": "ferida",
+      "start": 3.8,
+      "end": 4.06,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 4.06,
+      "end": 4.22,
+      "prob": 1.0
+    },
+    {
+      "text": "novo.",
+      "start": 4.22,
+      "end": 4.43,
+      "prob": 1.0
+    },
+    {
+      "text": "Se",
+      "start": 4.758,
+      "end": 4.9,
+      "prob": 1.0
+    },
+    {
+      "text": "conviver",
+      "start": 4.9,
+      "end": 5.5,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 5.5,
+      "end": 5.7,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 5.7,
+      "end": 5.8,
+      "prob": 1.0
+    },
+    {
+      "text": "risco",
+      "start": 5.8,
+      "end": 6.12,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 6.12,
+      "end": 6.22,
+      "prob": 1.0
+    },
+    {
+      "text": "abrir",
+      "start": 6.22,
+      "end": 6.4,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 6.4,
+      "end": 6.54,
+      "prob": 1.0
+    },
+    {
+      "text": "ferida,",
+      "start": 6.54,
+      "end": 6.96,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 7.08,
+      "end": 7.24,
+      "prob": 1.0
+    },
+    {
+      "text": "pode",
+      "start": 7.24,
+      "end": 7.48,
+      "prob": 1.0
+    },
+    {
+      "text": "amar",
+      "start": 7.48,
+      "end": 7.64,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 7.64,
+      "end": 7.82,
+      "prob": 1.0
+    },
+    {
+      "text": "longe,",
+      "start": 7.82,
+      "end": 8.02,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 8.12,
+      "end": 8.18,
+      "prob": 0.997
+    },
+    {
+      "text": "digo",
+      "start": 8.18,
+      "end": 8.32,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 8.32,
+      "end": 8.46,
+      "prob": 0.919
+    },
+    {
+      "text": "você",
+      "start": 8.46,
+      "end": 8.54,
+      "prob": 1.0
+    },
+    {
+      "text": "pode",
+      "start": 8.54,
+      "end": 8.74,
+      "prob": 1.0
+    },
+    {
+      "text": "amar",
+      "start": 8.74,
+      "end": 8.9,
+      "prob": 1.0
+    },
+    {
+      "text": "até",
+      "start": 8.9,
+      "end": 9.08,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 9.08,
+      "end": 9.22,
+      "prob": 1.0
+    },
+    {
+      "text": "e-mail,",
+      "start": 9.22,
+      "end": 9.5,
+      "prob": 0.952
+    },
+    {
+      "text": "bem",
+      "start": 9.58,
+      "end": 9.76,
+      "prob": 0.981
+    },
+    {
+      "text": "longe.",
+      "start": 9.76,
+      "end": 10.14,
+      "prob": 1.0
+    },
+    {
+      "text": "Alguém",
+      "start": 10.36,
+      "end": 10.74,
+      "prob": 1.0
+    },
+    {
+      "text": "fica",
+      "start": 10.74,
+      "end": 11.02,
+      "prob": 1.0
+    },
+    {
+      "text": "meio",
+      "start": 11.02,
+      "end": 11.18,
+      "prob": 1.0
+    },
+    {
+      "text": "chocado",
+      "start": 11.18,
+      "end": 11.62,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 11.62,
+      "end": 11.78,
+      "prob": 1.0
+    },
+    {
+      "text": "isso.",
+      "start": 11.78,
+      "end": 12.0,
+      "prob": 1.0
+    },
+    {
+      "text": "Mas",
+      "start": 12.08,
+      "end": 12.2,
+      "prob": 1.0
+    },
+    {
+      "text": "quando",
+      "start": 12.2,
+      "end": 12.38,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 12.38,
+      "end": 12.46,
+      "prob": 1.0
+    },
+    {
+      "text": "gente",
+      "start": 12.46,
+      "end": 12.56,
+      "prob": 1.0
+    },
+    {
+      "text": "olha",
+      "start": 12.56,
+      "end": 12.76,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 12.76,
+      "end": 12.92,
+      "prob": 0.566
+    },
+    {
+      "text": "Jesus,",
+      "start": 12.92,
+      "end": 13.3,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 13.46,
+      "end": 13.54,
+      "prob": 1.0
+    },
+    {
+      "text": "exemplo,",
+      "start": 13.54,
+      "end": 13.9,
+      "prob": 1.0
+    },
+    {
+      "text": "Jesus",
+      "start": 14.12,
+      "end": 14.36,
+      "prob": 1.0
+    },
+    {
+      "text": "tinha",
+      "start": 14.36,
+      "end": 14.6,
+      "prob": 1.0
+    },
+    {
+      "text": "12",
+      "start": 14.6,
+      "end": 14.88,
+      "prob": 0.745
+    },
+    {
+      "text": "amigos,",
+      "start": 14.88,
+      "end": 15.32,
+      "prob": 1.0
+    },
+    {
+      "text": "3",
+      "start": 15.56,
+      "end": 15.74,
+      "prob": 0.947
+    },
+    {
+      "text": "eram",
+      "start": 15.74,
+      "end": 16.0,
+      "prob": 1.0
+    },
+    {
+      "text": "íntimos,",
+      "start": 16.0,
+      "end": 16.54,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 16.7,
+      "end": 16.86,
+      "prob": 0.993
+    },
+    {
+      "text": "próximos,",
+      "start": 16.86,
+      "end": 17.44,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 17.48,
+      "end": 17.68,
+      "prob": 1.0
+    },
+    {
+      "text": "1",
+      "start": 17.68,
+      "end": 17.94,
+      "prob": 0.918
+    },
+    {
+      "text": "era",
+      "start": 17.94,
+      "end": 18.22,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 18.22,
+      "end": 18.32,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 18.32,
+      "end": 18.58,
+      "prob": 1.0
+    },
+    {
+      "text": "íntimo",
+      "start": 18.58,
+      "end": 18.92,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 18.92,
+      "end": 19.04,
+      "prob": 1.0
+    },
+    {
+      "text": "todos.",
+      "start": 19.04,
+      "end": 19.32,
+      "prob": 1.0
+    },
+    {
+      "text": "Até",
+      "start": 19.5,
+      "end": 19.68,
+      "prob": 1.0
+    },
+    {
+      "text": "Jesus",
+      "start": 19.68,
+      "end": 20.08,
+      "prob": 1.0
+    },
+    {
+      "text": "deixa",
+      "start": 20.08,
+      "end": 20.34,
+      "prob": 0.999
+    },
+    {
+      "text": "claro",
+      "start": 20.34,
+      "end": 20.78,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 20.78,
+      "end": 20.96,
+      "prob": 1.0
+    },
+    {
+      "text": "dentro",
+      "start": 20.96,
+      "end": 21.14,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 21.14,
+      "end": 21.3,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 21.3,
+      "end": 21.4,
+      "prob": 1.0
+    },
+    {
+      "text": "próprio",
+      "start": 21.4,
+      "end": 21.68,
+      "prob": 1.0
+    },
+    {
+      "text": "relacionamento",
+      "start": 21.68,
+      "end": 22.3,
+      "prob": 1.0
+    },
+    {
+      "text": "tinha",
+      "start": 22.3,
+      "end": 22.52,
+      "prob": 0.876
+    },
+    {
+      "text": "um",
+      "start": 22.52,
+      "end": 22.66,
+      "prob": 0.994
+    },
+    {
+      "text": "nível",
+      "start": 22.66,
+      "end": 22.9,
+      "prob": 0.979
+    },
+    {
+      "text": "de",
+      "start": 22.9,
+      "end": 23.08,
+      "prob": 1.0
+    },
+    {
+      "text": "acesso",
+      "start": 23.08,
+      "end": 23.38,
+      "prob": 1.0
+    },
+    {
+      "text": "ao",
+      "start": 23.38,
+      "end": 23.52,
+      "prob": 1.0
+    },
+    {
+      "text": "coração",
+      "start": 23.52,
+      "end": 23.82,
+      "prob": 1.0
+    },
+    {
+      "text": "dele.",
+      "start": 23.82,
+      "end": 24.08,
+      "prob": 0.99
+    },
+    {
+      "text": "Tinha",
+      "start": 24.16,
+      "end": 24.3,
+      "prob": 0.995
+    },
+    {
+      "text": "mais",
+      "start": 24.3,
+      "end": 24.48,
+      "prob": 1.0
+    },
+    {
+      "text": "70",
+      "start": 24.48,
+      "end": 24.86,
+      "prob": 0.992
+    },
+    {
+      "text": "que",
+      "start": 24.86,
+      "end": 25.18,
+      "prob": 1.0
+    },
+    {
+      "text": "andavam",
+      "start": 25.18,
+      "end": 25.5,
+      "prob": 1.0
+    },
+    {
+      "text": "junto.",
+      "start": 25.5,
+      "end": 25.66,
+      "prob": 0.544
+    },
+    {
+      "text": "Ou",
+      "start": 25.922,
+      "end": 26.205,
+      "prob": 0.941
+    },
+    {
+      "text": "seja,",
+      "start": 26.205,
+      "end": 26.425,
+      "prob": 1.0
+    },
+    {
+      "text": "nós",
+      "start": 26.605,
+      "end": 26.745,
+      "prob": 1.0
+    },
+    {
+      "text": "também",
+      "start": 26.745,
+      "end": 26.965,
+      "prob": 1.0
+    },
+    {
+      "text": "precisamos",
+      "start": 26.965,
+      "end": 27.485,
+      "prob": 1.0
+    },
+    {
+      "text": "saber",
+      "start": 27.485,
+      "end": 27.885,
+      "prob": 0.996
+    },
+    {
+      "text": "quem",
+      "start": 27.885,
+      "end": 28.125,
+      "prob": 0.991
+    },
+    {
+      "text": "nós",
+      "start": 28.125,
+      "end": 28.325,
+      "prob": 0.997
+    },
+    {
+      "text": "damos",
+      "start": 28.325,
+      "end": 28.525,
+      "prob": 1.0
+    },
+    {
+      "text": "acesso,",
+      "start": 28.525,
+      "end": 28.965,
+      "prob": 1.0
+    },
+    {
+      "text": "quem",
+      "start": 29.085,
+      "end": 29.265,
+      "prob": 1.0
+    },
+    {
+      "text": "entra",
+      "start": 29.265,
+      "end": 29.685,
+      "prob": 1.0
+    },
+    {
+      "text": "dentro",
+      "start": 29.685,
+      "end": 29.965,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 29.965,
+      "end": 30.145,
+      "prob": 1.0
+    },
+    {
+      "text": "nosso",
+      "start": 30.145,
+      "end": 30.285,
+      "prob": 1.0
+    },
+    {
+      "text": "coração,",
+      "start": 30.285,
+      "end": 30.685,
+      "prob": 1.0
+    },
+    {
+      "text": "quem",
+      "start": 30.865,
+      "end": 31.025,
+      "prob": 1.0
+    },
+    {
+      "text": "faz",
+      "start": 31.025,
+      "end": 31.305,
+      "prob": 1.0
+    },
+    {
+      "text": "parte",
+      "start": 31.305,
+      "end": 31.785,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 31.785,
+      "end": 31.985,
+      "prob": 0.88
+    },
+    {
+      "text": "fato",
+      "start": 31.985,
+      "end": 32.325,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 32.325,
+      "end": 32.485,
+      "prob": 1.0
+    },
+    {
+      "text": "nossa",
+      "start": 32.485,
+      "end": 32.705,
+      "prob": 1.0
+    },
+    {
+      "text": "vida.",
+      "start": 32.705,
+      "end": 32.985,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.43,
+      "text": "Perdoar não significa conviver, principalmente quando a convivência abre a ferida de novo."
+    },
+    {
+      "start": 4.758,
+      "end": 10.14,
+      "text": "Se conviver é o risco de abrir a ferida, você pode amar de longe, eu digo que você pode amar até por e-mail, bem longe."
+    },
+    {
+      "start": 10.36,
+      "end": 12.0,
+      "text": "Alguém fica meio chocado com isso."
+    },
+    {
+      "start": 12.08,
+      "end": 19.32,
+      "text": "Mas quando a gente olha pra Jesus, por exemplo, Jesus tinha 12 amigos, 3 eram íntimos, mais próximos, e 1 era o mais íntimo de todos."
+    },
+    {
+      "start": 19.5,
+      "end": 24.08,
+      "text": "Até Jesus deixa claro que dentro do seu próprio relacionamento tinha um nível de acesso ao coração dele."
+    },
+    {
+      "start": 24.16,
+      "end": 25.66,
+      "text": "Tinha mais 70 que andavam junto."
+    },
+    {
+      "start": 25.922,
+      "end": 32.985,
+      "text": "Ou seja, nós também precisamos saber quem nós damos acesso, quem entra dentro do nosso coração, quem faz parte de fato da nossa vida."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.6,
+      -17.5
+    ],
+    "mix_db": -17.7,
+    "used": "mix",
+    "noise_db": -19.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 4
+  },
+  "timing": {
+    "audio_s": 0.37,
+    "whisper_s": 6.33,
+    "total_s": 6.7
+  },
+  "voz_s": 32.5
+}

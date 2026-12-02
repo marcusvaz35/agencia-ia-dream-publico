@@ -1,0 +1,669 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-23-empregado-feliz.mp4",
+  "source_sig": "48219698:1794748976520000000",
+  "stem": "16h-2026-11-23-empregado-feliz",
+  "duration": 32.19,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Você",
+      "start": 0.0,
+      "end": 0.12,
+      "prob": 0.983
+    },
+    {
+      "text": "é",
+      "start": 0.12,
+      "end": 0.24,
+      "prob": 1.0
+    },
+    {
+      "text": "proprietário",
+      "start": 0.24,
+      "end": 0.78,
+      "prob": 0.995
+    },
+    {
+      "text": "do",
+      "start": 0.78,
+      "end": 0.9,
+      "prob": 1.0
+    },
+    {
+      "text": "Madeiro?",
+      "start": 0.9,
+      "end": 1.24,
+      "prob": 0.965
+    },
+    {
+      "text": "Sou",
+      "start": 1.36,
+      "end": 1.56,
+      "prob": 0.996
+    },
+    {
+      "text": "proprietário,",
+      "start": 1.56,
+      "end": 2.14,
+      "prob": 0.991
+    },
+    {
+      "text": "fundador",
+      "start": 2.24,
+      "end": 2.68,
+      "prob": 0.997
+    },
+    {
+      "text": "e",
+      "start": 2.68,
+      "end": 2.78,
+      "prob": 0.988
+    },
+    {
+      "text": "proprietário",
+      "start": 2.78,
+      "end": 3.28,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 3.28,
+      "end": 3.42,
+      "prob": 1.0
+    },
+    {
+      "text": "Madeiro.",
+      "start": 3.42,
+      "end": 3.7,
+      "prob": 1.0
+    },
+    {
+      "text": "Caramba,",
+      "start": 4.0,
+      "end": 4.42,
+      "prob": 0.989
+    },
+    {
+      "text": "começou",
+      "start": 4.62,
+      "end": 4.88,
+      "prob": 0.902
+    },
+    {
+      "text": "do",
+      "start": 4.88,
+      "end": 5.12,
+      "prob": 1.0
+    },
+    {
+      "text": "zero,",
+      "start": 5.12,
+      "end": 5.42,
+      "prob": 1.0
+    },
+    {
+      "text": "cara.",
+      "start": 5.5,
+      "end": 5.64,
+      "prob": 1.0
+    },
+    {
+      "text": "Comecei",
+      "start": 5.7,
+      "end": 6.04,
+      "prob": 0.995
+    },
+    {
+      "text": "do",
+      "start": 6.04,
+      "end": 6.14,
+      "prob": 1.0
+    },
+    {
+      "text": "zero,",
+      "start": 6.14,
+      "end": 6.46,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 6.6,
+      "end": 7.0,
+      "prob": 0.994
+    },
+    {
+      "text": "o",
+      "start": 7.0,
+      "end": 7.16,
+      "prob": 0.619
+    },
+    {
+      "text": "restaurante,",
+      "start": 7.16,
+      "end": 7.78,
+      "prob": 1.0
+    },
+    {
+      "text": "hoje",
+      "start": 7.98,
+      "end": 8.22,
+      "prob": 0.991
+    },
+    {
+      "text": "temos",
+      "start": 8.22,
+      "end": 8.48,
+      "prob": 0.998
+    },
+    {
+      "text": "345.",
+      "start": 8.48,
+      "end": 10.06,
+      "prob": 0.961
+    },
+    {
+      "text": "O",
+      "start": 10.62,
+      "end": 10.72,
+      "prob": 0.473
+    },
+    {
+      "text": "que",
+      "start": 10.72,
+      "end": 10.78,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 10.78,
+      "end": 10.96,
+      "prob": 0.998
+    },
+    {
+      "text": "diria",
+      "start": 10.96,
+      "end": 11.26,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 11.26,
+      "end": 11.4,
+      "prob": 0.839
+    },
+    {
+      "text": "quem",
+      "start": 11.4,
+      "end": 11.58,
+      "prob": 1.0
+    },
+    {
+      "text": "está",
+      "start": 11.58,
+      "end": 11.72,
+      "prob": 0.992
+    },
+    {
+      "text": "começando",
+      "start": 11.72,
+      "end": 12.5,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 12.5,
+      "end": 12.66,
+      "prob": 1.0
+    },
+    {
+      "text": "empreendedorismo?",
+      "start": 12.66,
+      "end": 13.26,
+      "prob": 1.0
+    },
+    {
+      "text": "Primeiro,",
+      "start": 13.42,
+      "end": 13.84,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 13.94,
+      "end": 14.0,
+      "prob": 0.996
+    },
+    {
+      "text": "que",
+      "start": 14.0,
+      "end": 14.1,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 14.1,
+      "end": 14.22,
+      "prob": 1.0
+    },
+    {
+      "text": "muita",
+      "start": 14.22,
+      "end": 14.46,
+      "prob": 1.0
+    },
+    {
+      "text": "coragem",
+      "start": 14.46,
+      "end": 14.92,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 14.92,
+      "end": 15.04,
+      "prob": 1.0
+    },
+    {
+      "text": "empreender",
+      "start": 15.04,
+      "end": 15.34,
+      "prob": 0.996
+    },
+    {
+      "text": "no",
+      "start": 15.34,
+      "end": 15.5,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil,",
+      "start": 15.5,
+      "end": 15.78,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 15.94,
+      "end": 16.08,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 16.08,
+      "end": 16.2,
+      "prob": 1.0
+    },
+    {
+      "text": "possível",
+      "start": 16.2,
+      "end": 16.6,
+      "prob": 1.0
+    },
+    {
+      "text": "empreender",
+      "start": 16.6,
+      "end": 17.12,
+      "prob": 0.999
+    },
+    {
+      "text": "e",
+      "start": 17.12,
+      "end": 17.48,
+      "prob": 0.996
+    },
+    {
+      "text": "se",
+      "start": 17.48,
+      "end": 17.66,
+      "prob": 0.927
+    },
+    {
+      "text": "dar",
+      "start": 17.66,
+      "end": 17.82,
+      "prob": 0.982
+    },
+    {
+      "text": "bem",
+      "start": 17.82,
+      "end": 18.02,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 18.02,
+      "end": 18.14,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil.",
+      "start": 18.14,
+      "end": 18.38,
+      "prob": 1.0
+    },
+    {
+      "text": "Tem",
+      "start": 18.48,
+      "end": 18.58,
+      "prob": 0.997
+    },
+    {
+      "text": "que",
+      "start": 18.58,
+      "end": 18.66,
+      "prob": 1.0
+    },
+    {
+      "text": "trabalhar",
+      "start": 18.66,
+      "end": 18.94,
+      "prob": 0.999
+    },
+    {
+      "text": "muito",
+      "start": 18.94,
+      "end": 19.38,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 19.38,
+      "end": 19.72,
+      "prob": 0.992
+    },
+    {
+      "text": "tem",
+      "start": 19.72,
+      "end": 19.84,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 19.84,
+      "end": 19.94,
+      "prob": 1.0
+    },
+    {
+      "text": "ajudar",
+      "start": 19.94,
+      "end": 20.18,
+      "prob": 1.0
+    },
+    {
+      "text": "as",
+      "start": 20.18,
+      "end": 20.32,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas,",
+      "start": 20.32,
+      "end": 20.64,
+      "prob": 1.0
+    },
+    {
+      "text": "ajudar",
+      "start": 20.98,
+      "end": 21.2,
+      "prob": 1.0
+    },
+    {
+      "text": "os",
+      "start": 21.2,
+      "end": 21.42,
+      "prob": 1.0
+    },
+    {
+      "text": "companheiros,",
+      "start": 21.42,
+      "end": 22.14,
+      "prob": 1.0
+    },
+    {
+      "text": "cuidar",
+      "start": 22.42,
+      "end": 22.7,
+      "prob": 1.0
+    },
+    {
+      "text": "dos",
+      "start": 22.7,
+      "end": 22.78,
+      "prob": 0.999
+    },
+    {
+      "text": "empregados.",
+      "start": 22.78,
+      "end": 23.36,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 23.48,
+      "end": 23.56,
+      "prob": 1.0
+    },
+    {
+      "text": "sempre",
+      "start": 23.56,
+      "end": 23.78,
+      "prob": 1.0
+    },
+    {
+      "text": "digo,",
+      "start": 23.78,
+      "end": 24.14,
+      "prob": 1.0
+    },
+    {
+      "text": "empregado",
+      "start": 24.3,
+      "end": 24.74,
+      "prob": 1.0
+    },
+    {
+      "text": "feliz,",
+      "start": 24.74,
+      "end": 25.08,
+      "prob": 1.0
+    },
+    {
+      "text": "cliente",
+      "start": 25.3,
+      "end": 25.62,
+      "prob": 0.995
+    },
+    {
+      "text": "satisfeito.",
+      "start": 25.62,
+      "end": 26.1,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 26.725,
+      "end": 26.945,
+      "prob": 0.987
+    },
+    {
+      "text": "cuido",
+      "start": 26.945,
+      "end": 27.305,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 27.305,
+      "end": 27.525,
+      "prob": 1.0
+    },
+    {
+      "text": "8.500",
+      "start": 27.525,
+      "end": 28.205,
+      "prob": 0.939
+    },
+    {
+      "text": "empregados",
+      "start": 28.205,
+      "end": 28.745,
+      "prob": 0.998
+    },
+    {
+      "text": "e",
+      "start": 28.745,
+      "end": 28.865,
+      "prob": 0.965
+    },
+    {
+      "text": "eles",
+      "start": 28.865,
+      "end": 28.965,
+      "prob": 0.915
+    },
+    {
+      "text": "cuidam",
+      "start": 28.965,
+      "end": 29.305,
+      "prob": 0.777
+    },
+    {
+      "text": "de",
+      "start": 29.305,
+      "end": 29.465,
+      "prob": 0.999
+    },
+    {
+      "text": "3",
+      "start": 29.465,
+      "end": 29.705,
+      "prob": 0.999
+    },
+    {
+      "text": "milhões",
+      "start": 29.705,
+      "end": 30.025,
+      "prob": 0.995
+    },
+    {
+      "text": "de",
+      "start": 30.025,
+      "end": 30.285,
+      "prob": 1.0
+    },
+    {
+      "text": "clientes",
+      "start": 30.285,
+      "end": 30.985,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 30.985,
+      "end": 31.085,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 31.085,
+      "end": 31.185,
+      "prob": 0.998
+    },
+    {
+      "text": "gente",
+      "start": 31.185,
+      "end": 31.285,
+      "prob": 1.0
+    },
+    {
+      "text": "serve",
+      "start": 31.285,
+      "end": 31.545,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 31.545,
+      "end": 31.765,
+      "prob": 0.999
+    },
+    {
+      "text": "mês.",
+      "start": 31.765,
+      "end": 32.005,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.24,
+      "text": "Você é proprietário do Madeiro?"
+    },
+    {
+      "start": 1.36,
+      "end": 3.7,
+      "text": "Sou proprietário, fundador e proprietário do Madeiro."
+    },
+    {
+      "start": 4.0,
+      "end": 5.64,
+      "text": "Caramba, começou do zero, cara."
+    },
+    {
+      "start": 5.7,
+      "end": 10.06,
+      "text": "Comecei do zero, com o restaurante, hoje temos 345."
+    },
+    {
+      "start": 10.62,
+      "end": 13.26,
+      "text": "O que você diria para quem está começando no empreendedorismo?"
+    },
+    {
+      "start": 13.42,
+      "end": 18.38,
+      "text": "Primeiro, tem que ter muita coragem para empreender no Brasil, mas é possível empreender e se dar bem no Brasil."
+    },
+    {
+      "start": 18.48,
+      "end": 23.36,
+      "text": "Tem que trabalhar muito e tem que ajudar as pessoas, ajudar os companheiros, cuidar dos empregados."
+    },
+    {
+      "start": 23.48,
+      "end": 26.1,
+      "text": "Eu sempre digo, empregado feliz, cliente satisfeito."
+    },
+    {
+      "start": 26.725,
+      "end": 32.005,
+      "text": "Eu cuido de 8.500 empregados e eles cuidam de 3 milhões de clientes que a gente serve por mês."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.6,
+      -16.6
+    ],
+    "mix_db": -16.6,
+    "used": "mix",
+    "noise_db": -20.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 0
+  },
+  "timing": {
+    "audio_s": 0.15,
+    "whisper_s": 4.08,
+    "total_s": 4.22
+  },
+  "voz_s": 32.19
+}

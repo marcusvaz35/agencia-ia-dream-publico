@@ -1,0 +1,19 @@
+REACT 01 · deus-grandes-planos · PRONTO (v01) · 29/11/2026
+
+Arquivo: entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-01-deus-grandes-planos/react-deus-grandes-planos_v01.mp4
+Duração: 52,5 s (gancho 3,6 s + minerado 44,8 s + CTA 4,2 s) · 1080x1920 · 30 fps · 36 MB
+Volume: -14,0 LUFS · pico -1,5 dBTP · respiros.py: nenhum silêncio de 0,25 s ou mais
+Gancho: G32 "Esse vídeo tem uma das melhores reflexões que eu ouvi recentemente." (alt. G23)
+Topo: "cheio", y0 = 150 (minerado 720p ampliado para 1080; cabeça inteira e a legenda dele cabem com folga acima da emenda)
+Faixas: [[0.0, 45.35]] (vídeo inteiro; a onda tirou os respiros)
+Legenda do minerado: tem legenda queimada em toda a fala -> minerado_sem_legenda = []
+Desfoque: @sentiplena (x 286, y 804, 148x56 no original 720x1280). Com o y0 escolhido ele já fica fora do recorte; o desfoque fica como garantia. Nenhum @ visível na folha de quadros.
+Legenda do post: legenda-instagram.md
+
+DÚVIDAS (importante, decisão do CEO):
+1. O conteúdo NÃO é o que a mineração descreveu ("Deus tem grandes planos, mas exige preparo"; a frase da "estrutura" não existe no vídeo).
+   O vídeo é uma declaração profética: "período de bonança, de prosperidade", "você não vai precisar recorrer a empréstimo", "digite Eu Creio aqui nos comentários", "manda pra ela", "você vai voltar aqui testemunhando".
+   Isso encosta na regra do CEO "sem 'fique rico' / promessa de ganho" e traz chamadas do próprio criador (comentar "Eu creio" e compartilhar) que competem com o CTA do Edu.
+   Montei inteiro, fiel ao material. A legenda do post não promete nada; fala de fé e de fazer a sua parte.
+2. O G32 fala em "reflexão", mas o vídeo é uma bênção/declaração. Se o CEO quiser um encaixe melhor: G31 "Eu precisava compartilhar isso com vocês" (hoje é a alternativa do nº 05).
+3. O ffmpeg recusa região de desfoque com menos de ~52 px de altura ou largura (boxblur com raio de croma 12). Aumentei a caixa; fica a dica para os próximos planos.

@@ -1,0 +1,26 @@
+#0-27 (0.0s) Nunca foi separado, porque Deus é assim, por mais que você tente [correr,] [correr,] correr, se afastar, quando você parar e resolver olhar para o lado, {ele} {sempre}
+#28-31 (9.1s) {vai} {estar} {parado} {esperando.}
+#32-42 (12.3s) {Ele} sempre vai estar muito mais próximo do que você imagina.
+#43-53 (16.6s) Ele sempre vai estar muito mais conectado do que você imagina.
+#54-61 (20.4s) Ele nunca afastou, ele nunca parou de ouvir.
+#62-69 (23.6s) {Nem} {a} {coisa} {boa,} nem a coisa ruim.
+#70-80 (26.0s) Ele sempre esteve ali te esperando, só esperando a sua decisão.
+#81-108 (33.9s) É o Wilton, a gente poderia ficar contando histórias aqui [de] [negócios,] [de] [negócios,] de negócios, mas você sabe o que é o mais louco da nossa vida?
+#109-110 (40.4s) Vamos só.
+#111-137 (41.7s) É que, por mais que a gente tente achar fundamentos, métodos, fórmulas de como a gente fez para chegar a estar onde está, a gente não consegue.
+#138-149 (55.4s) [A] [gente] [já] [tentou,] a gente já tentou abrir um ciclo como?
+#150-163 (58.6s) Porque existe um extraordinário na nossa vida que não tem explicação, é só viver.
+#164-172 (65.3s) O extraordinário de Deus não se explica se vive.
+#173-179 (70.8s) O extraordinário de Deus [é] [uma] [decisão.]
+#180-191 (73.6s) {É} {uma} {decisão} {de} {sacrifício} {diário,} {é} {uma} {decisão} {de} {direção} {diária.}
+#192-194 (78.0s) É uma decisão.
+#195-205 (79.0s) E eu não estou dizendo que {por} {vezes} {você} {vai} {fraquejar.}
+#206-211 (82.9s) {Por} vezes você vai acordar mal.
+#212-218 (84.3s) Cara, {ontem} {eu} {acordei} {tão} {mal,} {velho.}
+#219-223 (86.9s) {Ontem} {eu} acordei [tão] [mal.]
+#224-225 (89.9s) Tão mal.
+#226-227 (92.5s) Acordei, bicho.
+#228-237 (95.0s) Acordei, levantei a orelha e falei, meu Deus do céu.
+
+[entre colchetes] = cortado automaticamente (muleta ou começo falso repetido)
+{entre chaves} = talvez repetição/correção — decidir (cortar_extra) ou deixar

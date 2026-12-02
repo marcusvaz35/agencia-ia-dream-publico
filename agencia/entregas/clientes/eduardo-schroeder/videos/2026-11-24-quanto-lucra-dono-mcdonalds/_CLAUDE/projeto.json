@@ -1,0 +1,22 @@
+{
+ "video": "quanto-lucra-dono-mcdonalds",
+ "cliente": "eduardo-schroeder",
+ "data": "2026-11-24",
+ "versao": "v01",
+ "etapas": {
+  "iniciar": "ok",
+  "preparar": "ok (SDR bt709, transcrição)",
+  "cortes": "ok (34 trechos, 0 respiro)",
+  "motion": "ok (HyperFrames, png-sequence)",
+  "sfx": "ok (29 efeitos)",
+  "entrega": "render ok, portão PASSOU, aguardando OK do CEO"
+ },
+ "saida": "Renders/quanto-lucra-dono-mcdonalds_v01.mp4",
+ "duracao_s": 93.52,
+ "fps": 25,
+ "resolucao": "1080x1920",
+ "pendencias": [
+  "OK do CEO",
+  "dúvidas listadas em ENTREGA.md"
+ ]
+}

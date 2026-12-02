@@ -1,0 +1,21 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corte3",
+ "fontes": {"F667": {"video": "/Users/marcusbrito/Downloads/A001_11260950_F667.mov", "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F667.json"},
+            "F670": {"video": "/Users/marcusbrito/Downloads/A001_11260959_F670.mov", "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F670.json"}},
+ "trocar": {"F670": {"129": "caminho."}},
+ "blocos": [
+  {"nome": "gancho-ouro", "fonte": "F667", "palavras": "566-578"},
+  {"nome": "o-jogo-mudou", "fonte": "F667", "palavras": "43-96"},
+  {"nome": "uma-energia-so", "fonte": "F667", "palavras": "97-163"},
+  {"nome": "franqueador-se-perdendo", "fonte": "F667", "palavras": "275-282"},
+  {"nome": "puxadinho", "fonte": "F667", "palavras": "296-309"},
+  {"nome": "ouro-na-mao-de-terceiro", "fonte": "F667", "palavras": "538-595"},
+  {"nome": "separar-as-casinhas", "fonte": "F670", "palavras": "112-174"},
+  {"nome": "franqueado-com-resultado", "fonte": "F670", "palavras": "175-220"}
+ ],
+ "cortar": {"F667": ["69-71"], "F670": ["215"]},
+ "headline": "Virou franqueador? Agora você é gestor de marca, não de negócio.",
+ "headline_ate": 8.0, "hl_bottom": 1500, "hl_largura": 800, "hl_size": 52,
+ "leg_y": 1230, "leg_size": 96, "rosto_y": 0.27, "rosto_alvo": 0.10, "zoom_max": 2.0,
+ "pad_ini": 0.04, "pad_fim": 0.06, "gap_max": 0.12, "onda_mais_db": 4, "crf": 17
+}

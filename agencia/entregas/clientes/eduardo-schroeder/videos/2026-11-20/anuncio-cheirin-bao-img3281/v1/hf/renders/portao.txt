@@ -1,0 +1,7 @@
+portão · anuncio-v1-gancho-dor.mp4 · 44.2 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.2 LUFS, pico -1.5 dBTP
+  respiros de 0,25 s ou mais: nenhum
+  texto fora da zona segura ou na borda: nenhum (leitor vision); sem ler as telas gravadas em 00:00.00-00:08.18, 00:09.57-00:27.72, 00:29.33-00:41.67
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v1/hf/renders/portao.png
+PASSOU

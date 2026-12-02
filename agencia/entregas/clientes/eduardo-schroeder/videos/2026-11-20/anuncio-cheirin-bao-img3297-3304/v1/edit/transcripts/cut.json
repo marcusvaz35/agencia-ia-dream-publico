@@ -1,0 +1,670 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v1/edit/cut.mp4",
+  "source_sig": "29739059:1795218003500000000",
+  "stem": "cut",
+  "duration": 27.767,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Se",
+      "start": 0.0,
+      "end": 0.14,
+      "prob": 0.697
+    },
+    {
+      "text": "você",
+      "start": 0.14,
+      "end": 0.3,
+      "prob": 1.0
+    },
+    {
+      "text": "ama",
+      "start": 0.3,
+      "end": 0.64,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 0.64,
+      "end": 0.78,
+      "prob": 1.0
+    },
+    {
+      "text": "país,",
+      "start": 0.78,
+      "end": 1.04,
+      "prob": 0.998
+    },
+    {
+      "text": "se",
+      "start": 1.22,
+      "end": 1.32,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 1.32,
+      "end": 1.54,
+      "prob": 1.0
+    },
+    {
+      "text": "quer",
+      "start": 1.54,
+      "end": 1.74,
+      "prob": 1.0
+    },
+    {
+      "text": "ficar",
+      "start": 1.74,
+      "end": 1.94,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 1.94,
+      "end": 2.06,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil,",
+      "start": 2.06,
+      "end": 2.4,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 2.58,
+      "end": 2.82,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 2.82,
+      "end": 3.18,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 3.18,
+      "end": 3.64,
+      "prob": 1.0
+    },
+    {
+      "text": "enxerga",
+      "start": 3.64,
+      "end": 4.16,
+      "prob": 1.0
+    },
+    {
+      "text": "oportunidades",
+      "start": 4.16,
+      "end": 4.98,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 4.98,
+      "end": 5.18,
+      "prob": 0.814
+    },
+    {
+      "text": "empreender,",
+      "start": 5.18,
+      "end": 5.72,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 5.86,
+      "end": 5.9,
+      "prob": 0.507
+    },
+    {
+      "text": "Cheirin",
+      "start": 5.9,
+      "end": 6.18,
+      "prob": 0.347
+    },
+    {
+      "text": "Bão",
+      "start": 6.18,
+      "end": 6.4,
+      "prob": 0.508
+    },
+    {
+      "text": "é",
+      "start": 6.4,
+      "end": 6.54,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 6.54,
+      "end": 6.62,
+      "prob": 0.991
+    },
+    {
+      "text": "oportunidade",
+      "start": 6.62,
+      "end": 7.0,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 7.0,
+      "end": 7.12,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 7.12,
+      "end": 7.28,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa.",
+      "start": 7.28,
+      "end": 7.7,
+      "prob": 1.0
+    },
+    {
+      "text": "Nós",
+      "start": 7.82,
+      "end": 7.96,
+      "prob": 0.999
+    },
+    {
+      "text": "temos,",
+      "start": 7.96,
+      "end": 8.16,
+      "prob": 1.0
+    },
+    {
+      "text": "obviamente,",
+      "start": 8.22,
+      "end": 8.62,
+      "prob": 1.0
+    },
+    {
+      "text": "centenas",
+      "start": 8.98,
+      "end": 9.6,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 9.6,
+      "end": 9.96,
+      "prob": 0.792
+    },
+    {
+      "text": "de",
+      "start": 9.96,
+      "end": 10.14,
+      "prob": 1.0
+    },
+    {
+      "text": "franquias",
+      "start": 10.14,
+      "end": 10.68,
+      "prob": 1.0
+    },
+    {
+      "text": "espalhadas",
+      "start": 10.68,
+      "end": 11.28,
+      "prob": 0.999
+    },
+    {
+      "text": "em",
+      "start": 11.28,
+      "end": 11.44,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 11.44,
+      "end": 11.62,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 11.62,
+      "end": 11.74,
+      "prob": 1.0
+    },
+    {
+      "text": "300",
+      "start": 11.74,
+      "end": 12.0,
+      "prob": 0.994
+    },
+    {
+      "text": "cidades",
+      "start": 12.0,
+      "end": 12.48,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 12.48,
+      "end": 12.64,
+      "prob": 1.0
+    },
+    {
+      "text": "país,",
+      "start": 12.64,
+      "end": 12.92,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 13.08,
+      "end": 13.5,
+      "prob": 1.0
+    },
+    {
+      "text": "existe",
+      "start": 13.5,
+      "end": 14.0,
+      "prob": 0.999
+    },
+    {
+      "text": "oportunidade",
+      "start": 14.0,
+      "end": 14.58,
+      "prob": 0.99
+    },
+    {
+      "text": "para",
+      "start": 14.58,
+      "end": 14.72,
+      "prob": 0.993
+    },
+    {
+      "text": "você",
+      "start": 14.72,
+      "end": 14.98,
+      "prob": 1.0
+    },
+    {
+      "text": "ainda.",
+      "start": 14.98,
+      "end": 15.24,
+      "prob": 1.0
+    },
+    {
+      "text": "Quando",
+      "start": 15.3,
+      "end": 15.46,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 15.46,
+      "end": 15.7,
+      "prob": 1.0
+    },
+    {
+      "text": "pensa",
+      "start": 15.7,
+      "end": 16.12,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 16.12,
+      "end": 16.3,
+      "prob": 0.999
+    },
+    {
+      "text": "modelo",
+      "start": 16.3,
+      "end": 16.56,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 16.56,
+      "end": 16.7,
+      "prob": 1.0
+    },
+    {
+      "text": "negócio",
+      "start": 16.7,
+      "end": 16.94,
+      "prob": 0.999
+    },
+    {
+      "text": "Cheirin",
+      "start": 16.94,
+      "end": 17.26,
+      "prob": 0.946
+    },
+    {
+      "text": "Bão,",
+      "start": 17.26,
+      "end": 17.48,
+      "prob": 0.998
+    },
+    {
+      "text": "nós",
+      "start": 17.58,
+      "end": 17.7,
+      "prob": 1.0
+    },
+    {
+      "text": "temos",
+      "start": 17.7,
+      "end": 17.96,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 17.96,
+      "end": 18.26,
+      "prob": 0.993
+    },
+    {
+      "text": "pé",
+      "start": 18.26,
+      "end": 18.62,
+      "prob": 0.99
+    },
+    {
+      "text": "de",
+      "start": 18.62,
+      "end": 18.86,
+      "prob": 1.0
+    },
+    {
+      "text": "café",
+      "start": 18.86,
+      "end": 19.28,
+      "prob": 1.0
+    },
+    {
+      "text": "até",
+      "start": 19.28,
+      "end": 19.64,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 19.64,
+      "end": 19.82,
+      "prob": 0.999
+    },
+    {
+      "text": "xícara,",
+      "start": 19.82,
+      "end": 20.2,
+      "prob": 0.991
+    },
+    {
+      "text": "toda",
+      "start": 20.34,
+      "end": 20.42,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 20.42,
+      "end": 20.56,
+      "prob": 0.997
+    },
+    {
+      "text": "cadeia",
+      "start": 20.56,
+      "end": 20.78,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 20.78,
+      "end": 20.9,
+      "prob": 1.0
+    },
+    {
+      "text": "produção",
+      "start": 20.9,
+      "end": 21.22,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 21.22,
+      "end": 21.4,
+      "prob": 0.996
+    },
+    {
+      "text": "cadeia",
+      "start": 21.4,
+      "end": 21.64,
+      "prob": 0.992
+    },
+    {
+      "text": "de",
+      "start": 21.64,
+      "end": 21.74,
+      "prob": 0.953
+    },
+    {
+      "text": "distribuição.",
+      "start": 21.74,
+      "end": 22.1,
+      "prob": 0.983
+    },
+    {
+      "text": "Se",
+      "start": 22.2,
+      "end": 22.6,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 22.6,
+      "end": 22.76,
+      "prob": 1.0
+    },
+    {
+      "text": "quiser",
+      "start": 22.76,
+      "end": 22.94,
+      "prob": 1.0
+    },
+    {
+      "text": "conhecer",
+      "start": 22.94,
+      "end": 23.24,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 23.24,
+      "end": 23.52,
+      "prob": 1.0
+    },
+    {
+      "text": "sobre",
+      "start": 23.52,
+      "end": 23.76,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 23.76,
+      "end": 23.84,
+      "prob": 1.0
+    },
+    {
+      "text": "nosso",
+      "start": 23.84,
+      "end": 24.0,
+      "prob": 1.0
+    },
+    {
+      "text": "modelo",
+      "start": 24.0,
+      "end": 24.24,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 24.24,
+      "end": 24.38,
+      "prob": 1.0
+    },
+    {
+      "text": "negócio,",
+      "start": 24.38,
+      "end": 24.82,
+      "prob": 1.0
+    },
+    {
+      "text": "convido",
+      "start": 24.92,
+      "end": 25.18,
+      "prob": 0.981
+    },
+    {
+      "text": "você",
+      "start": 25.18,
+      "end": 25.44,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 25.44,
+      "end": 25.6,
+      "prob": 1.0
+    },
+    {
+      "text": "clicar",
+      "start": 25.6,
+      "end": 25.88,
+      "prob": 1.0
+    },
+    {
+      "text": "aqui",
+      "start": 25.88,
+      "end": 26.14,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 26.14,
+      "end": 26.38,
+      "prob": 1.0
+    },
+    {
+      "text": "falar",
+      "start": 26.38,
+      "end": 26.58,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 26.58,
+      "end": 26.72,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 26.72,
+      "end": 26.82,
+      "prob": 0.998
+    },
+    {
+      "text": "nosso",
+      "start": 26.82,
+      "end": 26.9,
+      "prob": 1.0
+    },
+    {
+      "text": "time.",
+      "start": 26.9,
+      "end": 27.22,
+      "prob": 1.0
+    },
+    {
+      "text": "Vamos",
+      "start": 27.38,
+      "end": 27.52,
+      "prob": 0.999
+    },
+    {
+      "text": "lá!",
+      "start": 27.52,
+      "end": 27.68,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.72,
+      "text": "Se você ama o país, se você quer ficar no Brasil, mas você não enxerga oportunidades para empreender,"
+    },
+    {
+      "start": 5.86,
+      "end": 7.7,
+      "text": "o Cheirin Bão é a oportunidade que você precisa."
+    },
+    {
+      "start": 7.82,
+      "end": 12.92,
+      "text": "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,"
+    },
+    {
+      "start": 13.08,
+      "end": 15.24,
+      "text": "mas existe oportunidade para você ainda."
+    },
+    {
+      "start": 15.3,
+      "end": 20.2,
+      "text": "Quando você pensa no modelo de negócio Cheirin Bão, nós temos do pé de café até a xícara,"
+    },
+    {
+      "start": 20.34,
+      "end": 22.1,
+      "text": "toda a cadeia de produção e cadeia de distribuição."
+    },
+    {
+      "start": 22.2,
+      "end": 27.22,
+      "text": "Se você quiser conhecer mais sobre o nosso modelo de negócio, convido você a clicar aqui e falar com o nosso time."
+    },
+    {
+      "start": 27.38,
+      "end": 27.68,
+      "text": "Vamos lá!"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Cheirin Bão, Estados Unidos, franquia, franqueados, xícara, metodologia",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.3,
+      -18.3
+    ],
+    "mix_db": -18.3,
+    "used": "mix",
+    "noise_db": -22.6,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 0
+  },
+  "timing": {
+    "audio_s": 0.36,
+    "whisper_s": 6.48,
+    "total_s": 6.84
+  },
+  "voz_s": 27.78
+}

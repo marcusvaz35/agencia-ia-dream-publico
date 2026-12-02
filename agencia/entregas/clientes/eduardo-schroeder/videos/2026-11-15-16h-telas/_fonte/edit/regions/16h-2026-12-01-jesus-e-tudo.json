@@ -1,0 +1,40 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-12-01-jesus-e-tudo.mp4",
+  "source_sig": "43604709:1794748684420000000",
+  "stem": "16h-2026-12-01-jesus-e-tudo",
+  "duration": 29.1,
+  "noise_db": -19.0,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      23.49
+    ],
+    [
+      23.775,
+      29.1
+    ]
+  ],
+  "silences": [
+    [
+      23.49,
+      23.775
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -30.0,
+    "noise_peak_db": -13.8,
+    "speech_db": -13.0,
+    "threshold_db": -19.0
+  }
+}

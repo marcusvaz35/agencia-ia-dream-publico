@@ -1,0 +1,112 @@
+[
+ {
+  "pico": 0.03,
+  "arquivo": "click_2.wav",
+  "db": -15
+ },
+ {
+  "pico": 2.02,
+  "arquivo": "click_1.wav",
+  "db": -16
+ },
+ {
+  "pico": 2.733,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 2.94,
+  "arquivo": "ger_2.wav",
+  "db": -17
+ },
+ {
+  "pico": 4.94,
+  "arquivo": "ger_2.wav",
+  "db": -17
+ },
+ {
+  "pico": 7.41,
+  "arquivo": "ger_2.wav",
+  "db": -17
+ },
+ {
+  "pico": 10.367,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 13.467,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 14.5,
+  "arquivo": "click_1.wav",
+  "db": -16
+ },
+ {
+  "pico": 15.633,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 17.517,
+  "arquivo": "swoosh.wav",
+  "db": -10
+ },
+ {
+  "pico": 17.75,
+  "arquivo": "click_1.wav",
+  "db": -18
+ },
+ {
+  "pico": 19.27,
+  "arquivo": "click_1.wav",
+  "db": -18
+ },
+ {
+  "pico": 20.27,
+  "arquivo": "click_1.wav",
+  "db": -18
+ },
+ {
+  "pico": 21.13,
+  "arquivo": "click_1.wav",
+  "db": -18
+ },
+ {
+  "pico": 25.3,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 25.95,
+  "arquivo": "click_1.wav",
+  "db": -16
+ },
+ {
+  "pico": 27.7,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 29.667,
+  "arquivo": "swoosh.wav",
+  "db": -17
+ },
+ {
+  "pico": 30.583,
+  "arquivo": "riser_1.wav",
+  "db": -15
+ },
+ {
+  "pico": 31.053,
+  "arquivo": "cinematic_boom.wav",
+  "db": -19
+ },
+ {
+  "pico": 31.833,
+  "arquivo": "click_2.wav",
+  "db": -13
+ }
+]

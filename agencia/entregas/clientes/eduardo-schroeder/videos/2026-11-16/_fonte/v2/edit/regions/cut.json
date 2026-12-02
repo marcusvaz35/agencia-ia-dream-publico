@@ -1,0 +1,31 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-16/_fonte/v2/edit/cut.mp4",
+  "source_sig": "60927374:1794857757710000000",
+  "stem": "cut",
+  "duration": 69.433,
+  "noise_db": -22.9,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      69.433
+    ]
+  ],
+  "silences": [],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.8,
+      -16.9
+    ],
+    "mix_db": -16.9,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -39.2,
+    "noise_peak_db": -22.5,
+    "speech_db": -16.9,
+    "threshold_db": -22.9
+  }
+}

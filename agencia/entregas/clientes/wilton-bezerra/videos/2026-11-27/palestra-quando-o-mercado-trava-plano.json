@@ -1,0 +1,21 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF748",
+ "fontes": {"F748": {"video": "/Users/marcusbrito/Downloads/A001_11271048_F748.mov", "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F748.json"}},
+ "trocar": {"F748": {"72": "nossa."}},
+ "blocos": [
+  {"nome": "gancho-todo-mundo-com-medo", "fonte": "F748", "palavras": "230-246"},
+  {"nome": "mas-esta-dificil", "fonte": "F748", "palavras": "0-9"},
+  {"nome": "meta-e-premio", "fonte": "F748", "palavras": "10-67"},
+  {"nome": "receita", "fonte": "F748", "palavras": "68-72"},
+  {"nome": "crise-acelera", "fonte": "F748", "palavras": "79-119"},
+  {"nome": "70-produtos", "fonte": "F748", "palavras": "120-127"},
+  {"nome": "ao-longo-dos-anos", "fonte": "F748", "palavras": "143-152"},
+  {"nome": "por-que", "fonte": "F748", "palavras": "227-246"},
+  {"nome": "nao-e-loucura", "fonte": "F748", "palavras": "247-283"}
+ ],
+ "cortar": {"F748": ["256-258"]},
+ "headline": "Quando o mercado trava, é a hora de acelerar.",
+ "headline_ate": 8.0, "hl_bottom": 1500, "hl_largura": 800, "hl_size": 52,
+ "leg_y": 1230, "leg_size": 96, "rosto_y": 0.27, "rosto_alvo": 0.10, "zoom_max": 2.0,
+ "pad_ini": 0.04, "pad_fim": 0.06, "gap_max": 0.12, "onda_mais_db": 4, "crf": 17
+}

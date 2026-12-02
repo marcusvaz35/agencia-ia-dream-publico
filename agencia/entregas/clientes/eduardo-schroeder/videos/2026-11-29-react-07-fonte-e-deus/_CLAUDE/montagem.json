@@ -1,0 +1,59 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-07-fonte-e-deus/react-fonte-e-deus_v03.mp4",
+ "gancho": {
+  "id": "G41",
+  "ini": 106.12,
+  "fim": 108.84,
+  "texto": "Essa é uma verdade que muita gente prefere ignorar."
+ },
+ "gancho_pedacos": [
+  [
+   106.05,
+   108.9
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   15.01
+  ],
+  [
+   15.31,
+   16.91
+  ],
+  [
+   21.14,
+   22.24
+  ],
+  [
+   22.56,
+   25.3
+  ],
+  [
+   25.94,
+   45.21
+  ],
+  [
+   57.11,
+   84.37
+  ]
+ ],
+ "split_dur": 66.98,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   27.24666700000001
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 74.01
+}

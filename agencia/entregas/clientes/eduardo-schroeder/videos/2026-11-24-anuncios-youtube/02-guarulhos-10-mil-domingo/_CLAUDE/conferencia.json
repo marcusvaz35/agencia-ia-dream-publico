@@ -1,0 +1,242 @@
+{
+ "versao": "v02-molde",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/02-guarulhos-10-mil-domingo/Renders/guarulhos-10-mil-domingo_v02-molde.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:24:12",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [
+   "cena 2 texto: 14 ('Domingo: aberta só até as 14h')"
+  ],
+  "sem_aviso": []
+ },
+ "corte": {
+  "manual_sig": "ca38d2147bb30b32",
+  "respiros_fechados": 0,
+  "respiros_sobrando": [],
+  "avisos_onda": [
+   "aviso: f00 ('A gente faturou 10 mil só nesse dia.'): o começo em 642.44 s está em cima de fala; pode cortar palavra",
+   "aviso: f04 ('A gente montou a escala pensando, né, no'): o começo em 617.64 s está em cima de fala; pode cortar palavra",
+   "aviso: f05 ('Então a gente coloca uma gerente, a gent'): o começo em 624.38 s está em cima de fala; pode cortar palavra",
+   "aviso: f05 ('Então a gente coloca uma gerente, a gent'): o fim em 631.76 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('Tô pensando mais em atrair os clientes.'): o fim em 597.63 s está em cima de fala; pode cortar palavra",
+   "aviso: f09 ('Fim do CLT.'): o fim em 43.99 s está em cima de fala; pode cortar palavra",
+   "aviso: f10 ('Decidi chutar o balde.'): o fim em 46.15 s está em cima de fala; pode cortar palavra",
+   "aviso: f12 ('Meu ticket médio hoje, do mês,'): o fim em 232.60 s está em cima de fala; pode cortar palavra",
+   "aviso: f13 ('78,68.'): o fim em 234.44 s está em cima de fala; pode cortar palavra",
+   "aviso: f15 ('Eu vou administrar a loja, então eu vou '): o fim em 1014.48 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('Depois que a gente passou pro planejamen'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 584.40 s (25 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo"
+  ],
+  "duracao_fala": 42.17,
+  "trechos": 24
+ },
+ "som": {
+  "ganho_db": 8.01,
+  "tipo_normalizacao": "linear",
+  "entrada_lufs": -21.97,
+  "saida_lufs": -13.96,
+  "saida_pico": -2.06,
+  "nivel_voz_dbfs": -18.8,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 0.492,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-49",
+    "arquivo": "pack-49.wav",
+    "ganho_db": -22.9,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 0.45
+   },
+   {
+    "tipo": "ar",
+    "t": 22.6,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-46",
+    "arquivo": "pack-46.wav",
+    "ganho_db": -29.7,
+    "abaixo_da_voz_db": 16.0,
+    "pico_no_arquivo": 1.95
+   },
+   {
+    "tipo": "batida",
+    "t": 31.388,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-16",
+    "arquivo": "pack-16.wav",
+    "ganho_db": -25.7,
+    "abaixo_da_voz_db": 12.0,
+    "pico_no_arquivo": 0.53
+   },
+   {
+    "tipo": "ar",
+    "t": 40.467,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-28",
+    "arquivo": "pack-28.wav",
+    "ganho_db": -24.5,
+    "abaixo_da_voz_db": 16.0,
+    "pico_no_arquivo": 1.2
+   },
+   {
+    "tipo": "cartao",
+    "t": 42.166666666666664,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-35",
+    "arquivo": "pack-35.wav",
+    "ganho_db": -21.5,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 0.88
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/02-guarulhos-10-mil-domingo/editavel",
+  "arquivos": [
+   "guarulhos-10-mil-domingo_v02-molde.srt",
+   "guarulhos-10-mil-domingo_v02-molde.xml",
+   "guarulhos-10-mil-domingo_v02-molde_artes.mov",
+   "guarulhos-10-mil-domingo_v02-molde_corte-limpo.mp4",
+   "guarulhos-10-mil-domingo_v02-molde_efeitos.wav",
+   "guarulhos-10-mil-domingo_v02-molde_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1355,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "guarulhos-10-mil-domingo_v02-molde_corte-limpo.mp4",
+     "quadros": 1355
+    },
+    "file-artes": {
+     "arquivo": "guarulhos-10-mil-domingo_v02-molde_artes.mov",
+     "quadros": 1356
+    },
+    "file-voz": {
+     "arquivo": "guarulhos-10-mil-domingo_v02-molde_voz.wav",
+     "quadros": 1355
+    },
+    "file-efeitos": {
+     "arquivo": "guarulhos-10-mil-domingo_v02-molde_efeitos.wav",
+     "quadros": 1355
+    }
+   }
+  },
+  "tamanho_mb": 88.1
+ },
+ "medidas": {
+  "formato": "1080x1920 30/1 bt709/None",
+  "duracao": 45.17,
+  "tamanho_mb": 18.9,
+  "lufs": -14.0,
+  "pico_dbtp": -2.0
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · guarulhos-10-mil-domingo_v02-molde.mp4 · 45.2 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -2.0 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/02-guarulhos-10-mil-domingo/_CLAUDE/molde/v02-molde/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1356 quadros (32 s)\n  lidos 400 de 1356 quadros (50 s)\n  lidos 600 de 1356 quadros (65 s)\n  lidos 800 de 1356 quadros (82 s)\n  lidos 1000 de 1356 quadros (103 s)\n  lidos 1200 de 1356 quadros (123 s)\n  lidos 1355 de 1356 quadros (146 s)\nconferir_dados: 1355 quadros lidos (todos os quadros) de guarulhos-10-mil-domingo_v02-molde.mp4, 00:00.00 a 00:45.17, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/02-guarulhos-10-mil-domingo/_CLAUDE/molde/v02-molde/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "A gente faturou 10 mil só nesse dia. Dia da mulher. Foi um dos dias que a gente mais faturou. Domingo a gente abre até as duas da tarde. A gente não estava na loja nesse momento. A gente montou a escala pensando no nosso descanso. Então a gente coloca uma gerente. A gente coloca os funcionários. Para ter a capacidade de tocar a loja durante a semana inteira. Depois que a gente passou o planejamento. Saiu um pouco mais da operação. A nossa loja faturou mais. Estou pensando mais em atrair os clientes. Fim do CLT. Decidi chutar o balde. Peguei a loja com ticket médio de 55 reais. Hoje do mês 78.68. Vou chegar em 80 reais ainda esse ano de ticket médio. Eu vou administrar a loja. Então eu vou estar focado lá na frente. Barriga no balcão atrapalha a sua expansão.",
+  "igual_pct": 96.9,
+  "diferencas": [
+   "né → —",
+   "né → —",
+   "ali → —",
+   "para → o",
+   "meu ticket médio → —",
+   "— → reais"
+  ],
+  "por_trecho": [
+   {
+    "fala": 4,
+    "roteiro": "A gente montou a escala pensando, né, no nosso descanso.",
+    "ouvido": "A gente montou a escala pensando no nosso descanso.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [
+     "né"
+    ],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 5,
+    "roteiro": "Então a gente coloca uma gerente, a gente coloca os funcionários, né, pra ter a capacidade ali de tocar a loja durante a semana inteira.",
+    "ouvido": "Então a gente coloca uma gerente, a gente coloca os funcionários para ter a capacidade de tocar a loja durante a semana inteira.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [
+     "né",
+     "ali"
+    ],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 6,
+    "roteiro": "Depois que a gente passou pro planejamento,",
+    "ouvido": "Depois que a gente passou o planejamento,",
+    "faltou": [
+     "para"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 12,
+    "roteiro": "Meu ticket médio hoje, do mês,",
+    "ouvido": "Meu ticket médio hoje, do mês,",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [
+   "fala 6: para"
+  ],
+  "muletas_nao_ouvidas": [
+   "né",
+   "né",
+   "ali"
+  ],
+  "numeros_ditos": [
+   "10",
+   "55",
+   "78,68",
+   "80"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/02-guarulhos-10-mil-domingo/Renders/guarulhos-10-mil-domingo_v02-molde-leve.mp4",
+  "tamanho_mb": 6.7
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 0.0,
+  "palavras": 0.0,
+  "som": 7.0,
+  "final": 0.7,
+  "editavel": 0.2,
+  "conferencia": 146.1,
+  "leve (em paralelo)": 146.3,
+  "total": 154.0
+ },
+ "avisos": [
+  "numero na tela sem fala: cena 2 texto: 14 ('Domingo: aberta só até as 14h')",
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 6: para']"
+ ]
+}

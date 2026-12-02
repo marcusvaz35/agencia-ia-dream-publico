@@ -1,0 +1,46 @@
+=== Transcrição do corte (transcribe) · 8 s
+cut: 100 palavras, 27.2s de áudio, 7.8s (17.1s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v4/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 6 s
+Verificação do corte · cut.mp4
+Duração: 27.23s (817 quadros) · áudio 27.23s · timeline 27.23s
+Loudness: -14.8 LUFS · pico real -1.38 dBTP · LRA 2.5 · amostras estouradas 0
+Junções: 10 · estalos 0 · pior 0.9x
+Bordas dos trechos: 22 · dentro da fala 0 · no meio de palavra 1
+Nível dos trechos: de -1.5 a +2.5 dB da referência (-18.0 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (1):
+  00:25.50  EDGE-IN-WORD    r010 termina no meio da palavra "é" (fonte 33.77s, palavra 33.59-34.08s): mova o end para perto de 34.08s e confira no speech_regions.py
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v4/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 5 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v4/edit/verify/contact_cut.png (40 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  PROVA · escrito: "nós temos do pé de café até a xícara, toda a cadeia de produção e cadeia de distribuição."  ≠ confira: a mais "quando"
+  00:00.00  Nós temos do pé de café até a xícara,
+  00:02.70  toda a cadeia de produção e cadeia de distribuição Quando
+00:04.60  GANCHO · escrito: "Quando a Cheirin Bão entrou no mercado, o que ela fez?"  ≠ confira: falta "quando"
+  00:04.74  a Cheirin Bão entrou no mercado, o que ela fez?
+00:07.00  PROVA · escrito: "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente."  ≠ confira: falta "o", a mais "nos"
+  00:06.98  Trouxe uma experiência que o cliente não tinha Um café especial que
+  00:09.90  o cliente nunca tinha tomado e uma forma de atender que não
+  00:12.66  tinha no mercado brasileiro Isso fez com que a marca crescesse,
+  00:15.78  fidelizasse cliente Nós
+00:16.90  PROVA · escrito: "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,"  ≠ confira: falta "nos", a mais "mas"
+  00:17.06  temos, obviamente,
+  00:18.24  centenas já de franquias espalhadas em mais de 300 cidades do país
+  00:22.00  Mas
+00:22.17  OFERTA · escrito: "mas existe oportunidade para você ainda,"  ≠ confira: falta "mas para", a mais "pra no"
+  00:22.58  existe oportunidade pra você ainda No
+00:24.40  CTA · escrito: "no Brasil também é um grande lugar para empreender com o Cheirin Bão."  ≠ confira: falta "no para", a mais "pra"
+  00:24.52  Brasil também é um grande lugar pra empreender com o Cheirin Bão
+
+6 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 8 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

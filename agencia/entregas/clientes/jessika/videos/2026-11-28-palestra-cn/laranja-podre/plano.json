@@ -1,0 +1,45 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/c-laranja-podre",
+ "fontes": {
+  "J": {
+   "video": "/Users/marcusbrito/Desktop/jessica completo.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/palavras-jessika.json"
+  }
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "blocos": [
+  {
+   "nome": "percepcao-errada-de-quem-e-bom",
+   "fonte": "J",
+   "palavras": "5287-5349"
+  },
+  {
+   "nome": "laranja-podre-hater",
+   "fonte": "J",
+   "palavras": "5350-5427"
+  },
+  {
+   "nome": "resultado-valores-transformacao",
+   "fonte": "J",
+   "palavras": "5430-5443"
+  }
+ ],
+ "cortar": {
+  "J": []
+ },
+ "trocar": {
+  "J": {}
+ }
+}

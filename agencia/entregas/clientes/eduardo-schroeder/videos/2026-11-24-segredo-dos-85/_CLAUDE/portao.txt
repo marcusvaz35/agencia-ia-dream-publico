@@ -1,0 +1,9 @@
+portão · segredo-dos-85_v01.mp4 · 83.6 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.1 LUFS, pico -1.0 dBTP
+  respiros de 0,25 s ou mais: 1
+  texto fora da zona segura ou na borda: nenhum (leitor vision)
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-segredo-dos-85/_CLAUDE/portao.png
+REPROVOU:
+  - respiro: 01:22.73 (0.83 s)
+Conserte o que está acima, renderize de novo e rode o portão outra vez. Não entregue assim.

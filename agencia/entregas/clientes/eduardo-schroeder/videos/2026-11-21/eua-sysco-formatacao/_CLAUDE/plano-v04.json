@@ -1,0 +1,1385 @@
+{
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/eua-sysco-formatacao/Brutos/video1111.mp4",
+ "onda_mais_db": 4.0,
+ "pausa_min": 0.22,
+ "pad_ini": 0.07,
+ "pad_fim": 0.09,
+ "nao_dividir": [
+  [
+   54.52,
+   54.72
+  ]
+ ],
+ "blocos": [
+  {
+   "nome": "fala",
+   "de": 0,
+   "ate": 175
+  }
+ ],
+ "cortar": [
+  "15",
+  "32",
+  "37-40",
+  "83-84",
+  "98",
+  "162",
+  "168-169"
+ ],
+ "inicio": {
+  "18": 7.01,
+  "163": 57.335
+ },
+ "legenda_esconder": [
+  96,
+  97
+ ],
+ "headline": "Um dos pontos fundamentais para formatar uma franquia",
+ "headline_seg": 5.0,
+ "hl_base": 1236,
+ "leg_y_depois": 1150,
+ "rot_y": 300,
+ "segura_fim": 0.5,
+ "ambiente_fim": [
+  55.72,
+  56.19
+ ],
+ "tempos_saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/eua-sysco-formatacao/_CLAUDE/tempos-saida-v04.json",
+ "camera": [
+  {
+   "de": 0,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "de": 10,
+   "z": [
+    1.0,
+    1.32
+   ],
+   "rampa": 0.9,
+   "c": [
+    500,
+    875,
+    690,
+    835
+   ]
+  },
+  {
+   "de": 20,
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "de": 68,
+   "z": [
+    1.0,
+    1.14
+   ],
+   "c": [
+    600,
+    700,
+    800,
+    680
+   ]
+  },
+  {
+   "de": 82,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "de": 106,
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "de": 157,
+   "z": [
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "rotulos": [
+  {
+   "num": "1",
+   "texto": "LOGÍSTICA",
+   "num_em": 18,
+   "texto_em": 19,
+   "ate": 105
+  },
+  {
+   "num": "2",
+   "texto": "PLANO DE EXPANSÃO",
+   "num_em": 106,
+   "texto_em": 113,
+   "ate": 156
+  }
+ ],
+ "sfx": [
+  {
+   "em": 18,
+   "arquivo": "/Users/marcusbrito/.claude/skills/editor-video/assets/sfx/woven/swish-whoosh-large.wav",
+   "ganho_db": -31,
+   "antecipa": -0.1,
+   "no_corte": false
+  },
+  {
+   "em": 106,
+   "arquivo": "/Users/marcusbrito/.claude/skills/editor-video/assets/sfx/woven/swish-whoosh-large.wav",
+   "ganho_db": -31,
+   "antecipa": -0.1,
+   "no_corte": false
+  }
+ ],
+ "palavras": [
+  {
+   "texto": "Olha,",
+   "ini": 0.616,
+   "fim": 0.8,
+   "orig": 0,
+   "i": 0
+  },
+  {
+   "texto": "um",
+   "ini": 1.0,
+   "fim": 1.16,
+   "orig": 1,
+   "i": 1
+  },
+  {
+   "texto": "dos",
+   "ini": 1.16,
+   "fim": 1.28,
+   "orig": 2,
+   "i": 2
+  },
+  {
+   "texto": "pontos",
+   "ini": 1.28,
+   "fim": 1.58,
+   "orig": 3,
+   "i": 3
+  },
+  {
+   "texto": "fundamentais",
+   "ini": 1.58,
+   "fim": 2.36,
+   "orig": 4,
+   "i": 4
+  },
+  {
+   "texto": "na",
+   "ini": 2.36,
+   "fim": 2.5,
+   "orig": 5,
+   "i": 5
+  },
+  {
+   "texto": "formatação",
+   "ini": 2.5,
+   "fim": 3.32,
+   "orig": 6,
+   "i": 6
+  },
+  {
+   "texto": "de",
+   "ini": 3.32,
+   "fim": 3.46,
+   "orig": 7,
+   "i": 7
+  },
+  {
+   "texto": "uma",
+   "ini": 3.46,
+   "fim": 3.56,
+   "orig": 8,
+   "i": 8
+  },
+  {
+   "texto": "franquia",
+   "ini": 3.56,
+   "fim": 4.1,
+   "orig": 9,
+   "i": 9
+  },
+  {
+   "texto": "é",
+   "ini": 4.648,
+   "fim": 4.72,
+   "orig": 10,
+   "i": 10
+  },
+  {
+   "texto": "esse",
+   "ini": 4.72,
+   "fim": 4.92,
+   "orig": 11,
+   "i": 11
+  },
+  {
+   "texto": "aqui,",
+   "ini": 4.92,
+   "fim": 5.08,
+   "orig": 12,
+   "i": 12
+  },
+  {
+   "texto": "tá",
+   "ini": 5.16,
+   "fim": 5.24,
+   "orig": 13,
+   "i": 13
+  },
+  {
+   "texto": "vendo?",
+   "ini": 5.24,
+   "fim": 5.4,
+   "orig": 14,
+   "i": 14
+  },
+  {
+   "texto": "Esse",
+   "ini": 5.6,
+   "fim": 5.8,
+   "orig": 15,
+   "i": 15
+  },
+  {
+   "texto": "É",
+   "ini": 5.88,
+   "fim": 5.98,
+   "orig": 16,
+   "i": 16
+  },
+  {
+   "texto": "Sysco.",
+   "ini": 5.98,
+   "fim": 6.36,
+   "orig": 16,
+   "i": 17
+  },
+  {
+   "texto": "Distribuidor",
+   "ini": 7.2,
+   "fim": 7.6,
+   "orig": 17,
+   "i": 18
+  },
+  {
+   "texto": "logístico.",
+   "ini": 7.6,
+   "fim": 8.28,
+   "orig": 18,
+   "i": 19
+  },
+  {
+   "texto": "Muita",
+   "ini": 9.245,
+   "fim": 9.48,
+   "orig": 19,
+   "i": 20
+  },
+  {
+   "texto": "gente",
+   "ini": 9.48,
+   "fim": 9.66,
+   "orig": 20,
+   "i": 21
+  },
+  {
+   "texto": "aí",
+   "ini": 9.66,
+   "fim": 9.8,
+   "orig": 21,
+   "i": 22
+  },
+  {
+   "texto": "faz",
+   "ini": 9.8,
+   "fim": 10.02,
+   "orig": 22,
+   "i": 23
+  },
+  {
+   "texto": "formatação",
+   "ini": 10.02,
+   "fim": 10.58,
+   "orig": 23,
+   "i": 24
+  },
+  {
+   "texto": "de",
+   "ini": 10.58,
+   "fim": 10.7,
+   "orig": 24,
+   "i": 25
+  },
+  {
+   "texto": "franquia,",
+   "ini": 10.7,
+   "fim": 11.0,
+   "orig": 25,
+   "i": 26
+  },
+  {
+   "texto": "olha",
+   "ini": 11.08,
+   "fim": 11.22,
+   "orig": 26,
+   "i": 27
+  },
+  {
+   "texto": "a",
+   "ini": 11.22,
+   "fim": 11.34,
+   "orig": 27,
+   "i": 28
+  },
+  {
+   "texto": "nossa",
+   "ini": 11.34,
+   "fim": 11.46,
+   "orig": 28,
+   "i": 29
+  },
+  {
+   "texto": "loja",
+   "ini": 11.46,
+   "fim": 11.72,
+   "orig": 29,
+   "i": 30
+  },
+  {
+   "texto": "lá.",
+   "ini": 11.72,
+   "fim": 11.86,
+   "orig": 30,
+   "i": 31
+  },
+  {
+   "texto": "E",
+   "ini": 12.84,
+   "fim": 13.64,
+   "orig": 31,
+   "i": 32
+  },
+  {
+   "texto": "pega,",
+   "ini": 13.74,
+   "fim": 14.08,
+   "orig": 32,
+   "i": 33
+  },
+  {
+   "texto": "formata",
+   "ini": 14.1,
+   "fim": 14.42,
+   "orig": 33,
+   "i": 34
+  },
+  {
+   "texto": "um",
+   "ini": 14.42,
+   "fim": 14.52,
+   "orig": 34,
+   "i": 35
+  },
+  {
+   "texto": "papel,",
+   "ini": 14.54,
+   "fim": 15.3,
+   "orig": 35,
+   "i": 36
+  },
+  {
+   "texto": "uma",
+   "ini": 15.54,
+   "fim": 16.26,
+   "orig": 36,
+   "i": 37
+  },
+  {
+   "texto": "cofre,",
+   "ini": 16.22,
+   "fim": 16.68,
+   "orig": 37,
+   "i": 38
+  },
+  {
+   "texto": "um",
+   "ini": 16.74,
+   "fim": 16.8,
+   "orig": 38,
+   "i": 39
+  },
+  {
+   "texto": "contrato",
+   "ini": 16.8,
+   "fim": 17.48,
+   "orig": 39,
+   "i": 40
+  },
+  {
+   "texto": "e",
+   "ini": 17.55,
+   "fim": 17.68,
+   "orig": 40,
+   "i": 41
+  },
+  {
+   "texto": "fala",
+   "ini": 17.66,
+   "fim": 17.86,
+   "orig": 41,
+   "i": 42
+  },
+  {
+   "texto": "vai.",
+   "ini": 17.86,
+   "fim": 18.22,
+   "orig": 42,
+   "i": 43
+  },
+  {
+   "texto": "Mas",
+   "ini": 18.733,
+   "fim": 18.84,
+   "orig": 43,
+   "i": 44
+  },
+  {
+   "texto": "aí,",
+   "ini": 18.96,
+   "fim": 19.09,
+   "orig": 44,
+   "i": 45
+  },
+  {
+   "texto": "vai",
+   "ini": 19.1,
+   "fim": 19.24,
+   "orig": 45,
+   "i": 46
+  },
+  {
+   "texto": "pra",
+   "ini": 19.24,
+   "fim": 19.42,
+   "orig": 46,
+   "i": 47
+  },
+  {
+   "texto": "onde?",
+   "ini": 19.42,
+   "fim": 19.66,
+   "orig": 47,
+   "i": 48
+  },
+  {
+   "texto": "Vai",
+   "ini": 19.76,
+   "fim": 19.92,
+   "orig": 48,
+   "i": 49
+  },
+  {
+   "texto": "como?",
+   "ini": 19.92,
+   "fim": 20.24,
+   "orig": 49,
+   "i": 50
+  },
+  {
+   "texto": "Nós",
+   "ini": 20.851,
+   "fim": 21.125,
+   "orig": 50,
+   "i": 51
+  },
+  {
+   "texto": "não,",
+   "ini": 21.125,
+   "fim": 21.365,
+   "orig": 51,
+   "i": 52
+  },
+  {
+   "texto": "Nossa",
+   "ini": 21.525,
+   "fim": 21.785,
+   "orig": 52,
+   "i": 53
+  },
+  {
+   "texto": "formatação",
+   "ini": 21.785,
+   "fim": 22.445,
+   "orig": 53,
+   "i": 54
+  },
+  {
+   "texto": "a",
+   "ini": 22.445,
+   "fim": 22.545,
+   "orig": 54,
+   "i": 55
+  },
+  {
+   "texto": "gente",
+   "ini": 22.545,
+   "fim": 22.665,
+   "orig": 55,
+   "i": 56
+  },
+  {
+   "texto": "prepara,",
+   "ini": 22.665,
+   "fim": 23.385,
+   "orig": 56,
+   "i": 57
+  },
+  {
+   "texto": "Então",
+   "ini": 23.445,
+   "fim": 23.625,
+   "orig": 57,
+   "i": 58
+  },
+  {
+   "texto": "você",
+   "ini": 23.625,
+   "fim": 23.885,
+   "orig": 58,
+   "i": 59
+  },
+  {
+   "texto": "precisa",
+   "ini": 23.885,
+   "fim": 24.185,
+   "orig": 59,
+   "i": 60
+  },
+  {
+   "texto": "de",
+   "ini": 24.185,
+   "fim": 24.285,
+   "orig": 60,
+   "i": 61
+  },
+  {
+   "texto": "qual",
+   "ini": 24.285,
+   "fim": 24.425,
+   "orig": 61,
+   "i": 62
+  },
+  {
+   "texto": "fornecedor",
+   "ini": 24.425,
+   "fim": 24.965,
+   "orig": 62,
+   "i": 63
+  },
+  {
+   "texto": "logístico?",
+   "ini": 24.965,
+   "fim": 25.445,
+   "orig": 63,
+   "i": 64
+  },
+  {
+   "texto": "Nós",
+   "ini": 25.525,
+   "fim": 25.625,
+   "orig": 64,
+   "i": 65
+  },
+  {
+   "texto": "vamos",
+   "ini": 25.625,
+   "fim": 25.765,
+   "orig": 65,
+   "i": 66
+  },
+  {
+   "texto": "entender,",
+   "ini": 25.765,
+   "fim": 26.145,
+   "orig": 66,
+   "i": 67
+  },
+  {
+   "texto": "nós",
+   "ini": 26.764,
+   "fim": 26.825,
+   "orig": 67,
+   "i": 68
+  },
+  {
+   "texto": "vamos",
+   "ini": 26.825,
+   "fim": 26.965,
+   "orig": 68,
+   "i": 69
+  },
+  {
+   "texto": "trazer,",
+   "ini": 26.965,
+   "fim": 27.225,
+   "orig": 69,
+   "i": 70
+  },
+  {
+   "texto": "No",
+   "ini": 27.425,
+   "fim": 27.465,
+   "orig": 70,
+   "i": 71
+  },
+  {
+   "texto": "caso",
+   "ini": 27.465,
+   "fim": 27.725,
+   "orig": 71,
+   "i": 72
+  },
+  {
+   "texto": "aqui",
+   "ini": 27.725,
+   "fim": 27.845,
+   "orig": 72,
+   "i": 73
+  },
+  {
+   "texto": "nos",
+   "ini": 27.845,
+   "fim": 27.945,
+   "orig": 73,
+   "i": 74
+  },
+  {
+   "texto": "Estados",
+   "ini": 27.945,
+   "fim": 28.105,
+   "orig": 74,
+   "i": 75
+  },
+  {
+   "texto": "Unidos,",
+   "ini": 28.105,
+   "fim": 28.405,
+   "orig": 75,
+   "i": 76
+  },
+  {
+   "texto": "nós",
+   "ini": 28.871,
+   "fim": 29.025,
+   "orig": 76,
+   "i": 77
+  },
+  {
+   "texto": "estamos",
+   "ini": 29.025,
+   "fim": 29.165,
+   "orig": 77,
+   "i": 78
+  },
+  {
+   "texto": "com",
+   "ini": 29.165,
+   "fim": 29.285,
+   "orig": 78,
+   "i": 79
+  },
+  {
+   "texto": "a",
+   "ini": 29.285,
+   "fim": 29.425,
+   "orig": 79,
+   "i": 80
+  },
+  {
+   "texto": "Sysco,",
+   "ini": 29.425,
+   "fim": 29.699,
+   "orig": 80,
+   "i": 81
+  },
+  {
+   "texto": "que",
+   "ini": 30.44,
+   "fim": 30.54,
+   "orig": 81,
+   "i": 82
+  },
+  {
+   "texto": "tá",
+   "ini": 30.62,
+   "fim": 30.72,
+   "orig": 82,
+   "i": 83
+  },
+  {
+   "texto": "fornecendo,",
+   "ini": 30.72,
+   "fim": 31.38,
+   "orig": 83,
+   "i": 84
+  },
+  {
+   "texto": "tá",
+   "ini": 31.72,
+   "fim": 31.8,
+   "orig": -1,
+   "i": 85
+  },
+  {
+   "texto": "fazendo",
+   "ini": 31.8,
+   "fim": 32.05,
+   "orig": -1,
+   "i": 86
+  },
+  {
+   "texto": "essa",
+   "ini": 32.05,
+   "fim": 32.28,
+   "orig": 84,
+   "i": 87
+  },
+  {
+   "texto": "operação",
+   "ini": 32.285,
+   "fim": 32.805,
+   "orig": 85,
+   "i": 88
+  },
+  {
+   "texto": "logística,",
+   "ini": 32.805,
+   "fim": 33.305,
+   "orig": 86,
+   "i": 89
+  },
+  {
+   "texto": "no",
+   "ini": 33.385,
+   "fim": 33.425,
+   "orig": 87,
+   "i": 90
+  },
+  {
+   "texto": "Brasil",
+   "ini": 33.425,
+   "fim": 33.725,
+   "orig": 88,
+   "i": 91
+  },
+  {
+   "texto": "a",
+   "ini": 33.725,
+   "fim": 33.885,
+   "orig": 89,
+   "i": 92
+  },
+  {
+   "texto": "gente",
+   "ini": 33.885,
+   "fim": 33.945,
+   "orig": 90,
+   "i": 93
+  },
+  {
+   "texto": "faz",
+   "ini": 33.945,
+   "fim": 34.185,
+   "orig": 91,
+   "i": 94
+  },
+  {
+   "texto": "com",
+   "ini": 34.185,
+   "fim": 34.385,
+   "orig": 92,
+   "i": 95
+  },
+  {
+   "texto": "o",
+   "ini": 34.385,
+   "fim": 34.405,
+   "orig": 93,
+   "i": 96
+  },
+  {
+   "texto": "MD,",
+   "ini": 34.405,
+   "fim": 34.645,
+   "orig": 94,
+   "i": 97
+  },
+  {
+   "texto": "Eee",
+   "ini": 35.96,
+   "fim": 36.56,
+   "orig": -1,
+   "i": 98
+  },
+  {
+   "texto": "Então",
+   "ini": 36.95,
+   "fim": 37.1,
+   "orig": 95,
+   "i": 99
+  },
+  {
+   "texto": "esse",
+   "ini": 37.105,
+   "fim": 37.445,
+   "orig": 96,
+   "i": 100
+  },
+  {
+   "texto": "é",
+   "ini": 37.445,
+   "fim": 37.525,
+   "orig": 97,
+   "i": 101
+  },
+  {
+   "texto": "um",
+   "ini": 37.525,
+   "fim": 37.645,
+   "orig": 98,
+   "i": 102
+  },
+  {
+   "texto": "dos",
+   "ini": 37.645,
+   "fim": 37.765,
+   "orig": 99,
+   "i": 103
+  },
+  {
+   "texto": "pontos",
+   "ini": 37.765,
+   "fim": 38.145,
+   "orig": 100,
+   "i": 104
+  },
+  {
+   "texto": "fundamentais.",
+   "ini": 38.145,
+   "fim": 39.105,
+   "orig": 101,
+   "i": 105
+  },
+  {
+   "texto": "Segundo",
+   "ini": 39.548,
+   "fim": 39.865,
+   "orig": 102,
+   "i": 106
+  },
+  {
+   "texto": "ponto",
+   "ini": 39.865,
+   "fim": 40.085,
+   "orig": 103,
+   "i": 107
+  },
+  {
+   "texto": "fundamental:",
+   "ini": 40.085,
+   "fim": 40.565,
+   "orig": 104,
+   "i": 108
+  },
+  {
+   "texto": "a",
+   "ini": 40.74,
+   "fim": 40.8,
+   "orig": 105,
+   "i": 109
+  },
+  {
+   "texto": "gente",
+   "ini": 40.8,
+   "fim": 41.12,
+   "orig": 106,
+   "i": 110
+  },
+  {
+   "texto": "constrói",
+   "ini": 41.29,
+   "fim": 41.95,
+   "orig": 107,
+   "i": 111
+  },
+  {
+   "texto": "seu",
+   "ini": 41.97,
+   "fim": 42.18,
+   "orig": 108,
+   "i": 112
+  },
+  {
+   "texto": "plano",
+   "ini": 42.2,
+   "fim": 42.55,
+   "orig": 109,
+   "i": 113
+  },
+  {
+   "texto": "estratégico",
+   "ini": 42.545,
+   "fim": 43.285,
+   "orig": 110,
+   "i": 114
+  },
+  {
+   "texto": "de",
+   "ini": 43.285,
+   "fim": 43.385,
+   "orig": 111,
+   "i": 115
+  },
+  {
+   "texto": "expansão.",
+   "ini": 43.385,
+   "fim": 43.945,
+   "orig": 112,
+   "i": 116
+  },
+  {
+   "texto": "Você",
+   "ini": 44.377,
+   "fim": 44.465,
+   "orig": 113,
+   "i": 117
+  },
+  {
+   "texto": "não",
+   "ini": 44.465,
+   "fim": 44.605,
+   "orig": 114,
+   "i": 118
+  },
+  {
+   "texto": "sai",
+   "ini": 44.605,
+   "fim": 44.785,
+   "orig": 115,
+   "i": 119
+  },
+  {
+   "texto": "expandindo",
+   "ini": 44.785,
+   "fim": 45.305,
+   "orig": 116,
+   "i": 120
+  },
+  {
+   "texto": "como",
+   "ini": 45.305,
+   "fim": 45.625,
+   "orig": 117,
+   "i": 121
+  },
+  {
+   "texto": "eu",
+   "ini": 45.625,
+   "fim": 45.785,
+   "orig": 118,
+   "i": 122
+  },
+  {
+   "texto": "faço,",
+   "ini": 45.785,
+   "fim": 46.005,
+   "orig": 119,
+   "i": 123
+  },
+  {
+   "texto": "recebo",
+   "ini": 46.065,
+   "fim": 46.325,
+   "orig": 120,
+   "i": 124
+  },
+  {
+   "texto": "aquele",
+   "ini": 46.325,
+   "fim": 46.465,
+   "orig": 121,
+   "i": 125
+  },
+  {
+   "texto": "papel",
+   "ini": 46.465,
+   "fim": 46.805,
+   "orig": 122,
+   "i": 126
+  },
+  {
+   "texto": "e",
+   "ini": 46.805,
+   "fim": 46.945,
+   "orig": 123,
+   "i": 127
+  },
+  {
+   "texto": "vai",
+   "ini": 46.945,
+   "fim": 47.065,
+   "orig": 124,
+   "i": 128
+  },
+  {
+   "texto": "pra",
+   "ini": 47.065,
+   "fim": 47.205,
+   "orig": 125,
+   "i": 129
+  },
+  {
+   "texto": "onde",
+   "ini": 47.205,
+   "fim": 47.485,
+   "orig": 126,
+   "i": 130
+  },
+  {
+   "texto": "agora,",
+   "ini": 47.485,
+   "fim": 47.705,
+   "orig": 127,
+   "i": 131
+  },
+  {
+   "texto": "Não.",
+   "ini": 47.825,
+   "fim": 47.945,
+   "orig": 128,
+   "i": 132
+  },
+  {
+   "texto": "Você",
+   "ini": 48.085,
+   "fim": 48.145,
+   "orig": 129,
+   "i": 133
+  },
+  {
+   "texto": "vai",
+   "ini": 48.145,
+   "fim": 48.345,
+   "orig": 130,
+   "i": 134
+  },
+  {
+   "texto": "pra",
+   "ini": 48.345,
+   "fim": 48.525,
+   "orig": 131,
+   "i": 135
+  },
+  {
+   "texto": "onde",
+   "ini": 48.525,
+   "fim": 48.885,
+   "orig": 132,
+   "i": 136
+  },
+  {
+   "texto": "a",
+   "ini": 49.328,
+   "fim": 49.405,
+   "orig": 133,
+   "i": 137
+  },
+  {
+   "texto": "gente",
+   "ini": 49.405,
+   "fim": 49.585,
+   "orig": 134,
+   "i": 138
+  },
+  {
+   "texto": "te",
+   "ini": 49.585,
+   "fim": 49.825,
+   "orig": 135,
+   "i": 139
+  },
+  {
+   "texto": "direciona,",
+   "ini": 49.825,
+   "fim": 50.565,
+   "orig": 136,
+   "i": 140
+  },
+  {
+   "texto": "você",
+   "ini": 50.685,
+   "fim": 50.745,
+   "orig": 137,
+   "i": 141
+  },
+  {
+   "texto": "vai",
+   "ini": 50.745,
+   "fim": 50.925,
+   "orig": 138,
+   "i": 142
+  },
+  {
+   "texto": "pra",
+   "ini": 50.925,
+   "fim": 51.105,
+   "orig": 139,
+   "i": 143
+  },
+  {
+   "texto": "onde",
+   "ini": 51.105,
+   "fim": 51.505,
+   "orig": 140,
+   "i": 144
+  },
+  {
+   "texto": "a",
+   "ini": 51.886,
+   "fim": 51.965,
+   "orig": 141,
+   "i": 145
+  },
+  {
+   "texto": "gente",
+   "ini": 51.965,
+   "fim": 52.125,
+   "orig": 142,
+   "i": 146
+  },
+  {
+   "texto": "te",
+   "ini": 52.125,
+   "fim": 52.365,
+   "orig": 143,
+   "i": 147
+  },
+  {
+   "texto": "orienta,",
+   "ini": 52.365,
+   "fim": 52.956,
+   "orig": 144,
+   "i": 148
+  },
+  {
+   "texto": "porque",
+   "ini": 53.345,
+   "fim": 53.565,
+   "orig": 145,
+   "i": 149
+  },
+  {
+   "texto": "saber",
+   "ini": 53.565,
+   "fim": 54.085,
+   "orig": 146,
+   "i": 150
+  },
+  {
+   "texto": "o",
+   "ini": 54.085,
+   "fim": 54.245,
+   "orig": 147,
+   "i": 151
+  },
+  {
+   "texto": "conceito",
+   "ini": 54.245,
+   "fim": 54.545,
+   "orig": 148,
+   "i": 152
+  },
+  {
+   "texto": "de",
+   "ini": 54.545,
+   "fim": 54.625,
+   "orig": 149,
+   "i": 153
+  },
+  {
+   "texto": "expansão",
+   "ini": 54.625,
+   "fim": 54.965,
+   "orig": 150,
+   "i": 154
+  },
+  {
+   "texto": "é",
+   "ini": 54.965,
+   "fim": 55.065,
+   "orig": 151,
+   "i": 155
+  },
+  {
+   "texto": "fundamental.",
+   "ini": 55.065,
+   "fim": 55.565,
+   "orig": 152,
+   "i": 156
+  },
+  {
+   "texto": "Tá",
+   "ini": 56.195,
+   "fim": 56.245,
+   "orig": 153,
+   "i": 157
+  },
+  {
+   "texto": "aqui",
+   "ini": 56.245,
+   "fim": 56.425,
+   "orig": 154,
+   "i": 158
+  },
+  {
+   "texto": "na",
+   "ini": 56.425,
+   "fim": 56.545,
+   "orig": 155,
+   "i": 159
+  },
+  {
+   "texto": "sua",
+   "ini": 56.545,
+   "fim": 56.685,
+   "orig": 156,
+   "i": 160
+  },
+  {
+   "texto": "loja:",
+   "ini": 56.685,
+   "fim": 57.065,
+   "orig": 157,
+   "i": 161
+  },
+  {
+   "texto": "é",
+   "ini": 57.225,
+   "fim": 57.425,
+   "orig": 158,
+   "i": 162
+  },
+  {
+   "texto": "isso",
+   "ini": 57.425,
+   "fim": 57.585,
+   "orig": 159,
+   "i": 163
+  },
+  {
+   "texto": "aqui",
+   "ini": 57.585,
+   "fim": 57.725,
+   "orig": 160,
+   "i": 164
+  },
+  {
+   "texto": "o",
+   "ini": 57.725,
+   "fim": 57.845,
+   "orig": 161,
+   "i": 165
+  },
+  {
+   "texto": "dia",
+   "ini": 57.845,
+   "fim": 57.945,
+   "orig": 162,
+   "i": 166
+  },
+  {
+   "texto": "inteiro,",
+   "ini": 57.945,
+   "fim": 58.185,
+   "orig": 163,
+   "i": 167
+  },
+  {
+   "texto": "tá,",
+   "ini": 58.285,
+   "fim": 58.345,
+   "orig": 164,
+   "i": 168
+  },
+  {
+   "texto": "gente?",
+   "ini": 58.405,
+   "fim": 58.505,
+   "orig": 165,
+   "i": 169
+  },
+  {
+   "texto": "O",
+   "ini": 58.685,
+   "fim": 58.925,
+   "orig": 166,
+   "i": 170
+  },
+  {
+   "texto": "dia",
+   "ini": 58.925,
+   "fim": 59.225,
+   "orig": 167,
+   "i": 171
+  },
+  {
+   "texto": "inteiro",
+   "ini": 59.225,
+   "fim": 59.685,
+   "orig": 168,
+   "i": 172
+  },
+  {
+   "texto": "é",
+   "ini": 59.685,
+   "fim": 60.002,
+   "orig": 169,
+   "i": 173
+  },
+  {
+   "texto": "isso",
+   "ini": 60.425,
+   "fim": 60.625,
+   "orig": 170,
+   "i": 174
+  },
+  {
+   "texto": "aqui.",
+   "ini": 60.625,
+   "fim": 60.825,
+   "orig": 171,
+   "i": 175
+  },
+  {
+   "texto": "tá?",
+   "ini": 61.247,
+   "fim": 61.305,
+   "orig": 172,
+   "i": 176
+  }
+ ]
+}

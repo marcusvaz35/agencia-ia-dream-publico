@@ -1,0 +1,50 @@
+=== Transcrição do corte (transcribe) · 7 s
+cut: 99 palavras, 27.8s de áudio, 6.8s (14.8s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v1/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -31 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 5 s
+Verificação do corte · cut.mp4
+Duração: 27.77s (833 quadros) · áudio 27.77s · timeline 27.77s
+Loudness: -14.8 LUFS · pico real -1.22 dBTP · LRA 2.2 · amostras estouradas 0
+Junções: 12 · estalos 0 · pior 0.9x
+Bordas dos trechos: 26 · dentro da fala 0 · no meio de palavra 0
+Nível dos trechos: de -2.5 a +1.9 dB da referência (-17.4 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+Nenhum problema encontrado.
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v1/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 4 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v1/edit/verify/contact_cut.png (48 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "se você ama o país, se você quer ficar no Brasil,"
+  00:00.00  Se você ama o país, se você quer ficar no Brasil,
+00:02.60  GANCHO · escrito: "mas você não enxerga oportunidades para empreender"  (dry: false, sem comparar)
+  00:02.58  mas você não enxerga oportunidades para empreender,
+00:05.80  OFERTA · escrito: "Cheirin Bão é"  (dry: false, sem comparar)
+  00:05.86  o Cheirin Bão é
+00:06.47  OFERTA · escrito: "a oportunidade que você precisa."
+  00:06.54  a oportunidade que você precisa.
+00:07.80  PROVA · escrito: "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,"
+  00:07.82  Nós temos, obviamente,
+  00:08.98  centenas já de franquias espalhadas em mais de 300 cidades do país,
+00:13.07  OFERTA · escrito: "mas existe oportunidade para você ainda,"
+  00:13.08  mas existe oportunidade para você ainda.
+00:15.30  PROVA · escrito: "Quando você pensa no modelo de negócio de Cheirin Bão,"  ≠ confira: falta "de"
+  00:15.30  Quando você pensa no modelo de negócio Cheirin Bão,
+00:17.57  PROVA · escrito: "nós temos do pé de café até a xícara, toda a cadeia de produção e cadeia de distribuição."
+  00:17.58  nós temos do pé de café até a xícara,
+  00:20.34  toda a cadeia de produção e cadeia de distribuição.
+00:22.17  CTA · escrito: "Se você quiser conhecer mais sobre o nosso modelo de negócio,"
+  00:22.20  Se você quiser conhecer mais sobre o nosso modelo de negócio,
+00:24.93  CTA · escrito: "convido você a clicar aqui e falar com o nosso time. Vamos lá!"
+  00:24.92  convido você a clicar aqui e falar com o nosso time.
+  00:27.38  Vamos lá!
+
+1 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 7 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

@@ -1,0 +1,376 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/04-investimento-chave-na-porta/Renders/investimento-chave-na-porta_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:05:08",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [
+   "cena 0 sub: 2025 ('para montar a loja · valores de jan/2025')",
+   "cena 1 sub: 2025 ('valores de jan/2025')",
+   "cena 6 sub: 2025 ('faturamento por mês · jan/2025')",
+   "cena 8 sub: 2025 ('faturamento por mês · jan/2025')"
+  ],
+  "sem_aviso": [
+   "cena 1 (R$ 350 mil)"
+  ]
+ },
+ "corte": {
+  "manual_sig": "6b2f2ef4c489c973",
+  "respiros_fechados": 3,
+  "respiros_sobrando": [
+   [
+    25.48,
+    25.87
+   ]
+  ],
+  "avisos_onda": [
+   "aviso: f00 ('350 mil pra montar a loja?'): o fim em 84.05 s está em cima de fala; pode cortar palavra",
+   "aviso: f01 ('350 mil.'): o começo em 84.05 s está em cima de fala; pode cortar palavra",
+   "aviso: f01 ('350 mil.'): o fim em 84.67 s está em cima de fala; pode cortar palavra",
+   "aviso: f03 ('dos 350, quanto que dá de faturamento mé'): o começo em 138.95 s está em cima de fala; pode cortar palavra",
+   "aviso: f04 ('eu sempre falo, eu não gosto de falar um'): o começo em 143.16 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('Lojas de capitais, elas já vão próximo d'): o começo em 156.24 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('Lojas de capitais, elas já vão próximo d'): o fim em 161.54 s está em cima de fala; pode cortar palavra",
+   "aviso: f05 ('vamos colocar a loja que você está mais '): o fim está colado na palavra seguinte e não há vale entre as duas (só 3 dB): ficou em 155.71 s, no ponto mais baixo, e pode levar o começo da palavra seguinte. Use outra tomada, ou termine o trecho uma palavra depois",
+   "aviso: f08 ('depois que os caras estão dentro do jogo'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 70.26 s (24 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo"
+  ],
+  "fala_baixa_recuperada": [],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 35.71,
+  "trechos": 15
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 1.25,
+   "quem": "apresentador",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 1.25,
+   "ate": 1.46,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 1.46,
+   "ate": 1.92,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 1.92,
+   "ate": 4.0,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 4.0,
+   "ate": 7.25,
+   "quem": "apresentador",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 7.25,
+   "ate": 9.67,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 9.67,
+   "ate": 9.79,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 9.79,
+   "ate": 21.17,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 21.17,
+   "ate": 23.33,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 23.33,
+   "ate": 31.71,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 31.71,
+   "ate": 35.71,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  }
+ ],
+ "texto_da_gravacao": {
+  "ajustes": [],
+  "sobrou": [],
+  "leitor": "vision",
+  "erro": null
+ },
+ "som": {
+  "ganho_db": 7.33,
+  "tipo_normalizacao": "linear",
+  "entrada_lufs": -21.3,
+  "saida_lufs": -13.97,
+  "saida_pico": -2.03,
+  "nivel_voz_dbfs": -18.4,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 1.263,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-41",
+    "arquivo": "pack-41.wav",
+    "ganho_db": -25.1,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 0.1
+   },
+   {
+    "tipo": "ar",
+    "t": 4.0,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-18",
+    "arquivo": "pack-18.wav",
+    "ganho_db": -30.1,
+    "abaixo_da_voz_db": 16.0,
+    "pico_no_arquivo": 1.0
+   },
+   {
+    "tipo": "ar",
+    "t": 7.25,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-46",
+    "arquivo": "pack-46.wav",
+    "ganho_db": -29.3,
+    "abaixo_da_voz_db": 16.0,
+    "pico_no_arquivo": 1.95
+   },
+   {
+    "tipo": "cartao",
+    "t": 35.708333333333336,
+    "db": 0.0,
+    "auto": true,
+    "som": "swoosh",
+    "arquivo": "swoosh.wav",
+    "ganho_db": -17.4,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 0.25
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/04-investimento-chave-na-porta/editavel",
+  "arquivos": [
+   "investimento-chave-na-porta_v01.srt",
+   "investimento-chave-na-porta_v01.xml",
+   "investimento-chave-na-porta_v01_artes.mov",
+   "investimento-chave-na-porta_v01_corte-limpo.mp4",
+   "investimento-chave-na-porta_v01_efeitos.wav",
+   "investimento-chave-na-porta_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 929,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "investimento-chave-na-porta_v01_corte-limpo.mp4",
+     "quadros": 929
+    },
+    "file-artes": {
+     "arquivo": "investimento-chave-na-porta_v01_artes.mov",
+     "quadros": 929
+    },
+    "file-voz": {
+     "arquivo": "investimento-chave-na-porta_v01_voz.wav",
+     "quadros": 929
+    },
+    "file-efeitos": {
+     "arquivo": "investimento-chave-na-porta_v01_efeitos.wav",
+     "quadros": 929
+    }
+   }
+  },
+  "tamanho_mb": 59.9
+ },
+ "medidas": {
+  "formato": "1080x1920 24/1 bt709/None",
+  "duracao": 38.71,
+  "tamanho_mb": 9.7,
+  "lufs": -14.0,
+  "pico_dbtp": -1.7
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · investimento-chave-na-porta_v01.mp4 · 38.7 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -1.7 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/04-investimento-chave-na-porta/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 929 quadros (39 s)\n  lidos 400 de 929 quadros (71 s)\n  lidos 600 de 929 quadros (106 s)\n  lidos 800 de 929 quadros (126 s)\n  lidos 929 de 929 quadros (137 s)\nconferir_dados: 929 quadros lidos (todos os quadros) de investimento-chave-na-porta_v01.mp4, 00:00.00 a 00:38.71, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/04-investimento-chave-na-porta/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "350 mil para montar a loja. 350 mil. Inclui estoque. Loja prontinha, chave na porta. Dos 350, quanto que dá de faturamento médio por mês? Eu sempre falo, eu não gosto de falar um médio geral. Vamos colocar a loja que você está mais nos interiores. Vai ser uma loja de um faturamento de 50, 60 mil reais. Lojas de capitais, elas já vão próximos dos 100 mil reais, 80, 90, chegando até 100 mil. Não, não. O mérito para mim é sempre do empreendedor. E depois que os caras estão dentro do jogo, o nosso trabalho é educacional. Tem treinamento, o cara tem aula. Agora eu tenho o MBA de franqueados, que quem dá aula são os franqueados top.",
+  "igual_pct": 96.7,
+  "diferencas": [
+   "o → —",
+   "próximo → próximos",
+   "— → e",
+   "toda semana o cara → —"
+  ],
+  "por_trecho": [
+   {
+    "fala": 2,
+    "roteiro": "Inclui o estoque, loja prontinha, chave na porta.",
+    "ouvido": "Inclui stock. Loja prontinha, chave na porta.",
+    "faltou": [
+     "o",
+     "estoque"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 6,
+    "roteiro": "Lojas de capitais, elas já vão próximo dos 100 mil reais, 80, 90, chegando até 100 mil.",
+    "ouvido": "Lojas de capitais já vão próximo dos 100 mil reais, 80, 90, chegando até 100 mil.",
+    "faltou": [
+     "elas"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 9,
+    "roteiro": "toda semana o cara tem treinamento, o cara tem aula.",
+    "ouvido": "Toda semana o cara tem treinamento, o cara tem aula.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [
+   "fala 2: o",
+   "fala 2: estoque",
+   "fala 6: elas"
+  ],
+  "muletas_nao_ouvidas": [],
+  "numeros_ditos": [
+   "100",
+   "350",
+   "50",
+   "60",
+   "80",
+   "90"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/04-investimento-chave-na-porta/Renders/investimento-chave-na-porta_v01-leve.mp4",
+  "tamanho_mb": 4.1
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 49.7,
+  "palavras": 0.0,
+  "recorte": 6.7,
+  "base": 9.2,
+  "cenas": 0.1,
+  "render_artes": 0.0,
+  "texto_da_gravacao": 24.2,
+  "som": 2.3,
+  "final": 12.7,
+  "texto_no_final": 16.4,
+  "editavel": 0.4,
+  "conferencia": 137.3,
+  "leve (em paralelo)": 137.7,
+  "total": 258.9
+ },
+ "avisos": [
+  "numero na tela sem fala: cena 0 sub: 2025 ('para montar a loja · valores de jan/2025'); cena 1 sub: 2025 ('valores de jan/2025'); cena 6 sub: 2025 ('faturamento por mês · jan/2025'); cena 8 sub: 2025 ('faturamento por mês · jan/2025')",
+  "sem aviso: cena 1 (R$ 350 mil)",
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 2: o', 'fala 2: estoque', 'fala 6: elas']"
+ ]
+}

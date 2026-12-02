@@ -1,0 +1,267 @@
+{
+ "id": "04-investimento-chave-na-porta",
+ "nome_saida": "investimento-chave-na-porta",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 82.81,
+   "fim": 84.05,
+   "texto": "350 mil pra montar a loja?",
+   "quem": "apresentador",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:24:13"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 84.05,
+   "fim": 84.67,
+   "texto": "350 mil.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:24:14"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 123.9,
+   "fim": 125.99,
+   "texto": "Inclui o estoque, loja prontinha, chave na porta.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:24:54"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 138.95,
+   "fim": 142.06,
+   "texto": "dos 350, quanto que dá de faturamento médio por mês?",
+   "quem": "apresentador",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:25:09"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 143.16,
+   "fim": 145.71,
+   "texto": "eu sempre falo, eu não gosto de falar um médio geral",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:25:13"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 149.19,
+   "fim": 155.65,
+   "texto": "vamos colocar a loja que você está mais nos interiores, vai ser uma loja de um faturamento de 50, 60 mil reais.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:25:19"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 156.24,
+   "fim": 161.54,
+   "texto": "Lojas de capitais, elas já vão próximo dos 100 mil reais, 80, 90, chegando até 100 mil.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:25:26"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_1370.mp4",
+   "ini": 180.74,
+   "fim": 182.92,
+   "texto": "Não, não, o mérito para mim é sempre do empreendedor.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:25:51"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_2030.mp4",
+   "ini": 64.74,
+   "fim": 70.23,
+   "texto": "depois que os caras estão dentro do jogo, o nosso trabalho é educacional,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:34:55"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_2030.mp4",
+   "ini": 70.98,
+   "fim": 74.23,
+   "texto": "toda semana o cara tem treinamento, o cara tem aula.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:35:01"
+  },
+  {
+   "bruto": "bruto/1SuHUK3bFkE_2030.mp4",
+   "ini": 126.77,
+   "fim": 131.3,
+   "texto": "Agora eu tenho o MBA de franqueados, que quem dá aula são os franqueados top.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:35:57"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "R$ 350 MIL.",
+    "O QUE VEM NESSE VALOR?"
+   ],
+   "sub": "para montar a loja · *valores de jan/2025*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 1,
+   "palavra": "350",
+   "titulo": "PARA MONTAR A LOJA",
+   "num": "R$ 350 mil",
+   "sub": "*valores de jan/2025*",
+   "meta": false
+  },
+  {
+   "tipo": "lista",
+   "fala": 2,
+   "titulo": "JÁ INCLUSO",
+   "itens": [
+    {
+     "texto": "Estoque",
+     "palavra": "estoque"
+    },
+    {
+     "texto": "Loja prontinha",
+     "palavra": "prontinha"
+    },
+    {
+     "texto": "Chave na porta",
+     "palavra": "chave"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "palavra": "faturamento",
+   "texto": "E quanto *fatura por mês*?"
+  },
+  {
+   "tipo": "frase",
+   "fala": 4,
+   "texto": "Sem *média geral*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 5,
+   "texto": "Loja *no interior*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 5,
+   "palavra": "50",
+   "titulo": "LOJA NO INTERIOR",
+   "num": "R$ 50 a 60 mil",
+   "sub": "faturamento por mês · *jan/2025*",
+   "meta": false
+  },
+  {
+   "tipo": "frase",
+   "fala": 6,
+   "texto": "Loja *em capital*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 6,
+   "palavra": "100",
+   "titulo": "LOJA EM CAPITAL",
+   "num": "R$ 80 a 100 mil",
+   "sub": "faturamento por mês · *jan/2025*",
+   "meta": false
+  },
+  {
+   "tipo": "citacao",
+   "fala": 7,
+   "rotulo": "EDUARDO SCHROEDER · COFUNDADOR",
+   "texto": "“O mérito, para mim, é sempre *do empreendedor*”"
+  },
+  {
+   "tipo": "frase",
+   "fala": 8,
+   "texto": "Dentro da rede, o trabalho é *educacional*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 9,
+   "texto": "Treinamento *toda semana*",
+   "sub": "e aula"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 10,
+   "palavra": "MBA",
+   "texto": "MBA *de franqueados*",
+   "sub": "quem dá aula são *os franqueados top*"
+  }
+ ],
+ "aviso": {
+  "texto": "Fala do fundador. Não é promessa de ganho.",
+  "nas_cenas": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 1,
+   "palavra": "350"
+  }
+ ],
+ "cta": {
+  "frase": "Quer a sua com a chave na porta?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "familia": "taxonomia 3 (lacuna) com número real dito: na tela \"R$ 350 MIL. O QUE VEM NESSE VALOR?\"; na fala, a pergunta real do apresentador \"350 mil pra montar a loja?\" e a resposta do Eduardo [0:24:13]. Precedente mais próximo: G002 (lacuna, 3,3 mi · 199 mil · 28,2 mil); sem precedente validado de franquia no banco.",
+  "alternativas": [
+   "Escrito, psicologia molde 1: \"ANTES DE COMPRAR UMA FRANQUIA, FAÇA ESTAS 3 PERGUNTAS\" (quanto custa, o que inclui, quanto fatura), com a mesma abertura falada.",
+   "Falado, taxonomia 11 (verdade dura): abrir com \"Não, não, o mérito para mim é sempre do empreendedor\" [0:25:51] e texto \"QUEM FAZ UMA LOJA DAR CERTO?\"."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Dema",
+  "Dema Oliveira",
+  "Papo de Expansão",
+  "Starbucks",
+  "Juan Valdez",
+  "Caixa",
+  "Wilton",
+  "maior rede",
+  "18 a 22",
+  "35 de margem",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

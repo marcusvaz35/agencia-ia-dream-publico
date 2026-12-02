@@ -1,0 +1,7 @@
+portão · anuncio-b-v3-gancho-verdade-dura.mp4 · 29.7 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.6 LUFS, pico -1.4 dBTP
+  respiros de 0,25 s ou mais: nenhum
+  texto fora da zona segura ou na borda: nenhum (leitor vision); sem ler as telas gravadas em 00:00.00-00:21.58, 00:22.80-00:27.38
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v3/hf/renders/portao.png
+PASSOU

@@ -1,0 +1,19 @@
+{
+  "testes": [
+    {
+      "id": "T001",
+      "pergunta": "No texto das 18:00, abrir com 'Já percebeu' traz mais compartilhamento que abrir com uma lista direta?",
+      "variavel": "abertura do texto",
+      "fixos": "texto longo sobre vídeo do Eduardo, horário 18:00, mesma música e legenda @schroedereduardo",
+      "variantes": [
+        "Já percebeu",
+        "Lista direta"
+      ],
+      "funcao": "atracao",
+      "metrica": "compartilhamentos",
+      "janela": "24h",
+      "criado": "2026-11-23",
+      "posts": []
+    }
+  ]
+}

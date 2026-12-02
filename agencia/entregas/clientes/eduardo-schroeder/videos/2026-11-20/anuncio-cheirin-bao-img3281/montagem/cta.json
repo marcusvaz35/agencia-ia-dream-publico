@@ -1,0 +1,8 @@
+{
+ "_leia": "TEXTO DO CARTÃO FINAL (CTA) DE CADA VERSÃO — troque aqui e rode: montar.py <versão> html, render e final (ver LEIA-ME.md). 'titulo' = frase grande; 'botao' = o texto digitado na pílula. Destino do clique ainda não definido: textos genéricos.",
+ "v1": {"titulo": "Seja um franqueado Cheirin Bão", "botao": "Saiba mais"},
+ "v2": {"titulo": "Seja o próximo franqueado nos EUA", "botao": "Fale com a gente"},
+ "v3": {"titulo": "Quer levar a Cheirin Bão para a sua cidade?", "botao": "Saiba mais"},
+ "v4": {"titulo": "Conheça o modelo de franquia", "botao": "Fale com a gente"},
+ "v5": {"titulo": "A próxima unidade pode ser a sua", "botao": "Saiba mais"}
+}

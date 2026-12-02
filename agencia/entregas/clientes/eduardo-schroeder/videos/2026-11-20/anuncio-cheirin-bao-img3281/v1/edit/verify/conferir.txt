@@ -1,0 +1,61 @@
+=== Transcrição do corte (transcribe) · 25 s
+cut: 143 palavras, 41.4s de áudio, 24.5s (35.5s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v1/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 2 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 22 s
+Verificação do corte · cut.mp4
+Duração: 41.37s (1241 quadros) · áudio 41.37s · timeline 41.37s
+Loudness: -14.8 LUFS · pico real -1.33 dBTP · LRA 5.5 · amostras estouradas 0
+Junções: 22 · estalos 0 · pior 4.0x
+Bordas dos trechos: 46 · dentro da fala 0 · no meio de palavra 0
+Nível dos trechos: de -5.1 a +2.5 dB da referência (-16.7 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (4):
+  00:03.63  LOW-LEVEL       r002 está 4.6 dB abaixo do nível de referência (-16.7 dB): use gain_db +4.6 nele no EDL (hoje +0.0)
+  00:05.00  LOW-LEVEL       r003 está 5.1 dB abaixo do nível de referência (-16.7 dB): use gain_db +5.1 nele no EDL (hoje +0.0)
+  00:07.27  LOW-LEVEL       r005 está 4.1 dB abaixo do nível de referência (-16.7 dB): use gain_db +4.1 nele no EDL (hoje +0.0)
+  00:28.50  LOW-LEVEL       r014 está mais de 6 dB diferente do trecho r015 (3.9 dB abaixo da referência): use gain_db +5.7 nele no EDL (hoje +0.0)
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v1/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 23 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v1/edit/verify/contact_cut.png (88 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Você, você mesmo, que tá pensando em abrir o seu negócio agora em 2027."  ≠ confira: a mais "voce"
+  00:00.00  Você, você mesmo,
+  00:01.32  que tá pensando em abrir o seu negócio agora em 2027 Você
+00:05.00  GANCHO · escrito: "Você acabou de achar. Empório Mineiro, Cheirin Bão."  ≠ confira: falta "voce", a mais "a"
+  00:05.14  acabou de achar, Empório Mineiro, Cheirin Bão A
+00:07.27  PROVA · escrito: "A marca que está em mais de 300 cidades no Brasil e acaba de chegar aqui nos Estados Unidos"  ≠ confira: falta "a esta", a mais "ta estamos"
+  00:07.40  marca que tá em mais de 300 cidades no Brasil e acaba
+  00:10.22  de chegar aqui nos Estados Unidos Estamos
+00:11.97  PROVA · escrito: "estamos abrindo a nossa primeira unidade aqui"  ≠ confira: falta "estamos", a mais "mas"
+  00:12.08  abrindo a nossa primeira unidade aqui Mas
+00:14.03  VIRADA · escrito: "Mas eu quero te convidar ainda para investir aí no Brasil, porque ainda cabe muita unidade"  ≠ confira: falta "mas para", a mais "pra eu"
+  00:14.20  eu quero te convidar ainda pra investir aí no Brasil,
+  00:16.70  porque ainda cabe muita unidade Eu
+00:18.63  OFERTA · escrito: "Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,"  ≠ confira: falta "eu"
+  00:18.78  quero que você tenha essa unidade aqui, Cheirin Bão,
+  00:21.84  aí perto da sua casa na sua cidade, na sua região.
+00:25.27  TESE · escrito: "O brasileiro pode até cortar algumas coisas, mas o cafezinho ele nunca vai cortar."  ≠ confira: a mais "ele"
+  00:25.27  O brasileiro, ele pode até cortar algumas coisas, mas o cafezinho,
+  00:28.45  ele nunca vai cortar.
+00:29.57  TESE · escrito: "Por isso que"
+  00:29.55  Por isso que
+00:30.03  TESE · escrito: "nós não paramos de crescer."
+  00:30.09  nós não paramos de crescer.
+00:31.80  OFERTA · escrito: "E a próxima pode ser a sua,"
+  00:31.84  E a próxima pode ser a sua.
+00:33.57  CTA · escrito: "clica no link aqui e vem falar comigo."
+  00:33.62  Clica no link aqui e vem falar comigo.
+00:35.77  CTA · escrito: "Eu sou o fundador e eu faço questão de atender todo mundo que chega pra ser um dos nossos franqueados."
+  00:35.77  Eu sou o fundador e eu faço questão de atender todo mundo
+  00:39.09  que chega pra ser um dos nossos franqueados.
+
+7 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 25 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

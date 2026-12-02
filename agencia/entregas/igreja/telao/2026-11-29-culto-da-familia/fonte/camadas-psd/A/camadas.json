@@ -1,0 +1,50 @@
+{
+ "central": [
+  [
+   "central-00-fundo.png",
+   "Fundo (Magnific, cor ajustada)"
+  ],
+  [
+   "central-01-peq.png",
+   "Texto - culto da"
+  ],
+  [
+   "central-02-gig.png",
+   "Texto - FAMILIA"
+  ],
+  [
+   "central-03-fina.png",
+   "Texto - versiculo (contorno)"
+  ],
+  [
+   "central-04-ref.png",
+   "Texto - Josue 24-15"
+  ],
+  [
+   "central-05-pomba.png",
+   "Pomba (recorte Vision)"
+  ]
+ ],
+ "laterais": [
+  [
+   "laterais-00-fundo.png",
+   "Fundo (Magnific, cor ajustada)"
+  ],
+  [
+   "laterais-01-peq.png",
+   "Texto - culto da"
+  ],
+  [
+   "laterais-02-gig.png",
+   "Texto - FAMILIA"
+  ],
+  [
+   "laterais-03-fina.png",
+   "Texto - versiculo (contorno)"
+  ],
+  [
+   "laterais-04-ref.png",
+   "Texto - Josue 24-15"
+  ]
+ ]
+}

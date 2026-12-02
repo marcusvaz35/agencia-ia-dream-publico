@@ -1,0 +1,838 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-12-01-jesus-e-tudo.mp4",
+  "source_sig": "43604709:1794748684420000000",
+  "stem": "16h-2026-12-01-jesus-e-tudo",
+  "duration": 29.1,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "E",
+      "start": 0.0,
+      "end": 0.14,
+      "prob": 0.849
+    },
+    {
+      "text": "tua",
+      "start": 0.14,
+      "end": 0.28,
+      "prob": 0.8
+    },
+    {
+      "text": "carreira",
+      "start": 0.28,
+      "end": 0.68,
+      "prob": 1.0
+    },
+    {
+      "text": "como",
+      "start": 0.68,
+      "end": 1.0,
+      "prob": 0.892
+    },
+    {
+      "text": "ator,",
+      "start": 1.0,
+      "end": 1.32,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 1.38,
+      "end": 1.46,
+      "prob": 0.987
+    },
+    {
+      "text": "que",
+      "start": 1.46,
+      "end": 1.48,
+      "prob": 0.996
+    },
+    {
+      "text": "você",
+      "start": 1.48,
+      "end": 1.64,
+      "prob": 0.978
+    },
+    {
+      "text": "imagina",
+      "start": 1.64,
+      "end": 2.02,
+      "prob": 1.0
+    },
+    {
+      "text": "daqui",
+      "start": 2.02,
+      "end": 2.16,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 2.16,
+      "end": 2.3,
+      "prob": 0.734
+    },
+    {
+      "text": "frente?",
+      "start": 2.3,
+      "end": 2.56,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 2.78,
+      "end": 2.96,
+      "prob": 0.993
+    },
+    {
+      "text": "creio",
+      "start": 2.96,
+      "end": 3.14,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 3.14,
+      "end": 3.22,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 3.22,
+      "end": 3.34,
+      "prob": 0.976
+    },
+    {
+      "text": "muita",
+      "start": 3.34,
+      "end": 3.6,
+      "prob": 0.999
+    },
+    {
+      "text": "coisa",
+      "start": 3.6,
+      "end": 3.84,
+      "prob": 1.0
+    },
+    {
+      "text": "ainda",
+      "start": 3.84,
+      "end": 3.96,
+      "prob": 0.999
+    },
+    {
+      "text": "pra",
+      "start": 3.96,
+      "end": 4.1,
+      "prob": 0.952
+    },
+    {
+      "text": "fazer,",
+      "start": 4.1,
+      "end": 4.38,
+      "prob": 1.0
+    },
+    {
+      "text": "vou",
+      "start": 4.5,
+      "end": 4.62,
+      "prob": 0.535
+    },
+    {
+      "text": "continuar",
+      "start": 4.62,
+      "end": 5.0,
+      "prob": 1.0
+    },
+    {
+      "text": "atuando,",
+      "start": 5.0,
+      "end": 5.42,
+      "prob": 1.0
+    },
+    {
+      "text": "vou",
+      "start": 5.6,
+      "end": 5.6,
+      "prob": 0.989
+    },
+    {
+      "text": "continuar",
+      "start": 5.6,
+      "end": 5.84,
+      "prob": 1.0
+    },
+    {
+      "text": "trabalhando,",
+      "start": 5.84,
+      "end": 6.42,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 6.6,
+      "end": 6.94,
+      "prob": 0.998
+    },
+    {
+      "text": "é",
+      "start": 6.94,
+      "end": 7.2,
+      "prob": 0.952
+    },
+    {
+      "text": "um",
+      "start": 7.2,
+      "end": 7.48,
+      "prob": 1.0
+    },
+    {
+      "text": "trabalho",
+      "start": 7.48,
+      "end": 7.72,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 7.72,
+      "end": 7.84,
+      "prob": 1.0
+    },
+    {
+      "text": "Deus",
+      "start": 7.84,
+      "end": 7.98,
+      "prob": 1.0
+    },
+    {
+      "text": "me",
+      "start": 7.98,
+      "end": 8.1,
+      "prob": 1.0
+    },
+    {
+      "text": "deu,",
+      "start": 8.1,
+      "end": 8.24,
+      "prob": 1.0
+    },
+    {
+      "text": "né,",
+      "start": 8.34,
+      "end": 8.38,
+      "prob": 0.631
+    },
+    {
+      "text": "é",
+      "start": 8.48,
+      "end": 8.6,
+      "prob": 0.981
+    },
+    {
+      "text": "um",
+      "start": 8.6,
+      "end": 8.72,
+      "prob": 1.0
+    },
+    {
+      "text": "dom",
+      "start": 8.72,
+      "end": 8.88,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 8.88,
+      "end": 9.04,
+      "prob": 1.0
+    },
+    {
+      "text": "Deus",
+      "start": 9.04,
+      "end": 9.24,
+      "prob": 1.0
+    },
+    {
+      "text": "me",
+      "start": 9.24,
+      "end": 9.36,
+      "prob": 1.0
+    },
+    {
+      "text": "deu,",
+      "start": 9.36,
+      "end": 9.5,
+      "prob": 1.0
+    },
+    {
+      "text": "poder",
+      "start": 9.6,
+      "end": 9.8,
+      "prob": 0.998
+    },
+    {
+      "text": "espalhar",
+      "start": 9.8,
+      "end": 10.36,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 10.36,
+      "end": 10.48,
+      "prob": 1.0
+    },
+    {
+      "text": "evangelho",
+      "start": 10.48,
+      "end": 11.04,
+      "prob": 0.77
+    },
+    {
+      "text": "em",
+      "start": 11.04,
+      "end": 11.18,
+      "prob": 0.916
+    },
+    {
+      "text": "forma...",
+      "start": 11.18,
+      "end": 11.52,
+      "prob": 0.71
+    },
+    {
+      "text": "Eu",
+      "start": 11.52,
+      "end": 11.58,
+      "prob": 0.657
+    },
+    {
+      "text": "faço",
+      "start": 11.58,
+      "end": 11.76,
+      "prob": 1.0
+    },
+    {
+      "text": "muita",
+      "start": 11.76,
+      "end": 11.96,
+      "prob": 0.989
+    },
+    {
+      "text": "novela",
+      "start": 11.96,
+      "end": 12.24,
+      "prob": 1.0
+    },
+    {
+      "text": "bíblica,",
+      "start": 12.24,
+      "end": 12.64,
+      "prob": 1.0
+    },
+    {
+      "text": "então",
+      "start": 12.66,
+      "end": 12.84,
+      "prob": 0.999
+    },
+    {
+      "text": "as",
+      "start": 12.84,
+      "end": 13.14,
+      "prob": 0.959
+    },
+    {
+      "text": "novelas",
+      "start": 13.14,
+      "end": 13.46,
+      "prob": 1.0
+    },
+    {
+      "text": "bíblicas",
+      "start": 13.46,
+      "end": 13.8,
+      "prob": 1.0
+    },
+    {
+      "text": "também",
+      "start": 13.8,
+      "end": 13.98,
+      "prob": 1.0
+    },
+    {
+      "text": "contribuem",
+      "start": 13.98,
+      "end": 14.6,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 14.6,
+      "end": 14.74,
+      "prob": 0.965
+    },
+    {
+      "text": "que",
+      "start": 14.74,
+      "end": 14.84,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 14.84,
+      "end": 14.96,
+      "prob": 1.0
+    },
+    {
+      "text": "gente",
+      "start": 14.96,
+      "end": 15.06,
+      "prob": 1.0
+    },
+    {
+      "text": "alcance",
+      "start": 15.06,
+      "end": 15.52,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 15.52,
+      "end": 15.72,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 15.72,
+      "end": 16.06,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 16.06,
+      "end": 16.22,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 16.22,
+      "end": 16.28,
+      "prob": 1.0
+    },
+    {
+      "text": "palavra,",
+      "start": 16.28,
+      "end": 16.62,
+      "prob": 0.929
+    },
+    {
+      "text": "né,",
+      "start": 16.68,
+      "end": 16.8,
+      "prob": 0.595
+    },
+    {
+      "text": "com",
+      "start": 16.88,
+      "end": 16.94,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 16.94,
+      "end": 17.04,
+      "prob": 0.999
+    },
+    {
+      "text": "evangelho.",
+      "start": 17.04,
+      "end": 17.52,
+      "prob": 0.999
+    },
+    {
+      "text": "Então",
+      "start": 17.62,
+      "end": 17.74,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 17.74,
+      "end": 17.88,
+      "prob": 0.985
+    },
+    {
+      "text": "creio",
+      "start": 17.88,
+      "end": 18.14,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 18.14,
+      "end": 18.28,
+      "prob": 1.0
+    },
+    {
+      "text": "daqui",
+      "start": 18.28,
+      "end": 18.68,
+      "prob": 0.997
+    },
+    {
+      "text": "pra",
+      "start": 18.68,
+      "end": 18.9,
+      "prob": 1.0
+    },
+    {
+      "text": "frente",
+      "start": 18.9,
+      "end": 19.16,
+      "prob": 1.0
+    },
+    {
+      "text": "Deus",
+      "start": 19.16,
+      "end": 19.42,
+      "prob": 0.979
+    },
+    {
+      "text": "vai",
+      "start": 19.42,
+      "end": 19.56,
+      "prob": 1.0
+    },
+    {
+      "text": "abrir",
+      "start": 19.56,
+      "end": 19.78,
+      "prob": 0.999
+    },
+    {
+      "text": "muito",
+      "start": 19.78,
+      "end": 20.04,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 20.04,
+      "end": 20.24,
+      "prob": 1.0
+    },
+    {
+      "text": "portas",
+      "start": 20.24,
+      "end": 20.76,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 20.76,
+      "end": 20.84,
+      "prob": 0.856
+    },
+    {
+      "text": "eu",
+      "start": 20.84,
+      "end": 20.92,
+      "prob": 1.0
+    },
+    {
+      "text": "creio",
+      "start": 20.92,
+      "end": 21.1,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 21.1,
+      "end": 21.22,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 21.22,
+      "end": 21.42,
+      "prob": 0.998
+    },
+    {
+      "text": "fazer.",
+      "start": 21.42,
+      "end": 21.7,
+      "prob": 1.0
+    },
+    {
+      "text": "Quem",
+      "start": 21.84,
+      "end": 22.04,
+      "prob": 0.997
+    },
+    {
+      "text": "é",
+      "start": 22.04,
+      "end": 22.16,
+      "prob": 1.0
+    },
+    {
+      "text": "Jesus",
+      "start": 22.16,
+      "end": 22.38,
+      "prob": 1.0
+    },
+    {
+      "text": "Cristo",
+      "start": 22.38,
+      "end": 22.64,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 22.64,
+      "end": 22.8,
+      "prob": 1.0
+    },
+    {
+      "text": "você,",
+      "start": 22.8,
+      "end": 23.04,
+      "prob": 1.0
+    },
+    {
+      "text": "Catudo?",
+      "start": 23.14,
+      "end": 23.48,
+      "prob": 0.756
+    },
+    {
+      "text": "Meu",
+      "start": 23.775,
+      "end": 23.895,
+      "prob": 0.297
+    },
+    {
+      "text": "tudo.",
+      "start": 23.895,
+      "end": 24.155,
+      "prob": 0.893
+    },
+    {
+      "text": "É",
+      "start": 24.335,
+      "end": 24.455,
+      "prob": 0.987
+    },
+    {
+      "text": "o",
+      "start": 24.455,
+      "end": 24.555,
+      "prob": 0.996
+    },
+    {
+      "text": "Pai",
+      "start": 24.555,
+      "end": 24.695,
+      "prob": 0.866
+    },
+    {
+      "text": "que",
+      "start": 24.695,
+      "end": 24.835,
+      "prob": 0.997
+    },
+    {
+      "text": "cuida,",
+      "start": 24.835,
+      "end": 25.175,
+      "prob": 0.996
+    },
+    {
+      "text": "é",
+      "start": 25.315,
+      "end": 25.315,
+      "prob": 0.786
+    },
+    {
+      "text": "o",
+      "start": 25.315,
+      "end": 25.335,
+      "prob": 0.999
+    },
+    {
+      "text": "Pai",
+      "start": 25.335,
+      "end": 25.455,
+      "prob": 0.996
+    },
+    {
+      "text": "que",
+      "start": 25.455,
+      "end": 25.555,
+      "prob": 0.999
+    },
+    {
+      "text": "transforma,",
+      "start": 25.555,
+      "end": 26.135,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 26.215,
+      "end": 26.215,
+      "prob": 0.993
+    },
+    {
+      "text": "o",
+      "start": 26.215,
+      "end": 26.275,
+      "prob": 0.999
+    },
+    {
+      "text": "Pai",
+      "start": 26.275,
+      "end": 26.355,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 26.355,
+      "end": 26.435,
+      "prob": 1.0
+    },
+    {
+      "text": "prepara,",
+      "start": 26.435,
+      "end": 26.935,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 26.995,
+      "end": 26.995,
+      "prob": 0.995
+    },
+    {
+      "text": "o",
+      "start": 26.995,
+      "end": 27.055,
+      "prob": 1.0
+    },
+    {
+      "text": "Pai",
+      "start": 27.055,
+      "end": 27.175,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 27.175,
+      "end": 27.255,
+      "prob": 1.0
+    },
+    {
+      "text": "direciona.",
+      "start": 27.255,
+      "end": 27.895,
+      "prob": 1.0
+    },
+    {
+      "text": "Jesus",
+      "start": 28.015,
+      "end": 28.195,
+      "prob": 0.736
+    },
+    {
+      "text": "cresceu",
+      "start": 28.195,
+      "end": 28.515,
+      "prob": 0.75
+    },
+    {
+      "text": "tudo",
+      "start": 28.515,
+      "end": 28.735,
+      "prob": 0.994
+    },
+    {
+      "text": "pra",
+      "start": 28.735,
+      "end": 28.895,
+      "prob": 0.75
+    },
+    {
+      "text": "mim.",
+      "start": 28.895,
+      "end": 29.015,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.56,
+      "text": "E tua carreira como ator, o que você imagina daqui pra frente?"
+    },
+    {
+      "start": 2.78,
+      "end": 6.42,
+      "text": "Eu creio que tem muita coisa ainda pra fazer, vou continuar atuando, vou continuar trabalhando,"
+    },
+    {
+      "start": 6.6,
+      "end": 11.52,
+      "text": "porque é um trabalho que Deus me deu, né, é um dom que Deus me deu, poder espalhar o evangelho em forma..."
+    },
+    {
+      "start": 11.52,
+      "end": 17.52,
+      "text": "Eu faço muita novela bíblica, então as novelas bíblicas também contribuem pra que a gente alcance mais pessoas com a palavra, né, com o evangelho."
+    },
+    {
+      "start": 17.62,
+      "end": 21.7,
+      "text": "Então eu creio que daqui pra frente Deus vai abrir muito mais portas e eu creio que vai fazer."
+    },
+    {
+      "start": 21.84,
+      "end": 23.48,
+      "text": "Quem é Jesus Cristo pra você, Catudo?"
+    },
+    {
+      "start": 23.775,
+      "end": 27.895,
+      "text": "Meu tudo. É o Pai que cuida, é o Pai que transforma, é o Pai que prepara, é o Pai que direciona."
+    },
+    {
+      "start": 28.015,
+      "end": 29.015,
+      "text": "Jesus cresceu tudo pra mim."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix",
+    "noise_db": -19.0,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 1
+  },
+  "timing": {
+    "audio_s": 0.32,
+    "whisper_s": 6.45,
+    "total_s": 6.77
+  },
+  "voz_s": 28.81
+}

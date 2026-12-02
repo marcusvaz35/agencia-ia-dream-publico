@@ -1,0 +1,61 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corte2",
+ "fontes": {
+  "F670": {
+   "video": "/Users/marcusbrito/Downloads/A001_11260959_F670.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F670.json"
+  }
+ },
+ "trocar": {
+  "F670": {
+   "403": "morreu.",
+   "488": "estava"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-empresa-sem-voce",
+   "fonte": "F670",
+   "palavras": "278-295"
+  },
+  {
+   "nome": "vai-la-no-legendario",
+   "fonte": "F670",
+   "palavras": "305-311",
+   "a": 99.83
+  },
+  {
+   "nome": "achei-que-nao-sobreviviam",
+   "fonte": "F670",
+   "palavras": "321-353"
+  },
+  {
+   "nome": "ninguem-precisou-de-mim",
+   "fonte": "F670",
+   "palavras": "355-403"
+  },
+  {
+   "nome": "larga-o-celular-e-prova",
+   "fonte": "F670",
+   "palavras": "453-547"
+  }
+ ],
+ "cortar": {
+  "F670": []
+ },
+ "headline": "Eu achava que ninguém sobrevivia sem mim. Ninguém precisou de mim.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.32,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

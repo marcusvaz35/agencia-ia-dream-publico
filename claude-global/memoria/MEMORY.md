@@ -1,0 +1,15 @@
+- [Padrão vídeo do carro 08:30](padrao-video-carro-0830.md) — gancho de fala, headline caixa branca, legenda 1 palavra, sem respiros/muletas
+- [Efeitos do Magnific nas edições](efeitos-magnific-nas-edicoes.md) — usar em alguns efeitos e, com tudo pronto, apagar do Magnific e da lixeira
+- [Ganchos em todo conteúdo](ganchos-em-todo-conteudo.md) — encaixar todo o conhecimento de ganchos no nicho de cada pedido
+- [Efeitos sonoros da pasta do CEO](efeitos-sonoros-da-pasta-do-ceo.md) — todo SFX sai de "efeitos sonoros pro claud" via ferramentas/sfx-ceo/
+- [Efeitos sonoros do jeito do CEO](efeitos-sonoros-jeito-do-ceo.md) — som em cada elemento que entra, audível (+5 a +12 dB), bipe/chiado como acento
+- [Texto grande faz sentido sem som](texto-grande-faz-sentido-sem-som.md) — palavra grande legível sem áudio; fundo escuro só com palavra atrás
+- [Pastor é o principal nos cortes de culto](pastor-principal-nos-cortes-de-culto.md) — plateia só em 2–3 momentos curtos (~10%)
+- [Frase minerada igual + 3 pontos](frase-minerada-igual-e-tres-pontos.md) — usar o texto original sem reescrever; só com ponto em comum, algo novo e emoção
+- [Pastas de trabalho no HD](pastas-de-trabalho-no-hd.md) — pastas agencia-* só em /Volumes/HD 1TB/Agencia IA Dream, nunca em Filmes
+- [Bia é influenciadora de lifestyle](bia-influenciadora-de-lifestyle.md) — referência Franciny e Nathalia; café é só um traço (~15%)
+- [Portão PAE em todo conteúdo](portao-pae-em-todo-conteudo.md) — nada nasce sem Ponto em comum, Algo novo e Emoção (ficha no topo)
+- [Um arquivo por vídeo](um-arquivo-por-video.md) — sem versões A/B nem par com/sem áudio, só se o CEO pedir
+- [Bia: roupa igual ao original](bia-roupa-igual-ao-original.md) — manter a roupa do vídeo de referência; perguntar antes de trocar
+- [Bia: rosto bate com a ficha](bia-rosto-bate-com-a-ficha.md) — comparar com a ficha em cada plano antes de gastar e de entregar; com óculos
+- [Ideia guardada: sala online](ideia-sala-online-guardada.md) — cada pessoa conecta o próprio agente; retomar só quando o CEO pedir

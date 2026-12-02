@@ -1,0 +1,28 @@
+{
+ "minerado": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-09-chefe-assim/_fonte/minerado-sem-pausas.mp4",
+ "minerado_original": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-09-chefe-assim/_fonte/minerado.mp4",
+ "obs": "música alta por baixo (Iris): a onda não acha respiro e ainda move as pontas para os vales da música. Cópia minerado-sem-pausas.mp4 = original menos 2 pausas longas de voz: 21,22-22,45 (depois de 'resultados?') e 48,12-49,38 (antes de 'Não esquece, hein?'), com fade de 20 ms. Topo em coordenadas da imagem já em 1080 de largura (o original é 720x1280)",
+ "faixas": [
+  [
+   0.0,
+   48.51
+  ]
+ ],
+ "gancho": "G21",
+ "topo": {
+  "modo": "encaixe",
+  "ya": 400,
+  "yb": 1665,
+  "margem_topo": 200
+ },
+ "gancho_y": 360,
+ "minerado_sem_legenda": [],
+ "reacao_ini": 0,
+ "reacao_y": 940,
+ "reacao_zoom": 1.15,
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-09-chefe-assim/react-chefe-assim_v03.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/react/build-hl-09",
+ "headline": {
+  "texto": "O líder que faz você querer entregar"
+ }
+}

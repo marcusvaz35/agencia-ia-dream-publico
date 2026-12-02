@@ -1,0 +1,240 @@
+{
+ "video": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-casa-de-bolos-carro/Renders/casa-de-bolos-carro_v01.mp4",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-casa-de-bolos-carro/Renders/casa-de-bolos-carro_v01-seco.mp4",
+ "pausa_max": 0.15,
+ "pausa_min": 0.24,
+ "fps": 30.0,
+ "ponto_de_corte": "diferença entre quadros do próprio vídeo",
+ "sfx": null,
+ "voz": null,
+ "limiar_db": -31.0,
+ "fraco_db": -36.9,
+ "cortes": [
+  {
+   "pausa": [
+    5.91,
+    6.31
+   ],
+   "q": [
+    180,
+    187
+   ],
+   "removido": [
+    6.0,
+    6.2333
+   ],
+   "dur": 0.2333,
+   "sobra": 0.167,
+   "imagem": 17.13,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    14.22,
+    14.59
+   ],
+   "q": [
+    429,
+    435
+   ],
+   "removido": [
+    14.3,
+    14.5
+   ],
+   "dur": 0.2,
+   "sobra": 0.17,
+   "imagem": 21.44,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    49.05,
+    49.31
+   ],
+   "q": [
+    1474,
+    1477
+   ],
+   "removido": [
+    49.1333,
+    49.2333
+   ],
+   "dur": 0.1,
+   "sobra": 0.16,
+   "imagem": 9.55,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    61.17,
+    61.41
+   ],
+   "q": [
+    1837,
+    1839
+   ],
+   "removido": [
+    61.2333,
+    61.3
+   ],
+   "dur": 0.0667,
+   "sobra": 0.173,
+   "imagem": 2.15,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    64.67,
+    64.97
+   ],
+   "q": [
+    1942,
+    1946
+   ],
+   "removido": [
+    64.7333,
+    64.8667
+   ],
+   "dur": 0.1333,
+   "sobra": 0.167,
+   "imagem": 12.99,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    89.07,
+    89.33
+   ],
+   "q": [
+    2674,
+    2677
+   ],
+   "removido": [
+    89.1333,
+    89.2333
+   ],
+   "dur": 0.1,
+   "sobra": 0.16,
+   "imagem": 1.73,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    98.16,
+    98.42
+   ],
+   "q": [
+    2947,
+    2950
+   ],
+   "removido": [
+    98.2333,
+    98.3333
+   ],
+   "dur": 0.1,
+   "sobra": 0.16,
+   "imagem": 17.04,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    109.73,
+    109.97
+   ],
+   "q": [
+    3295,
+    3297
+   ],
+   "removido": [
+    109.8333,
+    109.9
+   ],
+   "dur": 0.0667,
+   "sobra": 0.173,
+   "imagem": 8.17,
+   "inicio": false
+  }
+ ],
+ "mantidas": [],
+ "removido_s": 1.0,
+ "duracao_entrada": 253.1,
+ "duracao_saida": 252.1,
+ "mapa": [
+  [
+   0.0,
+   6.0,
+   0.0
+  ],
+  [
+   6.2333,
+   14.3,
+   6.0
+  ],
+  [
+   14.5,
+   49.1333,
+   14.0667
+  ],
+  [
+   49.2333,
+   61.2333,
+   48.7
+  ],
+  [
+   61.3,
+   64.7333,
+   60.7
+  ],
+  [
+   64.8667,
+   89.1333,
+   64.1333
+  ],
+  [
+   89.2333,
+   98.2333,
+   88.4
+  ],
+  [
+   98.3333,
+   109.8333,
+   97.4
+  ],
+  [
+   109.9,
+   253.1,
+   108.9
+  ]
+ ],
+ "conferencia": {
+  "duracao_esperada": 252.1,
+  "duracao_video": 252.1,
+  "duracao_audio": 252.1,
+  "quadros_conferidos": 7563,
+  "quadros_no_lugar": 7563,
+  "quadros_fora": [],
+  "trechos_de_som_conferidos": 9,
+  "desvio_som_ms": 0.12,
+  "lufs_final": -14.01,
+  "pico_final_dbtp": -1.28,
+  "pausas_que_sobraram": [
+   [
+    16.48,
+    0.29
+   ],
+   [
+    125.62,
+    0.23
+   ],
+   [
+    131.64,
+    0.23
+   ],
+   [
+    143.01,
+    0.23
+   ]
+  ]
+ },
+ "ajuste_volume": "linear"
+}

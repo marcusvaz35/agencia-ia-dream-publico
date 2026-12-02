@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "sources": {
+    "IMG_3281-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/brutos/IMG_3281-sdr.mp4"
+  },
+  "output": {
+    "format": "vertical",
+    "width": 1080,
+    "height": 1920
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r001",
+      "source": "IMG_3281-sdr",
+      "start": 273.16,
+      "end": 277.65,
+      "beat": "GANCHO",
+      "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r002",
+      "source": "IMG_3281-sdr",
+      "start": 278.12,
+      "end": 280.94,
+      "beat": "GANCHO",
+      "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r003",
+      "source": "IMG_3281-sdr",
+      "start": 281.18,
+      "end": 281.8,
+      "beat": "GANCHO",
+      "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r004",
+      "source": "IMG_3281-sdr",
+      "start": 281.87,
+      "end": 284.36,
+      "beat": "GANCHO",
+      "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r005",
+      "source": "IMG_3281-sdr",
+      "start": 284.43,
+      "end": 286.27,
+      "beat": "GANCHO",
+      "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r006",
+      "source": "IMG_3281-sdr",
+      "start": 286.33,
+      "end": 288.01,
+      "beat": "GANCHO",
+      "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r007",
+      "source": "IMG_3281-sdr",
+      "start": 291.46,
+      "end": 294.0,
+      "beat": "TESE",
+      "quote": "o brasileiro pode cortar algumas coisas, mas o cafezinho ele jamais vai cortar.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r008",
+      "source": "IMG_3281-sdr",
+      "start": 294.17,
+      "end": 295.16,
+      "beat": "TESE",
+      "quote": "o brasileiro pode cortar algumas coisas, mas o cafezinho ele jamais vai cortar.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0,
+      "fim_no_vale": true
+    },
+    {
+      "id": "r009",
+      "source": "IMG_3281-sdr",
+      "start": 230.0,
+      "end": 230.49,
+      "beat": "TESE",
+      "quote": "Por isso que",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r010",
+      "source": "IMG_3281-sdr",
+      "start": 230.8,
+      "end": 232.56,
+      "beat": "TESE",
+      "quote": "nós não paramos de crescer.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r011",
+      "source": "IMG_3281-sdr",
+      "start": 11.7,
+      "end": 14.37,
+      "beat": "PROVA",
+      "quote": "nós estamos presentes em mais de 300 cidades,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r012",
+      "source": "IMG_3281-sdr",
+      "start": 59.96,
+      "end": 61.72,
+      "beat": "OFERTA",
+      "quote": "E a próxima pode ser a sua,",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r013",
+      "source": "IMG_3281-sdr",
+      "start": 262.68,
+      "end": 264.19,
+      "beat": "CTA",
+      "quote": "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r014",
+      "source": "IMG_3281-sdr",
+      "start": 264.28,
+      "end": 265.77,
+      "beat": "CTA",
+      "quote": "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r015",
+      "source": "IMG_3281-sdr",
+      "start": 266.02,
+      "end": 267.22,
+      "beat": "CTA",
+      "quote": "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r016",
+      "source": "IMG_3281-sdr",
+      "start": 267.42,
+      "end": 268.25,
+      "beat": "CTA",
+      "quote": "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    },
+    {
+      "id": "r017",
+      "source": "IMG_3281-sdr",
+      "start": 268.35,
+      "end": 269.07,
+      "beat": "CTA",
+      "quote": "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio.",
+      "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho + corte por onda",
+      "gain_db": 0
+    }
+  ]
+}

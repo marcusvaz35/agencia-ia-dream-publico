@@ -1,0 +1,39 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-09-chefe-assim/react-chefe-assim_v03.mp4",
+ "gancho": {
+  "id": "G21",
+  "ini": 50.56,
+  "fim": 53.68,
+  "texto": "Esse é o tipo de conteúdo que você salva e manda para alguém."
+ },
+ "gancho_pedacos": [
+  [
+   50.47,
+   53.81
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   48.49
+  ]
+ ],
+ "split_dur": 48.49,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   8.756667000000007
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 56.04
+}

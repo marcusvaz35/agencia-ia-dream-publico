@@ -1,0 +1,128 @@
+{
+ "id": "2",
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Brutos/episodio-completo.mp4",
+ "palavras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/palavras-precisas.json",
+ "trilhas": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/trilhas.json",
+ "audio16k": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/audio16k.wav",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Cortes/corte-2-ouvi-a-voz-de-deus-duas-vezes_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/ep/render/t2",
+ "gancho": [
+  "Eu ouvi duas vezes",
+  "a voz de Deus",
+  "no meu ouvido"
+ ],
+ "correcoes": {
+  "Cheirin": "Cheirin",
+  "aqui.@1379.10": "aquilo",
+  "franchising.": "Franchising",
+  "escola": "Escola",
+  "heteroma": "ateroma",
+  "Domins,": "Domino's",
+  "Dominus,": "Domino's"
+ },
+ "segs": [
+  {
+   "modo": "split",
+   "primeira": 1550.3,
+   "ultima": 1553.04,
+   "reacao": 1352.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1319.83,
+   "ultima": 1325.3
+  },
+  {
+   "modo": "feed",
+   "primeira": 1328.7,
+   "ultima": 1333.03
+  },
+  {
+   "modo": "split",
+   "primeira": 1334.57,
+   "ultima": 1337.23,
+   "reacao": 1319.5
+  },
+  {
+   "modo": "split",
+   "primeira": 1339.26,
+   "ultima": 1342.93,
+   "reacao": 1322.3
+  },
+  {
+   "modo": "feed",
+   "primeira": 1344.59,
+   "ultima": 1348.69
+  },
+  {
+   "modo": "feed",
+   "primeira": 1353.24,
+   "ultima": 1356.48
+  },
+  {
+   "modo": "split",
+   "primeira": 1358.7,
+   "ultima": 1365.03,
+   "reacao": 1397.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1367.08,
+   "ultima": 1376.39
+  },
+  {
+   "modo": "split",
+   "primeira": 1378.22,
+   "ultima": 1379.1,
+   "reacao": 1585.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1429.8,
+   "ultima": 1431.47,
+   "reacao": 1586.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1437.44,
+   "ultima": 1441.37,
+   "reacao": 1587.8
+  },
+  {
+   "modo": "feed",
+   "primeira": 1443.74,
+   "ultima": 1444.72
+  },
+  {
+   "modo": "feed",
+   "primeira": 1450.84,
+   "ultima": 1454.37
+  },
+  {
+   "modo": "split",
+   "primeira": 1553.86,
+   "ultima": 1558.54,
+   "reacao": 1003.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1561.22,
+   "ultima": 1562.25
+  },
+  {
+   "modo": "feed",
+   "primeira": 1564.24,
+   "ultima": 1565.12
+  }
+ ],
+ "pausas_extra": [
+  [
+   1356.667,
+   1357.387
+  ],
+  [
+   1357.457,
+   1357.733
+  ]
+ ]
+}

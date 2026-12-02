@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3281-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/brutos/IMG_3281-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "v3_01_placa",
+   "source": "IMG_3281-sdr",
+   "start": 273.16,
+   "end": 287.98,
+   "beat": "GANCHO",
+   "quote": "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v3_02_cafe_b",
+   "source": "IMG_3281-sdr",
+   "start": 291.46,
+   "end": 295.15,
+   "beat": "TESE",
+   "quote": "o brasileiro pode cortar algumas coisas, mas o cafezinho ele jamais vai cortar.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v3_03_crescer",
+   "source": "IMG_3281-sdr",
+   "start": 230.0,
+   "end": 230.47,
+   "beat": "TESE",
+   "quote": "Por isso que",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v3_04_crescer2",
+   "source": "IMG_3281-sdr",
+   "start": 230.8,
+   "end": 232.56,
+   "beat": "TESE",
+   "quote": "nós não paramos de crescer.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v3_05_presentes",
+   "source": "IMG_3281-sdr",
+   "start": 11.7,
+   "end": 14.35,
+   "beat": "PROVA",
+   "quote": "nós estamos presentes em mais de 300 cidades,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v3_06_proxima",
+   "source": "IMG_3281-sdr",
+   "start": 59.75,
+   "end": 61.72,
+   "beat": "OFERTA",
+   "quote": "E a próxima pode ser a sua,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v3_07_cta_link3",
+   "source": "IMG_3281-sdr",
+   "start": 262.66,
+   "end": 269.17,
+   "beat": "CTA",
+   "quote": "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  }
+ ]
+}

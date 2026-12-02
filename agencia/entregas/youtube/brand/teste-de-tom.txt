@@ -1,0 +1,52 @@
+TESTE DE TOM — Canal "Histórias que Ninguém Conta" — preparado em 2026-11-16
+NADA FOI GERADO. Só será gerado com o OK do CEO. Voz: Lax Whisper.
+Textos tirados de EP-0001 (bloco 01) e EP-0002 (bloco 03); fatos idênticos aos roteiros.
+
+=== PARÁGRAFO 1 — CALMO (preset A: v3 Natural | v2 estab. 50, similaridade 75, estilo 10; velocidade 0,95) ===
+--- Versão v3 (com tag): 478 caracteres ---
+[Quiet, reflective narration] Uma panela de cobre. Pequena, amassada, remendada.
+
+Os arqueólogos que a encontraram contaram os remendos: ela foi consertada várias vezes… até oito. Alguém, numa ilha sem árvores, sem minério, sem loja, não aceitou perder aquela panela.
+
+Essa panela pertenceu a pessoas que foram deixadas para trás por um navio. E a promessa que fizeram a elas, a de voltar… levou quinze anos para ser cumprida.
+
+Esta é a história dos esquecidos da Ilha Tromelin.
+
+--- Versão v2 / sem tag: 448 caracteres ---
+Uma panela de cobre. Pequena, amassada, remendada.
+
+Os arqueólogos que a encontraram contaram os remendos: ela foi consertada várias vezes… até oito. Alguém, numa ilha sem árvores, sem minério, sem loja, não aceitou perder aquela panela.
+
+Essa panela pertenceu a pessoas que foram deixadas para trás por um navio. E a promessa que fizeram a elas, a de voltar… levou quinze anos para ser cumprida.
+
+Esta é a história dos esquecidos da Ilha Tromelin.
+
+=== PARÁGRAFO 2 — SUSPENSE/MEDO (preset C: v3 Criativo | v2 estab. 35, similaridade 75, estilo 35; velocidade 0,92) ===
+--- Versão v3 (com tags): 302 caracteres ---
+[Quietly, with controlled fear] É então que, segundo a lenda, ele pede ajuda a quem não devia.
+
+[whispers] Reza ao Diabo.
+
+Oferece a própria alma em troca.
+
+E conta a tradição que, de madrugada… o livro está pronto.
+
+Em agradecimento, ou por orgulho, o monge pinta na página o retrato de quem o ajudou.
+
+--- Versão v2 / sem tags: 259 caracteres ---
+É então que, segundo a lenda, ele pede ajuda a quem não devia.
+
+Reza ao Diabo.
+
+Oferece a própria alma em troca.
+
+E conta a tradição que, de madrugada… o livro está pronto.
+
+Em agradecimento, ou por orgulho, o monge pinta na página o retrato de quem o ajudou.
+
+=== CUSTO ESTIMADO (ESTIMATIVA: 1 crédito por caractere; NÃO VERIFICADO na doc lida; conferir na conta) ===
+Só v3 (os 2 parágrafos): 780 créditos
+Só v2 (os 2 parágrafos): 707 créditos
+Comparação completa (v3 e v2, 4 áudios): 1487 créditos
+Margem para refazer 1 vez cada: dobrar os valores acima.
+O que o CEO ouve: (1) o calmo soa sem emoção? (2) o suspense dá arrepio sem virar teatro? (3) a voz fala as tags em voz alta? (4) pronúncia de "Tromelin".

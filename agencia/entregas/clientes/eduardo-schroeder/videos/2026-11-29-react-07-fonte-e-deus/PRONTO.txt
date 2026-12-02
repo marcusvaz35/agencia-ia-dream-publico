@@ -1,0 +1,21 @@
+REACT 07 · fonte-e-deus · PRONTO para conferir (29/11/2026)
+
+Arquivo: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-07-fonte-e-deus/react-fonte-e-deus_v02.mp4
+(a v01 foi apagada: tinha 1 respiro de 0,37 s e a legenda do minerado encostando na emenda)
+Duração: 74,0 s (gancho 2,9 s + minerado 67,0 s + CTA 4,1 s) · 1080x1920 · 30 fps
+Volume: -14,4 LUFS, pico -1,2 dB · respiros.py: nenhum silêncio >= 0,25 s
+Gancho: G41 "Essa é uma verdade que muita gente prefere ignorar." (alt. G30)
+Topo: "encaixe" ya=20, yb=1245 (cabeça do pregador até a legenda queimada, com folga na emenda; 843 px de largura e laterais com o próprio vídeo desfocado)
+Faixas: [[0, 14.8], [15.52, 17.0], [21.0, 45.2], [57.2, 84.4]] -> pedaços finais (0-15,01), (15,31-16,91), (21,14-45,21 com 2 respiros tirados), (57,11-84,37)
+  Saiu: a repetição "Foi o Senhor que nos deu a vitória" + "Como que a gente não vai dividir os espólios?" (17-21 s) e os exemplos "Crises derrubam impérios / Milionários ficam sem nada / Jogadores de futebol... / A gente percebe que coisas vão e vêm" (45-57 s).
+  O argumento ficou inteiro: de onde vem o dinheiro -> quem sustenta é Deus, não o CNPJ -> Davi -> quanto vale seu filho -> coisas vão e vêm, mas pessoas não têm preço -> quando você perde pessoas, perde tudo.
+  Emendas conferidas por transcrição do arquivo final ("...vão e vêm, mas pessoas não têm preço"; "...espada que eu tenho. Quanto vale o seu filho?").
+Legenda do minerado: [] (legenda queimada o vídeo todo); gancho e CTA com legenda.
+Desfoque: @telmomartinello, x=420 y=1108 w=245 h=52 (aparece de 11 s até o fim, junto da legenda). Conferido ampliado no final: ilegível.
+Legenda do post: legenda-instagram.md
+
+Dúvidas / avisos:
+- A transcrição ouviu "não troque o que tem preço por aquilo que tem valor" (2-6 s); pode ser o contrário na fala, mas é o áudio dele, não mexi.
+- O 1º quadro do minerado (congelado no gancho) é um plano diferente do resto (fundo vermelho com mãos) e mostra só a palavra "de" da legenda serifada.
+- Tema perto do react de 15/11 ("o plano de Deus não cabe no seu orçamento"), aviso da mineração.
+- Tem música (teclado de culto) por baixo da fala do minerado: é do próprio vídeo.

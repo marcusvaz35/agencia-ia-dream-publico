@@ -1,0 +1,80 @@
+{
+ "video": "/Volumes/HD 1TB/Agencia IA Dream/entregas/testes/efeitos-sonoros/2026-11-15/original-copia.mp4",
+ "info": {
+  "duration": 10.5,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "has_audio": true,
+  "audio_mean_db": -18.1
+ },
+ "activity": {
+  "mean_ydif": 2.37
+ },
+ "moments": [
+  {
+   "t": 0.233,
+   "kind": "cut",
+   "strength": 1.0,
+   "pct": 0.5,
+   "id": 0,
+   "frame": "frames/m000_t0.23_cut.jpg"
+  },
+  {
+   "t": 0.433,
+   "kind": "cut",
+   "strength": 0.8,
+   "pct": 0.0,
+   "id": 1,
+   "frame": "frames/m001_t0.43_cut.jpg"
+  },
+  {
+   "t": 0.8,
+   "kind": "cut",
+   "strength": 1.0,
+   "pct": 1.0,
+   "id": 2,
+   "frame": "frames/m002_t0.80_cut.jpg"
+  },
+  {
+   "t": 1.333,
+   "kind": "settle",
+   "strength": 0.9,
+   "pct": 0.5,
+   "id": 3,
+   "frame": "frames/m003_t1.33_settle.jpg"
+  },
+  {
+   "t": 2.967,
+   "kind": "onset",
+   "strength": 1.0,
+   "pct": 0.75,
+   "id": 4,
+   "frame": "frames/m004_t2.97_onset.jpg"
+  },
+  {
+   "t": 5.3,
+   "kind": "burst",
+   "strength": 1.0,
+   "pct": 1.0,
+   "id": 5,
+   "frame": "frames/m005_t5.30_burst.jpg"
+  },
+  {
+   "t": 5.533,
+   "kind": "settle",
+   "strength": 0.35,
+   "pct": 0.0,
+   "id": 6,
+   "frame": "frames/m006_t5.53_settle.jpg"
+  },
+  {
+   "t": 9.666,
+   "kind": "onset",
+   "strength": 0.38,
+   "pct": 0.25,
+   "id": 7,
+   "frame": "frames/m007_t9.67_onset.jpg"
+  }
+ ]
+}

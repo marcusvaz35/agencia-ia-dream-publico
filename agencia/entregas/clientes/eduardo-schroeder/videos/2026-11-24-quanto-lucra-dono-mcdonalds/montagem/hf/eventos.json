@@ -1,0 +1,758 @@
+{
+ "sons": [
+  [
+   1.05,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   2.98,
+   "fast-whoosh.wav",
+   -24
+  ],
+  [
+   5.73,
+   "swish-whoosh-large.wav",
+   -22
+  ],
+  [
+   8.59,
+   "pop-hand.wav",
+   -22
+  ],
+  [
+   9.72,
+   "swish-whoosh-large.wav",
+   -22
+  ],
+  [
+   12.63,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   12.03,
+   "pop-hand.wav",
+   -20
+  ],
+  [
+   13.58,
+   "fast-whoosh.wav",
+   -24
+  ],
+  [
+   16.76,
+   "swish-whoosh-large.wav",
+   -22
+  ],
+  [
+   22.535,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   25.265,
+   "pop-hand.wav",
+   -20
+  ],
+  [
+   26.56,
+   "fast-whoosh.wav",
+   -24
+  ],
+  [
+   28.405,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   29.98,
+   "swish-whoosh-large.wav",
+   -22
+  ],
+  [
+   31.69,
+   "pop-hand.wav",
+   -22
+  ],
+  [
+   37.23,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   55.83,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   38.64,
+   "fast-whoosh.wav",
+   -26
+  ],
+  [
+   57.82,
+   "bass-impact.wav",
+   -14
+  ],
+  [
+   69.96,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   64.18,
+   "fast-whoosh.wav",
+   -26
+  ],
+  [
+   70.74,
+   "bass-impact.wav",
+   -14
+  ],
+  [
+   72.84,
+   "fast-whoosh.wav",
+   -24
+  ],
+  [
+   84.0,
+   "tick-sound.wav",
+   -24
+  ],
+  [
+   78.1,
+   "fast-whoosh.wav",
+   -26
+  ],
+  [
+   84.66,
+   "bass-impact.wav",
+   -11
+  ],
+  [
+   86.99,
+   "fast-whoosh.wav",
+   -24
+  ],
+  [
+   89.45,
+   "pop-hand.wav",
+   -20
+  ],
+  [
+   91.19,
+   "tick-sound.wav",
+   -20
+  ]
+ ],
+ "brolls": [
+  [
+   2.92,
+   5.68,
+   16.3
+  ],
+  [
+   13.52,
+   16.68,
+   13.3
+  ],
+  [
+   26.5,
+   29.9,
+   9.25
+  ]
+ ],
+ "cenas": [
+  [
+   0,
+   2.92,
+   "papel: \"R$ ???\" (lucro do dono por mês) + caixa do gancho"
+  ],
+  [
+   2.92,
+   5.68,
+   "entrevista (sem som) na metade de cima: o presidente falando"
+  ],
+  [
+   5.68,
+   9.64,
+   "entrevista real em tela cheia, com o som dela; rótulo \"Custo para abrir um restaurante: ~US$ 600 mil\""
+  ],
+  [
+   9.64,
+   13.52,
+   "papel: \"US$ 600 mil ≈ hoje, mais de R$ 3 milhões\" (conversão aproximada)"
+  ],
+  [
+   13.52,
+   16.68,
+   "entrevista (sem som) na metade de cima: o presidente, com a frase dele \"Depende do tamanho do restaurante.\""
+  ],
+  [
+   16.68,
+   22.99,
+   "papel: \"RUA · cidade do interior · um valor\" ≠ \"SHOPPING · de luxo, na capital · outro valor\""
+  ],
+  [
+   22.99,
+   26.5,
+   "papel: \"agora, o que interessa: LUCRO por mês?\""
+  ],
+  [
+   26.5,
+   29.9,
+   "entrevista (sem som) na metade de cima: o apresentador + cartão \"A PERGUNTA QUE NINGUÉM FEZ\""
+  ],
+  [
+   29.9,
+   32.06,
+   "papel: lupa desenhada à mão com \"R$ ?\" dentro (\"ir atrás para descobrir\")"
+  ],
+  [
+   32.06,
+   59.27,
+   "quadro NÍVEL 1 (simulação): vendas R$ 400.000 → lucro R$ 32.000"
+  ],
+  [
+   59.27,
+   72.82,
+   "quadro NÍVEL 2 (simulação): vendas R$ 600.000 → lucro R$ 69.000"
+  ],
+  [
+   74.06,
+   86.94,
+   "quadro NÍVEL 3 (simulação): vendas R$ 1.100.000 → lucro R$ 131.000"
+  ],
+  [
+   86.94,
+   93.52,
+   "papel: resumo dos 3 níveis (barras, simulação) + \"VALE OU NÃO VALE?\" + \"comenta aqui\" → \"+ seguir\""
+  ]
+ ],
+ "total": 93.52,
+ "fim_fala": 92.92,
+ "legendas": [
+  [
+   2.86,
+   3.66,
+   "Quem respondeu foi"
+  ],
+  [
+   3.66,
+   4.74,
+   "o presidente do"
+  ],
+  [
+   4.74,
+   5.66,
+   "Mac no Brasil"
+  ],
+  [
+   5.66,
+   6.56,
+   "Quanto custa uma"
+  ],
+  [
+   6.56,
+   7.91,
+   "franquia do McDonald's?"
+  ],
+  [
+   7.91,
+   8.55,
+   "Mais ou menos"
+  ],
+  [
+   8.55,
+   9.67,
+   "600 mil dólares"
+  ],
+  [
+   9.67,
+   11.18,
+   "600 mil dólares"
+  ],
+  [
+   11.18,
+   11.99,
+   "hoje dá"
+  ],
+  [
+   11.99,
+   12.64,
+   "3 milhões"
+  ],
+  [
+   12.64,
+   13.5,
+   "de reais"
+  ],
+  [
+   13.5,
+   14.12,
+   "Esse valor é"
+  ],
+  [
+   14.12,
+   14.8,
+   "uma média"
+  ],
+  [
+   14.8,
+   15.68,
+   "pode ser maior"
+  ],
+  [
+   15.68,
+   16.03,
+   "ou pode"
+  ],
+  [
+   16.03,
+   16.66,
+   "ser menor"
+  ],
+  [
+   16.66,
+   17.07,
+   "Se é um"
+  ],
+  [
+   17.07,
+   17.58,
+   "Mac de rua"
+  ],
+  [
+   17.58,
+   18.18,
+   "em cidade"
+  ],
+  [
+   18.18,
+   18.96,
+   "do interior"
+  ],
+  [
+   18.96,
+   19.51,
+   "é um valor"
+  ],
+  [
+   19.51,
+   19.75,
+   "Se é um"
+  ],
+  [
+   19.75,
+   20.62,
+   "Mac em shopping"
+  ],
+  [
+   20.62,
+   21.4,
+   "de luxo"
+  ],
+  [
+   21.4,
+   22.37,
+   "numa capital"
+  ],
+  [
+   22.37,
+   22.95,
+   "é outro"
+  ],
+  [
+   22.95,
+   23.57,
+   "Mas agora vamos"
+  ],
+  [
+   23.57,
+   24.81,
+   "ao que interessa"
+  ],
+  [
+   24.81,
+   25.23,
+   "Quanto dá de"
+  ],
+  [
+   25.23,
+   26.46,
+   "lucro por mês?"
+  ],
+  [
+   26.46,
+   26.94,
+   "Essa é a"
+  ],
+  [
+   26.94,
+   27.46,
+   "pergunta que o"
+  ],
+  [
+   27.46,
+   28.72,
+   "apresentador não fez"
+  ],
+  [
+   28.72,
+   29.3,
+   "para o presidente"
+  ],
+  [
+   29.3,
+   29.86,
+   "do Mac"
+  ],
+  [
+   29.86,
+   30.85,
+   "Então eu tive"
+  ],
+  [
+   30.85,
+   31.4,
+   "que ir atrás"
+  ],
+  [
+   31.4,
+   32.02,
+   "para descobrir"
+  ],
+  [
+   32.02,
+   32.74,
+   "Nível 1"
+  ],
+  [
+   32.74,
+   33.79,
+   "Uma loja básica"
+  ],
+  [
+   33.79,
+   34.85,
+   "de rua numa"
+  ],
+  [
+   34.85,
+   35.79,
+   "cidade do interior"
+  ],
+  [
+   35.79,
+   36.43,
+   "do Brasil"
+  ],
+  [
+   36.43,
+   37.45,
+   "Não é quiosque"
+  ],
+  [
+   37.45,
+   37.76,
+   "não vai"
+  ],
+  [
+   37.76,
+   38.6,
+   "confundir hein?"
+  ],
+  [
+   38.6,
+   39.58,
+   "Vendas por mês"
+  ],
+  [
+   39.58,
+   41.35,
+   "400 mil reais"
+  ],
+  [
+   41.35,
+   42.16,
+   "Aí presta atenção"
+  ],
+  [
+   42.16,
+   43.28,
+   "em todas as"
+  ],
+  [
+   43.28,
+   43.79,
+   "despesas e"
+  ],
+  [
+   43.79,
+   44.68,
+   "custos aqui"
+  ],
+  [
+   44.68,
+   46.43,
+   "Mercadorias funcionários"
+  ],
+  [
+   46.43,
+   47.49,
+   "royalties"
+  ],
+  [
+   47.49,
+   48.61,
+   "marketing aluguel"
+  ],
+  [
+   48.61,
+   49.33,
+   "Eu coloquei os"
+  ],
+  [
+   49.33,
+   50.71,
+   "impostos tudo aglutinado"
+  ],
+  [
+   50.71,
+   51.25,
+   "ali com"
+  ],
+  [
+   51.25,
+   51.95,
+   "outras coisas"
+  ],
+  [
+   51.95,
+   52.66,
+   "porque senão não"
+  ],
+  [
+   52.66,
+   53.47,
+   "ia caber tudo"
+  ],
+  [
+   53.47,
+   54.46,
+   "nesse quadrinho aqui"
+  ],
+  [
+   54.46,
+   54.92,
+   "Mas o que"
+  ],
+  [
+   54.92,
+   55.74,
+   "importa é a"
+  ],
+  [
+   55.74,
+   56.26,
+   "última linha"
+  ],
+  [
+   56.26,
+   57.78,
+   "Lucro líquido mensal"
+  ],
+  [
+   57.78,
+   59.23,
+   "32 mil reais"
+  ],
+  [
+   59.23,
+   60.32,
+   "Nível 2"
+  ],
+  [
+   60.32,
+   60.91,
+   "Essa daqui é"
+  ],
+  [
+   60.91,
+   61.81,
+   "uma loja básica"
+  ],
+  [
+   61.81,
+   62.73,
+   "em capital ou"
+  ],
+  [
+   62.73,
+   63.18,
+   "um shopping"
+  ],
+  [
+   63.18,
+   64.14,
+   "padrão médio"
+  ],
+  [
+   64.14,
+   65.18,
+   "Vendas por mês"
+  ],
+  [
+   65.18,
+   66.98,
+   "600 mil reais"
+  ],
+  [
+   66.98,
+   67.78,
+   "Aí você tira"
+  ],
+  [
+   67.78,
+   68.7,
+   "todos os custos"
+  ],
+  [
+   68.7,
+   69.62,
+   "e despesas"
+  ],
+  [
+   69.62,
+   70.7,
+   "Lucro por mês"
+  ],
+  [
+   70.7,
+   72.78,
+   "69 mil reais"
+  ],
+  [
+   72.78,
+   73.46,
+   "E enfim"
+  ],
+  [
+   73.46,
+   74.02,
+   "A última"
+  ],
+  [
+   74.02,
+   74.61,
+   "nível 3"
+  ],
+  [
+   74.61,
+   75.33,
+   "de loja"
+  ],
+  [
+   75.33,
+   75.79,
+   "é uma loja"
+  ],
+  [
+   75.79,
+   76.91,
+   "em shopping chique"
+  ],
+  [
+   76.91,
+   77.38,
+   "ou dentro"
+  ],
+  [
+   77.38,
+   78.06,
+   "do aeroporto"
+  ],
+  [
+   78.06,
+   79.08,
+   "Vendas por mês"
+  ],
+  [
+   79.08,
+   79.82,
+   "1 milhão e"
+  ],
+  [
+   79.82,
+   80.83,
+   "100 mil reais"
+  ],
+  [
+   81.21,
+   81.83,
+   "Você vai tirar"
+  ],
+  [
+   81.83,
+   82.71,
+   "todos os custos"
+  ],
+  [
+   82.71,
+   83.66,
+   "e despesas"
+  ],
+  [
+   83.66,
+   84.62,
+   "Lucro mensal"
+  ],
+  [
+   84.62,
+   86.9,
+   "131 mil reais"
+  ],
+  [
+   86.9,
+   87.55,
+   "Agora me diz"
+  ],
+  [
+   87.55,
+   88.63,
+   "aqui nos comentários"
+  ],
+  [
+   88.63,
+   89.41,
+   "pra você"
+  ],
+  [
+   89.41,
+   90.29,
+   "vale ou não"
+  ],
+  [
+   90.29,
+   90.87,
+   "vale a pena?"
+  ],
+  [
+   90.87,
+   91.44,
+   "E me segue"
+  ],
+  [
+   91.44,
+   92.33,
+   "pra mais conteúdos"
+  ],
+  [
+   92.33,
+   93.23,
+   "como esse"
+  ]
+ ],
+ "ganho_db": 10.32
+}

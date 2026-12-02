@@ -1,0 +1,359 @@
+{
+  "titulo": "Franqueadora x franquia",
+  "skill": "/Users/marcusbrito/.claude/skills/editor-video",
+  "edit": "../edit",
+  "formato": "9:16",
+  "estilo": "papelaria",
+  "correcoes": {
+    "contato": "contábil",
+    "catação": "captação",
+    "embal": "embaixo",
+    "hipotecas": "e patentes",
+    "Chequem": "Cheirin",
+    "um meu": "o meu"
+  },
+  "blocos": [
+    {
+      "cena": "tela_cheia",
+      "de": 0.0,
+      "ate": 3.9,
+      "zoom": 1.0,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "moldura",
+      "de": 3.9,
+      "ate": 17.967,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 17.967,
+      "ate": 25.1,
+      "zoom": 1.0,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "moldura",
+      "de": 25.1,
+      "ate": 33.4,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 33.4,
+      "ate": 36.133,
+      "zoom": 1.12,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 36.133,
+      "ate": 37.5,
+      "zoom": 1.0,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "moldura",
+      "de": 37.5,
+      "ate": 44.467,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 44.467,
+      "ate": 47.967,
+      "zoom": 1.2,
+      "camera_viva": false
+    },
+    {
+      "cena": "moldura",
+      "de": 47.967,
+      "ate": 58.967,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 58.967,
+      "ate": 61.667,
+      "zoom": 1.0,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "moldura",
+      "de": 61.667,
+      "ate": 70.367,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 70.367,
+      "ate": 72.533,
+      "zoom": 1.12,
+      "auto": "camera_viva",
+      "zooms": [
+        {
+          "em": 70.96,
+          "ate": 71.815,
+          "escala": 1.3,
+          "som": false,
+          "auto": "camera_viva"
+        }
+      ]
+    },
+    {
+      "cena": "moldura",
+      "de": 72.533,
+      "ate": 79.333,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 79.333,
+      "ate": 83.733,
+      "zoom": 1.0,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "moldura",
+      "de": 83.733,
+      "ate": 91.9,
+      "fundo": "papel"
+    },
+    {
+      "cena": "tela_cheia",
+      "de": 91.9,
+      "ate": 95.333,
+      "zoom": 1.0,
+      "auto": "camera_viva"
+    },
+    {
+      "cena": "moldura",
+      "de": 95.333,
+      "ate": 104.2,
+      "fundo": "papel"
+    }
+  ],
+  "legenda": {
+    "ligada": true,
+    "estilo": "padrao",
+    "max_palavras": 1,
+    "na_moldura": true
+  },
+  "animacoes": [],
+  "sons": [
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 4.25,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 25.45,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 37.85,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 48.317,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 62.017,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 72.883,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 84.083,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    },
+    {
+      "arquivo": "assets/sfx/fast-whoosh.wav",
+      "em": 95.683,
+      "pico_no_arquivo": 0.1116,
+      "inicio_no_arquivo": 0.0,
+      "dur": 0.3947,
+      "volume": 0.609,
+      "db": -12.4,
+      "fade": 0.0,
+      "tipo": "whoosh",
+      "nota": "moldura",
+      "plano": true
+    }
+  ],
+  "segura_fim": 0.8,
+  "cartao_final": {
+    "ligado": false,
+    "segundos": 1.8,
+    "titulo": "",
+    "sub": "",
+    "botao": "Toque em Saiba Mais",
+    "logo": ""
+  },
+  "cenas_proprias": [
+    {
+      "arquivo": "compositions/cenas/s00_headline.html",
+      "de": 0.0,
+      "ate": 3.9,
+      "nome": "Cena · headline",
+      "sobre_a_pessoa": true
+    },
+    {
+      "arquivo": "compositions/cenas/s01_estrutura.html",
+      "de": 3.9,
+      "ate": 17.967,
+      "nome": "Cena · estrutura"
+    },
+    {
+      "arquivo": "compositions/cenas/s02_do_zero.html",
+      "de": 18.0,
+      "ate": 25.1,
+      "nome": "Cena · do_zero",
+      "sobre_a_pessoa": true
+    },
+    {
+      "arquivo": "compositions/cenas/s03_nao_confundir.html",
+      "de": 25.1,
+      "ate": 33.4,
+      "nome": "Cena · nao_confundir"
+    },
+    {
+      "arquivo": "compositions/cenas/s04_franquia_loja.html",
+      "de": 37.5,
+      "ate": 44.467,
+      "nome": "Cena · franquia_loja"
+    },
+    {
+      "arquivo": "compositions/cenas/s06_checklist.html",
+      "de": 47.967,
+      "ate": 58.967,
+      "nome": "Cena · checklist"
+    },
+    {
+      "arquivo": "compositions/cenas/s07_duas.html",
+      "de": 58.97,
+      "ate": 61.67,
+      "nome": "Cena · duas",
+      "sobre_a_pessoa": true
+    },
+    {
+      "arquivo": "compositions/cenas/s08_cof.html",
+      "de": 61.667,
+      "ate": 65.3,
+      "nome": "Cena · cof"
+    },
+    {
+      "arquivo": "compositions/cenas/s09_modelo_tem_que.html",
+      "de": 65.3,
+      "ate": 70.367,
+      "nome": "Cena · modelo_tem_que"
+    },
+    {
+      "arquivo": "compositions/cenas/s10_expansao.html",
+      "de": 72.533,
+      "ate": 79.333,
+      "nome": "Cena · expansao"
+    },
+    {
+      "arquivo": "compositions/cenas/s11_vende.html",
+      "de": 79.34,
+      "ate": 83.73,
+      "nome": "Cena · vende",
+      "sobre_a_pessoa": true
+    },
+    {
+      "arquivo": "compositions/cenas/s12_fluxo.html",
+      "de": 83.733,
+      "ate": 91.9,
+      "nome": "Cena · fluxo"
+    },
+    {
+      "arquivo": "compositions/cenas/s13_exemplo.html",
+      "de": 91.95,
+      "ate": 95.33,
+      "nome": "Cena · exemplo",
+      "sobre_a_pessoa": true
+    },
+    {
+      "arquivo": "compositions/cenas/s14_exemplo.html",
+      "de": 95.333,
+      "ate": 104.2,
+      "nome": "Cena · exemplo"
+    }
+  ],
+  "zoom": 1.06,
+  "moldura": {
+    "caixa": [
+      520,
+      1060,
+      400,
+      480
+    ]
+  }
+}

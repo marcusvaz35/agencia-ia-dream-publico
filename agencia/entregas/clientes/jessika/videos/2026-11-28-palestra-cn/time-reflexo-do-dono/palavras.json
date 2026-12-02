@@ -1,0 +1,1418 @@
+[
+{
+"texto": "O",
+"ini": 0.053,
+"fim": 0.153,
+"fonte": "J",
+"i_fonte": 5637,
+"ini_fonte": 2100.32
+},
+{
+"texto": "time",
+"ini": 0.153,
+"fim": 0.513,
+"fonte": "J",
+"i_fonte": 5638,
+"ini_fonte": 2100.42
+},
+{
+"texto": "é",
+"ini": 0.513,
+"fim": 0.88,
+"fonte": "J",
+"i_fonte": 5639,
+"ini_fonte": 2100.78
+},
+{
+"texto": "o",
+"ini": 0.88,
+"fim": 1.0,
+"fonte": "J",
+"i_fonte": 5640,
+"ini_fonte": 2101.18
+},
+{
+"texto": "reflexo",
+"ini": 1.0,
+"fim": 1.62,
+"fonte": "J",
+"i_fonte": 5641,
+"ini_fonte": 2101.3
+},
+{
+"texto": "do",
+"ini": 1.627,
+"fim": 1.727,
+"fonte": "J",
+"i_fonte": 5642,
+"ini_fonte": 2102.06
+},
+{
+"texto": "dono.",
+"ini": 1.727,
+"fim": 2.087,
+"fonte": "J",
+"i_fonte": 5643,
+"ini_fonte": 2102.16
+},
+{
+"texto": "Eu",
+"ini": 2.133,
+"fim": 2.253,
+"fonte": "J",
+"i_fonte": 5467,
+"ini_fonte": 2038.78
+},
+{
+"texto": "sempre",
+"ini": 2.253,
+"fim": 2.553,
+"fonte": "J",
+"i_fonte": 5468,
+"ini_fonte": 2039.12
+},
+{
+"texto": "digo",
+"ini": 2.553,
+"fim": 2.873,
+"fonte": "J",
+"i_fonte": 5469,
+"ini_fonte": 2039.42
+},
+{
+"texto": "que",
+"ini": 2.873,
+"fim": 3.133,
+"fonte": "J",
+"i_fonte": 5470,
+"ini_fonte": 2039.74
+},
+{
+"texto": "quem",
+"ini": 3.133,
+"fim": 3.5,
+"fonte": "J",
+"i_fonte": 5471,
+"ini_fonte": 2040.0
+},
+{
+"texto": "não",
+"ini": 3.5,
+"fim": 3.7,
+"fonte": "J",
+"i_fonte": 5472,
+"ini_fonte": 2040.7
+},
+{
+"texto": "lidera",
+"ini": 3.7,
+"fim": 4.08,
+"fonte": "J",
+"i_fonte": 5473,
+"ini_fonte": 2040.9
+},
+{
+"texto": "a",
+"ini": 4.08,
+"fim": 4.22,
+"fonte": "J",
+"i_fonte": 5474,
+"ini_fonte": 2041.28
+},
+{
+"texto": "si",
+"ini": 4.22,
+"fim": 4.28,
+"fonte": "J",
+"i_fonte": 5475,
+"ini_fonte": 2041.42
+},
+{
+"texto": "mesmo",
+"ini": 4.28,
+"fim": 4.7,
+"fonte": "J",
+"i_fonte": 5476,
+"ini_fonte": 2041.48
+},
+{
+"texto": "não",
+"ini": 4.7,
+"fim": 5.113,
+"fonte": "J",
+"i_fonte": 5477,
+"ini_fonte": 2041.9
+},
+{
+"texto": "lidera",
+"ini": 5.113,
+"fim": 5.593,
+"fonte": "J",
+"i_fonte": 5478,
+"ini_fonte": 2042.48
+},
+{
+"texto": "mais",
+"ini": 5.593,
+"fim": 5.833,
+"fonte": "J",
+"i_fonte": 5479,
+"ini_fonte": 2042.96
+},
+{
+"texto": "ninguém.",
+"ini": 5.833,
+"fim": 6.153,
+"fonte": "J",
+"i_fonte": 5480,
+"ini_fonte": 2043.2
+},
+{
+"texto": "Se",
+"ini": 6.4,
+"fim": 6.54,
+"fonte": "J",
+"i_fonte": 5481,
+"ini_fonte": 2045.1
+},
+{
+"texto": "você",
+"ini": 6.54,
+"fim": 6.82,
+"fonte": "J",
+"i_fonte": 5482,
+"ini_fonte": 2045.24
+},
+{
+"texto": "está",
+"ini": 6.82,
+"fim": 7.08,
+"fonte": "J",
+"i_fonte": 5483,
+"ini_fonte": 2045.52
+},
+{
+"texto": "pensando",
+"ini": 7.08,
+"fim": 7.54,
+"fonte": "J",
+"i_fonte": 5484,
+"ini_fonte": 2045.78
+},
+{
+"texto": "em",
+"ini": 7.54,
+"fim": 7.72,
+"fonte": "J",
+"i_fonte": 5485,
+"ini_fonte": 2046.24
+},
+{
+"texto": "liderar",
+"ini": 7.72,
+"fim": 7.98,
+"fonte": "J",
+"i_fonte": 5486,
+"ini_fonte": 2046.42
+},
+{
+"texto": "pessoas,",
+"ini": 7.98,
+"fim": 8.32,
+"fonte": "J",
+"i_fonte": 5487,
+"ini_fonte": 2046.68
+},
+{
+"texto": "se",
+"ini": 8.52,
+"fim": 8.66,
+"fonte": "J",
+"i_fonte": 5488,
+"ini_fonte": 2047.22
+},
+{
+"texto": "você",
+"ini": 8.66,
+"fim": 8.84,
+"fonte": "J",
+"i_fonte": 5489,
+"ini_fonte": 2047.36
+},
+{
+"texto": "tem",
+"ini": 8.84,
+"fim": 9.02,
+"fonte": "J",
+"i_fonte": 5490,
+"ini_fonte": 2047.54
+},
+{
+"texto": "pessoas",
+"ini": 9.02,
+"fim": 9.4,
+"fonte": "J",
+"i_fonte": 5491,
+"ini_fonte": 2047.72
+},
+{
+"texto": "abaixo",
+"ini": 9.4,
+"fim": 9.86,
+"fonte": "J",
+"i_fonte": 5492,
+"ini_fonte": 2048.1
+},
+{
+"texto": "de",
+"ini": 9.86,
+"fim": 10.0,
+"fonte": "J",
+"i_fonte": 5493,
+"ini_fonte": 2048.56
+},
+{
+"texto": "você,",
+"ini": 10.0,
+"fim": 10.24,
+"fonte": "J",
+"i_fonte": 5494,
+"ini_fonte": 2048.7
+},
+{
+"texto": "mas",
+"ini": 10.32,
+"fim": 10.46,
+"fonte": "J",
+"i_fonte": 5495,
+"ini_fonte": 2049.02
+},
+{
+"texto": "você",
+"ini": 10.46,
+"fim": 10.7,
+"fonte": "J",
+"i_fonte": 5496,
+"ini_fonte": 2049.16
+},
+{
+"texto": "não",
+"ini": 10.7,
+"fim": 10.84,
+"fonte": "J",
+"i_fonte": 5497,
+"ini_fonte": 2049.4
+},
+{
+"texto": "lidera",
+"ini": 10.84,
+"fim": 11.18,
+"fonte": "J",
+"i_fonte": 5498,
+"ini_fonte": 2049.54
+},
+{
+"texto": "as",
+"ini": 11.18,
+"fim": 11.28,
+"fonte": "J",
+"i_fonte": 5499,
+"ini_fonte": 2049.88
+},
+{
+"texto": "suas",
+"ini": 11.28,
+"fim": 11.38,
+"fonte": "J",
+"i_fonte": 5500,
+"ini_fonte": 2049.98
+},
+{
+"texto": "emoções,",
+"ini": 11.38,
+"fim": 12.04,
+"fonte": "J",
+"i_fonte": 5501,
+"ini_fonte": 2050.08
+},
+{
+"texto": "não",
+"ini": 12.28,
+"fim": 12.42,
+"fonte": "J",
+"i_fonte": 5502,
+"ini_fonte": 2051.28
+},
+{
+"texto": "lidera",
+"ini": 12.42,
+"fim": 12.9,
+"fonte": "J",
+"i_fonte": 5503,
+"ini_fonte": 2051.42
+},
+{
+"texto": "o",
+"ini": 12.9,
+"fim": 13.187,
+"fonte": "J",
+"i_fonte": 5504,
+"ini_fonte": 2051.9
+},
+{
+"texto": "seu",
+"ini": 13.187,
+"fim": 13.367,
+"fonte": "J",
+"i_fonte": 5505,
+"ini_fonte": 2052.22
+},
+{
+"texto": "corpo,",
+"ini": 13.367,
+"fim": 13.847,
+"fonte": "J",
+"i_fonte": 5506,
+"ini_fonte": 2052.4
+},
+{
+"texto": "não",
+"ini": 14.097,
+"fim": 14.247,
+"fonte": "J",
+"i_fonte": 5507,
+"ini_fonte": 2053.33
+},
+{
+"texto": "lidera",
+"ini": 14.247,
+"fim": 14.607,
+"fonte": "J",
+"i_fonte": 5508,
+"ini_fonte": 2053.48
+},
+{
+"texto": "os",
+"ini": 14.607,
+"fim": 14.707,
+"fonte": "J",
+"i_fonte": 5509,
+"ini_fonte": 2053.84
+},
+{
+"texto": "seus",
+"ini": 14.707,
+"fim": 14.807,
+"fonte": "J",
+"i_fonte": 5510,
+"ini_fonte": 2053.94
+},
+{
+"texto": "comportamentos,",
+"ini": 14.807,
+"fim": 15.587,
+"fonte": "J",
+"i_fonte": 5511,
+"ini_fonte": 2054.04
+},
+{
+"texto": "não",
+"ini": 15.587,
+"fim": 15.807,
+"fonte": "J",
+"i_fonte": 5512,
+"ini_fonte": 2054.82
+},
+{
+"texto": "lidera",
+"ini": 15.807,
+"fim": 16.287,
+"fonte": "J",
+"i_fonte": 5513,
+"ini_fonte": 2055.04
+},
+{
+"texto": "a",
+"ini": 16.287,
+"fim": 16.513,
+"fonte": "J",
+"i_fonte": 5514,
+"ini_fonte": 2055.52
+},
+{
+"texto": "sua",
+"ini": 16.513,
+"fim": 16.773,
+"fonte": "J",
+"i_fonte": 5515,
+"ini_fonte": 2055.88
+},
+{
+"texto": "parte",
+"ini": 16.773,
+"fim": 17.34,
+"fonte": "J",
+"i_fonte": 5516,
+"ini_fonte": 2056.14
+},
+{
+"texto": "espiritual",
+"ini": 17.34,
+"fim": 18.14,
+"fonte": "J",
+"i_fonte": 5517,
+"ini_fonte": 2057.04
+},
+{
+"texto": "de",
+"ini": 18.14,
+"fim": 18.46,
+"fonte": "J",
+"i_fonte": 5518,
+"ini_fonte": 2057.84
+},
+{
+"texto": "busca,",
+"ini": 18.46,
+"fim": 18.9,
+"fonte": "J",
+"i_fonte": 5519,
+"ini_fonte": 2058.16
+},
+{
+"texto": "de",
+"ini": 19.02,
+"fim": 19.06,
+"fonte": "J",
+"i_fonte": 5520,
+"ini_fonte": 2058.72
+},
+{
+"texto": "intimidade,",
+"ini": 19.06,
+"fim": 19.7,
+"fonte": "J",
+"i_fonte": 5521,
+"ini_fonte": 2058.76
+},
+{
+"texto": "você",
+"ini": 19.853,
+"fim": 20.053,
+"fonte": "J",
+"i_fonte": 5522,
+"ini_fonte": 2059.82
+},
+{
+"texto": "não",
+"ini": 20.053,
+"fim": 20.293,
+"fonte": "J",
+"i_fonte": 5523,
+"ini_fonte": 2060.02
+},
+{
+"texto": "tem",
+"ini": 20.293,
+"fim": 20.533,
+"fonte": "J",
+"i_fonte": 5524,
+"ini_fonte": 2060.26
+},
+{
+"texto": "autoridade",
+"ini": 20.533,
+"fim": 21.52,
+"fonte": "J",
+"i_fonte": 5525,
+"ini_fonte": 2060.5
+},
+{
+"texto": "para",
+"ini": 21.52,
+"fim": 21.8,
+"fonte": "J",
+"i_fonte": 5526,
+"ini_fonte": 2061.52
+},
+{
+"texto": "liderar",
+"ini": 21.8,
+"fim": 22.24,
+"fonte": "J",
+"i_fonte": 5527,
+"ini_fonte": 2061.8
+},
+{
+"texto": "outras",
+"ini": 22.24,
+"fim": 22.44,
+"fonte": "J",
+"i_fonte": 5528,
+"ini_fonte": 2062.24
+},
+{
+"texto": "pessoas.",
+"ini": 22.44,
+"fim": 22.92,
+"fonte": "J",
+"i_fonte": 5529,
+"ini_fonte": 2062.44
+},
+{
+"texto": "Sabe",
+"ini": 23.34,
+"fim": 23.58,
+"fonte": "J",
+"i_fonte": 5530,
+"ini_fonte": 2064.74
+},
+{
+"texto": "por",
+"ini": 23.58,
+"fim": 23.84,
+"fonte": "J",
+"i_fonte": 5531,
+"ini_fonte": 2064.98
+},
+{
+"texto": "quê?",
+"ini": 23.88,
+"fim": 23.94,
+"fonte": "J",
+"i_fonte": 5532,
+"ini_fonte": 2065.28
+},
+{
+"texto": "Porque",
+"ini": 24.207,
+"fim": 24.353,
+"fonte": "J",
+"i_fonte": 5533,
+"ini_fonte": 2065.74
+},
+{
+"texto": "as",
+"ini": 24.353,
+"fim": 24.493,
+"fonte": "J",
+"i_fonte": 5534,
+"ini_fonte": 2065.92
+},
+{
+"texto": "pessoas",
+"ini": 24.493,
+"fim": 24.773,
+"fonte": "J",
+"i_fonte": 5535,
+"ini_fonte": 2066.06
+},
+{
+"texto": "vão",
+"ini": 24.773,
+"fim": 24.993,
+"fonte": "J",
+"i_fonte": 5536,
+"ini_fonte": 2066.34
+},
+{
+"texto": "olhar",
+"ini": 24.993,
+"fim": 25.213,
+"fonte": "J",
+"i_fonte": 5537,
+"ini_fonte": 2066.56
+},
+{
+"texto": "para",
+"ini": 25.213,
+"fim": 25.353,
+"fonte": "J",
+"i_fonte": 5538,
+"ini_fonte": 2066.78
+},
+{
+"texto": "você",
+"ini": 25.353,
+"fim": 25.633,
+"fonte": "J",
+"i_fonte": 5539,
+"ini_fonte": 2066.92
+},
+{
+"texto": "e",
+"ini": 25.633,
+"fim": 25.753,
+"fonte": "J",
+"i_fonte": 5540,
+"ini_fonte": 2067.2
+},
+{
+"texto": "não",
+"ini": 25.753,
+"fim": 25.893,
+"fonte": "J",
+"i_fonte": 5541,
+"ini_fonte": 2067.32
+},
+{
+"texto": "vão",
+"ini": 25.893,
+"fim": 26.073,
+"fonte": "J",
+"i_fonte": 5542,
+"ini_fonte": 2067.46
+},
+{
+"texto": "ver",
+"ini": 26.073,
+"fim": 26.193,
+"fonte": "J",
+"i_fonte": 5543,
+"ini_fonte": 2067.64
+},
+{
+"texto": "uma",
+"ini": 26.193,
+"fim": 26.333,
+"fonte": "J",
+"i_fonte": 5544,
+"ini_fonte": 2067.76
+},
+{
+"texto": "pessoa",
+"ini": 26.333,
+"fim": 26.633,
+"fonte": "J",
+"i_fonte": 5545,
+"ini_fonte": 2067.9
+},
+{
+"texto": "inspiradora,",
+"ini": 26.733,
+"fim": 27.833,
+"fonte": "J",
+"i_fonte": 5546,
+"ini_fonte": 2068.2
+},
+{
+"texto": "uma",
+"ini": 27.893,
+"fim": 28.033,
+"fonte": "J",
+"i_fonte": 5547,
+"ini_fonte": 2069.76
+},
+{
+"texto": "pessoa",
+"ini": 28.033,
+"fim": 28.373,
+"fonte": "J",
+"i_fonte": 5548,
+"ini_fonte": 2069.9
+},
+{
+"texto": "ativadora,",
+"ini": 28.373,
+"fim": 29.353,
+"fonte": "J",
+"i_fonte": 5549,
+"ini_fonte": 2070.24
+},
+{
+"texto": "porque",
+"ini": 29.36,
+"fim": 29.6,
+"fonte": "J",
+"i_fonte": 5550,
+"ini_fonte": 2071.26
+},
+{
+"texto": "elas",
+"ini": 29.6,
+"fim": 29.76,
+"fonte": "J",
+"i_fonte": 5551,
+"ini_fonte": 2071.5
+},
+{
+"texto": "precisam",
+"ini": 29.76,
+"fim": 30.18,
+"fonte": "J",
+"i_fonte": 5552,
+"ini_fonte": 2071.66
+},
+{
+"texto": "ver",
+"ini": 30.18,
+"fim": 30.42,
+"fonte": "J",
+"i_fonte": 5553,
+"ini_fonte": 2072.08
+},
+{
+"texto": "coerência",
+"ini": 30.42,
+"fim": 31.18,
+"fonte": "J",
+"i_fonte": 5554,
+"ini_fonte": 2072.32
+},
+{
+"texto": "com",
+"ini": 31.18,
+"fim": 31.573,
+"fonte": "J",
+"i_fonte": 5555,
+"ini_fonte": 2073.08
+},
+{
+"texto": "aquilo",
+"ini": 31.573,
+"fim": 31.893,
+"fonte": "J",
+"i_fonte": 5556,
+"ini_fonte": 2073.64
+},
+{
+"texto": "que",
+"ini": 31.893,
+"fim": 32.013,
+"fonte": "J",
+"i_fonte": 5557,
+"ini_fonte": 2073.96
+},
+{
+"texto": "você",
+"ini": 32.013,
+"fim": 32.313,
+"fonte": "J",
+"i_fonte": 5558,
+"ini_fonte": 2074.08
+},
+{
+"texto": "prega,",
+"ini": 32.313,
+"fim": 32.713,
+"fonte": "J",
+"i_fonte": 5559,
+"ini_fonte": 2074.38
+},
+{
+"texto": "com",
+"ini": 32.793,
+"fim": 32.893,
+"fonte": "J",
+"i_fonte": 5560,
+"ini_fonte": 2074.86
+},
+{
+"texto": "aquilo",
+"ini": 32.893,
+"fim": 33.173,
+"fonte": "J",
+"i_fonte": 5561,
+"ini_fonte": 2074.96
+},
+{
+"texto": "que",
+"ini": 33.173,
+"fim": 33.313,
+"fonte": "J",
+"i_fonte": 5562,
+"ini_fonte": 2075.24
+},
+{
+"texto": "você",
+"ini": 33.313,
+"fim": 33.593,
+"fonte": "J",
+"i_fonte": 5563,
+"ini_fonte": 2075.38
+},
+{
+"texto": "faz.",
+"ini": 33.593,
+"fim": 34.013,
+"fonte": "J",
+"i_fonte": 5564,
+"ini_fonte": 2075.66
+},
+{
+"texto": "Então,",
+"ini": 34.35,
+"fim": 34.48,
+"fonte": "J",
+"i_fonte": 5565,
+"ini_fonte": 2077.45
+},
+{
+"texto": "vamos",
+"ini": 34.71,
+"fim": 34.96,
+"fonte": "J",
+"i_fonte": 5566,
+"ini_fonte": 2077.91
+},
+{
+"texto": "refletir",
+"ini": 34.96,
+"fim": 35.773,
+"fonte": "J",
+"i_fonte": 5567,
+"ini_fonte": 2078.16
+},
+{
+"texto": "um",
+"ini": 35.773,
+"fim": 35.913,
+"fonte": "J",
+"i_fonte": 5568,
+"ini_fonte": 2079.04
+},
+{
+"texto": "pouco?",
+"ini": 35.913,
+"fim": 36.273,
+"fonte": "J",
+"i_fonte": 5569,
+"ini_fonte": 2079.18
+},
+{
+"texto": "Antes",
+"ini": 36.523,
+"fim": 36.88,
+"fonte": "J",
+"i_fonte": 5570,
+"ini_fonte": 2079.79
+},
+{
+"texto": "de",
+"ini": 36.88,
+"fim": 36.98,
+"fonte": "J",
+"i_fonte": 5571,
+"ini_fonte": 2080.28
+},
+{
+"texto": "eu",
+"ini": 36.98,
+"fim": 37.06,
+"fonte": "J",
+"i_fonte": 5572,
+"ini_fonte": 2080.38
+},
+{
+"texto": "olhar",
+"ini": 37.06,
+"fim": 37.24,
+"fonte": "J",
+"i_fonte": 5573,
+"ini_fonte": 2080.46
+},
+{
+"texto": "para",
+"ini": 37.24,
+"fim": 37.38,
+"fonte": "J",
+"i_fonte": 5574,
+"ini_fonte": 2080.64
+},
+{
+"texto": "o",
+"ini": 37.38,
+"fim": 37.46,
+"fonte": "J",
+"i_fonte": 5575,
+"ini_fonte": 2080.78
+},
+{
+"texto": "outro,",
+"ini": 37.46,
+"fim": 37.82,
+"fonte": "J",
+"i_fonte": 5576,
+"ini_fonte": 2080.86
+},
+{
+"texto": "de",
+"ini": 38.047,
+"fim": 38.147,
+"fonte": "J",
+"i_fonte": 5577,
+"ini_fonte": 2081.58
+},
+{
+"texto": "eu",
+"ini": 38.147,
+"fim": 38.227,
+"fonte": "J",
+"i_fonte": 5578,
+"ini_fonte": 2081.68
+},
+{
+"texto": "achar",
+"ini": 38.227,
+"fim": 38.467,
+"fonte": "J",
+"i_fonte": 5579,
+"ini_fonte": 2081.76
+},
+{
+"texto": "que",
+"ini": 38.467,
+"fim": 38.587,
+"fonte": "J",
+"i_fonte": 5580,
+"ini_fonte": 2082.0
+},
+{
+"texto": "ele",
+"ini": 38.587,
+"fim": 38.707,
+"fonte": "J",
+"i_fonte": 5581,
+"ini_fonte": 2082.12
+},
+{
+"texto": "não",
+"ini": 38.707,
+"fim": 38.867,
+"fonte": "J",
+"i_fonte": 5582,
+"ini_fonte": 2082.24
+},
+{
+"texto": "está",
+"ini": 38.867,
+"fim": 39.007,
+"fonte": "J",
+"i_fonte": 5583,
+"ini_fonte": 2082.4
+},
+{
+"texto": "tendo",
+"ini": 39.007,
+"fim": 39.267,
+"fonte": "J",
+"i_fonte": 5584,
+"ini_fonte": 2082.54
+},
+{
+"texto": "bons",
+"ini": 39.267,
+"fim": 39.487,
+"fonte": "J",
+"i_fonte": 5585,
+"ini_fonte": 2082.8
+},
+{
+"texto": "comportamentos.",
+"ini": 39.487,
+"fim": 40.347,
+"fonte": "J",
+"i_fonte": 5586,
+"ini_fonte": 2083.02
+},
+{
+"texto": "De",
+"ini": 40.347,
+"fim": 40.767,
+"fonte": "J",
+"i_fonte": 5587,
+"ini_fonte": 2083.88
+},
+{
+"texto": "eu",
+"ini": 40.767,
+"fim": 40.827,
+"fonte": "J",
+"i_fonte": 5588,
+"ini_fonte": 2084.3
+},
+{
+"texto": "achar",
+"ini": 40.827,
+"fim": 41.067,
+"fonte": "J",
+"i_fonte": 5589,
+"ini_fonte": 2084.36
+},
+{
+"texto": "que",
+"ini": 41.067,
+"fim": 41.167,
+"fonte": "J",
+"i_fonte": 5590,
+"ini_fonte": 2084.6
+},
+{
+"texto": "ele",
+"ini": 41.167,
+"fim": 41.247,
+"fonte": "J",
+"i_fonte": 5591,
+"ini_fonte": 2084.7
+},
+{
+"texto": "não",
+"ini": 41.247,
+"fim": 41.387,
+"fonte": "J",
+"i_fonte": 5592,
+"ini_fonte": 2084.78
+},
+{
+"texto": "está",
+"ini": 41.387,
+"fim": 41.527,
+"fonte": "J",
+"i_fonte": 5593,
+"ini_fonte": 2084.92
+},
+{
+"texto": "fazendo",
+"ini": 41.527,
+"fim": 41.867,
+"fonte": "J",
+"i_fonte": 5594,
+"ini_fonte": 2085.06
+},
+{
+"texto": "aquilo",
+"ini": 41.867,
+"fim": 42.127,
+"fonte": "J",
+"i_fonte": 5595,
+"ini_fonte": 2085.4
+},
+{
+"texto": "que",
+"ini": 42.127,
+"fim": 42.267,
+"fonte": "J",
+"i_fonte": 5596,
+"ini_fonte": 2085.66
+},
+{
+"texto": "precisa?",
+"ini": 42.267,
+"fim": 42.787,
+"fonte": "J",
+"i_fonte": 5597,
+"ini_fonte": 2085.8
+},
+{
+"texto": "Eu",
+"ini": 42.967,
+"fim": 43.127,
+"fonte": "J",
+"i_fonte": 5598,
+"ini_fonte": 2087.0
+},
+{
+"texto": "estou",
+"ini": 43.127,
+"fim": 43.367,
+"fonte": "J",
+"i_fonte": 5599,
+"ini_fonte": 2087.16
+},
+{
+"texto": "fazendo?",
+"ini": 43.367,
+"fim": 43.827,
+"fonte": "J",
+"i_fonte": 5600,
+"ini_fonte": 2087.4
+},
+{
+"texto": "Eu",
+"ini": 44.583,
+"fim": 44.713,
+"fonte": "J",
+"i_fonte": 5601,
+"ini_fonte": 2088.95
+},
+{
+"texto": "estou",
+"ini": 44.713,
+"fim": 44.973,
+"fonte": "J",
+"i_fonte": 5602,
+"ini_fonte": 2089.08
+},
+{
+"texto": "sendo",
+"ini": 44.973,
+"fim": 45.293,
+"fonte": "J",
+"i_fonte": 5603,
+"ini_fonte": 2089.34
+},
+{
+"texto": "exemplo",
+"ini": 45.293,
+"fim": 45.853,
+"fonte": "J",
+"i_fonte": 5604,
+"ini_fonte": 2089.66
+},
+{
+"texto": "na",
+"ini": 45.853,
+"fim": 46.053,
+"fonte": "J",
+"i_fonte": 5605,
+"ini_fonte": 2090.22
+},
+{
+"texto": "minha",
+"ini": 46.053,
+"fim": 46.213,
+"fonte": "J",
+"i_fonte": 5606,
+"ini_fonte": 2090.42
+},
+{
+"texto": "empresa?",
+"ini": 46.213,
+"fim": 46.653,
+"fonte": "J",
+"i_fonte": 5607,
+"ini_fonte": 2090.58
+},
+{
+"texto": "Aí",
+"ini": 46.93,
+"fim": 47.2,
+"fonte": "J",
+"i_fonte": 5608,
+"ini_fonte": 2092.93
+},
+{
+"texto": "fica",
+"ini": 47.2,
+"fim": 47.42,
+"fonte": "J",
+"i_fonte": 5609,
+"ini_fonte": 2093.2
+},
+{
+"texto": "a",
+"ini": 47.42,
+"fim": 47.56,
+"fonte": "J",
+"i_fonte": 5610,
+"ini_fonte": 2093.42
+},
+{
+"texto": "reflexão,",
+"ini": 47.56,
+"fim": 48.02,
+"fonte": "J",
+"i_fonte": 5611,
+"ini_fonte": 2093.56
+},
+{
+"texto": "porque",
+"ini": 48.1,
+"fim": 48.22,
+"fonte": "J",
+"i_fonte": 5612,
+"ini_fonte": 2094.1
+},
+{
+"texto": "muitas",
+"ini": 48.22,
+"fim": 48.44,
+"fonte": "J",
+"i_fonte": 5613,
+"ini_fonte": 2094.22
+},
+{
+"texto": "vezes",
+"ini": 48.44,
+"fim": 48.7,
+"fonte": "J",
+"i_fonte": 5614,
+"ini_fonte": 2094.44
+},
+{
+"texto": "a",
+"ini": 48.7,
+"fim": 48.84,
+"fonte": "J",
+"i_fonte": 5615,
+"ini_fonte": 2094.7
+},
+{
+"texto": "gente",
+"ini": 48.84,
+"fim": 48.98,
+"fonte": "J",
+"i_fonte": 5616,
+"ini_fonte": 2094.84
+},
+{
+"texto": "tem",
+"ini": 48.98,
+"fim": 49.12,
+"fonte": "J",
+"i_fonte": 5617,
+"ini_fonte": 2094.98
+},
+{
+"texto": "que",
+"ini": 49.12,
+"fim": 49.24,
+"fonte": "J",
+"i_fonte": 5618,
+"ini_fonte": 2095.12
+},
+{
+"texto": "olhar",
+"ini": 49.24,
+"fim": 49.42,
+"fonte": "J",
+"i_fonte": 5619,
+"ini_fonte": 2095.24
+},
+{
+"texto": "para",
+"ini": 49.42,
+"fim": 49.62,
+"fonte": "J",
+"i_fonte": 5620,
+"ini_fonte": 2095.42
+},
+{
+"texto": "dentro",
+"ini": 49.62,
+"fim": 49.94,
+"fonte": "J",
+"i_fonte": 5621,
+"ini_fonte": 2095.62
+},
+{
+"texto": "antes",
+"ini": 49.94,
+"fim": 50.16,
+"fonte": "J",
+"i_fonte": 5622,
+"ini_fonte": 2095.94
+},
+{
+"texto": "de",
+"ini": 50.16,
+"fim": 50.28,
+"fonte": "J",
+"i_fonte": 5623,
+"ini_fonte": 2096.16
+},
+{
+"texto": "olhar",
+"ini": 50.28,
+"fim": 50.46,
+"fonte": "J",
+"i_fonte": 5624,
+"ini_fonte": 2096.28
+},
+{
+"texto": "para",
+"ini": 50.46,
+"fim": 50.58,
+"fonte": "J",
+"i_fonte": 5625,
+"ini_fonte": 2096.46
+},
+{
+"texto": "o",
+"ini": 50.58,
+"fim": 50.64,
+"fonte": "J",
+"i_fonte": 5626,
+"ini_fonte": 2096.58
+},
+{
+"texto": "outro,",
+"ini": 50.64,
+"fim": 50.84,
+"fonte": "J",
+"i_fonte": 5627,
+"ini_fonte": 2096.64
+},
+{
+"texto": "porque",
+"ini": 50.967,
+"fim": 51.167,
+"fonte": "J",
+"i_fonte": 5628,
+"ini_fonte": 2097.2
+},
+{
+"texto": "o",
+"ini": 51.167,
+"fim": 51.367,
+"fonte": "J",
+"i_fonte": 5629,
+"ini_fonte": 2097.4
+},
+{
+"texto": "nosso",
+"ini": 51.367,
+"fim": 51.587,
+"fonte": "J",
+"i_fonte": 5630,
+"ini_fonte": 2097.6
+},
+{
+"texto": "time",
+"ini": 51.587,
+"fim": 51.867,
+"fonte": "J",
+"i_fonte": 5631,
+"ini_fonte": 2097.82
+},
+{
+"texto": "é",
+"ini": 51.867,
+"fim": 52.007,
+"fonte": "J",
+"i_fonte": 5632,
+"ini_fonte": 2098.1
+},
+{
+"texto": "o",
+"ini": 52.007,
+"fim": 52.067,
+"fonte": "J",
+"i_fonte": 5633,
+"ini_fonte": 2098.24
+},
+{
+"texto": "reflexo",
+"ini": 52.067,
+"fim": 52.587,
+"fonte": "J",
+"i_fonte": 5634,
+"ini_fonte": 2098.3
+},
+{
+"texto": "do",
+"ini": 52.587,
+"fim": 52.707,
+"fonte": "J",
+"i_fonte": 5635,
+"ini_fonte": 2098.82
+},
+{
+"texto": "dono.",
+"ini": 52.707,
+"fim": 53.027,
+"fonte": "J",
+"i_fonte": 5636,
+"ini_fonte": 2098.94
+}
+]

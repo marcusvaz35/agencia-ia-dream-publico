@@ -1,0 +1,14 @@
+{
+  "_ajuda": "Medidas em pixels da imagem entradas/frente_hd.png (1024x1024). oculos: cada lente = [x0, y0, x1, y1] da borda EXTERNA do aro; espessura e raio do canto em px; ponte = [y0, y1] da barrinha entre as lentes; hastes_x = [x esquerda, x direita] até onde as hastes vão (borda do fone), na altura hastes_y = [y0, y1]. Medido à mão com a grade (diag/oculos-grade.png). Sem óculos: apague o bloco 'oculos'.",
+  "oculos": {
+    "lentes": [[468, 128, 509, 161], [521, 127, 564, 161]],
+    "espessura": 6.5,
+    "raio": 8,
+    "ponte": [131, 138],
+    "hastes_x": [452, 580],
+    "hastes_y": [129, 136],
+    "cor": [0.025, 0.025, 0.03],
+    "afastamento_m": 0.006,
+    "profundidade_m": 0.009
+  }
+}

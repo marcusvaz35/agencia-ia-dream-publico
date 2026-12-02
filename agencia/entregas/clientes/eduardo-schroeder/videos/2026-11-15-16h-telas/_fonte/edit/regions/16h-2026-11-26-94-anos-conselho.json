@@ -1,0 +1,44 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-26-94-anos-conselho.mp4",
+  "source_sig": "60208770:1794748160300000000",
+  "stem": "16h-2026-11-26-94-anos-conselho",
+  "duration": 39.967,
+  "noise_db": -20.1,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      16.686
+    ],
+    [
+      17.004,
+      39.497
+    ]
+  ],
+  "silences": [
+    [
+      16.686,
+      17.004
+    ],
+    [
+      39.497,
+      39.967
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -32.9,
+    "noise_peak_db": -18.3,
+    "speech_db": -14.1,
+    "threshold_db": -20.1
+  }
+}

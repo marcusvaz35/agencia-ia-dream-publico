@@ -1,0 +1,197 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3304-sdr.mp4",
+  "source_sig": "18039034:1795217333080000000",
+  "stem": "IMG_3304-sdr",
+  "duration": 8.97,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Se",
+      "start": 0.0,
+      "end": 0.14,
+      "prob": 0.102
+    },
+    {
+      "text": "você",
+      "start": 0.14,
+      "end": 0.14,
+      "prob": 0.983
+    },
+    {
+      "text": "tá",
+      "start": 0.14,
+      "end": 0.14,
+      "prob": 0.25
+    },
+    {
+      "text": "pensando",
+      "start": 0.14,
+      "end": 2.48,
+      "prob": 0.996
+    },
+    {
+      "text": "em",
+      "start": 2.48,
+      "end": 2.68,
+      "prob": 0.801
+    },
+    {
+      "text": "investir",
+      "start": 2.68,
+      "end": 2.94,
+      "prob": 0.987
+    },
+    {
+      "text": "no",
+      "start": 2.94,
+      "end": 3.08,
+      "prob": 0.728
+    },
+    {
+      "text": "negócio,",
+      "start": 3.08,
+      "end": 3.38,
+      "prob": 0.995
+    },
+    {
+      "text": "faturar",
+      "start": 3.38,
+      "end": 3.78,
+      "prob": 0.993
+    },
+    {
+      "text": "mais",
+      "start": 3.78,
+      "end": 4.0,
+      "prob": 0.996
+    },
+    {
+      "text": "de",
+      "start": 4.0,
+      "end": 4.1,
+      "prob": 0.993
+    },
+    {
+      "text": "100",
+      "start": 4.1,
+      "end": 4.28,
+      "prob": 0.518
+    },
+    {
+      "text": "mil",
+      "start": 4.28,
+      "end": 4.38,
+      "prob": 0.948
+    },
+    {
+      "text": "com",
+      "start": 4.38,
+      "end": 4.5,
+      "prob": 0.89
+    },
+    {
+      "text": "a",
+      "start": 4.5,
+      "end": 4.58,
+      "prob": 0.957
+    },
+    {
+      "text": "lucratividade",
+      "start": 4.58,
+      "end": 5.08,
+      "prob": 0.999
+    },
+    {
+      "text": "acima",
+      "start": 5.08,
+      "end": 5.44,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 5.44,
+      "end": 5.6,
+      "prob": 1.0
+    },
+    {
+      "text": "30%,",
+      "start": 5.6,
+      "end": 6.403,
+      "prob": 0.927
+    },
+    {
+      "text": "clica",
+      "start": 6.929,
+      "end": 7.18,
+      "prob": 0.919
+    },
+    {
+      "text": "aqui,",
+      "start": 7.18,
+      "end": 7.46,
+      "prob": 1.0
+    },
+    {
+      "text": "nós",
+      "start": 7.761,
+      "end": 7.82,
+      "prob": 0.969
+    },
+    {
+      "text": "vamos",
+      "start": 7.82,
+      "end": 7.96,
+      "prob": 1.0
+    },
+    {
+      "text": "falar",
+      "start": 7.96,
+      "end": 8.16,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 8.16,
+      "end": 8.28,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 8.28,
+      "end": 8.58,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.58,
+      "text": "Se você tá pensando em investir no negócio, faturar mais de 100 mil com a lucratividade acima de 30%, clica aqui, nós vamos falar com você"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Cheirin Bão, XFranchising, Ashland, Boston, Massachusetts, franquia, franqueado, pão de queijo, Empório Mineiro",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -24.0,
+      -24.0
+    ],
+    "mix_db": -24.0,
+    "used": "mix",
+    "noise_db": -33.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 3
+  },
+  "timing": {
+    "audio_s": 0.12,
+    "whisper_s": 0.8,
+    "total_s": 0.92
+  },
+  "voz_s": 7.86
+}

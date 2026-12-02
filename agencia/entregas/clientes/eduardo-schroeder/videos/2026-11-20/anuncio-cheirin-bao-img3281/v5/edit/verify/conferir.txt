@@ -1,0 +1,53 @@
+=== Transcrição do corte (transcribe) · 21 s
+cut: 111 palavras, 31.0s de áudio, 20.6s (39.9s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v5/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 16 s
+Verificação do corte · cut.mp4
+Duração: 30.97s (929 quadros) · áudio 30.97s · timeline 30.97s
+Loudness: -14.0 LUFS · pico real -1.18 dBTP · LRA 2.6 · amostras estouradas 0
+Junções: 17 · estalos 0 · pior 4.1x
+Bordas dos trechos: 36 · dentro da fala 0 · no meio de palavra 0
+Nível dos trechos: de -3.0 a +4.2 dB da referência (-16.4 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (1):
+  00:04.30  HIGH-LEVEL      r003 está 4.2 dB acima do nível de referência (-16.4 dB): use gain_db -4.2 nele no EDL (hoje +0.0)
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v5/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 17 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v5/edit/verify/contact_cut.png (68 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  TESE · escrito: "O brasileiro pode até cortar algumas coisas, mas o cafezinho ele nunca vai cortar."  ≠ confira: a mais "ele por"
+  00:00.00  O brasileiro, ele pode até cortar algumas coisas, mas o cafezinho,
+  00:03.18  ele nunca vai cortar Por
+00:04.30  TESE · escrito: "Por isso que"  ≠ confira: falta "por"
+  00:04.36  isso que
+00:04.77  TESE · escrito: "nós não paramos de crescer."  ≠ confira: a mais "cheirin"
+  00:04.84  nós não paramos de crescer Cheirin
+00:06.53  PROVA · escrito: "Cheirin Bão."  ≠ confira: falta "cheirin"
+  00:06.94  Bão,
+00:07.20  PROVA · escrito: "A marca que está em mais de 300 cidades no Brasil e acaba de chegar aqui nos Estados Unidos"  ≠ confira: falta "esta", a mais "ta mas"
+  00:07.30  a marca que tá em mais de 300 cidades no Brasil e
+  00:09.78  acaba de chegar aqui nos Estados Unidos Mas
+00:11.90  VIRADA · escrito: "Mas eu quero te convidar ainda para investir aí no Brasil, porque ainda cabe muita unidade"  ≠ confira: falta "mas para", a mais "pra eu"
+  00:12.08  eu quero te convidar ainda pra investir aí no Brasil,
+  00:14.56  porque ainda cabe muita unidade Eu
+00:16.50  OFERTA · escrito: "Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,"  ≠ confira: falta "eu"
+  00:16.64  quero que você tenha essa unidade aqui, Cheirin Bão,
+  00:19.66  aí perto da sua casa na sua cidade, na sua região.
+00:23.13  CTA · escrito: "Eu sou o fundador e eu faço questão de atender todo mundo que chega pra ser um dos nossos franqueados."  ≠ confira: falta "pra", a mais "para"
+  00:23.20  Eu sou o fundador e eu faço questão de atender todo mundo
+  00:26.48  que chega para ser um dos nossos franqueados.
+00:28.73  OFERTA · escrito: "E a próxima pode ser a sua,"
+  00:28.75  E a próxima pode ser a sua.
+00:30.50  CTA · escrito: "Vem pra cá!"
+  00:30.52  Vem pra cá!
+
+8 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 21 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

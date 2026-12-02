@@ -1,0 +1,70 @@
+{
+ "id": "3",
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Brutos/episodio-completo.mp4",
+ "palavras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/palavras-precisas.json",
+ "trilhas": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/trilhas.json",
+ "audio16k": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/audio16k.wav",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Cortes/corte-3-comprou-franquia-pra-nao-trabalhar_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/ep/render/t3",
+ "gancho": [
+  "Comprou franquia",
+  "pra não trabalhar?",
+  "Vai dar errado."
+ ],
+ "correcoes": {
+  "Cheirin": "Cheirin",
+  "aqui.@1379.10": "aquilo",
+  "franchising.": "Franchising",
+  "escola": "Escola",
+  "heteroma": "ateroma",
+  "Domins,": "Domino's",
+  "Dominus,": "Domino's"
+ },
+ "segs": [
+  {
+   "modo": "split",
+   "primeira": 448.04,
+   "ultima": 454.78,
+   "reacao": 519.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 455.14,
+   "ultima": 461.32
+  },
+  {
+   "modo": "split",
+   "primeira": 462.08,
+   "ultima": 467.45,
+   "reacao": 1049.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 468.3,
+   "ultima": 481.14
+  },
+  {
+   "modo": "split",
+   "primeira": 497.24,
+   "ultima": 501.64,
+   "reacao": 1585.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 502.8,
+   "ultima": 512.3
+  },
+  {
+   "modo": "split",
+   "primeira": 512.72,
+   "ultima": 522.59,
+   "reacao": 1410.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 522.9,
+   "ultima": 531.58,
+   "fim_forcado": 532.34
+  }
+ ]
+}

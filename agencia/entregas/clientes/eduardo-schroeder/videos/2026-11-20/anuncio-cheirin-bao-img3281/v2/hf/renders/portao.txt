@@ -1,0 +1,7 @@
+portão · anuncio-v2-gancho-prova-eua.mp4 · 46.6 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.3 LUFS, pico -1.4 dBTP
+  respiros de 0,25 s ou mais: nenhum
+  texto fora da zona segura ou na borda: nenhum (leitor vision); sem ler as telas gravadas em 00:00.00-00:14.78, 00:16.67-00:44.10
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v2/hf/renders/portao.png
+PASSOU

@@ -1,0 +1,154 @@
+=== Transcrição do corte (transcribe) · 112 s
+cut: 600 palavras, 170.5s de áudio, 110.3s (38.8s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 4 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -31 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 130 s
+Verificação do corte · cut.mp4
+Duração: 170.50s (5115 quadros) · áudio 170.50s · timeline 170.50s
+Loudness: -14.8 LUFS · pico real -1.14 dBTP · LRA 3.8 · amostras estouradas 0
+Junções: 55 · estalos 0 · pior 3.3x
+Bordas dos trechos: 112 · dentro da fala 1 · no meio de palavra 4
+Nível dos trechos: de -2.5 a +4.1 dB da referência (-17.5 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (6):
+  00:10.57  EDGE-IN-WORD    r004 começa no meio da palavra "na" (fonte 2.71s, palavra 2.08-3.90s): mova o start para perto de 2.08s e confira no speech_regions.py
+  00:43.57  HIGH-LEVEL      r016 está 4.1 dB acima do nível de referência (-17.5 dB): use gain_db -4.1 nele no EDL (hoje +0.0)
+  01:39.83  EDGE-IN-WORD    r036 termina no meio da palavra "cliente" (fonte 139.60s, palavra 139.49-140.75s): mova o end para perto de 140.75s e confira no speech_regions.py
+  01:39.83  EDGE-IN-WORD    r037 começa no meio da palavra "cliente" (fonte 139.88s, palavra 139.49-140.75s): mova o start para perto de 139.49s e confira no speech_regions.py
+  01:40.60  EDGE-IN-WORD    r037 termina no meio da palavra "cliente" (fonte 140.64s, palavra 139.49-140.75s): mova o end para perto de 140.75s e confira no speech_regions.py
+  02:17.23  EDGE-IN-SPEECH  r048 começa com som ainda saindo (fonte 186.91s, -34/-32 dB): ajuste o start para uma pausa
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 123 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/brutos/edit/verify/contact_cut.png (220 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Tá chegando muito público americano, a gente focou, falou, vai ser brasileiro, brasileiro e tá enchendo de americano na loja, né?"
+  00:00.00  Tá chegando muito público americano, a gente focou, falou, vai ser brasileiro,
+  00:03.78  brasileiro, e tá enchendo de americano na loja, né?
+00:06.20  GANCHO · escrito: "Porque as marcas aqui mais comuns, elas não têm um café tão bom assim"
+  00:06.20  Porque as marcas aqui mais comuns,
+  00:08.54  elas não têm um café tão bom assim.
+00:10.57  ABERTURA · escrito: "Nós estamos aqui em Ashland, na região de Boston, aqui inaugurando nossa primeira Cheirin Bão nos Estados Unidos,"
+  00:10.64  Nós estamos aqui em Ashland, na região de Boston,
+  00:12.60  aqui inaugurando nossa primeira Cheirin Bão nos Estados Unidos.
+00:14.80  ABERTURA · escrito: "olha só a loja,"
+  00:14.84  Olha só a loja,
+00:15.70  ANNY · escrito: "nós estamos aqui com uma pessoa muito especial pra nós, que é a Anny, nossa franqueada no Brasil,"
+  00:15.72  nós estamos aqui com uma pessoa muito especial pra nós,
+  00:17.90  que é a Anny, nossa franqueada no Brasil.
+00:20.33  ANNY · escrito: "a Anny é nossa franqueada de duas lojas em Belo Horizonte, que é do Lourdes e do Shopping da Cidade"
+  00:20.34  A Anny é nossa franqueada.
+  00:21.77  de duas lojas em Belo Horizonte,
+  00:23.54  que é do Lourdes e do Shopping da Cidade.
+00:26.03  ANNY · escrito: "Acertei as duas, hein, Anny? Cabeça, eu sei tudo, Shopping Cidade no centro de Belo Horizonte"  ≠ confira: falta "eu"
+  00:26.05  Acertei as duas, hein, Anny?
+  00:27.16  Cabeça, sei tudo.
+  00:28.04  Shopping Cidade no centro de Belo Horizonte.
+00:30.03  ANNY · escrito: "Já quantos anos, Anny, com a gente?"  ≠ confira: a mais "ha"
+  00:30.07  Já há quantos anos, Anny, com a gente?
+00:31.20  ANNY · escrito: "Quatro anos"
+  00:31.21  Quatro anos.
+00:32.27  ANNY · escrito: "Quatro anos como franqueada, e adivinha o que a Anny veio fazer aqui? A Anny veio treinar a nossa primeira loja nos Estados Unidos"  ≠ confira: a mais "e"
+  00:32.34  Quatro anos como franqueada.
+  00:33.95  E adivinha o que a Anny veio fazer aqui?
+  00:35.17  A Anny veio treinar a nossa primeira loja nos Estados Unidos.
+  00:38.73  E
+00:38.83  FAMILIA · escrito: "E é o que a gente faz, né? A gente, de Cheirin Bão, é uma família"  ≠ confira: falta "e de", a mais "entao"
+  00:38.92  é o que a gente faz, né?
+  00:40.19  A gente, Cheirin Bão é uma família, então,
+00:41.53  FAMILIA · escrito: "Então, por que a gente buscaria gente de fora,"  ≠ confira: falta "entao", a mais "que"
+  00:42.05  por que que a gente buscaria gente de fora?
+00:44.40  FAMILIA · escrito: "A gente trouxe a Anny, a Anny se dispôs a vir auxiliar nessa inauguração,"
+  00:44.47  A gente trouxe a Anny, a Anny se dispôs a vir,
+  00:46.60  auxiliar nessa inauguração.
+00:48.90  PERGUNTA 1 · escrito: "Anny, primeiro, qual que foi a sensação de ver,"  ≠ confira: a mais "a primeira"
+  00:48.98  Anny, primeiro, qual que foi a sensação de ver a primeira
+00:51.23  PERGUNTA 1 · escrito: "a primeira Cheirin Bão inaugurando fora do Brasil?"  ≠ confira: falta "a primeira"
+  00:51.45  Cheirin Bão inaugurando fora do Brasil?
+00:53.43  RESPOSTA 1 · escrito: "Realmente é um sucesso, viu, gente? Eu tô encantada, assim, o maquinário, tudo, muito bacana, é uma realização. Acho bacana pra marca, muito importante pra todos nós"  ≠ confira: falta "viu", a mais "como"
+  00:54.02  Realmente é um sucesso, gente, eu tô encantada, assim, o maquinário, tudo,
+  00:59.70  muito bacana, é uma realização, acho bacana pra marca.
+  01:03.77  Muito importante pra todos nós Como
+01:05.57  PERGUNTA 2 · escrito: "Como que tá sendo a reação da galera na hora que prova os produtos? Porque a gente fez um cardápio muito parecido com o do Brasil, a gente adaptou pouca coisa, né?"  ≠ confira: falta "como prova", a mais "provam nos"
+  01:05.69  que tá sendo a reação da galera na hora que provam os
+  01:07.64  produtos?
+  01:07.86  Porque a gente fez um cardápio muito parecido com o do Brasil
+  01:09.73  A gente adaptou pouca coisa, né?
+  01:11.28  Nós
+01:11.30  RESPOSTA 2 · escrito: "Nós já fizemos uma pré-inauguração aqui, uns dias atrás, e foi, assim, um sucesso total, o pessoal gosta muito,"  ≠ confira: falta "nos", a mais "e"
+  01:11.47  já fizemos uma pré-inauguração aqui, uns dias atrás E foi, assim,
+  01:14.66  um sucesso total O pessoal gosta muito E
+01:17.27  RESPOSTA 2 · escrito: "e não só do sabor, mas também do atendimento, que é diferenciado, né?"  ≠ confira: falta "e", a mais "eu"
+  01:17.39  não só do sabor, mas também do atendimento Que é diferenciado, né?
+  01:22.09  Eu
+01:22.13  RESPOSTA 2 · escrito: "Eu acho que é muito diferente aqui."  ≠ confira: falta "eu aqui", a mais "e"
+  01:22.22  acho que é muito diferente E
+01:23.40  AMERICANOS · escrito: "E o pessoal tá gostando também, falando muito do café, né?"  ≠ confira: falta "e"
+  01:23.52  o pessoal tá gostando também, falando muito do café, né?
+01:25.60  AMERICANOS · escrito: "Com certeza, eu acho que o sabor do café, o pessoal, assim, talvez não tenha experimentado isso ainda,"  ≠ confira: falta "o", a mais "e"
+  01:25.59  Com certeza, eu acho que o sabor do café Pessoal, assim,
+  01:29.66  talvez não tenha experimentado isso ainda, e
+01:32.17  AMERICANOS · escrito: "realmente os americanos, eu acho que eles vão sentir a diferença não só do sabor, mas essa história do atendimento,"
+  01:32.33  realmente os americanos, eu acho que eles vão sentir a diferença,
+  01:35.61  não só do sabor, mas essa história do atendimento,
+01:38.00  AMERICANOS · escrito: "do como que a gente chega no cliente"  ≠ confira: falta "do", a mais "de"
+  01:38.38  de como que a gente chega no cliente,
+01:40.60  AMERICANOS · escrito: "Então realmente hoje veio muito americano"
+  01:40.64  então realmente hoje veio muito americano,
+01:42.77  TO GO · escrito: "A gente abriu cedinho, eles vêm antes do trabalho, isso é muito legal, 7 da manhã... Diferente do Brasil, né?"
+  01:42.80  a gente abriu cedinho, eles vêm...
+  01:44.38  Antes do trabalho, isso é muito legal,
+  01:46.42  7 da manhã Diferente do Brasil, né?
+01:48.30  TO GO · escrito: "já trazendo um monte de trabalhador que tá passando aqui pra ir, a gente recebeu muito pedido to go,"  ≠ confira: falta "ja", a mais "verdade"
+  01:48.30  Trazendo um monte de trabalhador que tá passando aqui pra ir A
+  01:51.73  gente recebeu muito pedido to go Verdade,
+01:53.63  TO GO · escrito: "É verdade, porque essa é uma característica muito local, né?"  ≠ confira: falta "e verdade"
+  01:54.06  porque essa é uma característica muito local, né?
+01:56.20  TO GO · escrito: "A gente tem a área aqui de atendimento nas mesas, mas muita gente vai direto no balcão, já pega e já leva"  ≠ confira: a mais "exatamente"
+  01:56.19  A gente tem a área aqui de atendimento nas mesas,
+  01:58.83  mas muita gente vai direto no balcão,
+  02:00.53  já pega e já leva Exatamente,
+02:01.43  TO GO · escrito: "Exatamente, muito to go."  ≠ confira: falta "exatamente", a mais "e"
+  02:02.31  muito to go É
+02:03.23  TO GO · escrito: "É uma história que aqui parece que a avenida, ela é muito de passagem, então o pessoal tá parando e tá passando aqui, pega um lanchinho e já vai pro trabalho."  ≠ confira: falta "e", a mais "queria"
+  02:03.36  uma história que aqui parece que a avenida,
+  02:05.61  ela é muito de passagem Então o pessoal tá parando e tá
+  02:08.74  passando aqui Pega um lanchinho e já vai pro trabalho Queria
+02:12.13  AGRADECIMENTO · escrito: "Queria agradecer você agora, publicamente, te honrar,"  ≠ confira: falta "queria", a mais "agradecer"
+  02:12.32  agradecer você agora, publicamente, te honrar Agradecer
+02:14.87  AGRADECIMENTO · escrito: "agradecer por você ter disponibilizado seu tempo,"  ≠ confira: falta "agradecer", a mais "o voce"
+  02:15.41  por você ter
+  02:16.13  disponibilizado o seu tempo Você
+02:17.23  AGRADECIMENTO · escrito: "você deixou suas lojas no Brasil e estar esses dias todos aqui com a gente,"  ≠ confira: falta "voce estar", a mais "ta e"
+  02:17.37  deixou suas lojas no Brasil e tá esses dias todos aqui com
+  02:20.34  a gente E
+02:20.53  AGRADECIMENTO · escrito: "E eu que agradeço a oportunidade, porque eu acho que a gente todo dia tem chance de aprender coisas novas, e estar aqui"  ≠ confira: falta "e e estar", a mais "ta"
+  02:20.66  eu que agradeço a oportunidade, porque eu acho que a gente todo
+  02:23.26  dia tem chance de aprender coisas novas Tá aqui,
+02:26.33  AGRADECIMENTO · escrito: "no aperto, né, e inaugurando uma nova loja, que eu já passei isso por duas vezes, é realmente sempre um desafio, mas a gente aprende muito, é muito gostoso, eu tive contato com pessoas, assim, diferentes, que eu já tô levando pro Brasil,"
+  02:26.32  no aperto, né, e inaugurando uma nova loja,
+  02:29.22  que eu já passei isso por duas vezes,
+  02:30.76  é realmente sempre um desafio, mas a gente aprende muito,
+  02:34.19  é muito gostoso, eu tive contato com pessoas, assim, diferentes,
+  02:38.26  que eu já tô levando pro Brasil,
+02:39.77  AGRADECIMENTO · escrito: "eu acho que sempre a gente tem oportunidade de crescer,"
+  02:39.81  eu acho que sempre a gente tem oportunidade de crescer,
+02:42.03  AGRADECIMENTO · escrito: "eu já vi algumas coisas que eu já vou implantar aqui na minha loja,"
+  02:42.06  eu já vi algumas coisas que eu já vou implantar aqui na
+  02:44.53  minha loja,
+02:45.17  FECHO · escrito: "Fantástico,"
+  02:45.19  fantástico,
+02:45.73  FECHO · escrito: "é uma delícia, muito obrigada pela oportunidade também. A gente que agradece, né?"
+  02:45.81  é uma delícia, muito obrigada pela oportunidade também.
+  02:48.32  A gente que agradece, né?
+02:49.37  FECHO · escrito: "Tamo junto, galera, vambora"  ≠ confira: falta "tamo", a mais "vamos"
+  02:49.37  Vamos junto, galera, vambora.
+
+25 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 130 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

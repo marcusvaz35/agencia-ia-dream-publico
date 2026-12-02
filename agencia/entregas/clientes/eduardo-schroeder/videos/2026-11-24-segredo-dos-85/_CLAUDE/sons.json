@@ -1,0 +1,236 @@
+[
+ {
+  "tipo": "abertura",
+  "t": 0.05,
+  "db": -2,
+  "som": null
+ },
+ {
+  "tipo": "destaque",
+  "t": 4.2,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 8.83,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 11.89,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "batida",
+  "t": 12.09,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 13.97,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 16.19,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 16.9,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "destaque",
+  "t": 18.76,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 23.15,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 25.21,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 25.31,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 25.99,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "batida",
+  "t": 26.29,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 31.25,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 31.74,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 32.41,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 33.13,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 34.41,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "abertura",
+  "t": 35.97,
+  "db": -2,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 37.75,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 39.26,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 40.64,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 55.27,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 57.28,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 57.9,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 59.36,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 59.8,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 60.65,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 63.91,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "batida",
+  "t": 64.16,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 72.31,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 74.26,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "batida",
+  "t": 74.66,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 75.71,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 76.77,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 77.98,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 79.17,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 80.1,
+  "db": 0.0,
+  "som": null
+ }
+]

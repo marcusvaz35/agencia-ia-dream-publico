@@ -1,0 +1,105 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/c-filha",
+ "fonte_original": "/Volumes/HD 1TB/efeitos/CN BUSINESS CONF _ SUCESSO, PROPÓSITO E LEGADO _ ESPECIAL CN NEGÓCIOS - (27_11_2026) [V8Y6UOAwHJM].mp4",
+ "deslocamento_s": {
+  "A": 1591.38,
+  "B": 3371.375
+ },
+ "nota": "Fontes A e B = trechos sem recodificar da transmissão (A começa em 1591,380 s e B em 3371,375 s da fonte_original). Tempos a/b dos blocos são do trecho; some o deslocamento para ter o tempo na transmissão.",
+ "fontes": {
+  "A": {
+   "video": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/trechos/filha-a.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/palavras-filha-a.json"
+  },
+  "B": {
+   "video": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/trechos/filha-b.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/palavras-filha-b.json"
+  }
+ },
+ "trocar": {
+  "A": {
+   "2336": "velha.",
+   "2443": "que",
+   "2462": "você."
+  },
+  "B": {
+   "6670": "plantada.",
+   "6688": "Deus.",
+   "6703": "igualzinha."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-enterrada-plantada",
+   "fonte": "B",
+   "palavras": "6659-6670"
+  },
+  {
+   "nome": "uma-mae-nao-foi-feita",
+   "fonte": "A",
+   "palavras": "2303-2312",
+   "a": 24.1333,
+   "abafar_inicio": {
+    "ate": 24.18,
+    "hz": 500,
+    "xf": 0.02,
+    "fade": 24.16
+   }
+  },
+  {
+   "nome": "falece-a-filha-mais-velha",
+   "fonte": "A",
+   "palavras": "2331-2336"
+  },
+  {
+   "nome": "corpo-mente-espirito-abalados",
+   "fonte": "A",
+   "palavras": "2342-2358"
+  },
+  {
+   "nome": "por-que-logo-a-minha-filha",
+   "fonte": "A",
+   "palavras": "2359-2371",
+   "a": 53.86
+  },
+  {
+   "nome": "nos-medicos-nao-conseguimos",
+   "fonte": "A",
+   "palavras": "2372-2413"
+  },
+  {
+   "nome": "ela-nao-partiu-plantada-outra-igualzinha",
+   "fonte": "B",
+   "palavras": "6626-6703"
+  },
+  {
+   "nome": "tres-anos-para-enxergar",
+   "fonte": "B",
+   "palavras": "6715-6726"
+  },
+  {
+   "nome": "voce-vai-entender-la-na-frente",
+   "fonte": "A",
+   "palavras": "2423-2462"
+  }
+ ],
+ "cortar": {
+  "A": [
+   "2399-2404"
+  ],
+  "B": []
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 7,
+ "crf": 17
+}

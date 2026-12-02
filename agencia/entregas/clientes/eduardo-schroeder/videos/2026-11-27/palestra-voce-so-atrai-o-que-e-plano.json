@@ -1,0 +1,22 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF761",
+ "fontes": {"F761": {"video": "/Users/marcusbrito/Downloads/A001_11271311_F761.mov", "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F761.json"}},
+ "trocar": {"F761": {"618": "vida.", "634": "imposto.", "640": "imposto.", "801": "cara."}},
+ "blocos": [
+  {"nome": "gancho-voce-so-atrai", "fonte": "F761", "palavras": "279-292"},
+  {"nome": "ninguem-te-deve-nada", "fonte": "F761", "palavras": "8-55"},
+  {"nome": "atrai-o-que-e-mesquinho", "fonte": "F761", "palavras": "279-316"},
+  {"nome": "pequenos-habitos", "fonte": "F761", "palavras": "427-434"},
+  {"nome": "pequenos-habitos-2", "fonte": "F761", "palavras": "438-454"},
+  {"nome": "falsificado", "fonte": "F761", "palavras": "455-461"},
+  {"nome": "sem-imposto", "fonte": "F761", "palavras": "611-618"},
+  {"nome": "jeitinho", "fonte": "F761", "palavras": "624-648"},
+  {"nome": "copo-de-requeijao", "fonte": "F761", "palavras": "649-673"},
+  {"nome": "outro-patamar", "fonte": "F761", "palavras": "782-801"}
+ ],
+ "cortar": {"F761": []},
+ "headline": "Por que você não consegue vender caro?",
+ "headline_ate": 8.0, "hl_bottom": 1500, "hl_largura": 800, "hl_size": 52,
+ "leg_y": 1230, "leg_size": 96, "rosto_y": 0.27, "rosto_alvo": 0.10, "zoom_max": 2.0,
+ "pad_ini": 0.04, "pad_fim": 0.06, "gap_max": 0.12, "onda_mais_db": 4, "crf": 17
+}

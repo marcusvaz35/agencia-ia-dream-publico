@@ -1,0 +1,67 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/c-cabelo",
+ "nota": "Fonte = trecho sem recodificar da transmissão (começa em 11071.368 s da fonte_original). Tempos \"a\"/\"b\" dos blocos são do trecho; some deslocamento_s para ter o tempo na transmissão. Para refazer: recortar com ffmpeg -ss 11071.4 (quadro-chave) -c copy e usar palavras-cn.json deslocado.",
+ "fontes": {
+  "CN": {
+   "video": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/trechos/cabelo.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/palavras-cabelo.json"
+  }
+ },
+ "trocar": {
+  "CN": {
+   "28305": "à"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-perdi-60-dos-contratos",
+   "fonte": "CN",
+   "palavras": "28254-28281"
+  },
+  {
+   "nome": "visao-e-sonho",
+   "fonte": "CN",
+   "palavras": "28289-28306",
+   "b": 48.8
+  },
+  {
+   "nome": "logica-natural",
+   "fonte": "CN",
+   "palavras": "28307-28338",
+   "a": 52.38
+  },
+  {
+   "nome": "fiz-o-inverso",
+   "fonte": "CN",
+   "palavras": "28339-28360"
+  },
+  {
+   "nome": "promovi-todos",
+   "fonte": "CN",
+   "palavras": "28372-28381"
+  },
+  {
+   "nome": "estao-ate-hoje",
+   "fonte": "CN",
+   "palavras": "28411-28462"
+  }
+ ],
+ "cortar": {
+  "CN": []
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "fonte_original": "/Volumes/HD 1TB/efeitos/CN BUSINESS CONF _ SUCESSO, PROPÓSITO E LEGADO _ ESPECIAL CN NEGÓCIOS - (27_11_2026) [V8Y6UOAwHJM].mp4",
+ "deslocamento_s": 11071.368
+}

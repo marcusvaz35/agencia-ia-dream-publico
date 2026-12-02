@@ -1,0 +1,218 @@
+[
+ {
+  "tipo": "abertura",
+  "t": 0.05,
+  "db": -2,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 16.293,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 17.553,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 18.533,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 20.543,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "destaque",
+  "t": 25.293,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 46.19,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 50.66,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 63.22,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 64.21,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 66.06,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 66.84,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 96.987,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 97.717,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 98.537,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 103.147,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 105.867,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 114.09,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 116.52,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 118.95,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 121.39,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "abertura",
+  "t": 126.13,
+  "db": -2,
+  "som": null
+ },
+ {
+  "tipo": "destaque",
+  "t": 132.347,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 135.03,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 136.903,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "grave",
+  "t": 142.21,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 146.05,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 149.37,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "ar",
+  "t": 152.993,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "ar",
+  "t": 155.483,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 167.617,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 171.717,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 178.473,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 197.107,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "entrada",
+  "t": 202.917,
+  "db": 0.0,
+  "som": null
+ },
+ {
+  "tipo": "grave",
+  "t": 206.847,
+  "db": 0.0,
+  "som": null
+ }
+]

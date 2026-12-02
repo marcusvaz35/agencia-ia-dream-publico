@@ -1,0 +1,56 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/c-time-reflexo-do-dono",
+ "fontes": {
+  "J": {
+   "video": "/Users/marcusbrito/Desktop/jessica completo.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/palavras-jessika.json"
+  }
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "blocos": [
+  {
+   "nome": "gancho-time-reflexo-do-dono",
+   "fonte": "J",
+   "palavras": "5637-5643"
+  },
+  {
+   "nome": "quem-nao-lidera-a-si-mesmo",
+   "fonte": "J",
+   "palavras": "5467-5480",
+   "a": 2039.0
+  },
+  {
+   "nome": "sem-autoridade",
+   "fonte": "J",
+   "palavras": "5481-5529"
+  },
+  {
+   "nome": "coerencia",
+   "fonte": "J",
+   "palavras": "5530-5564"
+  },
+  {
+   "nome": "olhar-para-dentro",
+   "fonte": "J",
+   "palavras": "5565-5636"
+  }
+ ],
+ "cortar": {
+  "J": []
+ },
+ "trocar": {
+  "J": {}
+ }
+}

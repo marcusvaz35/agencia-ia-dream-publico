@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personagens das folhas — conferência</title>
+<style>
+  :root { --fundo: #15121b; --card: #1f1a27; --linha: #3a3146; --texto: #efe9f5; --suave: #b3a9c2; --ouro: #ffb867; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 22px 24px 8px; max-width: 1500px; margin: 0 auto; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  header p { margin: 4px 0; color: var(--suave); max-width: 1000px; }
+  header code { color: var(--ouro); }
+  .indice { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+  .indice a { color: var(--texto); text-decoration: none; background: var(--card); border: 1px solid var(--linha); border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+  .indice a:hover { border-color: var(--ouro); }
+  main { max-width: 1500px; margin: 0 auto; padding: 8px 24px 40px; }
+  section.pers { background: var(--card); border: 1px solid var(--linha); border-radius: 14px; margin: 18px 0; padding: 16px; }
+  .cab { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .cab img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; object-position: top; background: #2c2537; }
+  .cab h2 { margin: 0; font-size: 18px; }
+  .cab small { color: var(--suave); display: block; }
+  .grade { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 16px; margin-top: 12px; }
+  @media (max-width: 980px) { .grade { grid-template-columns: 1fr; } }
+  .folha { position: relative; width: 100%; aspect-ratio: 1536 / 1024; background: #333; border-radius: 10px; overflow: hidden; }
+  .folha img { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .folha .ret { position: absolute; border: 1.5px solid #ffcf6b; border-radius: 3px; }
+  .folha .ret span { position: absolute; left: 0; top: -1px; transform: translateY(-100%); font-size: 9px; background: #ffcf6b; color: #1b1420; padding: 0 3px; white-space: nowrap; border-radius: 2px; }
+  .folha .ret.pose { border-color: #7ce0b3; } .folha .ret.pose span { background: #7ce0b3; }
+  .folha .ret.rosto { border-color: #9fb7ff; } .folha .ret.rosto span { background: #9fb7ff; }
+  h3 { margin: 14px 0 6px; font-size: 13px; color: var(--suave); text-transform: uppercase; letter-spacing: .06em; }
+  .tira { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; }
+  figure { margin: 0; text-align: center; }
+  figure .caixa { display: flex; align-items: flex-end; justify-content: center; border-radius: 8px; padding: 6px;
+    background: repeating-conic-gradient(#d9d2c6 0% 25%, #f1ece4 0% 50%) 50% / 16px 16px; }
+  figure.escura .caixa { background: #2a2433; }
+  figure img { display: block; height: 150px; width: auto; }
+  figure.rosto img { height: 92px; }
+  figcaption { font-size: 11px; color: var(--suave); margin-top: 3px; }
+  .escala { position: relative; height: 270px; background: linear-gradient(#2b2333, #241d2b); border-radius: 10px; overflow: hidden; margin-top: 4px; }
+  .escala .chao { position: absolute; left: 0; right: 0; bottom: 18px; height: 2px; background: #6b5a79; }
+  .escala .marca { position: absolute; left: 0; right: 0; border-top: 1px dashed rgba(255,255,255,.18); font-size: 10px; color: rgba(255,255,255,.45); padding-left: 4px; }
+  .escala img { position: absolute; bottom: 18px; }
+  .escala .rotulo { position: absolute; bottom: 2px; font-size: 10px; color: var(--suave); transform: translateX(-50%); white-space: nowrap; }
+  .mesa { position: absolute; bottom: 18px; height: 0; border-top: 5px solid #8a5a3a; }
+  .assento { position: absolute; bottom: 18px; border-top: 4px solid #444; }
+  .aviso { color: #ffcf6b; font-size: 13px; }
+  .todos { display: flex; gap: 2px; align-items: flex-end; padding: 10px; overflow-x: auto; }
+  .vivo { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 14px; }
+  @media (max-width: 860px) { .vivo { grid-template-columns: 1fr; } }
+  #palco { width: 100%; aspect-ratio: 16 / 10; border-radius: 10px; overflow: hidden; background: #241d2b; }
+  #palco canvas { display: block; width: 100%; height: 100%; }
+  .ctl label { display: block; font-size: 12px; color: var(--suave); margin: 10px 0 4px; }
+  .ctl select, .ctl button { width: 100%; padding: 8px; border-radius: 8px; border: 1px solid var(--linha); background: #2a2333; color: var(--texto); font: inherit; }
+  .ctl button { cursor: pointer; margin-top: 6px; }
+  .ctl button.on { border-color: var(--ouro); color: var(--ouro); }
+  .ctl p { font-size: 12px; color: var(--suave); }
+  figure .caixa { position: relative; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<header>
+  <h1>Personagens das folhas — conferência</h1>
+  <p>Cada recorte foi tirado <b>da própria folha</b> do CEO (sem redesenhar, sem esticar): fundo transparente pelo recorte de pessoa do macOS (Vision), cubos/pedras/bolas apagados. À esquerda a folha original com os retângulos usados; à direita os recortes sobre xadrez (mostra se sobrou halo cinza) e a fila "na escala do escritório" (mesa a 0,77 m, assento a 0,49 m).</p>
+  <p>Para corrigir um recorte: edite <code>escritorio/personagens/personagens.json</code> e rode <code>bash ferramentas/recortar-personagens.sh</code>. Guia: <code>escritorio/LEIA-ME-PERSONAGENS-FOLHAS.md</code>.</p>
+  <nav class="indice" id="indice"></nav>
+</header>
+<main>
+  <section class="pers" id="movimento">
+    <div class="cab"><div><h2>Movimento ao vivo</h2><small>O mesmo motor do escritório (personagens-folhas.js, modo sprite de reserva): a imagem nunca é deformada — só troca de vista/pose com cross-fade e sobe-desce. Os movimentos humanos de verdade virão dos modelos 3D (trabalho separado).</small></div></div>
+    <div class="vivo" style="margin-top:12px">
+      <div id="palco"></div>
+      <div class="ctl">
+        <label for="selPers">Personagem</label><select id="selPers"></select>
+        <label for="selAnim">Animação</label>
+        <select id="selAnim">
+          <option value="parado">Parado na mesa (sentado)</option>
+          <option value="trabalhando">Trabalhando (sentado; pulinho ao começar)</option>
+          <option value="concluido">Terminou (levanta e comemora, depois senta)</option>
+          <option value="em_pe">Em pé (vista pelo ângulo da câmera)</option>
+          <option value="andando">Andando em círculo (8 direções)</option>
+          <option value="conversando">Conversando</option>
+          <option value="acenando">Acenando</option>
+          <option value="ouvindo">Ouvindo sentado</option>
+        </select>
+        <button id="btnGiro">Girar a câmera em volta</button>
+        <p>Dica: arraste para girar, roda do mouse para aproximar. No escritório: <code>?demo</code> na URL ou tecla <b>M</b> liga a demonstração.</p>
+      </div>
+    </div>
+  </section>
+  <div id="main"><p>carregando…</p></div>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import * as F from './personagens-folhas.js';
+await F.carregarModelos({ todas: true });
+const [man, ix, nomes] = await Promise.all([
+  fetch('personagens/personagens.json', { cache: 'no-store' }).then((r) => r.json()),
+  fetch('personagens/indice.json', { cache: 'no-store' }).then((r) => r.json()),
+  fetch('nomes-agentes.json', { cache: 'no-store' }).then((r) => r.json()).catch(() => ({})),
+]);
+const v = Date.now();
+const url = (a) => `personagens/${a}?v=${v}`;
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const ORDEM_V = ['frente', 'tres_quartos', 'perfil', 'costas', 'tres_quartos_costas'];
+const main = document.getElementById('main'); main.innerHTML = '';
+const PX_M = 120; // pixels por metro na fila de escala
+const todos = document.createElement('section'); todos.className = 'pers';
+todos.innerHTML = '<div class="cab"><div><h2>Todos juntos (vista de frente, na escala do escritório)</h2><small>Alturas definidas em altura_m no JSON</small></div></div><div class="todos" id="todos"></div>';
+main.appendChild(todos);
+for (const [slug, p] of Object.entries(man.personagens)) {
+  const s = ix[slug] || {};
+  const nome = nomes[slug]?.apelido || nomes[slug]?.nome || slug;
+  document.getElementById('indice').insertAdjacentHTML('beforeend', `<a href="#${slug}">${esc(nome)}</a>`);
+  const sec = document.createElement('section'); sec.className = 'pers'; sec.id = slug;
+  const rets = [];
+  for (const [k, it] of Object.entries(p.vistas || {})) rets.push(['vista', k, it.ret]);
+  for (const [k, it] of Object.entries(p.poses || {})) rets.push(['pose', k, it.ret]);
+  for (const [k, it] of Object.entries(p.expressoes || {})) rets.push(['rosto', k, it.ret]);
+  if (p.retrato) rets.push(['rosto', 'retrato', p.retrato.ret]);
+  const retHtml = rets.map(([t, k, r]) => `<div class="ret ${t}" style="left:${r[0] / 15.36}%;top:${r[1] / 10.24}%;width:${r[2] / 15.36}%;height:${r[3] / 10.24}%"><span>${esc(k)}</span></div>`).join('');
+  const fig = (k, cls = '') => s[k] ? `<figure class="${cls}"><div class="caixa"><img src="${url(s[k].arquivo)}" alt="${esc(k)}" loading="lazy"></div><figcaption>${esc(k.replace(/^rosto_/, ''))}${s[k].mPorPx && s[k].tipo !== 'rosto' ? ` · ${(s[k].h * s[k].mPorPx).toFixed(2)} m` : ''}</figcaption></figure>` : '';
+  const vistas = ORDEM_V.map((k) => fig(k)).join('');
+  const poses = Object.keys(p.poses || {}).map((k) => fig(k)).join('');
+  const rostos = ['retrato', ...Object.keys(p.expressoes || {}).map((k) => 'rosto_' + k)].map((k) => fig(k, 'rosto')).join('');
+  // fila na escala: frente, perfil, costas, andando, comemorando e sentado (assento a 0,49 m)
+  const fila = [];
+  let x = 40;
+  const add = (k, rot) => {
+    const e = s[k]; if (!e) return;
+    const larg = e.w * e.mPorPx * PX_M, alt = e.h * e.mPorPx * PX_M;
+    let base = 0; // altura (m) do ponto âncora
+    if (p.poses?.[k]?.assento) base = Math.max(0.49, (e.h - e.pe[1]) * e.mPorPx);
+    const left = x, bottom = (base - (e.h - e.pe[1]) * e.mPorPx) * PX_M;
+    fila.push(`<img src="${url(e.arquivo)}" style="left:${left}px;width:${larg}px;height:${alt}px;bottom:${18 + bottom}px" alt="${esc(k)}"><span class="rotulo" style="left:${left + larg / 2}px">${esc(rot)}</span>`);
+    if (base) fila.push(`<div class="assento" style="left:${left + larg * 0.2}px;width:${larg * 0.6}px;bottom:${18 + 0.49 * PX_M}px"></div>`);
+    x += larg + 18;
+  };
+  add('frente', 'frente'); add('perfil', 'perfil'); add('costas', 'costas'); add(man.estados.andando, 'andando'); add(man.estados.terminou, 'comemorando'); add(man.estados.trabalhando, 'sentado');
+  const marcas = [0.5, 1, 1.5, 2].map((m) => `<div class="marca" style="bottom:${18 + m * PX_M}px">${String(m).replace('.', ',')} m</div>`).join('');
+  const faltam = [man.estados.andando, man.estados.terminou, man.estados.trabalhando].filter((k) => !s[k]);
+  sec.innerHTML = `
+    <div class="cab"><img src="${s.retrato ? url(s.retrato.arquivo) : ''}" alt=""><div><h2>${esc(nome)} <small style="display:inline">· ${esc(slug)}</small></h2><small>${esc(p.folha)} · altura ${String(p.altura_m).replace('.', ',')} m · ${Object.keys(s).length} recortes</small></div></div>
+    ${faltam.length ? `<p class="aviso">Sem pose "${faltam.join('", "')}" na folha: no escritório usa a vista em pé (com sobe-desce ao andar).</p>` : ''}
+    <div class="grade">
+      <div><div class="folha"><img src="${p.folha}" alt="Folha original de ${esc(nome)}">${retHtml}</div></div>
+      <div>
+        <h3>Vistas (giram conforme a câmera; o outro lado é espelhado)</h3><div class="tira">${vistas}</div>
+        <h3>Poses</h3><div class="tira">${poses}</div>
+      </div>
+    </div>
+    <h3>Rosto: retrato e expressões (painel lateral)</h3><div class="tira">${rostos}</div>
+    <h3>Na escala do escritório</h3><div class="escala" style="min-width:${x}px">${marcas}<div class="chao"></div>${fila.join('')}</div>`;
+  main.appendChild(sec);
+  if (s.frente) { const e = s.frente; document.getElementById('todos').insertAdjacentHTML('beforeend', `<figure class="escura"><div class="caixa" style="height:${2.05 * PX_M}px"><img src="${url(e.arquivo)}" style="height:${e.h * e.mPorPx * PX_M}px" alt="${esc(nome)}"></div><figcaption>${esc(nome)}</figcaption></figure>`); }
+}
+
+// ---------- palco ao vivo ----------
+const palco = document.getElementById('palco');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+palco.appendChild(renderer.domElement);
+const cena = new THREE.Scene(); cena.background = new THREE.Color('#241d2b');
+cena.add(new THREE.HemisphereLight(0xffe6c6, 0x2a2030, 1.6));
+const sol = new THREE.DirectionalLight(0xffffff, 1.6); sol.position.set(3, 6, 4); cena.add(sol);
+const chao = new THREE.Mesh(new THREE.CircleGeometry(3.2, 48), new THREE.MeshStandardMaterial({ color: '#4a3a52', roughness: 0.9 })); chao.rotation.x = -Math.PI / 2; cena.add(chao);
+const grade = new THREE.GridHelper(6, 12, 0x6b5a79, 0x3a3046); grade.position.y = 0.002; cena.add(grade);
+// cadeira de referência (assento a 0,49 m, encosto atrás)
+const cadeira = new THREE.Group(); cena.add(cadeira);
+const mCad = new THREE.MeshStandardMaterial({ color: '#202227', roughness: 0.7 });
+const assento = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.09, 0.5), mCad); assento.position.y = 0.445; cadeira.add(assento);
+const encosto = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.62, 0.07), mCad); encosto.position.set(0, 0.81, -0.27); cadeira.add(encosto);
+const pe = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.4), mCad); pe.position.y = 0.2; cadeira.add(pe);
+const camera = new THREE.PerspectiveCamera(36, 16 / 10, 0.1, 100);
+camera.position.set(0.9, 1.75, 3.5);
+const orb = new OrbitControls(camera, renderer.domElement); orb.target.set(0, 0.9, 0); orb.enableDamping = true; orb.maxPolarAngle = Math.PI * 0.49;
+F.definirCamera(camera);
+const selP = document.getElementById('selPers'), selA = document.getElementById('selAnim');
+for (const slug of Object.keys(man.personagens)) selP.insertAdjacentHTML('beforeend', `<option value="${slug}">${esc(nomes[slug]?.nome || slug)} · ${esc(slug)}</option>`);
+const qs = new URLSearchParams(location.search);
+if (qs.get('p')) selP.value = qs.get('p');
+if (qs.get('a')) selA.value = qs.get('a');
+let atual = null, giro = qs.has('giro'), t0 = performance.now() / 1000, ang = 0;
+const grupo = new THREE.Group(); cena.add(grupo);
+function montar() {
+  if (atual) grupo.remove(atual.raiz);
+  atual = F.criarPersonagem(selP.value, Object.keys(man.personagens).indexOf(selP.value) + 1, '#ffb867');
+  atual.alturaAssento = 0.49; grupo.add(atual.raiz); t0 = performance.now() / 1000;
+}
+selP.onchange = montar; selA.onchange = () => { t0 = performance.now() / 1000; grupo.position.set(0, 0, 0); grupo.rotation.y = 0; ang = 0; };
+document.getElementById('btnGiro').onclick = (e) => { giro = !giro; e.target.classList.toggle('on', giro); };
+document.getElementById('btnGiro').classList.toggle('on', giro);
+montar();
+function tamanho() { const w = palco.clientWidth, h = palco.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', tamanho); tamanho();
+const rel = new THREE.Clock();
+window.__palco = { F, get p() { return atual; }, camera, grupo };
+function quadro() {
+  const dt = Math.min(rel.getDelta(), 0.05), t = performance.now() / 1000 - t0;
+  let pose = selA.value;
+  cadeira.visible = ['parado', 'trabalhando', 'concluido', 'ouvindo'].includes(pose);
+  if (pose === 'concluido' && t > 9) t0 = performance.now() / 1000; // repete a comemoração
+  if (pose === 'trabalhando' && t > 12) t0 = performance.now() / 1000; // repete o "susto" de vez em quando
+  if (pose === 'andando') { ang += dt * 0.55; const R = 1.3; grupo.position.set(Math.sin(ang) * R, 0, Math.cos(ang) * R - 0.3); grupo.rotation.y = ang + Math.PI / 2; atual.ciclo += dt * 1.4 * 6.2; }
+  else { grupo.position.set(0, 0, 0); grupo.rotation.y = 0; }
+  if (giro) { const r = Math.hypot(camera.position.x, camera.position.z); const a = Math.atan2(camera.position.x, camera.position.z) + dt * 0.5; camera.position.x = Math.sin(a) * r; camera.position.z = Math.cos(a) * r; }
+  orb.update();
+  F.posar(atual, pose, t, 1.3, dt);
+  renderer.render(cena, camera);
+  requestAnimationFrame(quadro);
+}
+quadro();
+</script>
+</body>
+</html>

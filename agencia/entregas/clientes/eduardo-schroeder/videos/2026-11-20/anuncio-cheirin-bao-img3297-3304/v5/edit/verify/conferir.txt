@@ -1,0 +1,50 @@
+=== Transcrição do corte (transcribe) · 10 s
+cut: 114 palavras, 31.0s de áudio, 9.5s (18.4s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v5/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 7 s
+Verificação do corte · cut.mp4
+Duração: 31.03s (931 quadros) · áudio 31.03s · timeline 31.03s
+Loudness: -14.5 LUFS · pico real -1.17 dBTP · LRA 3.0 · amostras estouradas 0
+Junções: 12 · estalos 0 · pior 0.9x
+Bordas dos trechos: 26 · dentro da fala 0 · no meio de palavra 0
+Nível dos trechos: de -1.2 a +3.2 dB da referência (-17.8 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+Nenhum problema encontrado.
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v5/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 6 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v5/edit/verify/contact_cut.png (48 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Quando a Cheirin Bão entrou no mercado, o que ela fez?"
+  00:00.00  Quando a Cheirin Bão entrou no mercado, o que ela fez?
+00:02.40  PROVA · escrito: "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente."  ≠ confira: falta "o"
+  00:02.40  Trouxe uma experiência que o cliente não tinha,
+  00:04.24  um café especial que o cliente nunca tinha tomado e uma forma
+  00:07.08  de atender que não tinha no mercado brasileiro.
+  00:09.32  Isso fez com que a marca crescesse, fidelizasse cliente.
+00:12.30  PROVA · escrito: "Não é por acaso, tem uma metodologia por trás,"
+  00:12.30  Não é por acaso, tem uma metodologia por trás.
+00:14.67  PROVA · escrito: "Quando você pensa no modelo de negócio de Cheirin Bão,"
+  00:14.68  Quando você pensa no modelo de negócio de Cheirin Bão,
+00:16.93  PROVA · escrito: "nós temos do pé de café até a xícara, toda a cadeia de produção e cadeia de distribuição."
+  00:16.98  nós temos do pé de café...
+  00:18.88  até a xícara, toda a cadeia de produção e cadeia de distribuição.
+00:21.53  PROVA · escrito: "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,"
+  00:21.57  Nós temos, obviamente,
+  00:22.89  centenas já de franquias espalhadas em mais de 300 cidades do país,
+00:26.80  OFERTA · escrito: "mas existe oportunidade para você ainda,"
+  00:26.84  mas existe oportunidade para você ainda.
+00:29.03  OFERTA · escrito: "Cheirin Bão é"  (dry: false, sem comparar)
+  00:29.04  Cheirin Bão é
+00:29.70  OFERTA · escrito: "a oportunidade que você precisa."
+  00:29.77  a oportunidade que você precisa.
+
+1 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 10 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

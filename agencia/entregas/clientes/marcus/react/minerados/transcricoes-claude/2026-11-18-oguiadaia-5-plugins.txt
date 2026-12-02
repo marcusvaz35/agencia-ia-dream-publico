@@ -1,0 +1,27 @@
+[00:00:00.000 --> 00:00:04.120]   Não use o Cloud Code, a menos que você tenha instalado esses 5 plugins.
+[00:00:04.400 --> 00:00:08.100]   O primeiro é o OmniRoute, que dá ao Cloud Code uso quase limitado
+[00:00:08.100 --> 00:00:11.420]   ao se conectar a mais de 200 provedores de API DA gratuitos.
+[00:00:11.520 --> 00:00:13.120]   No momento em que seu limite de uso acabar,
+[00:00:13.460 --> 00:00:16.320]   ele automaticamente muda você para o próximo melhor modelo,
+[00:00:16.760 --> 00:00:19.840]   dando até 1,6 bilhão de tokens gratuitos todo mês.
+[00:00:20.100 --> 00:00:21.380]   O segundo é o Cloud Man.
+[00:00:21.960 --> 00:00:23.940]   Ele dá o Cloud Memória entre cada sessão,
+[00:00:24.320 --> 00:00:26.700]   então ele vai começar a lembrar de projetos e arquivos
+[00:00:26.700 --> 00:00:29.780]   sem que você nunca mais precise reexplicar uma única coisa.
+[00:00:29.900 --> 00:00:31.240]   O terceiro se chama Headroom.
+[00:00:31.360 --> 00:00:33.160]   Ele fica entre você e seu modelo de ar
+[00:00:33.160 --> 00:00:35.820]   e só deixa passar as partes que realmente importam,
+[00:00:35.900 --> 00:00:38.140]   comprimindo e removendo tudo o que é desnecessário.
+[00:00:38.420 --> 00:00:41.620]   Então vocês vão conseguir os mesmos resultados com muito menos tokens.
+[00:00:41.880 --> 00:00:43.700]   O quarto é o Cloud Code Setup,
+[00:00:43.980 --> 00:00:45.460]   que é um plugin oficial da Anthropic
+[00:00:45.460 --> 00:00:47.380]   que escaneia toda a sua base de código
+[00:00:47.380 --> 00:00:51.040]   e realmente recomenda os melhores hooks, skills, sub-agents
+[00:00:51.040 --> 00:00:53.920]   e até servidores em CEP que combinam com o seu projeto.
+[00:00:54.020 --> 00:00:56.460]   E ele remove todo o excesso desnecessário e inútil.
+[00:00:56.580 --> 00:00:58.200]   E por fim, o Task Observer.
+[00:00:58.300 --> 00:01:00.060]   Ele vai observar como você trabalha,
+[00:01:00.300 --> 00:01:01.240]   aprender seu estilo
+[00:01:01.240 --> 00:01:04.780]   e melhorar constantemente suas outras skills em segundo plano para você,
+[00:01:04.880 --> 00:01:06.340]   de forma totalmente automática.
+[00:01:06.460 --> 00:01:08.720]   Me siga para mais novidades de IA Generativa.

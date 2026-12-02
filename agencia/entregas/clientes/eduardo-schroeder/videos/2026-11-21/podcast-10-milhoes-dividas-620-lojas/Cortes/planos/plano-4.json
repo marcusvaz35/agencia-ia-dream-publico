@@ -1,0 +1,76 @@
+{
+ "id": "4",
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Brutos/episodio-completo.mp4",
+ "palavras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/palavras-precisas.json",
+ "trilhas": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/trilhas.json",
+ "audio16k": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/audio16k.wav",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Cortes/corte-4-aqui-nao-tem-jeitinho-principios_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/ep/render/t4",
+ "gancho": [
+  "Aqui não tem jeitinho,",
+  "nem impostozinho",
+  "feito pela metade"
+ ],
+ "correcoes": {
+  "Cheirin": "Cheirin",
+  "aqui.@1379.10": "aquilo",
+  "franchising.": "Franchising",
+  "escola": "Escola",
+  "heteroma": "ateroma",
+  "Domins,": "Domino's",
+  "Dominus,": "Domino's"
+ },
+ "segs": [
+  {
+   "modo": "split",
+   "primeira": 1084.45,
+   "ultima": 1087.7,
+   "reacao": 1600.5
+  },
+  {
+   "modo": "feed",
+   "primeira": 1010.34,
+   "ultima": 1012.47,
+   "fim_forcado": 1013.38
+  },
+  {
+   "modo": "feed",
+   "primeira": 1018.54,
+   "ultima": 1020.49
+  },
+  {
+   "modo": "split",
+   "primeira": 1023.22,
+   "ultima": 1030.08,
+   "reacao": 1338.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1030.7,
+   "ultima": 1040.11
+  },
+  {
+   "modo": "split",
+   "primeira": 1044.46,
+   "ultima": 1046.94,
+   "reacao": 1186.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1078.62,
+   "ultima": 1081.36,
+   "reacao": 1188.7
+  },
+  {
+   "modo": "feed",
+   "primeira": 1082.94,
+   "ultima": 1092.05
+  }
+ ],
+ "pausas_extra": [
+  [
+   1040.037,
+   1040.257
+  ]
+ ]
+}

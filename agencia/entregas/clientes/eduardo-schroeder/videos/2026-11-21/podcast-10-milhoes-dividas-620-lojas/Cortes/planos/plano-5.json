@@ -1,0 +1,115 @@
+{
+ "id": "5",
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Brutos/episodio-completo.mp4",
+ "palavras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/palavras-precisas.json",
+ "trilhas": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/trilhas.json",
+ "audio16k": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/audio16k.wav",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Cortes/corte-5-a-medicina-nao-explica_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/ep/render/t5",
+ "gancho": [
+  "O médico falou:",
+  "isso aqui a medicina",
+  "não explica"
+ ],
+ "correcoes": {
+  "Cheirin": "Cheirin",
+  "aqui.@1379.10": "aquilo",
+  "franchising.": "Franchising",
+  "escola": "Escola",
+  "heteroma": "ateroma",
+  "Domins,": "Domino's",
+  "Dominus,": "Domino's"
+ },
+ "segs": [
+  {
+   "modo": "split",
+   "primeira": 1660.32,
+   "ultima": 1663.2,
+   "reacao": 1012.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1461.72,
+   "ultima": 1472.52
+  },
+  {
+   "modo": "split",
+   "primeira": 1473.1,
+   "ultima": 1475.2,
+   "reacao": 1585.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1486.2,
+   "ultima": 1492.44,
+   "reacao": 1587.3
+  },
+  {
+   "modo": "feed",
+   "primeira": 1573.24,
+   "ultima": 1584.77
+  },
+  {
+   "modo": "split",
+   "primeira": 1609.61,
+   "ultima": 1614.05,
+   "reacao": 1410.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1618.04,
+   "ultima": 1625.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1631.6,
+   "ultima": 1635.72,
+   "reacao": 1397.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1637.6,
+   "ultima": 1643.7
+  },
+  {
+   "modo": "split",
+   "primeira": 1645.44,
+   "ultima": 1648.05,
+   "reacao": 1600.5
+  },
+  {
+   "modo": "split",
+   "primeira": 1653.72,
+   "ultima": 1657.09,
+   "reacao": 1603.3
+  },
+  {
+   "modo": "feed",
+   "primeira": 1660.32,
+   "ultima": 1663.2
+  },
+  {
+   "modo": "feed",
+   "primeira": 1664.38,
+   "ultima": 1666.95
+  }
+ ],
+ "pausas_extra": [
+  [
+   1469.503,
+   1469.783
+  ],
+  [
+   1620.837,
+   1621.217
+  ],
+  [
+   1624.587,
+   1624.907
+  ],
+  [
+   1656.057,
+   1656.487
+  ]
+ ]
+}

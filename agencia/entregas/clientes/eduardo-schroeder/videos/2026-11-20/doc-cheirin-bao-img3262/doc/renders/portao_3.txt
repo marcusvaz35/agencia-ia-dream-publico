@@ -1,0 +1,21 @@
+portão · doc-cheirin-bao_final.mp4 · 172.5 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.1 LUFS, pico -1.3 dBTP
+  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 0.3 s, é o fim parado ou o cartão e não conta)
+  texto fora da zona segura ou na borda: 13 (leitor vision); sem ler as telas gravadas em 00:00.00-00:00.83, 00:01.50-00:06.50, 00:08.17-00:10.83, 00:13.17-00:14.17, 00:17.50-00:26.17, 00:30.17-00:31.17, 00:33.50-00:34.50, 00:34.83-00:45.17, 00:46.17-00:48.17, 00:52.83-00:53.83, 00:56.83-00:57.83, 01:00.17-01:01.17, 01:06.50-01:09.83, 01:14.17-01:15.17, 01:21.50-01:24.83, 01:26.83-01:27.83, 01:32.50-01:33.50, 01:44.83-01:45.83, 01:48.17-01:49.50, 01:51.50-01:53.17, 01:53.83-01:56.50, 01:57.83-01:58.83, 01:59.17-02:01.50, 02:11.50-02:14.17, 02:15.17-02:16.17, 02:20.50-02:22.50, 02:38.50-02:40.17, 02:45.83-02:49.17
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/doc/renders/portao.png
+REPROVOU:
+  - texto fora da zona segura: "little taste 9" em 00:08.00
+  - texto fora da zona segura: "Cheese Bread" em 00:30.00
+  - texto fora da zona segura: "Cheese Bread" em 00:34.67
+  - texto fora da zona segura: "little taste of" em 00:56.33
+  - texto fora da zona segura: "little taste of" em 01:36.00
+  - texto fora da zona segura: "little taste:" em 01:46.00
+  - texto fora da zona segura: "little taste of" em 01:49.67
+  - texto fora da zona segura: "A little taste of" em 02:14.33
+  - texto fora da zona segura: "A little taste of" em 02:15.00
+  - texto fora da zona segura: "little taste of" em 02:49.33
+  - texto fora da zona segura: "A little taste oi" em 02:49.67
+  - texto fora da zona segura: "neese Breads" em 02:50.00
+  - texto fora da zona segura: "little taste" em 02:50.33
+Conserte o que está acima, renderize de novo e rode o portão outra vez. Não entregue assim.

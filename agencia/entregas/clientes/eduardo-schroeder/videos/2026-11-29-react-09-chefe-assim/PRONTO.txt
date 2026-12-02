@@ -1,0 +1,18 @@
+REACT 09 · chefe-assim · PRONTO para conferir (29/11/2026)
+
+Arquivo: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-09-chefe-assim/react-chefe-assim_v01.mp4
+Duração: 56,0 s (gancho 3,3 s + minerado 48,5 s + CTA 4,1 s) · 1080x1920 · 30 fps
+Volume: -14,0 LUFS, pico -1,4 dB · respiros.py: nenhum silêncio >= 0,25 s (a música fica por baixo o tempo todo)
+Gancho: G21 "Esse é o tipo de conteúdo que você salva e manda para alguém." (alt. G09)
+Topo: "encaixe" ya=400, yb=1665 (coordenadas do quadro já em 1080 de largura; o original é 720x1280): do título "Você já teve uma chefe assim?" até a legenda de 3 linhas, inteiros; 820 px de largura, laterais com o próprio vídeo desfocado.
+Faixas: o vídeo inteiro, menos 2 pausas longas de fala. Como a música alta (Iris) não deixa a onda achar respiro e ainda empurra as pontas para os vales da música, fiz uma CÓPIA _fonte/minerado-sem-pausas.mp4 (original intacto) sem 21,22-22,45 (1,2 s depois de "entregar resultados?") e 48,12-49,38 (1,3 s antes de "Não esquece, hein?"), fade de 20 ms. Plano: [[0, 48.51]] dessa cópia.
+  Emendas conferidas por transcrição: "...de entregar resultados? Ou se você tem..." e "...carinho e consideração. Não esquece".
+  As outras pausas de fala (0,5 a 0,9 s, com música por baixo) ficaram: é o ritmo dele falando no carro.
+Legenda do minerado: [] (título fixo + legenda queimada o vídeo todo); gancho e CTA com legenda.
+Desfoque: nenhum (sem @ nem marca na imagem).
+Legenda do post: legenda-instagram.md
+
+Dúvidas / avisos:
+- MÚSICA DE TERCEIROS: o fundo é "Iris" (Goo Goo Dolls). O Instagram pode silenciar o áudio ou bloquear o post. Só anotado, como pedido.
+- O minerado termina com o pedido dele "Não esquece, hein?" (para mandar o vídeo ao chefe); mantive porque fecha a fala.
+- Sugestão para a ferramenta (não mexi): no modo "cheio", o y0 é limitado por info["h"] - 960 na altura ORIGINAL; num vídeo 720x1280 isso trava o y0 em 320 (em coordenadas de 1080). Aqui não afetou porque usei "encaixe".

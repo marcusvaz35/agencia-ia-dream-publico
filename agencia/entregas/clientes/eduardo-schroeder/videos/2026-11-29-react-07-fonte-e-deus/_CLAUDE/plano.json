@@ -1,0 +1,43 @@
+{
+ "minerado": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-07-fonte-e-deus/_fonte/minerado.mp4",
+ "obs": "cortes: sai a repetição 'Foi o Senhor que nos deu a vitória' + 'Como que a gente não vai dividir os espólios?' (17,0-21,0) e os exemplos 'Crises derrubam impérios... a gente percebe que coisas vão e vêm' (45,2-57,2); o argumento fica: a fonte é Deus -> Davi -> filhos/família -> coisas vão e vêm -> pessoas não têm preço -> perder pessoas é perder tudo; v02: respiro de 0,37 s em 15,0 s (música por baixo) partido à mão em 14,8/15,52 (a onda leva as pontas a 15,01/15,31) e yb 1225->1245 para a legenda do minerado não encostar na emenda",
+ "faixas": [
+  [
+   0.0,
+   14.8
+  ],
+  [
+   15.52,
+   17.0
+  ],
+  [
+   21.0,
+   45.2
+  ],
+  [
+   57.2,
+   84.4
+  ]
+ ],
+ "gancho": "G41",
+ "topo": {
+  "modo": "encaixe",
+  "ya": 20,
+  "yb": 1245
+ },
+ "borrar": [
+  {
+   "x": 420,
+   "y": 1108,
+   "w": 245,
+   "h": 52
+  }
+ ],
+ "gancho_y": 360,
+ "minerado_sem_legenda": [],
+ "reacao_ini": 0,
+ "reacao_y": 940,
+ "reacao_zoom": 1.15,
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-07-fonte-e-deus/react-fonte-e-deus_v02.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/react/build-B-07"
+}

@@ -1,0 +1,63 @@
+{
+ "titulo": "Cheirin Bão · documentário Ashland (IMG_3262)",
+ "edit": "../brutos/edit",
+ "formato": "9:16",
+ "nota": "Projeto montado à mão (montar.py). Os blocos 'contida' NÃO mudam a imagem: dizem ao portão que nos planos com as pessoas há texto que é da gravação (a estampa da camiseta da entrevistada, lida quadro a quadro como 'fora da zona'). O portão continua lendo os quadros de fotos, os cartões brancos, o b-roll e o cartão final. O texto que NÓS pusemos foi conferido à parte, numa versão sem vídeo e sem fotos (../doc_so_texto, conferir_textos.py, a cada 0,5 s): 410 linhas lidas, 0 fora da zona.",
+ "blocos": [
+  {
+   "cena": "contida",
+   "de": 0,
+   "ate": 10.717,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 13.317,
+   "ate": 15.017,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 17.783,
+   "ate": 28.35,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 29.883,
+   "ate": 31.283,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 33.717,
+   "ate": 77.417,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 81.95,
+   "ate": 100.783,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 102.617,
+   "ate": 137.683,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  },
+  {
+   "cena": "contida",
+   "de": 140.383,
+   "ate": 170.5,
+   "nota": "gravação das pessoas: a estampa da camiseta da entrevistada (Coffee & Cheese Bread / A little taste of) é texto da gravação"
+  }
+ ],
+ "segura_fim": 0,
+ "cartao_final": {
+  "ligado": true,
+  "segundos": 2.0,
+  "titulo": "Cheirin Bão",
+  "sub": "Ashland · Massachusetts · EUA"
+ }
+}

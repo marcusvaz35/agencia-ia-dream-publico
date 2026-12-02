@@ -1,0 +1,21 @@
+
+[00:00:00.000 --> 00:00:04.480]   O que que acontece quando você pede pro chat GPT se candidatar em 500 vagas de emprego pra você?
+[00:00:04.680 --> 00:00:06.800]   Eu tentei e esse foi o resultado em 24 horas.
+[00:00:06.900 --> 00:00:09.640]   Primeiro tu vai subir um PDF do teu currículo e depois vai escrever o seguinte
+[00:00:09.640 --> 00:00:11.160]   Atue como recrutador sênior.
+[00:00:11.380 --> 00:00:14.520]   Com base no meu currículo listo os 20 cargos para os quais eu mais me qualifico
+[00:00:14.520 --> 00:00:17.460]   com as palavras-chave exatas que o sistema ATS procura.
+[00:00:17.560 --> 00:00:19.640]   Depois continua no mesmo chat e fala isso
+[00:00:19.640 --> 00:00:23.200]   Reescreve meu currículo em um modelo mestre que eu posso adaptar instantaneamente.
+[00:00:23.400 --> 00:00:26.840]   Use a fórmula XYZ do Google e remova todos os sinais de alerta
+[00:00:26.840 --> 00:00:29.500]   que um gerente de contratação detectaria em menos de 10 segundos.
+[00:00:29.500 --> 00:00:30.780]   Mas o segredo tá aqui.
+[00:00:30.900 --> 00:00:33.380]   Liga no botão de mais e ativa o modo agente e fala
+[00:00:33.380 --> 00:00:38.640]   Vai no LinkedIn e no LinkedIn e encontre todos os empregos correspondentes a esses cargos postados nos últimos 7 dias.
+[00:00:39.000 --> 00:00:44.380]   Crie uma planilha com link, pontuação de compatibilidade e versão de currículo personalizado pra cada um deles.
+[00:00:44.500 --> 00:00:46.540]   E agora é a parte mais louca. Tu vai falar o seguinte
+[00:00:46.540 --> 00:00:49.340]   Se candidate nas 500 vagas com maior compatibilidade.
+[00:00:49.600 --> 00:00:53.120]   Personalize cada candidatura com base na descrição de cada uma das vagas.
+[00:00:53.200 --> 00:00:56.960]   O chat GPT vai literalmente se candidatar em vagas de emprego enquanto você dorme.
+[00:00:56.960 --> 00:01:01.860]   E se tu quer que eu te mande todos esses prompts que eu utilizei, me segue aqui embaixo e comenta currículo que eu te mando pelo direct.
+[00:01:01.980 --> 00:01:03.000]   Tamo junto e let's go!

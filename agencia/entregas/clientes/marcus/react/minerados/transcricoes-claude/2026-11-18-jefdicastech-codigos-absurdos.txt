@@ -1,0 +1,6 @@
+[00:00:00.000 --> 00:00:05.320]   Se você colocar sua foto no chat EPT e escrever barra Skin Pro, você vai ver sua aparência melhorada.
+[00:00:05.400 --> 00:00:09.960]   Se você colocar barra The Blur, você vai ver aquela foto embaçada agora com mais qualidade.
+[00:00:10.240 --> 00:00:15.460]   Se você digitar Remove People, o BG vai remover todas as pessoas que estão no fundo da sua foto.
+[00:00:15.640 --> 00:00:18.500]   Digitando New BG, ele vai mudar o fundo da sua foto.
+[00:00:18.500 --> 00:00:25.160]   E barra Together, ele vai pegar duas fotos que você enviou separadamente e vai colocar essas duas pessoas em uma foto só.
+[00:00:25.240 --> 00:00:27.740]   Comenta a lista que eu vou deixar mais comandos nos comentários.

@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "video": "cut.mp4",
+  "video_sig": "32652094:1795210180200000000",
+  "segments_key": "c343adce173934f1",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 32.633,
+  "model": "face_detection_yunet_2023mar.onnx",
+  "assumed_zoom": 1.15,
+  "segments": [
+    {
+      "id": "r001",
+      "start": 0.0,
+      "end": 2.1,
+      "samples": 9,
+      "detected": 9,
+      "face": {
+        "x0": 0.3719,
+        "y0": 0.3931,
+        "x1": 0.5488,
+        "y1": 0.5282,
+        "eyes_y": 0.4453,
+        "mouth_y": 0.4934,
+        "score": 0.9329
+      },
+      "zone": {
+        "x0": 0.3029,
+        "y0": 0.3706,
+        "x1": 0.5939,
+        "y1": 0.5673
+      },
+      "core": {
+        "x0": 0.3029,
+        "x1": 0.5939,
+        "y0": 0.412,
+        "y1": 0.5326
+      },
+      "focus_y": 0.4453,
+      "recommended": {
+        "cta_center_y": 1232,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 555,
+        "split_bottom_speaker_y": 232
+      }
+    },
+    {
+      "id": "r002",
+      "start": 2.1,
+      "end": 3.6,
+      "samples": 6,
+      "detected": 6,
+      "face": {
+        "x0": 0.4353,
+        "y0": 0.4023,
+        "x1": 0.6117,
+        "y1": 0.54,
+        "eyes_y": 0.4538,
+        "mouth_y": 0.5037,
+        "score": 0.933
+      },
+      "zone": {
+        "x0": 0.3159,
+        "y0": 0.3816,
+        "x1": 0.6608,
+        "y1": 0.5569
+      },
+      "core": {
+        "x0": 0.3159,
+        "x1": 0.6608,
+        "y0": 0.4254,
+        "y1": 0.5213
+      },
+      "focus_y": 0.4538,
+      "recommended": {
+        "cta_center_y": 1206,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 572,
+        "split_bottom_speaker_y": 248
+      }
+    },
+    {
+      "id": "r003",
+      "start": 3.6,
+      "end": 6.7,
+      "samples": 13,
+      "detected": 13,
+      "face": {
+        "x0": 0.4299,
+        "y0": 0.3999,
+        "x1": 0.6181,
+        "y1": 0.5511,
+        "eyes_y": 0.4564,
+        "mouth_y": 0.5122,
+        "score": 0.9383
+      },
+      "zone": {
+        "x0": 0.3201,
+        "y0": 0.371,
+        "x1": 0.6763,
+        "y1": 0.5804
+      },
+      "core": {
+        "x0": 0.3201,
+        "x1": 0.6763,
+        "y0": 0.4148,
+        "y1": 0.5446
+      },
+      "focus_y": 0.4564,
+      "recommended": {
+        "cta_center_y": 1258,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 577,
+        "split_bottom_speaker_y": 253
+      }
+    },
+    {
+      "id": "r004",
+      "start": 6.7,
+      "end": 7.333333,
+      "samples": 3,
+      "detected": 3,
+      "face": {
+        "x0": 0.3268,
+        "y0": 0.4037,
+        "x1": 0.5103,
+        "y1": 0.5449,
+        "eyes_y": 0.4568,
+        "mouth_y": 0.5061,
+        "score": 0.933
+      },
+      "zone": {
+        "x0": 0.3226,
+        "y0": 0.3886,
+        "x1": 0.521,
+        "y1": 0.5608
+      },
+      "core": {
+        "x0": 0.3226,
+        "x1": 0.521,
+        "y0": 0.4296,
+        "y1": 0.5264
+      },
+      "focus_y": 0.4568,
+      "recommended": {
+        "cta_center_y": 1214,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 577,
+        "split_bottom_speaker_y": 254
+      }
+    },
+    {
+      "id": "r005",
+      "start": 7.333333,
+      "end": 9.833333,
+      "samples": 10,
+      "detected": 10,
+      "face": {
+        "x0": 0.323,
+        "y0": 0.4004,
+        "x1": 0.4939,
+        "y1": 0.5256,
+        "eyes_y": 0.4446,
+        "mouth_y": 0.4892,
+        "score": 0.9264
+      },
+      "zone": {
+        "x0": 0.3114,
+        "y0": 0.378,
+        "x1": 0.5373,
+        "y1": 0.5587
+      },
+      "core": {
+        "x0": 0.3114,
+        "x1": 0.5373,
+        "y0": 0.4185,
+        "y1": 0.524
+      },
+      "focus_y": 0.4446,
+      "recommended": {
+        "cta_center_y": 1213,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 554,
+        "split_bottom_speaker_y": 231
+      }
+    },
+    {
+      "id": "r006",
+      "start": 9.833333,
+      "end": 11.666667,
+      "samples": 8,
+      "detected": 8,
+      "face": {
+        "x0": 0.3431,
+        "y0": 0.4011,
+        "x1": 0.517,
+        "y1": 0.5462,
+        "eyes_y": 0.4551,
+        "mouth_y": 0.5065,
+        "score": 0.9355
+      },
+      "zone": {
+        "x0": 0.315,
+        "y0": 0.3795,
+        "x1": 0.5554,
+        "y1": 0.5693
+      },
+      "core": {
+        "x0": 0.315,
+        "x1": 0.5554,
+        "y0": 0.4145,
+        "y1": 0.5344
+      },
+      "focus_y": 0.4551,
+      "recommended": {
+        "cta_center_y": 1233,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 574,
+        "split_bottom_speaker_y": 251
+      }
+    },
+    {
+      "id": "r007",
+      "start": 11.666667,
+      "end": 13.333333,
+      "samples": 7,
+      "detected": 7,
+      "face": {
+        "x0": 0.3641,
+        "y0": 0.4024,
+        "x1": 0.5237,
+        "y1": 0.5334,
+        "eyes_y": 0.4497,
+        "mouth_y": 0.4973,
+        "score": 0.9345
+      },
+      "zone": {
+        "x0": 0.3079,
+        "y0": 0.3812,
+        "x1": 0.5778,
+        "y1": 0.5624
+      },
+      "core": {
+        "x0": 0.3079,
+        "x1": 0.5778,
+        "y0": 0.4177,
+        "y1": 0.529
+      },
+      "focus_y": 0.4497,
+      "recommended": {
+        "cta_center_y": 1220,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 564,
+        "split_bottom_speaker_y": 240
+      }
+    },
+    {
+      "id": "r008",
+      "start": 13.333333,
+      "end": 16.0,
+      "samples": 11,
+      "detected": 11,
+      "face": {
+        "x0": 0.3754,
+        "y0": 0.4044,
+        "x1": 0.5614,
+        "y1": 0.5588,
+        "eyes_y": 0.462,
+        "mouth_y": 0.5179,
+        "score": 0.9395
+      },
+      "zone": {
+        "x0": 0.3125,
+        "y0": 0.3672,
+        "x1": 0.6124,
+        "y1": 0.5791
+      },
+      "core": {
+        "x0": 0.3125,
+        "x1": 0.6124,
+        "y0": 0.4133,
+        "y1": 0.547
+      },
+      "focus_y": 0.462,
+      "recommended": {
+        "cta_center_y": 1253,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 587,
+        "split_bottom_speaker_y": 264
+      }
+    },
+    {
+      "id": "r009",
+      "start": 16.0,
+      "end": 19.233333,
+      "samples": 13,
+      "detected": 13,
+      "face": {
+        "x0": 0.3588,
+        "y0": 0.401,
+        "x1": 0.5339,
+        "y1": 0.5381,
+        "eyes_y": 0.4523,
+        "mouth_y": 0.5003,
+        "score": 0.9264
+      },
+      "zone": {
+        "x0": 0.3153,
+        "y0": 0.3795,
+        "x1": 0.5742,
+        "y1": 0.5631
+      },
+      "core": {
+        "x0": 0.3153,
+        "x1": 0.5742,
+        "y0": 0.4242,
+        "y1": 0.5303
+      },
+      "focus_y": 0.4523,
+      "recommended": {
+        "cta_center_y": 1221,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 569,
+        "split_bottom_speaker_y": 245
+      }
+    },
+    {
+      "id": "r010",
+      "start": 19.233333,
+      "end": 20.3,
+      "samples": 5,
+      "detected": 5,
+      "face": {
+        "x0": 0.3712,
+        "y0": 0.4024,
+        "x1": 0.5469,
+        "y1": 0.5476,
+        "eyes_y": 0.4556,
+        "mouth_y": 0.5066,
+        "score": 0.9359
+      },
+      "zone": {
+        "x0": 0.3595,
+        "y0": 0.3895,
+        "x1": 0.5821,
+        "y1": 0.564
+      },
+      "core": {
+        "x0": 0.3595,
+        "x1": 0.5821,
+        "y0": 0.4325,
+        "y1": 0.529
+      },
+      "focus_y": 0.4556,
+      "recommended": {
+        "cta_center_y": 1222,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 575,
+        "split_bottom_speaker_y": 252
+      }
+    },
+    {
+      "id": "r011",
+      "start": 20.3,
+      "end": 22.2,
+      "samples": 8,
+      "detected": 8,
+      "face": {
+        "x0": 0.3831,
+        "y0": 0.3994,
+        "x1": 0.5741,
+        "y1": 0.5544,
+        "eyes_y": 0.4546,
+        "mouth_y": 0.5106,
+        "score": 0.9402
+      },
+      "zone": {
+        "x0": 0.3684,
+        "y0": 0.3855,
+        "x1": 0.599,
+        "y1": 0.5741
+      },
+      "core": {
+        "x0": 0.3684,
+        "x1": 0.599,
+        "y0": 0.4303,
+        "y1": 0.5407
+      },
+      "focus_y": 0.4546,
+      "recommended": {
+        "cta_center_y": 1244,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 573,
+        "split_bottom_speaker_y": 250
+      }
+    },
+    {
+      "id": "r012",
+      "start": 22.2,
+      "end": 23.966667,
+      "samples": 8,
+      "detected": 8,
+      "face": {
+        "x0": 0.3608,
+        "y0": 0.383,
+        "x1": 0.5333,
+        "y1": 0.522,
+        "eyes_y": 0.438,
+        "mouth_y": 0.4869,
+        "score": 0.9362
+      },
+      "zone": {
+        "x0": 0.348,
+        "y0": 0.3677,
+        "x1": 0.5658,
+        "y1": 0.5575
+      },
+      "core": {
+        "x0": 0.348,
+        "x1": 0.5658,
+        "y0": 0.4089,
+        "y1": 0.5216
+      },
+      "focus_y": 0.438,
+      "recommended": {
+        "cta_center_y": 1212,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 541,
+        "split_bottom_speaker_y": 218
+      }
+    },
+    {
+      "id": "r013",
+      "start": 23.966667,
+      "end": 26.1,
+      "samples": 9,
+      "detected": 9,
+      "face": {
+        "x0": 0.384,
+        "y0": 0.3968,
+        "x1": 0.5754,
+        "y1": 0.5467,
+        "eyes_y": 0.4513,
+        "mouth_y": 0.5052,
+        "score": 0.9386
+      },
+      "zone": {
+        "x0": 0.3615,
+        "y0": 0.3702,
+        "x1": 0.6052,
+        "y1": 0.5758
+      },
+      "core": {
+        "x0": 0.3615,
+        "x1": 0.6052,
+        "y0": 0.4198,
+        "y1": 0.5394
+      },
+      "focus_y": 0.4513,
+      "recommended": {
+        "cta_center_y": 1249,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 567,
+        "split_bottom_speaker_y": 243
+      }
+    },
+    {
+      "id": "r014",
+      "start": 26.1,
+      "end": 27.866667,
+      "samples": 8,
+      "detected": 8,
+      "face": {
+        "x0": 0.4141,
+        "y0": 0.404,
+        "x1": 0.6125,
+        "y1": 0.561,
+        "eyes_y": 0.4655,
+        "mouth_y": 0.5219,
+        "score": 0.9438
+      },
+      "zone": {
+        "x0": 0.4056,
+        "y0": 0.3667,
+        "x1": 0.624,
+        "y1": 0.6004
+      },
+      "core": {
+        "x0": 0.4056,
+        "x1": 0.624,
+        "y0": 0.4064,
+        "y1": 0.5637
+      },
+      "focus_y": 0.4655,
+      "recommended": {
+        "cta_center_y": 1299,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 594,
+        "split_bottom_speaker_y": 271
+      }
+    },
+    {
+      "id": "r015",
+      "start": 27.866667,
+      "end": 28.8,
+      "samples": 4,
+      "detected": 4,
+      "face": {
+        "x0": 0.3564,
+        "y0": 0.3823,
+        "x1": 0.5298,
+        "y1": 0.5196,
+        "eyes_y": 0.4348,
+        "mouth_y": 0.4827,
+        "score": 0.9328
+      },
+      "zone": {
+        "x0": 0.3377,
+        "y0": 0.3646,
+        "x1": 0.569,
+        "y1": 0.5514
+      },
+      "core": {
+        "x0": 0.3377,
+        "x1": 0.569,
+        "y0": 0.4084,
+        "y1": 0.5171
+      },
+      "focus_y": 0.4348,
+      "recommended": {
+        "cta_center_y": 1200,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 535,
+        "split_bottom_speaker_y": 212
+      }
+    },
+    {
+      "id": "r016",
+      "start": 28.8,
+      "end": 31.3,
+      "samples": 10,
+      "detected": 10,
+      "face": {
+        "x0": 0.3619,
+        "y0": 0.392,
+        "x1": 0.5418,
+        "y1": 0.5351,
+        "eyes_y": 0.4469,
+        "mouth_y": 0.4963,
+        "score": 0.9339
+      },
+      "zone": {
+        "x0": 0.3351,
+        "y0": 0.3729,
+        "x1": 0.5658,
+        "y1": 0.5672
+      },
+      "core": {
+        "x0": 0.3351,
+        "x1": 0.5658,
+        "y0": 0.4206,
+        "y1": 0.5325
+      },
+      "focus_y": 0.4469,
+      "recommended": {
+        "cta_center_y": 1231,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 558,
+        "split_bottom_speaker_y": 235
+      }
+    },
+    {
+      "id": "r017",
+      "start": 31.3,
+      "end": 32.633333,
+      "samples": 6,
+      "detected": 6,
+      "face": {
+        "x0": 0.3786,
+        "y0": 0.3966,
+        "x1": 0.5575,
+        "y1": 0.5402,
+        "eyes_y": 0.4513,
+        "mouth_y": 0.5014,
+        "score": 0.9333
+      },
+      "zone": {
+        "x0": 0.3509,
+        "y0": 0.3811,
+        "x1": 0.5779,
+        "y1": 0.5569
+      },
+      "core": {
+        "x0": 0.3509,
+        "x1": 0.5779,
+        "y0": 0.4277,
+        "y1": 0.5229
+      },
+      "focus_y": 0.4513,
+      "recommended": {
+        "cta_center_y": 1207,
+        "hook_center_y": 430,
+        "captions_center_y": 1400,
+        "disclaimer_center_y": 323,
+        "split_top_speaker_y": 567,
+        "split_bottom_speaker_y": 243
+      }
+    }
+  ],
+  "recommended": {
+    "camera": {
+      "focus_y": 0.452
+    },
+    "hook": {
+      "center_y": 430
+    },
+    "captions": {
+      "center_y": 1400
+    },
+    "cta": {
+      "center_y": 528
+    },
+    "disclaimer": {
+      "center_y": 323
+    }
+  },
+  "summary": "rosto em 17 de 17 trechos, olhos entre 0.43 e 0.47 da altura (rosto no meio). Sugestão: camera.focus_y 0.452, gancho 430, legenda 1400, chamada 528, aviso 323",
+  "seconds": 7.83,
+  "created_at": "2026-11-20T18:35:41-03:00"
+}

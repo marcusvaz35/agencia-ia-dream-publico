@@ -1,0 +1,7 @@
+[0:v]format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709[v];
+[1:a]aformat=sample_rates=48000:channel_layouts=stereo,highpass=f=70,dynaudnorm=f=250:g=13:p=0.9:m=3:s=12,acompressor=threshold=-20dB:ratio=2:attack=10:release=160:makeup=1,apad=whole_dur=35.433,asplit=2[voz][chave];
+[2:a]aformat=sample_rates=48000:channel_layouts=stereo[fx];
+[3:a]atrim=0:35.433,asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=stereo,volume=eval=frame:volume='if(lt(t,32.43),0.11,0.11+min((t-32.43)/0.6,1)*0.36)',afade=t=in:st=0:d=1.0,afade=t=out:st=34.53:d=0.9[mus0];
+[mus0][chave]sidechaincompress=threshold=0.035:ratio=3:attack=30:release=400:makeup=1[mus];
+[voz][fx][mus]amix=inputs=3:normalize=0:duration=first[mix0];
+[mix0]atrim=0:35.433,loudnorm=I=-14:TP=-1.5:LRA=11[a]

@@ -1,0 +1,215 @@
+{
+ "id": "09-pandemia-sem-royalty",
+ "nome_saida": "pandemia-sem-royalty",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 29.6,
+   "fim": 30.94,
+   "texto": "Ficamos seis meses sem cobrar royalty",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:00:29"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 0.58,
+   "fim": 4.48,
+   "texto": "Aí nós olhamos pro financeiro, foi aí que nós olhamos e falamos, cara, o problema tá na gestão",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:00:00"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 11.6,
+   "fim": 17.68,
+   "texto": "Nessa época eu não tinha visão que eu, dono, era o responsável dessa cadeira de fazer a empresa vender mais",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:00:11"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 18.4,
+   "fim": 29.58,
+   "texto": "O tempo inteiro eu ficava olhando e querendo que os outros fizessem. Então a gente corrige essa rota, chamamos os franqueados que estavam todos e falamos, cara, o que vocês precisam? O que vocês precisam da gente? Cara, isenta a gente de royalty",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:00:18"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 31.04,
+   "fim": 32.12,
+   "texto": "Quantos franqueados já nessa época?",
+   "quem": "apresentador",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:00:31"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 32.16,
+   "fim": 32.76,
+   "texto": "80",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:00:32"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 40.3,
+   "fim": 44.87,
+   "texto": "Peguei os produtos, porque senão eu ia perder o estoque. Meu produto é perecível, totalmente perecível.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:00:40"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 45.68,
+   "fim": 49.41,
+   "texto": "Peguei o produto pros caras, parcelei dez vezes os produtos pros caras.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:00:45"
+  },
+  {
+   "bruto": "bruto/L5dQlm5bVpQ_0.mp4",
+   "ini": 33.56,
+   "fim": 39.8,
+   "texto": "Falei, cara, isento. Isento vocês de royalty. Não tem problema. Vamos voltar a trabalhar.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:00:33"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "NA PANDEMIA,",
+    "6 MESES SEM ROYALTY."
+   ],
+   "sub": "a franqueadora *isentou a rede*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 1,
+   "palavra": "gestão",
+   "texto": "O problema estava *na gestão*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 2,
+   "palavra": "dono",
+   "texto": "O dono é *o responsável*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 3,
+   "palavra": "chamamos",
+   "texto": "Chamou *os franqueados*",
+   "sub": "o que vocês precisam da gente?"
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "palavra": "isenta",
+   "texto": "O pedido: *isenção de royalty*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 5,
+   "palavra": "80",
+   "titulo": "FRANQUEADOS NA ÉPOCA",
+   "num": "80",
+   "sub": "na *pandemia*",
+   "meta": false
+  },
+  {
+   "tipo": "frase",
+   "fala": 6,
+   "palavra": "perecível",
+   "texto": "Produto perecível: *estoque em risco*"
+  },
+  {
+   "tipo": "lista",
+   "fala": 7,
+   "palavra": "parcelei",
+   "titulo": "NA PANDEMIA, A FRANQUEADORA",
+   "itens": [
+    {
+     "texto": "Parcelou os produtos em 10x",
+     "palavra": "parcelei"
+    },
+    {
+     "texto": "Isentou o royalty por 6 meses",
+     "palavra": "isento"
+    }
+   ]
+  },
+  {
+   "tipo": "citacao",
+   "fala": 8,
+   "palavra": "não",
+   "rotulo": "EDUARDO SCHROEDER · CO-FUNDADOR",
+   "texto": "“Não tem problema. *Vamos voltar a trabalhar.*”"
+  }
+ ],
+ "aviso": {
+  "texto": "Medida tomada na pandemia. Não é benefício atual.",
+  "nas_cenas": [
+   0,
+   5,
+   7
+  ]
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 8,
+   "palavra": "isento"
+  }
+ ],
+ "cta": {
+  "frase": "Quer conhecer quem fez isso?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "usado": "misto: fala real “Ficamos seis meses sem cobrar royalty” [0:00:29] + caixa “NA PANDEMIA, / 6 MESES SEM ROYALTY.”",
+  "familia": "taxonomia 7 (manchete, sem urgência) com contraste da crença comum de que franqueadora só cobra",
+  "alternativas": [
+   "Psicologia, molde 1: caixa “ANTES DE ESCOLHER UMA FRANQUIA, / VEJA O QUE ELA FEZ NA CRISE.” com a mesma fala.",
+   "Taxonomia 2 (pergunta de dor): caixa “O QUE A SUA FRANQUEADORA / FARIA NUMA CRISE?” com a mesma fala."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Érico Rocha",
+  "Ladeira",
+  "Kaiser",
+  "Padrinho",
+  "Seis em Sete",
+  "Resultado em Pauta",
+  "50 mil",
+  "tráfego pago",
+  "12 franquias",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

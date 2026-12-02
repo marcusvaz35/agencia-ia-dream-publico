@@ -1,0 +1,248 @@
+{
+ "id": "05-suporte-do-ponto-a-inauguracao",
+ "nome_saida": "suporte-do-ponto-a-inauguracao",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 55.74,
+   "fim": 57.96,
+   "texto": "Primeira coisa que eu te entrego é uma análise sua.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:57:46"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 62.07,
+   "fim": 68.11,
+   "texto": "Segunda coisa que eu vou te entregar, nós vamos fazer uma análise do lugar que você quer implantar a franquia,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:57:52"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 85.46,
+   "fim": 88.77,
+   "texto": "eu ensino ele como ir lá e achar esse ponto naquela região.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:58:15"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 96.27,
+   "fim": 99.4,
+   "texto": "Ele achou, eu falo, agora me dá, deixa que eu negocio o aluguel.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:58:26"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 114.23,
+   "fim": 116.84,
+   "texto": "Eu já negociei mais de mil pontos, então eu tenho experiência.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:58:44"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 117.88,
+   "fim": 121.06,
+   "texto": "Eu vou negociar preço, eu vou negociar carência pra ele só pagar depois.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:58:48"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 208.22,
+   "fim": 215.06,
+   "texto": "aí vai inaugurar, aí eu mando um funcionário meu pra inaugurar a loja pra ele, com ele. Aí a gente inaugura junto,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "1:00:18"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 221.7,
+   "fim": 226.16,
+   "texto": "aí eu tenho um time que fica os primeiros três meses, que é o mês que a gente chama de arranque dele.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "1:00:32"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 241.27,
+   "fim": 242.74,
+   "texto": "toda semana, dois treinamentos,",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "1:00:51"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 245.7,
+   "fim": 248.2,
+   "texto": "toda sexta-feira às dez horas da manhã, tem uma reunião de propósito",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "1:00:56"
+  },
+  {
+   "bruto": "bruto/Vg8FjAp-gH0_3410.mp4",
+   "ini": 249.29,
+   "fim": 252.52,
+   "texto": "comigo e meu sócio, eu dou a cara toda semana pra minha rede.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "1:00:59"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "ANTES DE ASSINAR,",
+    "PERGUNTE: O QUE",
+    "VOCÊ ME ENTREGA?"
+   ],
+   "sub": "a resposta do *cofundador* da Cheirin Bão"
+  },
+  {
+   "tipo": "lista",
+   "fala": 1,
+   "titulo": "O QUE VOCÊ RECEBE",
+   "itens": [
+    {
+     "texto": "Análise do seu perfil",
+     "palavra": "segunda"
+    },
+    {
+     "texto": "Análise do ponto",
+     "palavra": "lugar"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fala": 2,
+   "texto": "Ensina a *achar o ponto*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "palavra": "negocio",
+   "texto": "Ele *negocia o aluguel*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 4,
+   "palavra": "mil",
+   "titulo": "PONTOS JÁ NEGOCIADOS",
+   "num": "+ de 1.000",
+   "sub": "pelo *cofundador*",
+   "meta": false
+  },
+  {
+   "tipo": "lista",
+   "fala": 5,
+   "titulo": "ELE NEGOCIA",
+   "itens": [
+    {
+     "texto": "Preço",
+     "palavra": "preço"
+    },
+    {
+     "texto": "Carência para pagar depois",
+     "palavra": "carência"
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "fala": 6,
+   "texto": "Inauguração *junto com você*",
+   "sub": "alguém da equipe vai até a loja"
+  },
+  {
+   "tipo": "numero",
+   "fala": 7,
+   "palavra": "primeiros",
+   "titulo": "ARRANQUE",
+   "num": "3 meses",
+   "sub": "um *time* fica com você no começo",
+   "meta": false
+  },
+  {
+   "tipo": "caixa",
+   "fala": 8,
+   "texto": "*2 treinamentos* por semana"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 9,
+   "palavra": "sexta",
+   "texto": "Reunião *toda sexta, 10h*",
+   "sub": "com os fundadores"
+  },
+  {
+   "tipo": "citacao",
+   "fala": 10,
+   "palavra": "dou",
+   "rotulo": "EDUARDO SCHROEDER · COFUNDADOR",
+   "texto": "“Eu dou a cara *toda semana* pra minha rede”"
+  }
+ ],
+ "aviso": {
+  "texto": "Fala do fundador. Não é promessa de ganho.",
+  "nas_cenas": []
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 4,
+   "palavra": "mil"
+  }
+ ],
+ "cta": {
+  "frase": "Quer saber tudo o que você recebe?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "familia": "psicologia molde 1 adaptado (\"Antes de assinar, pergunte: o que você me entrega?\") na tela + fala real do Eduardo \"Primeira coisa que eu te entrego é uma análise sua\" [0:57:46]. Precedente: moldes de psicologia N006–N010, não validados (nenhum passa no critério da Agência).",
+  "alternativas": [
+   "Falado com número, taxonomia 2: abrir com \"Eu já negociei mais de mil pontos\" [0:58:44] e texto \"QUEM NEGOCIA O ALUGUEL DA SUA LOJA?\".",
+   "Escrito, taxonomia 5 (lista): \"DO PONTO À INAUGURAÇÃO: O QUE VOCÊ RECEBE\", com a mesma abertura falada."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Coffee Blend",
+  "Podcast a Voz",
+  "220",
+  "200 e poucos",
+  "80%",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

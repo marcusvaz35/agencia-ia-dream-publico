@@ -1,0 +1,426 @@
+[
+ {
+  "bloco": "gancho-ouro",
+  "fonte": "F667",
+  "fonte_ini": 176.7,
+  "fonte_fim": 178.333,
+  "saida_ini": 0.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-ouro",
+  "fonte": "F667",
+  "fonte_ini": 178.5,
+  "fonte_fim": 179.533,
+  "saida_ini": 1.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-ouro",
+  "fonte": "F667",
+  "fonte_ini": 180.1,
+  "fonte_fim": 180.7,
+  "saida_ini": 2.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 15.033,
+  "fonte_fim": 17.867,
+  "saida_ini": 3.267,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 18.0,
+  "fonte_fim": 18.733,
+  "saida_ini": 6.1,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 19.667,
+  "fonte_fim": 20.433,
+  "saida_ini": 6.833,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 21.067,
+  "fonte_fim": 24.0,
+  "saida_ini": 7.6,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 25.8,
+  "fonte_fim": 26.833,
+  "saida_ini": 10.533,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 26.9,
+  "fonte_fim": 28.067,
+  "saida_ini": 11.567,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 28.533,
+  "fonte_fim": 29.167,
+  "saida_ini": 12.733,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 29.233,
+  "fonte_fim": 29.8,
+  "saida_ini": 13.367,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 30.1,
+  "fonte_fim": 30.933,
+  "saida_ini": 13.933,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "o-jogo-mudou",
+  "fonte": "F667",
+  "fonte_ini": 31.0,
+  "fonte_fim": 32.767,
+  "saida_ini": 14.767,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 33.367,
+  "fonte_fim": 36.733,
+  "saida_ini": 16.533,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 37.867,
+  "fonte_fim": 41.733,
+  "saida_ini": 19.9,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 42.133,
+  "fonte_fim": 45.0,
+  "saida_ini": 23.767,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 45.067,
+  "fonte_fim": 45.7,
+  "saida_ini": 26.633,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 45.767,
+  "fonte_fim": 47.567,
+  "saida_ini": 27.267,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 47.6,
+  "fonte_fim": 48.267,
+  "saida_ini": 29.067,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 50.067,
+  "fonte_fim": 51.667,
+  "saida_ini": 29.733,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "uma-energia-so",
+  "fonte": "F667",
+  "fonte_ini": 51.767,
+  "fonte_fim": 53.533,
+  "saida_ini": 31.333,
+  "zoom": 1.043
+ },
+ {
+  "bloco": "franqueador-se-perdendo",
+  "fonte": "F667",
+  "fonte_ini": 86.267,
+  "fonte_fim": 89.067,
+  "saida_ini": 33.1,
+  "zoom": 1.078
+ },
+ {
+  "bloco": "puxadinho",
+  "fonte": "F667",
+  "fonte_ini": 94.567,
+  "fonte_fim": 96.033,
+  "saida_ini": 35.9,
+  "zoom": 1.047
+ },
+ {
+  "bloco": "puxadinho",
+  "fonte": "F667",
+  "fonte_ini": 96.067,
+  "fonte_fim": 97.467,
+  "saida_ini": 37.367,
+  "zoom": 1.047
+ },
+ {
+  "bloco": "puxadinho",
+  "fonte": "F667",
+  "fonte_ini": 98.967,
+  "fonte_fim": 100.6,
+  "saida_ini": 38.767,
+  "zoom": 1.047
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 167.0,
+  "fonte_fim": 170.267,
+  "saida_ini": 40.4,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 170.433,
+  "fonte_fim": 174.067,
+  "saida_ini": 43.667,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 174.967,
+  "fonte_fim": 176.333,
+  "saida_ini": 47.3,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 176.7,
+  "fonte_fim": 178.333,
+  "saida_ini": 48.667,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 178.5,
+  "fonte_fim": 179.533,
+  "saida_ini": 50.3,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 180.1,
+  "fonte_fim": 180.7,
+  "saida_ini": 51.333,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 181.933,
+  "fonte_fim": 182.2,
+  "saida_ini": 51.933,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 182.267,
+  "fonte_fim": 183.5,
+  "saida_ini": 52.2,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 184.767,
+  "fonte_fim": 185.933,
+  "saida_ini": 53.433,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "ouro-na-mao-de-terceiro",
+  "fonte": "F667",
+  "fonte_ini": 186.233,
+  "fonte_fim": 187.867,
+  "saida_ini": 54.6,
+  "zoom": 1.053
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 40.533,
+  "fonte_fim": 41.7,
+  "saida_ini": 56.233,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 41.933,
+  "fonte_fim": 44.2,
+  "saida_ini": 57.4,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 45.2,
+  "fonte_fim": 46.3,
+  "saida_ini": 59.667,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 46.333,
+  "fonte_fim": 47.633,
+  "saida_ini": 60.767,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 47.7,
+  "fonte_fim": 48.867,
+  "saida_ini": 62.067,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 48.9,
+  "fonte_fim": 51.867,
+  "saida_ini": 63.233,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 52.133,
+  "fonte_fim": 53.867,
+  "saida_ini": 66.2,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 54.233,
+  "fonte_fim": 55.567,
+  "saida_ini": 67.933,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 55.667,
+  "fonte_fim": 56.867,
+  "saida_ini": 69.267,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 57.767,
+  "fonte_fim": 59.667,
+  "saida_ini": 70.467,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "separar-as-casinhas",
+  "fonte": "F670",
+  "fonte_ini": 59.667,
+  "fonte_fim": 60.567,
+  "saida_ini": 72.367,
+  "zoom": 1.497
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 61.4,
+  "fonte_fim": 64.867,
+  "saida_ini": 73.267,
+  "zoom": 1.661
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 64.9,
+  "fonte_fim": 65.1,
+  "saida_ini": 76.733,
+  "zoom": 1.661
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 65.1,
+  "fonte_fim": 65.933,
+  "saida_ini": 76.933,
+  "zoom": 1.661
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 67.367,
+  "fonte_fim": 68.733,
+  "saida_ini": 77.767,
+  "zoom": 1.661
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 68.933,
+  "fonte_fim": 70.667,
+  "saida_ini": 79.133,
+  "zoom": 1.661
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 72.333,
+  "fonte_fim": 73.3,
+  "saida_ini": 80.867,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "franqueado-com-resultado",
+  "fonte": "F670",
+  "fonte_ini": 73.3,
+  "fonte_fim": 73.7,
+  "saida_ini": 81.833,
+  "zoom": 2.0
+ }
+]

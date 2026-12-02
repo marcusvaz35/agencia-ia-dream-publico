@@ -1,0 +1,103 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/c-mulher",
+ "nota": "Fonte = trecho sem recodificar da transmissão (começa em 1321.378 s da fonte_original). Tempos \"a\"/\"b\" dos blocos são do trecho; some deslocamento_s para ter o tempo na transmissão. Para refazer: recortar com ffmpeg -ss 1321.4 (quadro-chave) -c copy e usar palavras-cn.json deslocado.",
+ "fontes": {
+  "CN": {
+   "video": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/trechos/mulher.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/palavras-mulher.json"
+  }
+ },
+ "trocar": {
+  "CN": {
+   "1640": "pessoa",
+   "1658": "dinheiro.",
+   "1723": "qualquer",
+   "2178": "a Deus."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-ninguem-sabia-cancer",
+   "fonte": "CN",
+   "palavras": "2179-2185"
+  },
+  {
+   "nome": "hoje-eu-falo-nove-anos",
+   "fonte": "CN",
+   "palavras": "2186-2192"
+  },
+  {
+   "nome": "eu-era-essa-pessoa",
+   "fonte": "CN",
+   "palavras": "1637-1658"
+  },
+  {
+   "nome": "queria-faturar",
+   "fonte": "CN",
+   "palavras": "1719-1727"
+  },
+  {
+   "nome": "mais-um-filho",
+   "fonte": "CN",
+   "palavras": "1815-1820"
+  },
+  {
+   "nome": "cancer-seis-meses-gestacao-FORA-DO-QUADRO",
+   "fonte": "CN",
+   "palavras": "1869-1875",
+   "centro": [
+    0.29,
+    0.12
+   ],
+   "zoom": 1.25
+  },
+  {
+   "nome": "precisava-estar-internada",
+   "fonte": "CN",
+   "palavras": "2103-2143"
+  },
+  {
+   "nome": "pedindo-adeus",
+   "fonte": "CN",
+   "palavras": "2144-2178"
+  },
+  {
+   "nome": "so-deus-eu-e-meu-marido",
+   "fonte": "CN",
+   "palavras": "2204-2220",
+   "a": 254.24
+  },
+  {
+   "nome": "ativo-comprometido",
+   "fonte": "CN",
+   "palavras": "1936-1958",
+   "b": 161.45
+  },
+  {
+   "nome": "maior-ativo-e-voce",
+   "fonte": "CN",
+   "palavras": "1959-1973",
+   "a": 162.42
+  }
+ ],
+ "cortar": {
+  "CN": [
+   "2115-2118"
+  ]
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.25,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "fonte_original": "/Volumes/HD 1TB/efeitos/CN BUSINESS CONF _ SUCESSO, PROPÓSITO E LEGADO _ ESPECIAL CN NEGÓCIOS - (27_11_2026) [V8Y6UOAwHJM].mp4",
+ "deslocamento_s": 1321.378
+}

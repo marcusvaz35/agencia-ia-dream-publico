@@ -1,0 +1,60 @@
+v04 MESCLADA · Os 4 Hs da liderança (Jéssika) · vídeo normal + palco da ref 14 (@r07qxo Download 14)
+
+ARQUIVO
+- /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/jessika/videos/2026-11-28-os-4-hs-da-lideranca/os-4-hs-da-lideranca_v04.mp4
+  - 1080x1920, 30 fps, 117 MB.
+  - Versão leve: os-4-hs-da-lideranca_v04-leve.mp4 (720 px, 7,7 MB).
+- Duração: 01:21,7. São 80,5 s de fala mais 1,2 s parado no fecho.
+- Volume: -14,2 LUFS, pico -1,2 dBTP. Só a voz.
+- Brilho do rosto (YAVG), medido no retângulo do rosto: de 93,9 a 116,3/255 em 12 quadros, 6 no vídeo normal e 6 no palco. O rosto fica nítido o tempo todo; o desfoque e o rastro ficam só no texto, nos enfeites e no fundo.
+- Portão de qualidade: PASSOU. Sem quadro preto, sem respiro (o 1,2 s parado do fim não conta). Nenhum texto fora da zona segura.
+
+TRECHOS (tempo · tipo · o que tem)
+00:00,0-00:13,9 · EFEITO · gancho igual à amostra aprovada:
+  - luz acendendo e palco com holofote;
+  - cartão de vidro com "Todo líder precisa / desenvolver / 4 Hs." (vira ícone ✔ e volta com a barra amarela);
+  - tela preta "antes" com arcos;
+  - HUMILDADE com círculo amarelo.
+00:13,9-00:22,1 · NORMAL · sala, legenda no peito com a palavra-chave em amarelo, zoom de 1,0 a 1,08 por frase e aproximação no rosto em "nunca" e "aprender", "+" amarelo em "aprender".
+00:22,1-00:26,7 · EFEITO · entrada do HUMOR (com círculo) e "Um líder que sabe sorrir… leveza".
+00:26,7-00:34,1 · NORMAL · conquistar, conexão, pressão: aproximação em "conquistar" e "pressão", círculo amarelo em "pressão", "+" em "pessoas".
+00:34,1-00:38,3 · EFEITO · entrada da HONESTIDADE e tela preta "negociação" com arcos.
+00:38,3-00:44,9 · NORMAL · entra em corte seco com clarão: transparente, verdadeiro, coerente, extraordinária, com aproximação em "verdadeiro" e "+" em "extraordinária".
+00:44,9-00:49,1 · EFEITO · entra em corte seco com clarão: tela preta "mínimo" e entrada da HABILIDADE (com círculo).
+00:49,1-00:57,2 · NORMAL · conhecimento, capacidade, "preste atenção" e MBA: aproximação em "experiência" e "atenção", círculo em "MBA", "+" em "atenção".
+00:57,2-01:02,4 · EFEITO · "Mestrado em Harvard… currículo" no cartão e tela preta "tratar" com arcos.
+01:02,4-01:08,8 · NORMAL · entra em corte seco com clarão: "Você pode ser o profissional mais capacitado da sala…", aproximação em "capacitado" e "+" em "ninguém".
+01:08,8-01:11,7 · EFEITO · "vive de cara fechada… arrogância." com círculo amarelo.
+01:11,7-01:13,7 · NORMAL · "ninguém vai querer caminhar ao seu lado".
+01:13,7-01:21,7 · EFEITO:
+  - recapitulação dos 4 Hs se acumulando no cartão ("1 Humildade · 2 Humor · 3 Honestidade · 4 Habilidade") e "Porque liderança… quanto";
+  - fecho igual ao "pay.": "é sobre como as / pessoas." em amarelo com degradê, anéis flutuando e 1,2 s parado.
+
+Proporção: 43 s de efeito em 81,7 s (53%). Ficou um pouco acima dos 40-50% pedidos por causa do gancho aprovado de 14 s, que não mexi.
+Trechos normais mais longos que o pedido: 00:49,1-00:57,2 (8,1 s) e 00:13,9-00:22,1 (8,2 s). Os mais curtos têm 2 s.
+
+TRANSIÇÕES
+- Suaves, em 9 trocas (00:13,9 · 00:22,1 · 00:26,7 · 00:34,1 · 00:49,1 · 00:57,2 · 01:08,8 · 01:11,7 · 01:13,7):
+  - indo para o efeito, a sala escurece em volta dela, o holofote acende e ela, recortada e nítida, encolhe em 0,45 s para o palco, com o cartão entrando;
+  - voltando, o caminho inverso: o palco apaga, a luz da sala volta e ela cresce para a tela cheia.
+- Corte seco com clarão branco, em 3 trocas: 00:38,3, 00:44,9 e 01:02,4, nas bordas das telas pretas.
+
+FRASES QUE VIRARAM TELA PRETA
+- 00:08,8 · "Mas a liderança começa muito / ANTES / da habilidade."
+- 00:36,3 · "E aqui não existe / NEGOCIAÇÃO"
+- 00:44,9 · "é o / MÍNIMO / esperado de quem lidera."
+- 01:00,2 · "se você não sabe / TRATAR / as pessoas."
+
+O QUE NÃO FICOU IGUAL À REF 14 E POR QUÊ
+- Rosto nítido: o da ref é pixelado e não copiamos. As entradas são luz acendendo e zoom, sem foco abrindo nela.
+- Holofote: a gravação não tem holofote. Palco, cone, névoa e luz no chão são por código, com a Jéssika recortada. Fica parecido, não idêntico. Sobra um pedaço escuro da poltrona, quase imperceptível, e a borda do cabelo solto é um pouco menos precisa.
+- Pés: a gravação original corta os pés na borda de baixo, então a base dela se dissolve na mancha de luz do chão.
+- Caligrafia amarela: é a Snell Roundhand, fonte de sistema do macOS. Não havia caligrafia livre instalada, e baixar uma (Great Vibes ou Allura, do Google Fonts) precisa de autorização.
+- Fontes do texto: Inter (fina e negrito) no lugar da Helvetica da ref.
+- Tamanho da Jéssika: ela ficou um pouco maior que o homem da ref (corpo até os pés, ~60%), porque o quadro original não mostra o corpo inteiro.
+- Câmera: no palco há uma respiração lenta e a entrada elástica do gancho. As trocas rápidas de câmera por frase da amostra foram trocadas por isso para casar com as transições.
+- Na tela preta, o fundo tem um brilho central bem leve, com o mesmo pontilhado. Com o preto puro, o portão acusava quadro preto.
+
+RENDER
+- A render travou duas vezes no Chrome (sessão travada por ~1 h). Rodei de novo com um processo só e passou.
+- Não foi entregue nenhuma versão "só efeitos". A amostra aprovada continua em os-4-hs-da-lideranca_v04-amostra.mp4.

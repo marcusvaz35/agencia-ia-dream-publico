@@ -1,0 +1,695 @@
+[
+{
+"a": 0.0,
+"t": "O franqueado",
+"o": "O franqueado",
+"m": "split",
+"fim": 3.6333333333333333,
+"some": true,
+"b": 0.34
+},
+{
+"a": 0.34,
+"t": "comprou a marca",
+"o": "comprou a marca,",
+"m": "split",
+"fim": 3.6333333333333333,
+"some": true,
+"b": 1.1400000000000001
+},
+{
+"a": 1.1400000000000001,
+"t": "mas não nos comprou",
+"o": "mas não nos comprou.",
+"m": "split",
+"fim": 3.6333333333333333,
+"some": true,
+"b": 2.02
+},
+{
+"a": 2.02,
+"t": "Aí ele vira",
+"o": "Aí ele vira",
+"m": "split",
+"fim": 3.6333333333333333,
+"some": false,
+"b": 2.94
+},
+{
+"a": 2.94,
+"t": "um hater",
+"o": "um hater.",
+"m": "split",
+"fim": 3.6333333333333333,
+"some": false,
+"b": 3.6333333333333333
+},
+{
+"a": 3.6333333333333333,
+"t": "Eu já tive",
+"o": "Eu já tive",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 4.0
+},
+{
+"a": 4.0,
+"t": "muito problema",
+"o": "muito problema,",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 4.56
+},
+{
+"a": 4.56,
+"t": "porque eu",
+"o": "porque eu",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 4.84
+},
+{
+"a": 4.84,
+"t": "escalei demais",
+"o": "escalei demais.",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 5.739999999999999
+},
+{
+"a": 5.739999999999999,
+"t": "Um dia eu ouvi",
+"o": "Um dia eu ouvi",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 6.489999999999999
+},
+{
+"a": 6.489999999999999,
+"t": "um cara falar",
+"o": "um cara falar",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 7.02
+},
+{
+"a": 7.02,
+"t": "assim comigo",
+"o": "assim comigo:",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 7.64
+},
+{
+"a": 7.64,
+"t": "eu tô pensando",
+"o": "eu tô pensando",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 8.139999999999999
+},
+{
+"a": 8.139999999999999,
+"t": "em fazer",
+"o": "em fazer",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 8.36
+},
+{
+"a": 8.36,
+"t": "uma franquia",
+"o": "uma franquia,",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 9.0
+},
+{
+"a": 9.0,
+"t": "porque é",
+"o": "porque é",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 9.38
+},
+{
+"a": 9.38,
+"t": "molezinha, né?",
+"o": "molezinha, né?",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 9.9
+},
+{
+"a": 9.9,
+"t": "A gente faz",
+"o": "A gente faz",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 10.32
+},
+{
+"a": 10.32,
+"t": "uma marca aí",
+"o": "uma marca aí,",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 11.219999999999999
+},
+{
+"a": 11.219999999999999,
+"t": "vende pros caras",
+"o": "vende pros caras,",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 11.98
+},
+{
+"a": 11.98,
+"t": "deixa os caras",
+"o": "deixa os caras",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 12.44
+},
+{
+"a": 12.44,
+"t": "fazerem lá",
+"o": "fazerem lá",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 13.0
+},
+{
+"a": 13.0,
+"t": "e a gente",
+"o": "e a gente",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 13.34
+},
+{
+"a": 13.34,
+"t": "vive na boa, né?",
+"o": "vive na boa, né?",
+"m": "feed",
+"fim": 14.266666666666666,
+"some": false,
+"b": 14.266666666666666
+},
+{
+"a": 14.266666666666666,
+"t": "Eu sou crente",
+"o": "Eu sou crente.",
+"m": "split",
+"fim": 18.099999999999998,
+"some": false,
+"b": 15.1
+},
+{
+"a": 15.1,
+"t": "Minha vontade",
+"o": "Minha vontade",
+"m": "split",
+"fim": 18.099999999999998,
+"some": false,
+"b": 16.06
+},
+{
+"a": 16.06,
+"t": "de dar um tapa",
+"o": "de dar um tapa",
+"m": "split",
+"fim": 18.099999999999998,
+"some": false,
+"b": 16.62
+},
+{
+"a": 16.62,
+"t": "na orelha dele",
+"o": "na orelha dele",
+"m": "split",
+"fim": 18.099999999999998,
+"some": false,
+"b": 17.34
+},
+{
+"a": 17.34,
+"t": "foi grande",
+"o": "foi grande.",
+"m": "split",
+"fim": 18.099999999999998,
+"some": false,
+"b": 18.099999999999998
+},
+{
+"a": 18.099999999999998,
+"t": "Falar: irmão",
+"o": "Falar: irmão,",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 18.8
+},
+{
+"a": 18.8,
+"t": "você não sabe",
+"o": "você não sabe",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 19.46
+},
+{
+"a": 19.46,
+"t": "qual é o desafio",
+"o": "qual é o desafio",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 20.18
+},
+{
+"a": 20.18,
+"t": "de ser franqueador",
+"o": "de ser franqueador,",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 21.0
+},
+{
+"a": 21.0,
+"t": "porque o franchising",
+"o": "porque o franchising",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 21.599999999999998
+},
+{
+"a": 21.599999999999998,
+"t": "é um negócio",
+"o": "é um negócio",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 22.2
+},
+{
+"a": 22.2,
+"t": "de liderança",
+"o": "de liderança.",
+"m": "feed",
+"fim": 23.066666666666663,
+"some": false,
+"b": 23.066666666666663
+},
+{
+"a": 23.066666666666663,
+"t": "Em algum momento",
+"o": "Em algum momento",
+"m": "split",
+"fim": 27.03333333333333,
+"some": false,
+"b": 24.12
+},
+{
+"a": 24.12,
+"t": "você motiva",
+"o": "você motiva,",
+"m": "split",
+"fim": 27.03333333333333,
+"some": false,
+"b": 25.259999999999998
+},
+{
+"a": 25.259999999999998,
+"t": "em algum momento",
+"o": "em algum momento",
+"m": "split",
+"fim": 27.03333333333333,
+"some": false,
+"b": 25.98
+},
+{
+"a": 25.98,
+"t": "você incentiva",
+"o": "você incentiva,",
+"m": "split",
+"fim": 27.03333333333333,
+"some": false,
+"b": 27.03333333333333
+},
+{
+"a": 27.03333333333333,
+"t": "em algum momento",
+"o": "em algum momento",
+"m": "feed",
+"fim": 31.9,
+"some": false,
+"b": 27.74
+},
+{
+"a": 27.74,
+"t": "você cobra",
+"o": "você cobra,",
+"m": "feed",
+"fim": 31.9,
+"some": false,
+"b": 28.82
+},
+{
+"a": 28.82,
+"t": "o líder cobra",
+"o": "o líder cobra.",
+"m": "feed",
+"fim": 31.9,
+"some": false,
+"b": 29.62
+},
+{
+"a": 29.62,
+"t": "Em outros momentos",
+"o": "Em outros momentos",
+"m": "feed",
+"fim": 31.9,
+"some": false,
+"b": 30.5
+},
+{
+"a": 30.5,
+"t": "você mostra",
+"o": "você mostra",
+"m": "feed",
+"fim": 31.9,
+"some": false,
+"b": 31.22
+},
+{
+"a": 31.22,
+"t": "como faz",
+"o": "como faz.",
+"m": "feed",
+"fim": 31.9,
+"some": false,
+"b": 31.9
+},
+{
+"a": 31.9,
+"t": "Eu tenho ficado",
+"o": "Eu tenho ficado",
+"m": "split",
+"fim": 35.33333333333333,
+"some": false,
+"b": 33.019999999999996
+},
+{
+"a": 33.019999999999996,
+"t": "assustado",
+"o": "assustado",
+"m": "split",
+"fim": 35.33333333333333,
+"some": false,
+"b": 33.46
+},
+{
+"a": 33.46,
+"t": "com as coisas",
+"o": "com as coisas",
+"m": "split",
+"fim": 35.33333333333333,
+"some": false,
+"b": 34.02
+},
+{
+"a": 34.02,
+"t": "que meu filho sabe",
+"o": "que meu filho sabe.",
+"m": "split",
+"fim": 35.33333333333333,
+"some": false,
+"b": 35.33333333333333
+},
+{
+"a": 35.33333333333333,
+"t": "Quando paro, eu falo",
+"o": "Quando paro, eu falo:",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 36.480000000000004
+},
+{
+"a": 36.480000000000004,
+"t": "cara, mas eu não",
+"o": "cara, mas eu não",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 37.28
+},
+{
+"a": 37.28,
+"t": "parei pra ensinar",
+"o": "parei pra ensinar.",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 38.58
+},
+{
+"a": 38.58,
+"t": "Exemplo",
+"o": "Exemplo.",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 39.02
+},
+{
+"a": 39.02,
+"t": "Ser pai",
+"o": "Ser pai",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 39.36000000000001
+},
+{
+"a": 39.36000000000001,
+"t": "é exemplo",
+"o": "é exemplo,",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 39.940000000000005
+},
+{
+"a": 39.940000000000005,
+"t": "e liderança",
+"o": "e liderança",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 40.480000000000004
+},
+{
+"a": 40.480000000000004,
+"t": "é exemplo",
+"o": "é exemplo.",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 41.02
+},
+{
+"a": 41.02,
+"t": "O franqueado",
+"o": "O franqueado",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 41.540000000000006
+},
+{
+"a": 41.540000000000006,
+"t": "precisa disso",
+"o": "precisa disso.",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 42.38
+},
+{
+"a": 42.38,
+"t": "Na minha rede",
+"o": "Na minha rede,",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 43.080000000000005
+},
+{
+"a": 43.080000000000005,
+"t": "eu tenho franqueados",
+"o": "eu tenho franqueados",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 44.040000000000006
+},
+{
+"a": 44.040000000000006,
+"t": "que se vestem",
+"o": "que se vestem",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 44.660000000000004
+},
+{
+"a": 44.660000000000004,
+"t": "como eu visto",
+"o": "como eu visto.",
+"m": "feed",
+"fim": 45.099999999999994,
+"some": false,
+"b": 45.099999999999994
+},
+{
+"a": 45.099999999999994,
+"t": "O franqueado",
+"o": "O franqueado",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 45.46
+},
+{
+"a": 45.46,
+"t": "gera conteúdo",
+"o": "gera conteúdo",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 46.18
+},
+{
+"a": 46.18,
+"t": "porque eu gero",
+"o": "porque eu gero.",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 46.86000000000001
+},
+{
+"a": 46.86000000000001,
+"t": "O franqueado agora",
+"o": "O franqueado agora",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 47.480000000000004
+},
+{
+"a": 47.480000000000004,
+"t": "quer ensinar",
+"o": "quer ensinar",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 48.2
+},
+{
+"a": 48.2,
+"t": "porque eu ensino",
+"o": "porque eu ensino.",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 49.080000000000005
+},
+{
+"a": 49.080000000000005,
+"t": "Bons exemplos",
+"o": "Bons exemplos",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 49.580000000000005
+},
+{
+"a": 49.580000000000005,
+"t": "têm que ser seguidos",
+"o": "têm que ser seguidos.",
+"m": "split",
+"fim": 50.133333333333326,
+"some": false,
+"b": 50.133333333333326
+},
+{
+"a": 50.133333333333326,
+"t": "Hoje as pessoas",
+"o": "Hoje as pessoas",
+"m": "feed",
+"fim": 53.26666666666666,
+"some": false,
+"b": 51.0
+},
+{
+"a": 51.0,
+"t": "não compram",
+"o": "não compram",
+"m": "feed",
+"fim": 53.26666666666666,
+"some": false,
+"b": 51.720000000000006
+},
+{
+"a": 51.720000000000006,
+"t": "uma marca",
+"o": "uma marca.",
+"m": "feed",
+"fim": 53.26666666666666,
+"some": false,
+"b": 52.32
+},
+{
+"a": 52.32,
+"t": "Elas compram",
+"o": "Elas compram",
+"m": "feed",
+"fim": 53.26666666666666,
+"some": false,
+"b": 52.82
+},
+{
+"a": 52.82,
+"t": "pessoas",
+"o": "pessoas.",
+"m": "feed",
+"fim": 53.26666666666666,
+"some": false,
+"b": 53.26666666666666
+}
+]

@@ -1,0 +1,96 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF759",
+ "fontes": {
+  "F759": {
+   "video": "/Users/marcusbrito/Downloads/A001_11271301_F759.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F759.json"
+  }
+ },
+ "trocar": {
+  "F759": {
+   "767": "propósito.",
+   "514": "tiver",
+   "59": "tem"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-proposito",
+   "fonte": "F759",
+   "palavras": "505-517"
+  },
+  {
+   "nome": "linha-reta",
+   "fonte": "F759",
+   "palavras": "30-38"
+  },
+  {
+   "nome": "lado-bom-lado-mal",
+   "fonte": "F759",
+   "palavras": "59-81"
+  },
+  {
+   "nome": "longe-do-muro",
+   "fonte": "F759",
+   "palavras": "87-95"
+  },
+  {
+   "nome": "sem-objetivo-anda-no-muro",
+   "fonte": "F759",
+   "palavras": "104-120"
+  },
+  {
+   "nome": "objetivo-financeiro",
+   "fonte": "F759",
+   "palavras": "483-498"
+  },
+  {
+   "nome": "proposito-tudo-errado",
+   "fonte": "F759",
+   "palavras": "499-542"
+  },
+  {
+   "nome": "reuniao-de-proposito",
+   "fonte": "F759",
+   "palavras": "709-711"
+  },
+  {
+   "nome": "palavra-de-deus",
+   "fonte": "F759",
+   "palavras": "720-725"
+  },
+  {
+   "nome": "palestrar-de-graca",
+   "fonte": "F759",
+   "palavras": "727-743"
+  },
+  {
+   "nome": "madrugadas",
+   "fonte": "F759",
+   "palavras": "746-748"
+  },
+  {
+   "nome": "isso-e-proposito",
+   "fonte": "F759",
+   "palavras": "756-767"
+  }
+ ],
+ "cortar": {
+  "F759": []
+ },
+ "headline": "Se você só faz quando dá certo, não é propósito.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

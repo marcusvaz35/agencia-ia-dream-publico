@@ -1,0 +1,811 @@
+---
+tipo: projeto
+projetos: [Agencia IA Dream]
+tags: [projeto, agencia, instagram, agentes]
+criado: 2026-11-11
+atualizado: 2026-11-11
+resumo: Agência de marketing operada por agentes de IA no Claude Code; cliente atual Eduardo Schroeder (Instagram)
+---
+# Agencia IA Dream
+
+**Pasta:** `/Volumes/HD 1TB/Agencia IA Dream`
+**O que é:** "empresa de agentes" — o usuário é o CEO (dá a ideia e aprova); 15 agentes em `.claude/agents/` (social-media, editor-viral-podcast, gerente-geral, desenvolvedor, web-designer, copywriter, gestor-de-trafego, vendedor, contador, analista, especialista-frases, dev-seguranca, atendente, especialista-instagram, editor-de-video). Escritório 3D no navegador mostra os agentes ao vivo.
+**Cliente atual:** Eduardo Schroeder (@schroedereduardo) — empresário, cristão, franquias; objetivo: leads qualificados e 1 milhão de seguidores.
+**Stack:** [[EDIT IA PRO]], [[ffmpeg e Pillow para texto em video]], [[avconvert HDR para SDR]], [[Agendar posts no Instagram web]], [[Escritorio 3D com Three.js]].
+
+## Padrões e decisões
+- [[Grade diaria Eduardo 5 posts]] · [[Fluxo minerador editor CEO]]
+- [[Video do carro 0830]] · [[Tela dividida 1600]] · [[Frases 0600 e 1800]]
+- [[Edicao de culto em igreja (referencias do CEO)]]
+
+## Histórico
+- 30/11/2026 21:20: vídeos da Bia reunidos em VIDEOS-PRONTOS e reenviados ao CEO. [[CEO procura os videos em um lugar so]]
+- 30/11/2026 21:00: @acheiabia virou Criador com rótulo de IA; programação das 10 frases travada no computador, guia para o celular entregue. [[Agendar posts no Instagram web]]
+- 30/11/2026 20:15: @ da Bia confirmado (@acheiabia) e 10 frases da manhã assinadas. [[Frase da manha da Bia sobre paisagem]]
+- 30/11/2026 20:00: 10 frases da manhã da Bia conferidas e entregues; aguarda @, horário e aprovação. [[Frase da manha da Bia sobre paisagem]]
+- 30/11/2026 19:55: vídeo animado do Espetáculo Kids de Natal da CN Alphaville entregue (Magnific, 160 créditos). [[Video de animacao narrado no Magnific]]
+- 30/11/2026 19:26: 10 frases da manhã da Bia prontas, aguardando aprovação, @ e horário. [[Frase da manha da Bia sobre paisagem]]
+- 30/11/2026 19:20: paisagens das 10 frases da manhã da Bia baixadas com OK e em montagem. [[Frase da manha da Bia sobre paisagem]]
+- 30/11/2026 16:41: 10 frases da manhã da Bia mineradas e aprovadas no PAE; aguarda OK para baixar paisagens e montar a amostra. [[Frase da manha da Bia sobre paisagem]]
+- 30/11/2026 16:20: Bia colocada nos 5 vídeos de referência do CEO (26 a 30), 0 crédito, com letra igual e versão PAE onde o texto não passava. [[Trocar a personagem de um video real pela Bia com IA]]
+- 2026-11-22: v02 do corte de culto (Pr. Thiago) entregue para aprovação; v01 marcada como reprovada.
+- 2026-11-22: v01 do corte de culto reprovada (efeitos fracos, letra feia); v02 com letra igual à ref, efeitos e SFX da pasta /Volumes/HD 1TB/efeitos.
+- 2026-11-22: 1º corte de culto (Pr. Thiago, CN Alphaville) montado no estilo das refs de culto; render e conferência em andamento.
+- 2026-11-22: fonte Archivo (OFL) baixada com OK do CEO; achado o ciclo de 8 fontes do "Não" na ref de culto.
+- 2026-11-22: CEO confirmou trilha + efeitos sonoros no corte de culto (palestra segue sem).
+- 2026-11-22: 2 referências de edição de culto estudadas; guia `conhecimento/edicao-culto-igreja.md` ligado ao editor-de-video (ferramenta: HyperFrames).
+- 2026-11-16: agente Tomás (Guardião de Tokens) e o plano do OmniRoute foram criados e REMOVIDOS no mesmo dia a pedido do CEO.
+- 2026-11-16: podcast E017 minerado (3 cortes empresa+Deus, tela cheia); montagem no Edits aguardando conversa nova com o app aberto.
+- 2026-11-16: vídeo do carro (IMG_3097, "Deus dentro da empresa") editado no padrão e aguardando OK; etiqueta HLG corrigida no MP4.
+- 2026-11-15: skills de efeitos sonoros (Real SFX + Earshot) instaladas e auditadas; palestras seguem sem efeitos.
+- 2026-11-15: kit subiu ao GitHub em 2 repositórios privados (kit compartilhável + camada do dono com EDIT IA PRO); instalador único testado a partir do GitHub.
+- 2026-11-15: kit da Agência + cérebro para outra pessoa (GitHub privado) em montagem; sem chaves, sem dados do cliente.
+- 2026-11-15: 4 vídeos do Eduardo com caixinha de pergunta do Instagram + 1ª arte de telão (Culto da Família) entregues.
+- 2026-11-15: padrão de artes de TELÃO guardado (central 1000x600 + 2 laterais 512x768 que se completam, 20 referências).
+- 2026-11-15: web-designer passa a ser designer gráfico/Photoshop para artes de evento, com 16 referências do CEO.
+- 2026-11-15: 16:00 do Eduardo programadas até 26/11; 27/11–01/12 ficam para 16/11 21:30 (tarefa agendada) por causa do limite de 45 programados.
+- 2026-11-15: 18:00 do Eduardo agendado até 01/12 (textos longos com margem maior); 16:00 minerado, em montagem.
+- 2026-11-15: pacote do vídeo do carro agora inclui o texto inteiro para teleprompter (Tema A e B).
+- 2026-11-15: 06:00 do Eduardo agendado de 16/11 a 01/12 com as 16 frases campeãs no layout do vídeo base.
+- 2026-11-15: 06:00 do Eduardo voltou ao layout exato do vídeo base do CEO; semana 16–22 com as frases campeãs do perfil.
+- 2026-11-14: 7 reacts do Claude agendados no @marcusvazb (12:00, 15–21/11) — perfil agora com 2 posts/dia.
+- 2026-11-14: 7 reacts do Claude (12:00, 15–21/11) montados e legendados; aguardam OK do CEO para agendar.
+- 2026-11-14: @marcusvazb ganha 2º horário — reacts sobre o Claude às 12:00 (15–21/11), mineração em andamento.
+- 2026-11-14: 7 reacts tech/IA agendados no @marcusvazb (09:00, 15–21/11).
+- 2026-11-14: o CEO (@marcusvazb) virou cliente — reacts diários de tecnologia/IA às 09:00 (15–21/11) em produção.
+- 2026-11-14: diagnóstico do Instagram pessoal do CEO entregue (posicionamento proposto: crescimento de empresários no Instagram com agência de IA + bastidores).
+- 2026-11-14: novo pedido — reposicionar o Instagram pessoal do CEO (análise aguarda acesso ao perfil).
+- 2026-11-14: corte 1 do PodCafé aprovado pelo CEO para postar; travou na extensão do Chrome desconectada (pendente).
+- 2026-11-14: 1º corte no Edits com tela dividida de reação entregue (aguarda aprovação do estilo).
+- 2026-11-14: estilo "tela dividida de reação" nos cortes de podcast (referência do CEO que performou bem).
+- 2026-11-14: teste do Edits iniciado (corte 1 do PodCafé).
+- 2026-11-14: cortes de podcast passam a ser editados no Edits (MCP metapilot-native), regra do CEO.
+- 2026-11-14: PodCafé — 5 cortes 12:00 prontos para aprovar (banco de 15).
+- 2026-11-14: cortes do PodCafé do Eduardo delegados ao editor-viral-podcast (padrão 12:00; banco + 5 prontos para aprovar).
+- 2026-11-11 — agência montada (agentes, escritório 3D, fichas, conhecimento); grade diária do Eduardo definida; 14 frases agendadas (11–17/11) e 9 telas divididas agendadas às 16:00 (11–19/11); padrão do vídeo do carro definido; ferramenta `ferramentas/carro-0830.py` para editar rápido; segundo cérebro criado.
+- 2026-11-11 (manhã) — carro 08:30 agendado para 12/11; segundo cérebro integrado; TV de 100" com o cérebro na Sala do Gerente.
+- 2026-11-11 — contratado o agente social-media (15 agentes).
+- 2026-11-11 — primeiro dia do social-media; carro de 12/11 saiu da agenda (aguardando decisão do CEO).
+- 2026-11-11 — 5 cortes de podcast prontos para as 12:00 (12–16/11) + banco de 15 cortes.
+- 2026-11-11 — pesquisador retirado; entrou o editor-viral-podcast ([[Pesquisador substituido pelo editor viral de podcasts]]).
+- 2026-11-11 — testador retirado; entrou o especialista-frases (06:00). Assinatura @schroedereduardo apagada em todas as frases.
+- 2026-11-11 — escritório 3D redesenhado (salas individuais, passeio dos agentes, modo Assumir o Gerente).
+- 2026-11-11 (noite) — escritório 3D virou prédio de andares com escada e cobertura do gerente; regra "trabalhando = sentado"; roupas casuais reais e andar humano com subagente (referências do CEO em `escritorio/referencias-personagens/`).
+- 2026-11-11 (noite) — escritório voltou às salas; personagens com roupa de verdade entraram; CEO pediu estilo cartoon 3D (imagem do moletom cinza) com versão feminina e variedade — subagente refazendo `personagem.js`.
+- 2026-11-11 (noite) — bonecos cartoon procedurais no escritório; para o visual Pixar exato, CEO decide entre gerar modelos 3D por IA (pago) ou refinar os atuais.
+- 2026-11-11 (noite) — pesquisa: personagens iguais às fotos exigem geração 3D por IA (Meshy recomendado) + rig/animações; aguardando o CEO criar conta grátis para testar 3 bonecos.
+- 2026-11-12 — 18:00 muda para texto longo que faz pensar ([[Texto longo nas 1800]]); mineração em andamento, CEO aprova antes do vídeo.
+- 2026-11-12 — social-media respondendo comentários como o Eduardo (lote aprovado pelo CEO antes de publicar).
+- 2026-11-12 — primeiro lote de respostas a comentários aprovado pelo CEO e em publicação.
+- 2026-11-12 — 36 respostas publicadas (6 com @ antes da correção); 12 textos longos aguardam aprovação; GLB do CEO testado (sem rig).
+- 2026-11-12 — CEO escolheu gerar os personagens 3D com esqueleto (Meshy); aguardando login do CEO.
+- 2026-11-12 — boneco masculino 3D com esqueleto gerado no Meshy; download depende de plano pago (decisão do CEO).
+- 2026-11-12 — vídeos de referência de movimento do boneco 3D recebidos; falta o GLB com rig (plano pago).
+- 2026-11-12 — CEO optou por não assinar o Meshy por ora; vídeos de referência de movimento salvos.
+- 2026-11-12 — caminhada dos bonecos do escritório ajustada pelos vídeos de referência.
+- 2026-11-12 — 12 textos longos das 18:00 reapresentados ao CEO; aguardando aprovação.
+- 2026-11-12 — 4 vídeos de texto longo das 18:00 gerados e avisados ao CEO (aguardando aprovação).
+- 2026-11-12 — CEO aprovou os 4 vídeos de texto longo; falta OK das datas para agendar.
+- 2026-11-12 — 4 textos longos das 18:00 agendados (12, 13, 15, 16/11); 17/11 18:00 livre.
+- 2026-11-12 — compilado de inteligência de edição (texto) gerado para o CEO compartilhar.
+- 2026-11-12 — mineração das frases das 06:00 (lote 18–24/11) iniciada pelo especialista-frases.
+- 2026-11-12 — mineração das 06:00: 14 frases entregues ao CEO (parcial, sem validação completa hoje).
+- 2026-11-12 — CEO liberou leitura de métricas da página; mineração 06:00 segue com links/perfis do CEO ou frases autorais.
+- 2026-11-12 — 14 frases autorais novas (lote B) para as 06:00 criadas; CEO escolhe 7 para 18–24/11.
+- 2026-11-12 — 7 vídeos das 06:00 (lote 18–24/11) gerados, aguardando aprovação e datas.
+- 2026-11-12 — 7 frases novas das 06:00 agendadas (13–19/11) após o CEO apagar as antigas.
+- 2026-11-12 — prévia do boneco masculino 3D enviada; personagens novos aguardam assinatura do Meshy (CEO).
+- 2026-11-12 — branco nas mãos do boneco ao andar: correção aguarda login no Meshy ou download do GLB.
+- 2026-11-12 — alternativa grátis ao Meshy: TRELLIS (Hugging Face) gerou o 3D do boneco; aguarda OK de download.
+- 2026-11-12 — boneco masculino 3D grátis (TRELLIS + esqueleto por código) pronto em página de teste; integração ao escritório aguarda OK.
+- 2026-11-12 — boneco 3D grátis (TRELLIS + rig por código) integrado ao escritório (especialista-frases); demais personagens pendentes.
+- 2026-11-12 — cota diária do TRELLIS esgotou; demais personagens 3D ficam para a cota voltar ou login HF do CEO.
+- 2026-11-12 — 18:00 completadas até 19/11 (textos 03, 04, 07 com fundos novos).
+- 2026-11-12 — tela dividida extra para hoje 16:00 em produção (editor-de-video).
+- 2026-11-12 — tela dividida 16h-10 pronta, aguardando OK e decisão sobre o 16:00 já agendado.
+- 2026-11-12 — 16h-10 agendado para hoje 16:00 no lugar do 16h-2; social-media rascunhando respostas de 11–12/11.
+- 2026-11-12 — lote 2 de respostas a comentários rascunhado, aguardando aprovação do CEO.
+- 2026-11-12 — respostas a comentários saíram como comentários soltos; 11 apagados no post das 06h; descoberto que só aninha em modal pela grade do perfil; refazer aguarda OK do CEO. Pendente também: plano dos monitores por agente no escritório 3D.
+- 2026-11-12 — respostas a comentários refeitas dentro do comentário (25) + lote 2 publicado (3 respostas, 10 curtidas); método: modal pela grade do perfil, clicar em Responder, apagar @, Postar.
+- 2026-11-12 — referência de explainer 3D "máquina" analisada; protótipo aguarda OK e tema do CEO.
+- 2026-11-12 — plano "Máquina das 4:00" (agência trabalhando de madrugada e entregando no celular) apresentado ao CEO.
+- 2026-11-12 — Fase 1 da Máquina das 4:00 iniciada: comando /maquina-4h + config.json criados; protótipo 3D de 15 s em produção (editor-de-video).
+- 2026-11-12 — protótipo 3D da Máquina das 4:00 pronto; correção de brilho em andamento.
+- 2026-11-12 — Máquina das 4:00: foco no processo (não no estilo 3D); perfil Eduardo; 1ª rodada de busca iniciada.
+- 2026-11-12 — scripts de voz ElevenLabs e envio WhatsApp criados; aguardam o CEO configurar as chaves.
+- 2026-11-12 — scripts de voz ElevenLabs e envio ao WhatsApp criados (chaves a configurar pelo CEO).
+- 2026-11-12: Máquina das 4h — chave ElevenLabs configurada (restrita; precisa permissão Text to Speech); etapas 3–8 da 1ª rodada em andamento.
+- 2026-11-12: chave ElevenLabs ainda sem voices_read; aguardando CEO decidir teste de geração.
+- 2026-11-12: chave ElevenLabs liberada (Voices Read + TTS); voz clonada do Eduardo acessível pela API.
+- 2026-11-12: CEO reforça foco no agente autônomo das 4h; agendamento diário aguardando permissão/decisão do CEO.
+- 2026-11-12: plano dos monitores por agente apresentado (níveis 1 e 2); aguardando escolha do CEO.
+- 2026-11-12: Máquina 4h rodada 1 pronta (vídeo sem voz); monitores: proposta de Chrome invisível com cópia de perfil aguardando OK.
+- 2026-11-12: monitores — OK do CEO; aguardando qual perfil do Chrome (Default/6/10) copiar.
+- 2026-11-12: monitores — Chrome invisível com cópia do perfil Marcus funcionando (Instagram logado); faltam frames no monitor e o agente usar esse Chrome.
+- 2026-11-12: novo projeto [[CasaCerta]] iniciado (ficha + contador e desenvolvedor).
+- 2026-11-12: CasaCerta — piloto no [condomínio do CEO], sogra opera no início.
+- 2026-11-12: CasaCerta — plano MVP + protótipo prontos; decisões pendentes.
+- 2026-11-12: CasaCerta — modelo de preço/margem pronto; preço calculado acima do mercado.
+- 2026-11-12: agente Oráculo criado (MiroFish baixado, não instalado). Ver [[MiroFish e agente Oraculo]].
+- 2026-11-12: Oráculo iniciou análise da [[CasaCerta]] (pré-mortem, sem simulação).
+- 2026-11-12: MiroFish — chaves configuradas e instalação em andamento.
+- 2026-11-12: MiroFish instalado; aprendizado sobre ._* no HD externo.
+- 2026-11-12: MiroFish ligado e semente da CasaCerta pronta; aguardando teto de gasto do CEO.
+- 2026-11-12: nova tarefa do editor — vídeos com gráficos explicativos. Ver [[Video com graficos explicativos]].
+- 2026-11-12: texto de notícia Cheirin Bão pronto para o 1º vídeo com gráficos; aguardando escolha da voz.
+- 2026-11-12: carrossel 'expansão Cheirin Bão' (Eduardo) iniciado pelo web-designer; aguarda fotos da máquina.
+- 2026-11-12: carrossel Cheirin Bão — template + prévias prontos; aguarda fotos e cores.
+- 2026-11-12: carrossel Cheirin Bão — fotos recebidas, designer refazendo mais fiel à referência.
+- 2026-11-12: carrossel Cheirin Bão v2 com fotos reais; aguardando escolha de tema.
+- 2026-11-12: carrossel Cheirin Bão final pronto (vermelho); aguardando OK de postagem.
+- 2026-11-12: carrossel Cheirin Bão — capa reorganizada e sem assinatura; preferência 'sem assinatura do perfil' registrada.
+- 2026-11-12: carrossel Cheirin Bão — agendamento para 13/11 10:00 em andamento (OK do CEO).
+- 2026-11-12: carrossel Cheirin Bão agendado 13/11 10:00; 08:30 e 12:00 de 13/11 sem agendamento.
+- 2026-11-12: agente editor-de-palestras criado; análise das referências em andamento.
+- 2026-11-12: plano do fluxo celular → editor de palestras apresentado; aguardando OK.
+- 2026-11-12: análise de referências de palestra pronta; aguardando decisões do CEO (headline, trilha, vigia iCloud).
+- 2026-11-12: regra gancho→contexto→impacto gravada no editor-de-palestras.
+- 2026-11-12: headline do editor-de-palestras definida (embaixo, caixa branca).
+- 2026-11-12: 1ª palestra real em edição pelo editor-de-palestras.
+- 2026-11-12: referência do escritório 3D analisada; plano em 3 fases aguardando OK.
+- 2026-11-12: Fase 1 do escritório 3D (planta de 1 andar + luz noturna) em andamento.
+- 2026-11-12: 1º corte de palestra entregue; aguardando aprovação do CEO.
+- 2026-11-12: escritório 3D Fase 1 entregue (1 andar, luz noturna); aguardando OK para Fase 2.
+- 2026-11-12: corte de palestra v2 em andamento (legenda/inserções profissionais).
+- 2026-11-12: corte de palestra v2 entregue; aguardando aprovação/ajuste dos destaques.
+- 2026-11-12: v2 de palestra aprovado como padrão; escritório 3D Fase 1 refeita (portas automáticas, mais detalhes).
+- 2026-11-12: entrada do material do editor de palestras = AirDrop; pipeline rápido em andamento.
+- 2026-11-12: barra de progresso circular nos agentes em desenvolvimento.
+- 2026-11-12: anel de progresso nos agentes entregue; bug da tela preta do gerente em correção.
+- 2026-11-13: vídeo explicativo Cheirin Bão nos EUA entregue; ferramenta rápida de palestras entregue (1:24–2:58).
+- 2026-11-13: lip-sync v2 entregue; v3 (rosto maior/menor) em andamento; alinhamento ElevenLabs aguardando permissão do CEO.
+- 2026-11-13: v3 do Reel Cheirin Bão nos EUA (rosto que alterna de tamanho) entregue.
+- 2026-11-13: alinhamento por letra do ElevenLabs obtido; v4 com lip-sync por visemas em andamento.
+- 2026-11-13: v4 do Reel (lip-sync por visemas com ElevenLabs) entregue; ver [[Lip-sync realista por visemas com alinhamento do ElevenLabs]].
+- 2026-11-13: versão sem rosto e v5 (rosto humano com quadros reais + Viterbi) entregues; opção paga do ElevenLabs (Aurora) levantada, aguardando decisão.
+- 2026-11-13: tentei usar o rosto do histórico do ElevenLabs com o áudio do Reel (lip sync): custo ~29 mil créditos por geração e plano sem créditos de vídeo — nada gerado; decisão do CEO pendente.
+- 2026-11-13: CEO escolheu a v5 do Reel Cheirin Bão nos EUA; aguardando data/hora de agendamento.
+- 2026-11-13: ElevenLabs Lip sync explorado (custo por segundo; saldo ~26,3 mil créditos; HeyGen Avatar 4 ≈ 22 mil p/ 36 s); aguardando OK do CEO para gastar.
+- 2026-11-13: gerado no ElevenLabs (HeyGen Avatar 4, 22.420 créditos) o vídeo do rosto do Eduardo falando com o áudio do Reel; falta o CEO baixar o arquivo para eu montar o novo Reel.
+- 2026-11-13: vídeo do rosto (HeyGen) baixado; v6 do Reel em montagem.
+- 2026-11-13: v6 do Reel Cheirin Bão nos EUA (rosto IA do ElevenLabs) entregue; aguardando aprovação/agendamento.
+- 2026-11-13: novo agente especialista-ganchos criado (biblioteca de ganchos); 1ª mineração em andamento; versão sem rosto com voz Wilton em andamento.
+- 2026-11-13: versão sem rosto com voz Wilton entregue.
+- 2026-11-13: biblioteca de ganchos com 42 validados (12 nichos); aguardando decisões do CEO para a 2ª rodada.
+- 2026-11-13: fluxo 'postar rápido' implantado; aguardando o 1º vídeo do CEO.
+- 2026-11-13: Remote Control ligado e envio de arquivos ao iPhone testado; ver [[Remote Control e envio de arquivos ao celular]].
+- 2026-11-13: envio de vídeo ao iPhone confirmado pelo CEO; etapa incluída no fluxo postar rápido.
+- 2026-11-13: rotina diária de gancho+tema do carro em montagem.
+- 2026-11-13: rotina diária de gancho+tema do carro entregue; aguardando decisão sobre envio automático.
+- 2026-11-13: pacote do carro entregue na véspera (tarefa agendada 17:09) e radar de assuntos em alta em criação.
+- 2026-11-13: radar de assuntos em alta criado; pacote de 14/11 enviado ao celular do CEO.
+- 2026-11-13: WhatsApp para enviar gancho/tema avaliado (WhatsApp Web deslogado; opções A/B/C apresentadas); aguardando o CEO conectar o QR ou escolher.
+- 2026-11-13: WhatsApp desktop: Computer use desligado; aguardando o CEO ligar ou escolher o envio pelo Claude do iPhone.
+- 2026-11-13: atalho para abrir o WhatsApp do Mac com o texto do pacote pronto (sem sessão nova); envio automático segue pelo Claude do iPhone.
+- 2026-11-13: pacote do carro vai ao WhatsApp do CEO (rascunho organizado, contato Você); aguardando número para abrir direto.
+- 2026-11-13: mensagem do pacote do carro reformatada e aberta no WhatsApp do Mac; aguardando o número do CEO (opcional) para abrir direto no chat Você.
+- 2026-11-13: número do CEO guardado localmente; envio automático do WhatsApp aguardando permissão de Acessibilidade.
+- 2026-11-13: envio diário às 17:30 pelo WhatsApp (automático) programado; pacote de 14/11 enviado.
+- 2026-11-13: envio automático no WhatsApp às 17:30 programado e documentado; ver [[Envio automatico no WhatsApp do Mac]].
+- 2026-11-13: primeira palestra no fluxo postar rápido editada em ~4 min; publicação em andamento pelo social-media.
+- 2026-11-13: 2ª palestra enviada ao editor (palestra-3) em paralelo à publicação da 1ª.
+- 2026-11-13: palestra-3 pronta (2min22s); publicação em fila atrás da 1ª (um agente por vez no Instagram).
+- 2026-11-13: 1º Reel do postar rápido no ar (13:05); palestra-3 em publicação.
+- 2026-11-13: qualidade — versão leve não vai mais ao Instagram; vídeo 2 em reenvio em alta qualidade; troca do Reel 1 aguarda OK.
+- 2026-11-13: cortes de palestra refeitos (só legenda, mais contexto); republicação em alta qualidade pendente.
+- 2026-11-13: palestra-2b pronta; 3b em andamento; republicação pendente.
+- 2026-11-13: 2b em republicação (apagar antigo); 3b aguarda decisão do CEO (claim sem fonte).
+- 2026-11-13: grafia Cheirin Bão corrigida no editor; 2b em republicação.
+- 2026-11-13: palestra-4 (milagre) em edição no estilo só legenda.
+- 2026-11-13: palestra-4 (milagre) pronta, aguarda OK por conter relato de cura/saúde.
+- 2026-11-13: Reel palestra-2b no ar (antigo excluído); palestra franquia em 4K em edição, não postar até o CEO validar.
+- 2026-11-13: palestra franquia 4K pronta (47 s), aguarda validação do CEO; flag --res 4k.
+- 2026-11-13: regra de montagem narrativa fora de ordem; franquia 4K remontada em andamento.
+- 2026-11-13: Fase 2 do escritório 3D (bonecos iguais ao vídeo, variações) iniciada.
+- 2026-11-13: franquia 4K remontada (34,6 s); decisão sobre trechos sem fonte pendente.
+- 2026-11-13: regra refinada de montagem; pesquisa de método de edição que convence em andamento.
+- 2026-11-13: método de edição narrativa pesquisado e aplicado; franquia 3e em edição.
+- 2026-11-13: bonecos low-poly (Fase 2) entregues; aguarda feedback do CEO.
+- 2026-11-13: franquia 3e pronta (88,6 s 4K), aguarda validação/decisões do CEO; nada postado.
+- 2026-11-13: personagens Pixar (4 folhas do CEO) via TRELLIS em andamento.
+- 2026-11-13: Pixar 1/4 (Noah) pronto; 3 bloqueados pela cota do TRELLIS.
+- 2026-11-13: continuação dos personagens Pixar (3 restantes por outros geradores grátis).
+- 2026-11-13: nomes dos agentes + tarefa ao lado do anel em desenvolvimento; Pixar restante a retomar.
+- 2026-11-13: nomes e tarefa ao lado do anel entregues; Pixar restante em andamento.
+- 2026-11-13: Método 5-3 incorporado à Agência (conhecimento + CLAUDE.md + agentes).
+- 2026-11-14: moldes de gancho falado do CEO incorporados (especialista-ganchos e demais).
+- 2026-11-14: grade de conteúdo em escada incorporada (base do especialista-instagram).
+- 2026-11-14: 3 tipos de conteúdo + double down incorporados.
+- 2026-11-14: método 'perfil que converte' incorporado (social-media).
+- 2026-11-14: conceito de social media baseada em dados incorporado.
+- 2026-11-14: personagens Pixar parciais (3 de 4); aguarda decisão do CEO sobre o caminho de qualidade.
+- 2026-11-14: tráfego local (reconhecimento no bairro) incorporado ao gestor-de-trafego.
+- 2026-11-14: públicos de compra online incorporados ao gestor-de-trafego.
+- 2026-11-14: diagnóstico de métricas de tráfego incorporado.
+- 2026-11-14: criativos locais (Você sabia / Procura-se) incorporados ao gestor-de-trafego.
+- 2026-11-14: técnica de objeção de preço (Eu também) incorporada ao vendedor.
+- 2026-11-14: 5 maiores objeções de vendas incorporadas ao vendedor.
+- 2026-11-14: linguagem de vendas específica incorporada.
+- 2026-11-14: números quebrados na negociação incorporados (vendedor/contador).
+- 2026-11-14: opções de Agência online e escritório em TV apresentadas; aguarda OK do CEO.
+- 2026-11-14: Tailscale escolhido; instalação aguarda OK do CEO.
+- 2026-11-14: escritório 3D acessível via Tailscale (100.77.211.69:5173); rotinas automáticas aguardam OK.
+- 2026-11-14: análise de motion em código (HUD verde) salva e ligada ao editor-de-video; [[Motion em codigo estilo HUD verde]]
+- 2026-11-14: CEO aprovou Skill de Motion; paleta conforme o tema do vídeo; teste 15 s Eduardo em andamento
+- 2026-11-14: Skill motion-agencia pronta + teste motion 15 s (fé) do Eduardo aguardando aprovação
+- 2026-11-14: diagnóstico motion v2; MCP do Edits (metapilot-native) instalado para os editores
+- 2026-11-14: opções de modelos 3D para os bonecos apresentadas (recomendação Meshy pago, aguardando OK)
+- 2026-11-14: proposta de 8 imagens de estilos 3D dos bonecos (aguardando OK de gasto)
+- 2026-11-14: imagem de estilo Pixar dos agentes gerada (escritorio/comparacao/estilos-3d/); outros 7 estilos pendentes de cota
+- 2026-11-14: estilo Pixar escolhido; botão Fazer pedido na página do escritório (aguarda login do CLI)
+- 2026-11-14: teste do botão Fazer pedido OK (gerente delegou ao analista pela página)
+- 2026-11-14: teste 2 do botão Fazer pedido OK (analista confirmou; resposta salva em escritorio/pedidos/)
+- 2026-11-14: botão Fazer pedido funcionando ponta a ponta (resposta em escritorio/pedidos/*-RESPOSTA.md + aviso no Mac)
+- 2026-11-14: card Pedidos e entregas no escritório (conclusão + arquivos do agente visíveis)
+- 2026-11-14: pedido pela página: frases de alto impacto (06:00); sem Chrome logado a mineração nova não rodou; 7 cartões do banco aguardando decisão do CEO.
+- 2026-11-16: agente especialista-youtube (Caio) + Estúdio de YouTube no escritório 3D (no lugar do Arquivo); prompt e arquitetura salvos, nada conectado ainda
+- 2026-11-16: canal do YouTube definido (Histórias que Ninguém Conta, perfil Chrome Marcus • Trabalho); extensão ainda não instalada nesse perfil
+- 2026-11-16: perfil do canal YouTube = Chrome Profile 10 (Trabalho); aguardando CEO instalar a extensão nele
+- 2026-11-16: extensão instalada no Profile 10 mas ainda não conecta (falta login/janela aberta)
+- 2026-11-16: YouTube: agente só pesquisa/produz (Chrome Default, leitura); CEO sobe e agenda no canal
+- 2026-11-16: Fase 1 do YouTube (nichos + 1ª mineração) rodando em segundo plano
+- 2026-11-16: vídeo 'o que é franqueadora' com gráficos explicativos em edição (editor-de-video, segundo plano)
+- 2026-11-16: YouTube Fase 1 entregue (97 candidatos, 7 oportunidades, piloto do farol); aguardando 5 decisões do CEO
+- 2026-11-16: YouTube: método = recontar em PT-BR histórias mineradas em inglês (piloto do farol cancelado); EP-0001 em preparação
+- 2026-11-16: YouTube EP-0001 (Tromelin) roteiro pronto + EP-0002 (Codex Gigas) ficha; aguardando OK do CEO
+- 2026-11-16: YouTube: CEO aprovou EP-0001 (Tromelin) e EP-0002 (Codex Gigas); checagens, roteiro 2 e cotação em andamento
+- 2026-11-16: YouTube: checagens ok (EP-0001 risco baixo, concorrência alta; EP-0002 roteiro pronto); cotação ~US$10–12 p/ 2 vídeos; aguardando CEO: voz, plano e gerador de imagens
+- 2026-11-16: YouTube: voz definida (masculina grave); 3 candidatas sendo listadas
+- 2026-11-16: YouTube: 3 vozes candidatas (Nelton recomendada); aguardando escolha e plano ElevenLabs
+- 2026-11-16: YouTube: CEO escolheu a voz Lax Whisper; aguardando plano/licença da conta ElevenLabs
+- 2026-11-16: YouTube: conta ElevenLabs paga; acesso à chave bloqueado pela segurança; aguardando CEO escolher caminho do teste de voz
+- 2026-11-16: ferramenta ferramentas/youtube/elevenlabs.py criada; permissão para usar a chave depende do CEO (/update-config)
+- 2026-11-16: YouTube: regra de emoção na narração; roteiros sendo anotados
+- 2026-11-16: teste de voz Lax Whisper feito pelo navegador (plano Creator); vídeo 'o que é franqueadora' pronto (105 s) aguardando conferência do CEO
+- 2026-11-16: YouTube: voz aprovada (Lax Whisper/v4); créditos ElevenLabs insuficientes até 3/12 (restam ~2.560); aguardando CEO escolher: esperar, comprar créditos ou avançar imagens
+- 2026-11-16: YouTube: roteiros anotados com emoção; teste de voz Gemini (AI Studio) gerado, aguardando CEO comparar com Lax Whisper
+- 2026-11-16: voz do canal YouTube = Gemini TTS (AI Studio); Caio narrando EP-0001; vídeo 'franqueadora' reprovado (sem gancho), v2 em outro modelo
+- 2026-11-16: YouTube: narração do EP-0001 pronta (Gemini, 13:33), enviada ao CEO para ouvir
+- 2026-11-16: YouTube: EP-0001 narração aprovada; imagens em geração (AI Studio)
+- 2026-11-16: 'o que é franqueadora' v2 com gancho (70 s) pronta, aguardando aprovação do CEO
+- 2026-11-16: YouTube EP-0001: 41 imagens válidas conferidas, Caio gerando o restante (cenas 19+) e thumbnails
+- 2026-11-16: YouTube EP-0001: 41/58 imagens geradas (cota do AI Studio acabou); aguardando CEO: HeyGen (~US$2) ou esperar cota
+- 2026-11-16: YouTube EP-0001: imagens restantes sendo geradas pelo app do Gemini
+- 2026-11-16: YouTube: recebedor local de imagens (sem downloads do Chrome) criado e em uso pelo Caio
+- 2026-11-16: YouTube: 22a recuperada; cobrado Caio a salvar imagens pelo recebedor sem downloads do CEO
+- 2026-11-16: YouTube EP-0001: 58 imagens + 3 thumbnails prontas (Gemini web); falta escolher thumbnail e montar o vídeo
+- 2026-11-16: YouTube EP-0001: thumbnail B escolhida; montagem em andamento. Telão azul 'Noite de Sabedoria' em criação
+- 2026-11-16: telão azul 'Noite de Sabedoria' entregue (aguardando OK); montagem do EP-0001 em andamento
+- 2026-11-16: telão 'Noite de Sabedoria' v2 no estilo Sunday Service (ref 21) em criação
+- 2026-11-16: telão 'Noite de Sabedoria' v2 (estilo Sunday Service) entregue, aguardando OK/dados de data-hora
+- 2026-11-16: telão 'Noite de Sabedoria' v3 em criação (v2 reprovada); montagem do EP-0001 retomada após reinício da sessão
+- 2026-11-16: telão 'Noite de Sabedoria' v3 entregue (letras Impact itálico 3D); aguardando OK do CEO
+- 2026-11-16: telão 'Noite de Sabedoria' v3 reprovada; v4 com imagens do Gemini em criação
+- 2026-11-16: telão 'Noite de Sabedoria' v4 (Gemini + tipografia) entregue com 3 direções; aguardando escolha do CEO
+- 2026-11-16: telão 'Noite de Sabedoria' v5 (fundo de igreja realista) entregue; aguardando escolha do CEO
+- 2026-11-16: YouTube EP-0001 Tromelin montado (13:34), aguardando aprovação do CEO; telão v5 nave em ajuste final
+- 2026-11-16: telão 'Noite de Sabedoria' aprovado (v5 nave); Tromelin aguarda aprovação do CEO
+- 2026-11-16: YouTube EP-0001 aprovado pelo CEO; pacote de publicação em preparo (CEO sobe e agenda)
+- 2026-11-16: YouTube EP-0001: pacote de publicação pronto; aguardando CEO aprovar título/data e subir como privado
+- 2026-11-16: YouTube EP-0001: descrição e tags otimizadas para busca entregues (06-…md)
+- 2026-11-16: YouTube: regra do cardápio de mineração (CEO escolhe o próximo vídeo); 1º cardápio enviado
+- 2026-11-16: YouTube EP-0003 (policiais paranormais, tema 2 do cardápio) iniciado em modo automático
+- 2026-11-16: YouTube EP-0003 (tema 2) bloqueado no portão de origem; recomendado trocar para Codex Gigas
+- 2026-11-16: YouTube: vigia que aperta Salvar no Chrome criado (downloads automáticos); Codex Gigas (EP-0002) em andamento (narração pronta, imagens a seguir)
+- 2026-11-16: YouTube EP-0002: Gemini no limite até 22:25; alternativas de imagem grátis avaliadas (Pollinations descartado)
+- 2026-11-16: YouTube EP-0002: Caio caiu por rede e foi retomado; 17 imagens + 3 thumbnails no disco
+- 2026-11-17: YouTube EP-0002 Codex Gigas: roteiro, narração (12:00) e 16/55 imagens + 3 thumbs prontos; Caio retomado para as 39 imagens restantes
+- 2026-11-17: YouTube EP-0002: extensão do Chrome caiu de madrugada; keep-awake ativado; Caio retomado para as 39 imagens restantes
+- 2026-11-17: YouTube EP-0002: Mac dormiu e derrubou a extensão; caffeinate 6 h ativo; Caio retomado para as 39 imagens
+- 2026-11-17: YouTube EP-0002: imagens paradas porque a tampa do Mac está fechada; aguardando CEO abrir a tampa para retomar o Caio
+- 2026-11-17: YouTube EP-0002: tampa aberta, Caio retomado para gerar as imagens restantes
+- 2026-11-17: escritório 3D reaberto (servidor religado)
+- 2026-11-17: YouTube EP-0002 Codex Gigas: 55 imagens + 3 thumbs prontas; Nunu montando o vídeo
+- 2026-11-17: agente social-selling (Matheus) + sala de Prospecção no escritório 3D criados; piloto de 5 leads em andamento (sem enviar nada)
+- 2026-11-17: social selling: prospecção fora da base de seguidores do Eduardo
+- 2026-11-17: YouTube EP-0002 Codex Gigas montado (11:57); pacote de publicação em preparo; EP-0001 e EP-0002 aguardam CEO subir/agendar
+- 2026-11-17: YouTube EP-0002: pacote de publicação pronto; CEO decide título/thumbnail/data e sobe
+- 2026-11-17: piloto do social selling entregue (5 leads fora da base do Eduardo, sem envio); aguardando CEO aprovar o tom e dados do evento
+- 2026-11-17: social selling em modo autônomo (ciclo 1) iniciado no Instagram do Eduardo
+- 2026-11-17: social selling ciclo 1 pausado por erro do Instagram ao abrir direct; 1 retentativa autorizada após 60 min
+- 2026-11-17: social selling: café fora do alvo por enquanto
+- 2026-11-17: vídeo '5 empresas' (Zoom 4K 73 min) em edição (tela dividida, resultados, gancho) pelo Nunu
+- 2026-11-17: vídeo '5 empresas' (tela dividida, 42% de lucro real) pronto para o CEO aprovar
+- 2026-11-17: palestra 'conceito de venda' (YouTube, 8:17) em edição pelo editor-de-palestras
+- 2026-11-17: social selling enviou a 1ª DM real ([lead]); agente pausado (PARAR) aguardando CEO escolher modo autônomo ou aprovação
+- 2026-11-17: social selling enviou 2 DMs reais ([lead] 11:18, [lead] 11:23); agente parado por TaskStop; aguardando CEO escolher modo
+- 2026-11-17: 2 cortes da palestra 'conceito de venda' (87 s e 72 s) prontos para o CEO aprovar
+- 2026-11-17: social selling ciclo 2 iniciado (envio autônomo liberado pelo CEO); legendas finais A/B dos 3 vídeos de hoje prontas
+- 2026-11-17: social selling ciclo 2: 1 DM entregue ([lead]), 1 não entregue ([lead]), 1 no [lead] (bot); ciclo 3 buscando leads pela web
+- 2026-11-17: social selling ciclo 3 concluído (leads [lead], [lead], [lead]; [lead] bot); ciclo 4 em andamento
+- 2026-11-17: gestor-de-midia 'Lucão' criado (QA das entregas dos editores) + opção de corpulência nos bonecos; 1ª conferência rodando
+
+- 2026-11-17: Lucão (gestor de mídia) fez 1ª conferência; social selling passa a operar em lotes (20→25→…→100, pausa 10 min), risco da conta do Eduardo aceito com subida gradual.
+- 2026-11-17 (tarde): pacote de título/tags/descrição dos EP-0001 e EP-0002 entregue ao CEO para agendar no Studio.
+- 2026-11-17 (tarde): corte de podcast Interioriza (tela dividida + ganchos) em produção pelo editor-viral-podcast; Edits reaberto.
+- 2026-11-17 (tarde): social selling lote 1 parado em 5/20 (3º erro do Instagram); recomendação de pausar envios até amanhã.
+- 2026-11-17 (tarde): CEO manda editar no Premiere (mogrt + painel Legendas, Helvetica Neue); corte Interioriza com plano pronto aguardando liberação.
+- 2026-11-17 (tarde): corte Interioriza sendo montado no Premiere pelo editor-viral-podcast.
+- 2026-11-17 (tarde): Premiere em segundo plano inviável; corte Interioriza segue pré-montado + finalizado no Premiere.
+- 2026-11-17 (tarde): corte Interioriza finalizado sem Premiere (4x user interrupt), por decisão do CEO.
+- 2026-11-17 (tarde): CEO reclamou da demora no corte Interioriza; render final em andamento.
+- 2026-11-17 (tarde): corte Interioriza (podcast tela dividida) entregue para aprovação do CEO.
+- 2026-11-17 (tarde): legenda do corte Interioriza escrita; explicado como usar o Claude Fable 5.2.
+- 2026-11-17 (noite): pedido de reacts de edição de vídeo (celular + Claude) do @marcusvazb com nova reação; mineração em andamento, agendamento aguarda data/hora.
+- 2026-11-17 (noite): 5 reacts de edição de vídeo do @marcusvazb prontos para aprovação; agendamento aguarda data/hora e conferência da conta.
+- 2026-11-17 (noite): reacts de edição remontados com a fala do Marcus primeiro e vídeo de cima pausado (3 com fala, 2 só reação); aguardam data/hora e conta do Instagram.
+- 2026-11-17 (noite): agendamento dos reacts de edição parado: Chrome do Mac logado em conta errada do Instagram; aguarda o CEO.
+- 2026-11-17 (noite): 5 reacts de edição agendados 22–26/11 às 09:00 no perfil do Marcus (conferido); nova mineração geral de virais pedida.
+- 2026-11-17 (noite): mineração geral (top 10) + conteúdo de Claude (top 5) em andamento num só agente; resultado aguardado.
+- 2026-11-17 (noite): mineração geral entregue (8 virais de humor; Claude 0 de 5); CEO decide se reage ou faz 2ª rodada.
+- 2026-11-17 (noite): CEO pediu reacts de Claude (12:00); 2ª rodada de mineração só de Claude por perfis em andamento.
+- 2026-11-17 (noite): mineração de Claude rodada 2 entregue (1 passa; resto sem views ou quase); CEO decide critério para as 12:00.
+- 2026-11-17 (noite): 5 reacts de Claude (12:00) montados; aguardam OK do CEO para agendar.
+- 2026-11-17 (noite): 5 reacts de Claude agendados 22–26/11 às 12:00 (conferido); 22–26/11 já tem 09:00 (edição) e 12:00 (Claude).
+- 2026-11-17 (madrugada): fluxo de edição em 8 etapas (Lucas Leite) instalado como skill e ligado aos 3 editores e ao cérebro.
+- 2026-11-18 (madrugada): /fluxo-de-edicao rodado: perfil agencia, skills /editar + 9 edit-*, scripts estado.py e preparar.py testados; falta rodar num vídeo real.
+- 2026-11-18 (madrugada): 1º vídeo real no fluxo /editar (carro 08:30 do Eduardo, Deus na empresa): iniciar concluído; preparar aguarda OK.
+- 2026-11-18 (madrugada): edit-preparar do carro IMG_3097 concluído (mesmo bruto de 16/11); cortes aguarda OK.
+- 2026-11-18 (madrugada): carro IMG_3097 no fluxo /editar: corte v01 pronto (gancho B, portão passou), aguarda aprovação do CEO.
+- 2026-11-18 (madrugada): 1º vídeo real do fluxo /editar (carro IMG_3097) entregue: final v01, portão passou, aguardando OK do CEO para postar/agendar (nada postado).
+- 2026-11-18 (madrugada): CEO pediu painel de edição ao vivo + edição rápida (referências r07qxo); análise e plano em 3 fases aguardam OK.
+- 2026-11-18 (madrugada): painel de edição ao vivo + modo rápido construídos (fases 1 e 2); teste do render final em andamento.
+- 2026-11-18 (madrugada): modo rápido validado (após corrigir bug de HDR no carro-0830.py); ~100 s de máquina até o vídeo pronto.
+- 2026-11-18 (madrugada): painel de edição ligado aos agentes reais do escritório 3D e aberto.
+- 2026-11-18 (madrugada): painel de edição ao vivo removido a pedido do CEO; modo rápido mantido.
+- 2026-11-18 (madrugada): painel removido a pedido do CEO; protótipo de tela de editor de vídeo (replay do teste real) mostrado, aguardando aprovação para ligar ao vivo.
+- 2026-11-18: social selling PAUSADO pelo CEO (PARAR + robô desativado) até ele pedir de novo.
+- 2026-11-18: 10 perfis americanos parecidos com @clailtonluiz achados e abertos em abas (relatório em entregas/marcus-pessoal).
+- 2026-11-18: perfis americanos refeitos pelo TIPO de conteúdo do @clailtonluiz (10 abas abertas); versão anterior reprovada.
+- 2026-11-18: lista dos 10 perfis americanos enviada à Brenda Fernanda no WhatsApp do CEO (a pedido dele).
+- 2026-11-18: perfis americanos <1 mi achados (5 fortes + 5 médios/fracos), 10 abas abertas e lista enviada à Brenda no WhatsApp.
+- 2026-11-18: podcast Limpezaca (54 franquias) em edição no fluxo /editar; trechos de resultado e tela dividida em andamento.
+- 2026-11-17: Podcast Limpezaca — transcrição pronta, 3 cortes de resultado propostos ao CEO (aguarda OK).
+- 2026-11-17: Podcast Limpezaca — 3 cortes com tela dividida prontos, aguardam OK do CEO; ferramenta podcast-reacao.py criada.
+- 2026-11-18: reacts do Marcus refeitos completos (v2, reação nova, fala mista) e nova mineração de 20 conteúdos Claude em andamento; reagendamento aguarda OK.
+- 2026-11-18: mineração Claude achou só 1 de 20 que passa nas 3 métricas; aguardando CEO escolher como completar.
+- 2026-11-18: CEO aprovou ampliar mineração para IA geral + janela maior; 24 reacts v2 renderizados, conferência de quadros em andamento.
+- 2026-11-18: 24 reacts v2 prontos (aguardam OK do CEO e nova mineração para agendar).
+- 2026-11-18: CEO aprovou o modelo dos reacts v2; aguardando mineração nova para montar calendário.
+- 2026-11-18: 10 reacts novos de IA montados e calendário 18–27/11 proposto (20 vagas); aguarda OK do CEO para agendar.
+- 2026-11-18: CEO aprovou calendário v2; agendamento dos 20 reacts em andamento (social-media).
+- 2026-11-18: gancho+texto do carro do Eduardo nos EUA (Deus, empresa e expansão) entregue ao CEO.
+- 2026-11-18: 20 reacts v2 agendados no @marcusvazb (18–27/11), conferidos; 14 de reserva.
+- 2026-11-18: carro do Marcus (2 brutos 4K) em preparo para edicao no padrao carro-0830, ganchos pendentes
+- 2026-11-18: carro do Marcus: ganchos criados e renders dos 2 videos em andamento
+- 2026-11-18: 2 carros do Marcus editados e enviados para aprovacao (nada agendado)
+- 2026-11-18: escritório 3D religado a pedido do CEO (localhost:5173, 21 agentes).
+- 2026-11-18: refino dos carros do Marcus (folga no fim das palavras, erros de fala)
+- 2026-11-18: re-render v2 dos carros do Marcus em andamento
+- 2026-11-18: carros do Marcus v2 entregues; reel Cheirin Bao x SULTS delegado ao editor-de-video
+- 2026-11-18: reel Cheirin Bao x SULTS do Eduardo pronto, aguardando OK do CEO
+- 2026-11-18: reel Cheirin Bao refeito so com a historia (sem SULTS), aguardando OK
+- 2026-11-18: reel Cheirin Bao v3 (gancho + rosto do Eduardo) pronto, aguardando OK
+- 2026-11-19: tarefa de garimpo de podcasts do Eduardo no YouTube delegada ao Caio
+- 2026-11-19: cortes de podcast Joel Jota e Podcast a Voz delegados ao editor-viral-podcast
+
+- 2026-11-19: CEO autorizou script antigo para cortes de podcast (Edits offline); editor retomado.
+
+- 2026-11-19: 9 cortes de podcast (Joel Jota/Podcast a Voz) entregues via script antigo; CEO aprovou mas pediu câmera fixa; refeitos sem movimento lateral.
+
+- 2026-11-19: agendamento dos 2 cortes de podcast (J1 e V3) travado por conta errada no Chrome; aguardando login do CEO.
+
+- 2026-11-19: agendados 2 cortes de podcast (J1, V3); lote de 5 aguarda confirmacao do CEO (limite de 45 programados quase cheio).
+
+- 2026-11-19: V1 agendado; edicao dos itens 3-10 do top 10 YouTube iniciada; J4/V5/V2 em programacao.
+
+- 2026-11-19: 6 de 7 cortes de podcast agendados (19-24/11 12:00); V2 pendente; CEO quer alternancia Joel/Voz.
+
+- 2026-11-19: 7 podcasts agendados; tarefa recorrente de programacao criada (ate 1/12).
+
+- 2026-11-19: iniciada mineracao GTA VI + 10 reacts para a conta do Marcus.
+
+- 2026-11-19: 8 cortes do top 10 do YouTube prontos, aguardando OK.
+
+- 2026-11-19: top10 #8 descartado; demais 7 na fila de programacao.
+
+- 2026-11-19: 10 reacts GTA VI prontos (Marcus), aguardando OK.
+
+- 2026-11-19: GTA VI pausado; carrossel 2 anos Escola do Franchising iniciado.
+
+- 2026-11-19: carrossel 2 anos Escola do Franchising pronto, aguardando OK e confirmacao da data.
+
+- 2026-11-19: fotos dos donos no carrossel pendentes de OK de download/autorizacao de imagem.
+
+- 2026-11-19: carrossel com fotos de 2 donos; aguardando decisao sobre fotos restantes.
+
+- 2026-11-19: capa do carrossel com Eduardo e Wilton em producao.
+
+- 2026-11-19: capa do carrossel com Eduardo e Wilton entregue, aguardando OK.
+
+- 2026-11-19: escritorio 3D agora sempre ligado via launchd (localhost:5173).
+
+- 2026-11-19: redesenho do escritorio 3D em salinhas gamer iniciado (9 agentes visiveis).
+
+- 2026-11-19: escritorio 3D em salinhas gamer entregue (9 agentes visiveis).
+
+- 2026-11-19: escritorio 3D com 4+4 salas e corredor central entregue.
+
+- 2026-11-19: personagens das folhas do CEO (2.5D por JSON) em producao no escritorio 3D.
+
+- 2026-11-19: CEO quer personagens das folhas em 3D com movimento humano; aguardando OK (Blender + Hugging Face).
+
+- 2026-11-19: teste do gerente em 3D com movimento humano iniciado (Blender + Hugging Face autorizados).
+
+- 2026-11-19: personagens das folhas do CEO viraram padrao do escritorio 3D (sprites 2.5D); teste 3D do gerente em andamento.
+
+- 2026-11-20: gerente 3D com esqueleto e 7 movimentos pronto para teste; aguardando decisao (corrigir rosto ou seguir com os 8).
+
+- 2026-11-20: gerente sendo modelado do zero no Blender (1a passada do rosto pronta).
+
+- 2026-11-20: modelagem do zero reprovada; v3 do gerente (malha da folha + fone + textura refinada) em producao.
+
+- 2026-11-20: edicao do IMG_3243 (Instagram, gancho + legenda) em producao.
+
+- 2026-11-20: gerente 3D v3 entregue; aguardando decisao sobre cabelo e os outros 8.
+
+- 2026-11-20: video 2 anos XFranchising do Eduardo pronto, aguardando OK/legenda.
+
+- 2026-11-20: gerente 3D final = v2 sem fone; outros 8 personagens 3D em producao.
+
+- 2026-11-20: Topaz automatico em todo video pronto (video-pronto.mjs + topaz-melhorar.sh).
+
+- 2026-11-20: camera ao clicar no agente corrigida (de frente, dentro da sala); feed sem avisos do sistema.
+
+- 2026-11-20: forma 3D gerada 100% no Mac (Hunyuan3D-2mv local); 8 personagens seguem sem depender do Hugging Face.
+
+- 2026-11-20: edicao do IMG_8765 para YouTube (gancho forte + Topaz) em producao.
+
+- 2026-11-20: armazenamento do Claude parcialmente movido para HD 1TB/Claude Armazenamento (6,4 GB + scripts para o resto).
+
+- 2026-11-20: video do Wilton para YouTube (fe e sonhos, 1a Cheirin Bao nos EUA) pronto com Topaz; aguardando canal.
+
+- 2026-11-20: 3 de 9 personagens 3D prontos (gerente, social media, podcast); 6 em producao local.
+- 2026-11-20: documentário do IMG_3262 (entrevista na Cheirin Bão, estilo cinema, sem Topaz) em edição; lote 3D dos 4 restantes pronto, refino do rosto em andamento.
+- 2026-11-20: os 9 personagens 3D estão prontos (esqueleto + 7 animações); falta o OK do CEO para trocar os sprites do escritório.
+- 2026-11-20: CEO pediu refinar rostos e cabelos dos 9 personagens 3D antes de trocar os sprites do escritório.
+- 2026-11-20: refino dos rostos 3D feito nos 7 (todos melhores, nenhum igual à folha; o editor-de-palestras ainda não está bom); aguardando a decisão do CEO sobre a troca no escritório.
+- 2026-11-20: CEO aprovou os 9 personagens 3D; troca dos sprites pelos 3D no escritório em andamento.
+- 2026-11-20: escritório 3D passou a usar os 9 personagens 3D das folhas como padrão (`personagens-3d.js`; `?bonecos=folhas` volta aos desenhos).
+- 2026-11-20: documentário vertical da Cheirin Bão nos EUA (IMG_3262, 2:52, sem Topaz) entregue para aprovação; perguntas de nomes e direitos pendentes.
+- 2026-11-20: documentário da Cheirin Bão APROVADO pelo CEO; legenda de Instagram com créditos entregue (nada postado).
+- 2026-11-20: escritório 3D aberto pelo Tailscale (http://100.77.211.69:5173); o servidor agora detecta o Tailscale sozinho.
+- 2026-11-20: escritório 3D otimizado (~2x mais fps, mesmo visual; `?alta` volta à qualidade máxima).
+- 2026-11-20: 5 versões de anúncio (tráfego pago, ≤1 min) do IMG_3281 em edição; nova referência para representar dados (estilo editorial).
+- 2026-11-20: objetivo dos anúncios do IMG_3281 = vender franquia Cheirin Bão (definido pelo CEO).
+- 2026-11-20: 5 anúncios do IMG_3281 entregues (33–47 s, sem promessa de ganho), aguardando OK do CEO; guia de dados editorial ligado ao CLAUDE.md.
+- 2026-11-20: 2º lote de anúncios (IMG_3297–3304, outro porta-voz) em edição: identidade diferente da do Eduardo, sem Topaz, ganchos fortes.
+- 2026-11-20: 2º lote de anúncios entregue (5 versões de 30–34 s, identidade café e amarelo, sem Topaz), aguardando OK do CEO.
+- 2026-11-20: CEO aprovou os 5 anúncios do 2º porta-voz; os do Eduardo seguem aguardando OK; nada subido.
+- 2026-11-21: vídeo do carro IMG_3284 (gancho + headline) em edição pelo editor-de-video, com Topaz.
+- 2026-11-21: carro IMG_3284 entregue (70 s, "Empresário virou vilão?"), aguardando OK do CEO; carro-0830.py corrigida (sincronia e volume).
+- 2026-11-21: legenda final do carro IMG_3284 entregue ao CEO (rascunho, nada postado).
+- 2026-11-21: mineração de dicas de Claude para o @marcusvazb (10 com números; só 1 passa no critério), aguardando o CEO escolher o que baixar.
+- 2026-11-21: 4 reacts de dicas de Claude (tela dividida com a reação do Marcus) em montagem no padrão v2; legendas em rascunho, nada agendado.
+- 2026-11-21: 4 reacts de dicas de Claude renderizados e conferidos; Topaz e lista de aprovação em andamento.
+- 2026-11-21: 4 reacts de dicas de Claude prontos com Topaz e no PARA-APROVAR; aguardando OK do CEO (nada agendado).
+- 2026-11-21: +2 reacts de dicas de Claude (Jarvis sem palavrão; Claude analisando Instagram); 4 da lista eram foto/carrossel e ficaram de fora.
+- 2026-11-21: 6 reacts de dicas de Claude prontos (Topaz) e no PARA-APROVAR; aguardando OK e decisão de buscar mais 4.
+- 2026-11-21: cortes do podcast VfWndsNuxVQ (Eduardo, empresário e Deus, tela dividida com reação) em produção pelo editor-viral-podcast via podcast-reacao.py (Edits fora); +4 reacts de Claude em sessão própria.
+- 2026-11-21: k7–k10 (dicas de Claude, 4 criadores diferentes, temas não repetidos) em montagem para fechar 10 reacts do @marcusvazb.
+- 2026-11-21: k7–k10 renderizados e conferidos; Topaz em andamento (fecha os 10 reacts de dicas de Claude).
+- 2026-11-21: 10 reacts de dicas de Claude prontos (Topaz, PARA-APROVAR); aguardando OK e decisão sobre k1/k2/k3/k6 (temas parecidos com já postados).
+- 2026-11-21: 10 reacts de dicas de Claude (Marcus) prontos com Topaz e no PARA-APROVAR; aguardando OK (nada agendado).
+- 2026-11-21: corte de palestra do Wilton (IMG_3336) em produção pelo editor-de-palestras.
+- 2026-11-21: 5 cortes do podcast "10 milhões → 620 lojas" (tela dividida com reação) prontos com Topaz e no PARA-APROVAR; pendente autorização do canal Hendel Favarin.
+- 2026-11-21: CEO aprovou os 5 cortes do podcast "10 milhões → 620 lojas"; falta decidir crédito do canal antes de agendar.
+- 2026-11-21: corte de palestra do Wilton ("o próximo passo", 40,6 s) pronto com Topaz e no PARA-APROVAR; aguardando OK e perfil.
+- 2026-11-21: corte de palestra do Eduardo (vídeo do WhatsApp 14:43) em produção pelo editor-de-palestras.
+- 2026-11-21: corte de palestra do Eduardo ("O extraordinário de Deus", 57,5 s) pronto com Topaz, legenda final e no PARA-APROVAR.
+- 2026-11-21: video1111 (EUA, Sysco, formatação de franquia) em edição pelo editor-de-video, sem Topaz a pedido do CEO.
+- 2026-11-21: Reels "Formatação de franquia nos EUA" (Sysco, 38 s, sem Topaz) pronto com legenda e no PARA-APROVAR.
+- 2026-11-21: CEO reprovou a v03 do vídeo da Sysco (sem contexto/estranho); v04 em ordem original em produção.
+- 2026-11-21: v04 do vídeo da Sysco (ordem original, 47,7 s) pronta e no PARA-APROVAR; v03 marcada como reprovada.
+- 2026-11-22: Tailscale religado no Mac; escritório 3D acessível de outro computador em http://100.77.211.69:5173.
+- 2026-11-22: texto de narração (ElevenLabs) sobre agentes de IA para o @marcusvazb entregue para aprovação; áudio ainda não gerado.
+- 2026-11-22: reel de agentes do @marcusvazb em edição no estilo da referência @r07qxo (65 s, 30 cenas, escritório 3D como imagem de apoio); render em andamento.
+- 2026-11-22: reel de agentes do @marcusvazb ajustado após o portão; legenda pronta, render final pendente.
+- 2026-11-22: reel de agentes do @marcusvazb passou no teste de letras do portão; render final em andamento.
+- 2026-11-22: reel de agentes do @marcusvazb com render final conferido; Topaz em andamento.
+- 2026-11-22: reel de agentes do @marcusvazb entregue para aprovação (65,2 s, Topaz, −14 LUFS); aguardando OK do CEO.
+- 2026-11-22: CEO pediu reel de agentes sem citar o Claude; v02 com fala, telas e legenda ajustadas, render em andamento.
+- 2026-11-22: reel de agentes do @marcusvazb com efeitos refeitos em tom maduro (25 efeitos) a pedido do CEO; render final em andamento.
+- 2026-11-22: reel de agentes v02 (64,0 s, −14 LUFS) conferido no portão; Topaz em andamento.
+- 2026-11-22: reel de agentes v02 entregue para aprovação (64,0 s, Topaz, −14 LUFS, sem citar o Claude, efeitos maduros); aguardando OK do CEO.
+- 2026-11-22: nova narração do reel de agentes sem citar a ferramenta, com gancho de curiosidade; aguardando o CEO escolher o gancho e gerar a voz.
+- 2026-11-22: CEO escolheu o gancho "equipe que não existe" para a nova narração do reel de agentes; aguardando aprovar o texto e gerar a voz.
+- 2026-11-22: reel "equipe que não existe" do @marcusvazb montado (53,4 s, 25 cenas, 24 efeitos); render em andamento.
+- 2026-11-22: reel "equipe que não existe" passou no portão; Topaz em andamento.
+- 2026-11-22: reel "equipe que não existe" entregue para aprovação (53,4 s, Topaz, −14 LUFS, portão passou); aguardando OK do CEO.
+- 2026-11-22: CEO aprovou o reel "equipe que não existe"; ainda não postado nem agendado, próximo vídeo com o segredo pendente.
+- 2026-11-23: reel "equipe que não existe" programado para 23/11 às 09:00 no @marcusvazb (só Instagram), junto com o react do horário, por decisão do CEO.
+- 2026-11-23: Topaz deixou de ser automático; só roda quando o CEO pedir (`--com-topaz`).
+- 2026-11-23: reel "equipe que não existe" reprogramado para 23/11 às 09:00 com o render original, sem Topaz, a pedido do CEO.
+- 2026-11-23: carro do Eduardo (IMG_3442) em edição com gancho de emoção; render em andamento.
+- 2026-11-23: carro do Eduardo com gancho de emoção entregue para aprovação (88,4 s, sem Topaz, portão passou); aguardando OK do CEO.
+- 2026-11-23: carro do Eduardo com prévia de piano devocional enviada; aguardando o CEO decidir a música.
+- 2026-11-23: carro do Eduardo v02 com piano instrumental entregue para aprovação (88,4 s, sem Topaz, portão passou).
+- 2026-11-23: legenda emocional do carro do Eduardo (v02 com piano) entregue; vídeo ainda não postado.
+- 2026-11-23: texto "Eu tô indo" para o Eduardo gravar entregue ao CEO; aguardando aprovação.
+- 2026-11-23: corte "empresa e Deus" do vídeo Quebre o ciclo em render (só legenda); entrega pendente.
+- 2026-11-23: corte "empresa e Deus" do Eduardo entregue para aprovação (79,5 s, só legenda, sem Topaz); aguardando OK do CEO.
+- 2026-11-23: corte "empresa e Deus" passando no Topaz a pedido do CEO.
+- 2026-11-23: corte "empresa e Deus" com Topaz entregue para aprovação; versão sem Topaz guardada.
+- 2026-11-23: corte "empresa e Deus" postado no @schroedereduardo às 10:15, com Topaz, a pedido do CEO.
+- 2026-11-23: automação "Claude" no ManyChat aguardando o login do CEO; nada ativado.
+- 2026-11-23: ManyChat "Claude" ativo por direct; vídeo "analisar vídeos com Claude" em edição no estilo da referência r07qxo 9.
+- 2026-11-23: amostra do vídeo "analisar vídeos com Claude" em correção de cor do recorte; ainda não mostrada ao CEO.
+- 2026-11-23: amostra do vídeo "analisar vídeos com Claude" enviada ao CEO; aguardando aprovação e 3 decisões sobre fala, gatilho e link.
+- 2026-11-23: amostra do vídeo "analisar vídeos com Claude" aprovada pelo CEO; vídeo completo em montagem.
+- 2026-11-23: biblioteca própria "Códigos de Imagem" publicada em link privado; captura de leads aguarda decisão do CEO.
+- 2026-11-23: biblioteca "Códigos de Imagem" fica privada, só para uso do CEO, sem captura de leads.
+- 2026-11-23: CEO quer "Códigos de Imagem" com link público e sem leads; ativação pendente no menu Compartilhar. Vídeo do Claude em novo render após reprovar no portão.
+- 2026-11-23: biblioteca "Códigos de Imagem" sem o botão Personalizar, só com Copiar código; link público pendente do CEO.
+- 2026-11-23: link público da biblioteca aguardando OK do CEO para publicar no GitHub Pages.
+- 2026-11-23: biblioteca "Códigos de Imagem" enviada ao GitHub Pages com OK do CEO; teste do link público pendente.
+- 2026-11-23: biblioteca "Códigos de Imagem" no ar pelo GitHub Pages, pública e sem captura de leads.
+- 2026-11-23: vídeo "códigos secretos" em render; automação "foto" por comentários aguarda o Reel ser postado.
+- 2026-11-23: reels "códigos secretos" e "analisar vídeos com Claude" entregues para aprovação, com legenda; nada postado.
+- 2026-11-23: automação "Claude" ligada nos comentários do Reel postado pelo CEO; falta teste com outra conta e trocar o link se houver material de configuração.
+- 2026-11-23: automação "Claude" por comentários funcionando; mineração de 10 conteúdos do nicho do Marcus em andamento.
+- 2026-11-23: mineração de 10 Reels do nicho do Marcus entregue ao CEO (8 no critério principal, 2 pelo Método 5-3); aguardando escolha para roteiros.
+- 2026-11-23: cortes do Papo Concreto ep. 3 em planejamento; montagem no Edits aguarda reconexão.
+- 2026-11-23: plano de 5 cortes do Papo Concreto ep. 3 pronto; montagem no Edits proposta em sessão nova, aguardando o CEO iniciar.
+- 2026-11-23: CEO autorizou montar os 5 cortes do Papo Concreto ep. 3 fora do Edits; montagem em andamento.
+- 2026-11-23: automação "foto" ligada no Reel "códigos secretos" do @marcusvazb; falta teste com outra conta.
+- 2026-11-23: 5 cortes do Papo Concreto ep. 3 renderizados, em conferência final.
+- 2026-11-23: iniciado corte em tela dividida do vídeo "5 lojas abrem os números" do Eduardo.
+- 2026-11-23: CEO pediu também 5 versões para tráfego pago do vídeo "5 lojas abrem os números"; CTA provisório "Fale com a gente".
+- 2026-11-23: "5 lojas abrem os números" em edição: 3 orgânicos e 5 anúncios.
+- 2026-11-23: 5 cortes do Papo Concreto ep. 3 entregues para aprovação com legendas; nada postado.
+- 2026-11-23: 5 cortes do Papo Concreto ep. 3 em processamento no Topaz, a pedido do CEO.
+- 2026-11-23: 5 cortes do Papo Concreto ep. 3 com Topaz entregues ao CEO; nada postado.
+- 2026-11-23: criadas as rotinas de marcar postagens do Eduardo na planilha e de aviso de demandas às 09:00 no WhatsApp; aguardando primeiro Run now.
+- 2026-11-23: carrossel Cheirin Bão USA e Reels das 18:00 do Eduardo marcados na linha editorial, com link nos Docs.
+- 2026-11-23: 5 anúncios e 3 orgânicos das 5 lojas voltaram para novo render após a conferência achar erros; ainda não entregues.
+- 2026-11-23: método de montar grade do zero (função, 4 ângulos de pauta e proporção) guardado na base; aplicar quando o CEO pedir.
+- 2026-11-23: criada a Fábrica de Testes e o método de virar referência, ligados aos agentes de conteúdo; primeiro teste aguarda escolha do CEO.
+- 2026-11-23: primeiro teste da Fábrica (T001, abertura dos textos das 18:00 do Eduardo) registrado; começa em 24/11.
+- 2026-11-23: medidor da Fábrica de Testes colocado ao lado da TV do cérebro e medição incluída na rotina das 19:20; falta o primeiro Run now.
+- 2026-11-23: 5 anúncios e 3 orgânicos das 5 lojas passaram na conferência; entrega ao CEO em fechamento.
+- 2026-11-23: 8 vídeos das 5 lojas devolvidos ao editor por bloco preto e texto sobreposto; correção retomada às 20:25 após queda de internet.
+- 2026-11-23: escopo das 5 lojas reduzido pelo CEO aos 5 anúncios de tráfego; 3 orgânicos ficam fora da entrega.
+- 2026-11-23: conexão do Magnific preparada pelo conector oficial com login; aguardando autorização do CEO.
+- 2026-11-23: Magnific liberado para a Agência pelo site no Chrome do Mac, com OK do CEO antes de cada geração; nada gerado.
+- 2026-11-23: 5 anúncios das 5 lojas entregues para aprovação; regra de efeitos do Magnific com limpeza depois guardada nos editores.
+- 2026-11-23: 5 anúncios das 5 lojas reprovados no corpo; roteiros refeitos com faturamento real e vantagens, v02 em edição.
+- 2026-11-23: v02 dos 5 anúncios reprovada na revisão interna por esconder uma queda e passar perto de promessa de ganho; v03 em edição.
+- 2026-11-23: v03 dos 5 anúncios entregue para aprovação com textos da Meta; áudio não ouvido e nada publicado.
+- 2026-11-24: pesquisa de 87 vídeos do Eduardo em todos os canais do YouTube para escolher 10 anúncios de franquia; leitura em 4 lotes, escolha ainda não entregue.
+- 2026-11-24: entregues 10 vídeos do Eduardo no YouTube para anúncio de franquia, com trechos e riscos; nada baixado, aguardando OK para baixar.
+- 2026-11-24: ganchos de psicologia aprendidos e regra fixa de encaixar todo o conhecimento de ganchos no nicho de cada conteúdo; criativos dos 10 vídeos do YouTube em edição.
+- 2026-11-24: roteiro "quanto sobra pro dono de um McDonald's" na voz do Eduardo, com o número do original corrigido na fonte.
+- 2026-11-24: criativo de tráfego 2 (Guarulhos, R$ 10 mil num domingo) entregue para aprovação; nada publicado.
+- 2026-11-24: vídeo do Eduardo "quanto lucra um dono de McDonald's" em edição, em tela dividida com a entrevista do CEO do McDonald's, em Full HD.
+- 2026-11-24: criativo de tráfego 1 (franqueado com R$ 126 mil nos primeiros 30 dias) entregue para aprovação; nada publicado.
+- 2026-11-24: CEO cobrou velocidade (IA mais lenta que a edição à mão); proposto molde por formato, aprovação de roteiros em lote e entrega editável.
+- 2026-11-24: decidido o molde de anúncio (`ferramentas/molde-anuncio/`) para edição em massa; molde e roteiros 3 a 10 em produção.
+- 2026-11-24: vídeo do Eduardo "quanto lucra um dono de McDonald's" entregue para aprovação (Full HD, tela dividida); roteiros dos anúncios 3 a 6 prontos.
+- 2026-11-24: 8 roteiros de anúncio (3 a 10) prontos no formato do molde e enviados ao CEO para aprovação em lote.
+- 2026-11-24: CEO aprovou em lote os 8 roteiros de anúncio; render no molde a seguir.
+- 2026-11-24: efeitos sonoros passam a vir sempre da pasta do CEO (61 sons catalogados em ferramentas/sfx-ceo/).
+- 2026-11-24: molde de anúncio pronto (~3 min por vídeo); os 10 criativos de tráfego do YouTube entregues para aprovação; legenda v2 do McDonald's.
+- 2026-11-24: vídeo do Eduardo "Pare de defender o seu preço" em edição, no estilo de uma referência de talking head escuro.
+- 2026-11-24: "Pare de defender o seu preço" entregue; pacote completo da Agência e do cérebro em preparo no repositório privado para levar a outro computador.
+- 2026-11-24: v01 do "Pare de defender o seu preço" reprovada pelas imagens de banco; v02 em tela dividida com gráficos literais em edição.
+- 2026-11-24: Agência e cérebro publicados no repositório privado (push após APTO); falha de DNS rebinding no servidor do escritório encontrada, correção pendente.
+- 2026-11-24: v02 do "Pare de defender o seu preço" (tela dividida com gráficos literais) entregue para aprovação.
+- 2026-11-24: padrão de efeitos sonoros do CEO aprendido pelo exemplo dele (som em cada elemento, audível) e aplicado na memória, nos editores e no molde.
+- 2026-11-24: v01 do vídeo da máquina Cheirin Bão Autosserviço (Edu), com tela dividida do portal do franqueado, entregue para aprovação.
+- 2026-11-24: vídeo "O segredo dos 85%" montado no estilo da referência (finalização em outra sessão); guia de voz natural aplicado na voz Eduardo do ElevenLabs (v4, 50/50).
+- 2026-11-24: v01 do "O segredo dos 85%" (Edu, no ritmo da referência "o mil e deus", tela dividida com exemplos em estilo editorial) entregue para aprovação.
+- 2026-11-24: "O segredo dos 85%" v02 sem efeitos sonoros (pedido do CEO), entregue para aprovação.
+- 2026-11-24: vídeo da Casa de Bolos no estilo do carro (4:12) entregue para aprovação.
+- 2026-11-25: legenda v2 do vídeo dos 85% (gancho "conselho que você nunca pediu") entregue.
+- 2026-11-25: Casa de Bolos (carro) v02 com tela dividida de exemplos reais, em render.
+- 2026-11-25: Casa de Bolos (carro) v02 com tela dividida de exemplos reais entregue para aprovação.
+- 2026-11-25: Casa de Bolos (carro) v02 aprovada pelo CEO; legenda v2 entregue.
+- 2026-11-25: vídeo do carro IMG_3490 (oração não é balcão) entregue para aprovação.
+- 2026-11-25: "A força da sinergia" editado no estilo da referência @r07qxo (fotos dos exemplos, letra que se soma, sem SFX); render em pedaços por falta de espaço no HD.
+- 2026-11-26: reel do CEO "Prompt do ChatGPT para Reels" refeito igual à referência @r07qxo (Download 22), em português, com a tela do ChatGPT recriada digitando no tempo da fala.
+- 2026-11-26: proposta da influenciadora virtual (IA) para vender máquinas de café: análise da @fit_aitana, 5 avatares e 16 ideias de conteúdo; aguarda a escolha do CEO.
+- 2026-11-26: cliente novo nas entregas, **Wilton Bezerra** (sócio do Eduardo): primeiro corte de palestra para o perfil dele, com fala de convidada do X Franchise 5.0, em `entregas/clientes/wilton-bezerra/`.
+- 2026-11-26: corte de palestra para o perfil do Wilton aprovado pelo CEO.
+- 2026-11-26: corte F712 do Eduardo ("alguém já viveu") entregue para aprovação, sem a fala sobre a gravação; regra de gancho que se entende sozinho registrada.
+- 2026-11-26: corte F723 com falas da plateia niveladas entregue; palestrante não identificado (talvez Wilton), aguarda o CEO dizer o perfil.
+- 2026-11-26: nova cliente **Jessika** (ficha em `clientes/jessika/`); 1º vídeo "Como falar com o RH e ser levada a sério" em tela dividida no formato do McDonald's, sem SFX.
+- 2026-11-26: 1º vídeo da Jéssika ("Como falar com o RH") entregue em tela dividida com exemplos; aguarda OK e a decisão sobre a chamada do curso.
+- 2026-11-26: CEO pediu a v02 da Jéssika com tela dividida só no gancho e nos destaques (preferência registrada).
+- 2026-11-27: 3 cortes do painel do X Franchise 5.0 (pasta bilionaria) entregues para o perfil do Wilton; um repete o F691; falta confirmar que o mediador é o Wilton.
+- 2026-11-27: corte F748 ("quando o mercado trava, acelere") entregue na pasta do Wilton; aguarda confirmar que é ele.
+- 2026-11-27: CEO confirmou que o mediador dos painéis é o Wilton; F723 movido para a pasta dele e legendas na voz dele.
+- 2026-11-27: F753 (Eduardo e convidado no palco) enviado ao editor de palestras para corte com as melhores falas; em andamento.
+- 2026-11-27: corte F753 ("alguém que acredita mais em você", Eduardo e convidado) entregue para aprovação com legenda; nada postado.
+- 2026-11-27: F755 (Eduardo, pesquisa de satisfação, 42 s) enviado ao editor de palestras para 3 cortes com ganchos diferentes; em andamento.
+- 2026-11-27: F755 travado por conteúdo político (piada sobre político); CEO decide entre não usar, corte curto ou liberar por escrito.
+- 2026-11-27: F758 (Eduardo, "Esperança e Fé") enviado ao editor de palestras para 1 corte forte com gancho; em andamento.
+- 2026-11-27: corte F758 ("o lead não presta ou você parou de ligar?") entregue para aprovação com legenda; nada postado.
+- 2026-11-27: CEO aprovou o corte F758 (lead não presta); F759 (esperança e fé) em edição como corte emocional.
+- 2026-11-27: corte F759 ("isso é propósito", emocional) entregue para aprovação com legenda; nada postado.
+- 2026-11-27: F761 (Eduardo na lousa, + trabalho / + dinheiro) enviado ao editor de palestras para corte poderoso; em andamento.
+- 2026-11-27: corte F761 ("você só atrai o que você é") entregue para aprovação com legenda; nada postado; HD com 1,7 GB.
+- 2026-11-27: F768 (palestrante não identificado, marca e Jesus) em edição como corte emocional; aguardando o CEO dizer quem é.
+- 2026-11-27: corte F768 ("a marca mais forte", palestrante não identificado) pronto; aguardando CEO decidir sobre o QR code do telão e dizer quem é.
+- 2026-11-27: F766 (mesmo palestrante do F768) enviado ao editor de palestras para corte forte; HD liberado (11 GB).
+- 2026-11-27: corte F766 ("sua marca está protegida?") entregue para aprovação; palestrante de registro de marcas ainda não identificado.
+- 2026-11-27: F753 ganha versões gancho B e C (além da v01) a pedido do CEO; em andamento.
+- 2026-11-27: F753 com 3 versões de gancho (A, B, C) entregues para o CEO escolher; nada postado.
+- 2026-11-28: CN Business Conf (3h21) em edição — um corte por participante no estilo do exemplo @r07qxo (palavras em destaque, sem SFX); dois editores em paralelo.
+- 2026-11-28: CN Business Conf — 3 cortes limpos prontos (3 palestrantes); acabamento no estilo @r07qxo em andamento.
+- 2026-11-28: CN Business Conf — 4º corte limpo (história de luto, com OK do CEO) pronto; ajuste de emenda em andamento.
+- 2026-11-28: molde do estilo r07qxo criado (ferramentas/estilo-r07qxo/) e amostra aprovada no portão; aplicando nos 4 cortes da CN Business Conf.
+- 2026-11-28: o CEO reclamou da demora nos cortes da CN. Regra: sem nova rodada de ajuste no lote e entrega de cada vídeo assim que passa no portão.
+- 2026-11-28: CN Business Conf: 2 de 4 cortes no estilo r07qxo entregues (empresídio e ninguém sabia); 2 renderizando.
+- 2026-11-28: CN Business Conf: os 4 cortes no estilo r07qxo entregues e na lista para aprovar; falta a autorização de imagem dos palestrantes.
+- 2026-11-28: Jéssika: 4 cortes da palestra na CN Business Conf com ganchos e motion (molde r07qxo), em andamento.
+- 2026-11-28: Jéssika: "Os 4 Hs da liderança" em edição no estilo r07qxo vermelho (Download 11), em paralelo aos cortes da palestra.
+- 2026-11-28: Jéssika: 1º de 4 cortes da palestra entregue (laranja podre), 16 min depois do corte limpo.
+- 2026-11-28: CEO: imagem dos cortes de palestra mais clara (o estilo r07qxo escureceu demais); tom claro sendo criado no molde.
+- 2026-11-28: Jéssika: "Os 4 Hs da liderança" (motion r07qxo vermelho) e 3 de 4 cortes da palestra entregues; falta 1.
+- 2026-11-28: Jéssika: os 4 cortes da palestra (tom claro) e os 4 Hs entregues e na lista para aprovar. Molde r07qxo com `--claro`.
+- 2026-11-28: Jéssika: v02 dos 4 Hs pedida (dinâmica, bonita, sem SFX, sem a referência), em produção.
+- 2026-11-28: Jéssika: v02 dos 4 Hs entregue (edição dinâmica própria, sem SFX), esperando aprovação.
+- 2026-11-28: 6 referências de efeitos do @r07qxo (13 a 18) estudadas e catalogadas; prova de 15 s proposta ao CEO.
+- 2026-11-28: Jéssika: v03 dos 4 Hs pedida com os efeitos das referências r07qxo 13–18, em produção.
+- 2026-11-28: Jéssika: v03 dos 4 Hs entregue com os efeitos das referências r07qxo 13–18 (vidro, palavra atrás, Frame Break, Orbit, REC), esperando aprovação.
+- 2026-11-28: Jéssika: v03 dos 4 Hs "no caminho, mas não está bom"; v04 só no estilo da ref 14 (rosto nítido) em produção, com amostra do gancho primeiro.
+- 2026-11-28: mineração de conteúdo de estratégia empresarial (critério 1 mi/40 mil/20 mil, só BR, meta 15) em andamento com o especialista-ganchos.
+- 2026-11-28: Jéssika: efeitos da v04 (ref 14) aprovados pelo CEO; v04 final sendo mesclada com o vídeo normal.
+- 2026-11-28: agentes da v04 e da mineração travados ~50 min; parados e retomados.
+- 2026-11-28: Jéssika: v04 dos 4 Hs (vídeo normal mesclado com os efeitos da ref 14) entregue, esperando aprovação.
+- 2026-11-28: mineração de estratégia empresarial: 10 de 15 validados (só BR, 5 pessoas), esperando o CEO decidir se completa.
+- 2026-11-28: nova mineração de estratégia empresarial só com criadores menores (sem famosos), em andamento.
+- 2026-11-28: 2ª mineração de estratégia empresarial (criadores menores): 15 de 15 validados, de 11 pessoas, entregue ao CEO.
+- 2026-11-28: novo processo de react do Edu (gancho + tela dividida com reação + CTA), com base no HD, ferramenta montar.py e teste entregue para aprovação.
+- 2026-11-29: react do Edu: o gancho agora entra em tela dividida, com o minerado congelado em cima (correção do CEO); teste v02 entregue para aprovação.
+- 2026-11-29: react do Edu aprovado pelo CEO, com a regra de legenda (só onde o minerado não tem); mineração de 10 vídeos para os reacts em andamento.
+- 2026-11-29: 18:00 do Eduardo muda para frase de empresário (letra grande, margem do Instagram); modelo pronto e prévia enviada, mineração de 15 frases em andamento.
+- 2026-11-29: 15 frases das 18:00 no estilo empresário entregues ao CEO para aprovação.
+- 2026-11-29: 10 vídeos minerados para os reacts do Edu entregues ao CEO para aprovar o download.
+- 2026-11-29: 10 reacts do Edu em montagem (download aprovado pelo CEO).
+- 2026-11-29: 10 reacts do Edu entregues (06, 09 e 10 com v02, texto abaixo da barra do Instagram); react 01 esperando a decisão do CEO.
+- 2026-11-29: reacts do Edu ganham headline no estilo CapCut (teste no 02; lote dos outros 8 rodando).
+- 2026-11-29: headline aprovada pelo CEO para todos os reacts (lote rodando); telão "Culto da Família" no estilo da referência da pomba em produção (web-designer, Magnific com custo antes).
+- 2026-11-29: telão Culto da Família (estilo pomba no céu turquesa): o CEO aprovou 2 gerações grátis no Magnific; montagem final em andamento.
+- 2026-11-29: 10 reacts do Edu com headline estilo CapCut entregues ao CEO para aprovação.
+- 2026-11-29: telão "Culto da Família" (pomba no céu turquesa) entregue em 2 versões, esperando a escolha do CEO.
+- 2026-11-29: telão Culto da Família aprovado na versão B (sem frase).
+- 2026-11-29: react 06 cancelado pelo CEO; 8 reacts sendo refeitos com as aspas centralizadas no selo.
+- 2026-11-29: reacts do Edu com as aspas corrigidas no selo verde entregues (8); 06 cancelado.
+- 2026-11-29: o CEO autorizou agendar os reacts do Edu (8 às 16:00, 02–09/12) e pediu mais 10 frases das 18:00; os dois em andamento.
+- 2026-11-29: 8 reacts do Edu programados no Instagram às 16:00, de 02/12 a 09/12.
+- 2026-11-29: rodada 2 das frases das 18:00 (9 frases, estilo empresário) entregue ao CEO para escolha.
+- 2026-11-29: 9 vídeos das 18:00 (rodada 2) prontos; mineração de 10 frases das 06:00 (>1 mi views) em andamento.
+- 2026-11-29: o CEO autorizou agendar as 9 frases das 18:00 (02–10/12); agendamento em andamento.
+- 2026-11-29: mineração das 06:00 entregue (7 frases + 2 Reels de reserva); aguardando o CEO escolher quais viram cartão.
+- 2026-11-29: começaram os 3 cortes da pregação "A Arquitetura de um Legado" no estilo da ref 19; HD 1TB lotado (0 GB), aguardando o CEO liberar espaço.
+- 2026-11-29: 3 cortes da pregação escolhidos e com plateia do louvor; editor montando no estilo da ref 19 (trabalho no disco do Mac até liberar o HD).
+- 2026-11-29: cache de áudio do Premiere apagado com OK do CEO (HD 1TB de 0 para 18 GB livres); ref 19 virou a Ref 3 do guia de culto.
+- 2026-11-29: corte 1 da pregação (fogo aceso, estilo ref 19 com plateia) entregue para aprovação; cortes 2 e 3 em render.
+- 2026-11-29: CEO pediu correções no corte 1 da pregação (SFX só da subpasta "so use esses", fundo escuro só com palavra atrás, abertura que faça sentido sem som); v02 e cortes 2–3 em produção.
+- 2026-11-29: corte 1 v02 da pregação entregue com as correções do CEO; aguardando aprovação; cortes 2 e 3 em produção.
+- 2026-11-29: corte 1 v02 APROVADO pelo CEO; cortes 2 e 3 renderizados, em ajuste final.
+- 2026-11-29: CEO pediu menos plateia nos cortes de culto (pastor é o principal); cortes 2 e 3 sendo refeitos.
+- 2026-11-29: corte 3 v02 (pastor em foco, plateia 10%) entregue para aprovação; corte 2 em refação.
+- 2026-11-29: 3 cortes de "A Arquitetura de um Legado" entregues (1 aprovado, 2 e 3 aguardando OK); kit de culto estilo ref 19 guardado no HD.
+- 2026-11-29: os 3 cortes de "A Arquitetura de um Legado" APROVADOS e passados no Topaz a pedido do CEO; prontos para postar (não postados).
+- 2026-11-29: 3 cortes da pregação passados no Topaz; telão "Noite de Sabedoria" estilo arco (ref Culto de Missões) entregue para aprovação.
+- 2026-11-29: pedido de 3 cortes da pregação "Cegueira espiritual" (estilo Ref 1, sem efeitos sonoros, ganchos fortes); corte 1 em edição como molde.
+- 2026-11-29: corte 1 "Cegueira espiritual" montado (ajuste do final pendente); cortes 2 e 3 em edição em paralelo com o molde do estilo Ref 1.
+- 2026-11-29: 3 cortes de "Cegueira espiritual" (estilo Ref 1, sem efeitos sonoros) entregues para aprovação; corte 3 em ajuste de recorte. Molde do estilo guardado no HD.
+- 2026-11-30: cortes 1 e 2 de "Cegueira espiritual" aprovados; os 3 passados no Topaz a pedido do CEO; corte 3 v02 (recorte limpo) aguardando OK. Nada postado.
+- 2026-11-30: 8 frases das 18:00 (rodada 2) programadas no Instagram para 03–10/12 pela sessão principal, com ordem direta do CEO; 7 frases novas (rodada 3) aguardando OK para 11–17/12.
+- 2026-11-30: o CEO perguntou a origem das frases das 18:00; explicado o grau de adaptação de cada uma; em aberto se as próximas ficam quase iguais ao original.
+- 2026-11-30: CEO fixou a regra das frases (texto igual ao minerado + 3 pontos); 4 frases dos prints dele programadas para 11–14/12; mineração nova em andamento.
+- 2026-11-30: CEO aprovou trocar as frases das 18:00 de 02 a 10/12 pelas mineradas iguais ao original, quando a lista chegar.
+- 2026-11-30: busca de influenciadores da franquia ajustada para micro (1 mil a 100 mil seguidores).
+- 2026-11-30: regras (COF e CONAR) conferidas para divulgação da franquia por influenciadores.
+- 2026-11-30: parcial dos micro influenciadores enviada ao CEO; pergunta sobre conflito com outras franquias em aberto.
+- 2026-11-30: parcial dos micro influenciadores colocada no Google Docs do CEO.
+- 2026-11-30: Google Docs dos influenciadores vira documento vivo (novos entram conforme são achados).
+- 2026-11-30: validação dos 34 micro influenciadores pedida (comentários, seguidor comprado, nota 0–100); franqueado/franqueador pode entrar.
+- 2026-11-30: 2 cortes de podcast (Como Você Fez Isso #130) prontos, 12 frases com os 3 pontos mineradas, influenciadores validados no Google Docs e nome/bio da Bia.
+- 2026-11-30: 4 influenciadores novos (fora do círculo do Eduardo) entraram no Google Docs, em validação.
+- 2026-11-30: 18 cartões das 06:00 com a letra exata programados (03 a 20/12), corte 3 do podcast entregue, 8 pastas "agencia-*" movidas de Filmes para o HD e 10 influenciadores aprovados no Google Docs.
+- 2026-11-30 (14:40): Bia virou influenciadora de lifestyle (Franciny/Nathalia): mineração + 20 ideias entregues; reunião do Zoom do autosserviço (71 → 57 min) sem a condição.
+- 2026-11-30 (15:00): custo real do lote 2 da Bia lido no Magnific (140 créditos na opção recomendada); nada gerado, aguarda OK.
+- 2026-11-30 (15:10): método PAE (apostila do CEO) virou portão obrigatório de todo conteúdo; 11 imagens da Bia geradas (140 créditos) e conferidas.
+- 2026-11-30 (15:50): reel-teste da Bia no treino por 0 crédito (troca de personagem) e início das frases da manhã da Bia.
+- 2026-11-30 (21:55): Bia nos vídeos 31 e 33 entregues por 0 crédito, um arquivo cada; 32 (maquiagem, Motion Control) espera OK de 200 créditos para o teste. Saldo do Magnific caiu para 24,5 mil; nada pago foi gerado por nós, causa a confirmar (a conta tem outros projetos).
+- 2026-11-30 (23:25): vídeo 34 da Bia entregue (0 crédito); teste do Motion Control do 32 feito (200 créditos), versão curta de 1.050 aguarda OK.
+- 2026-11-30 (23:52): vídeo 32 da Bia (maquiagem, 21 s) concluído com 1.050 créditos de Motion Control; lote 31 a 34 completo, aguarda aprovação.
+- 2026-12-01 (07:05): vídeo 32 da Bia com voz do ElevenLabs e boca sincronizada no Mac (282 créditos de voz); aguarda aprovação.
+- 2026-12-01 (07:18): 3 cortes da pregação "Limpe sua atmosfera" (copo, decisão, WhatsApp) entregues na v01, estilo Ref 1 com os 3 sons do CEO; aguardam aprovação.
+- 2026-12-01 (07:32): 3 cortes do culto no Topaz; radar avulso com 3 textos para o vídeo do carro (Sandy e Junior, retrospectiva do ano, Black Friday), aguarda escolha.
+- 2026-12-01: texto do carro sobre picanha e inseto (Plano Clima), com a notícia como espelho para o empresário; ver [[Radar de assuntos em alta para o Eduardo]]
+- 2026-12-01: andamento informado ao CEO — corte de franquia (53 s) montado em sessão própria, faltando a entrega
+- 2026-12-01: corte de podcast sobre franquia (Açaí Puríssimo, 53 s) entregue para aprovação; ver [[Conferir pela camera quem fala antes de escolher o trecho]] e [[Podcast com tela dividida de reacao]]
+- 2026-12-01: corte de franquia "franqueado em hater" conferido e entregue, aguardando aprovação; ver [[Corte de pregacao de transmissao ao vivo - armadilhas]]
+- 2026-12-01: corte de franquia passado no Topaz a pedido do CEO; ver [[Topaz Video AI automatico apos o render]]
+- 2026-12-01: corte de franquia "franqueado em hater" APROVADO (versão Topaz); agendamento das 12:00 depende do OK do CEO
+- 2026-12-01: corte de franquia programado no perfil do Eduardo para 01/12 às 12:00 (OK do CEO); falta marcar POSTADO na planilha depois que for ao ar; ver [[Agendar posts no Instagram web]]
+- 2026-12-01: 85 anúncios das máquinas de café (17 vídeos x 5 versões, valor R$ 80 mil em todos); ver [[Lote de anuncios cabeca corpo e CTA]]
+- 2026-12-01 (11:58): cena da academia da Bia (reel de referência) preparada; Kling 3.0 Motion Control 1080p aprovado até 2.400; aguarda o MP4 do CEO.
+- 2026-12-01: skill `video-trafego-pago` criada a pedido do CEO e ligada ao editor; ver [[Video para trafego pago (skill)]]
+- 2026-12-01 (12:20): teste da cena da academia da Bia feito (Kling 3.0 MC 1080p, 450 créditos); aguarda OK de 1.950 para os outros 4 planos.
+- 2026-12-01: os 85 anúncios das máquinas passaram no portão e foram entregues; B-roll no Magnific preparado (0 crédito), esperando OK
+- 2026-12-01: B-roll das máquinas gerado no Magnific (0 crédito) e aplicado em 5 anúncios; ver [[Video para trafego pago (skill)]]
+- 2026-12-01: os 85 anúncios das máquinas ficaram com B-roll (2 sem inserção por falta de fala que peça); aguardam aprovação
+- 2026-12-01: barra de progresso real do lote das máquinas ligada no Nunu (editor de vídeo); cena da clínica corrigida e 47 anúncios em novo render
+- 2026-12-01 (14:30): reel da academia da Bia (35) concluído com a roupa do original, 5 planos no Kling 3.0 MC (2.400 créditos); aguarda aprovação.
+- 2026-12-01: entrega dos 85 anúncios das máquinas fechada com B-roll e cena da clínica corrigida; aguardam aprovação e as confirmações antes da mídia paga
+- 2026-12-01: CEO aprovou os 85 anúncios das máquinas com B-roll; faltam as confirmações das afirmações e o OK de orçamento para subir
+- 2026-12-01: CEO não achou os 85 anúncios; copiados para VIDEOS-PRONTOS/2026-12-01/EDUARDO-MAQUINAS-85 e folha de capas enviada
+- 2026-12-01 (tarde): reel da academia da Bia v2 com o rosto corrigido (passe de cabeça, 750 créditos); aguarda aprovação.
+- 2026-12-01: lote de 100 variações dos anúncios da franquia Cheirin Bão em produção (motor por peças, a partir dos brutos)
+- 2026-12-01: franquia 100 variações: ajustes visuais feitos e lote de 129 peças renderizando
+- 2026-12-01: 100 anúncios da franquia Cheirin Bão e carrossel de Natal (BYD, 3 slides) entregues, aguardando aprovação
+- 2026-12-01: erros de fala retirados dos anúncios da franquia (3 peças, 54 vídeos refeitos); ferramenta `ferramentas/ouvir-erros-de-fala/` criada
+- 2026-12-01: "que eu mais go…" cortado dos 30 anúncios de histórias da franquia; espectrograma passa a decidir suspeita de erro de fala
+- 2026-12-01: CEO aprovou os 100 anúncios da franquia Cheirin Bão; faltam as confirmações das afirmações e o OK de orçamento
+- 2026-12-01: ideia do CEO de agência online com o agente de cada usuário; opinião dada e teste de valor proposto, ver [[Agencia online com agente de cada usuario]]
+- 2026-12-01: agência online vira modelo de contratação paga de agentes com o conhecimento de outras pessoas; proposta de primeira contratação na mão
+- 2026-12-01: agência online definida como sala de presença (bonecos, estado, chat e voz), com o trabalho no computador e no Claude de cada pessoa; protótipo proposto
+- 2026-12-01: ideia da sala online da agência GUARDADA pelo CEO (retomar só quando ele pedir)
+- 2026-12-01: lixeira que trava investigada: sobras de zero bytes no HD externo (exFAT); esperando OK do CEO para apagar
+- 2026-12-01: lixeira: "Gravação iPhone sombra" apagada com OK; "cris" resistiu; achados 4 itens do HD 2TB (3 podcasts de 98 GB), à espera do CEO
+- 2026-12-01: lixeira: Finder reiniciado, "cris" segue "em uso" sem programa segurando; tem 6 itens invisíveis; proposta de tirar da lixeira e apagar fora, à espera do OK
+- 2026-12-01: "cris" tirada da lixeira (HD 1TB/apagar-cris); causa: 6 arquivos com acento decomposto que o macOS não abre; lixeira do HD 1TB vazia; nada apagado
+- 2026-12-01: "kit kat" tirada da lixeira (HD 2TB/kitkat-da-lixeira), mesmo defeito de acento; restam só os 3 podcasts na lixeira; nada apagado
+- 2026-12-01: lixeira do Mac vazia: 3 podcasts apagados com OK (98,1 GB no HD 2TB), sem travar; "cris" e "kit kat" guardadas fora da lixeira
+- 2026-12-01: pedidos 3 cortes do Filipão (CN Business Conf 2) no estilo r07qxo Download 8, delegados ao editor-de-palestras (molde estilo-r07qxo); em andamento
+- 2026-12-02: 3 cortes do Filipão entregues pelo editor de palestras; conferência achou palavras encavaladas (bug do molde r07qxo, corrigido); corte 1 aprovado na conferência, 2 e 3 refazendo
+- 2026-12-02: 3 cortes do Filipão prontos e conferidos (2 e 3 refeitos sem palavras encavaladas), aguardando aprovação do CEO
+- 2026-12-02: CEO pediu Topaz nos 3 cortes do Filipão; rodando em fila com video-pronto --com-topaz
+- 2026-12-02: corte 2 do Filipão com Topaz entregue; cortes 1 e 3 rodando de novo (a fila parou no 1º)
+- 2026-12-02: os 3 cortes do Filipão com Topaz entregues, aguardando aprovação
+- 2026-12-02: UPERCAST 35 (Eduardo): 3 cortes de Deus e negócios em tela dividida com headline; preparação com o editor-viral-podcast, aguardando o CEO decidir Edits ou montar aqui
+- 2026-12-02: UPERCAST 35: CEO autorizou montar aqui (Edits caído); montagem em andamento
+- 2026-12-02: UPERCAST 35: 3 cortes de Deus e negócios em tela dividida com headline entregues e conferidos, aguardando aprovação
+- 2026-12-02: CEO pediu Topaz nos 3 cortes do UPERCAST 35; rodando em fila
+- 2026-12-02: 3 cortes do UPERCAST 35 com Topaz entregues, aguardando aprovação
+- 2026-12-02: CEO APROVOU os 3 cortes do UPERCAST 35 com Topaz (Deus e negócios, tela dividida)
+- 2026-12-02: legendas de Instagram dos 3 cortes do UPERCAST 35 entregues
+- 2026-12-02: cliente novo Caio (mercado de café): ficha em clientes/caio-cafe, formato "Abertura do Mercado" em tela dividida com avatar HeyGen e quadro de cotações; aguardando respostas do CEO
+- 2026-12-02: Caio: regra do CEO, todo texto com sotaque mineiro e as palavras dele; roteiro de hoje refeito
+- 2026-12-02: Caio: 2 vídeos novos estudados; ficha e roteiro só com palavras dele (Conilon, "trabalhando a", "o físico")
+- 2026-12-02: guia de vídeo dos afiliados do Autosserviço passado para outra sessão; foto da Bia à mesa planejada (Nano Banana, 0 crédito), aguardando o OK
+- 2026-12-02: guia em PDF para os afiliados do Cheirin Bão Autosserviço (vídeo em tela dividida que conta história, 10 ganchos, 5 roteiros), em entregas/projetos/2026-12-02-afiliados-modelo-video; aguardando decisões do CEO
+- 2026-12-02: 2 fotos da Bia sentada à mesa geradas (0 crédito), rosto conferido com a ficha; aguardando escolha do CEO
+- 2026-12-02: CEO decidiu que o guia dos afiliados fica sem projeção de ganho
+- 2026-12-02: CEO escolheu a foto 2 da Bia à mesa como base para os vídeos (ficha-bia/bia-base-sentada-na-mesa.png)
+- 2026-12-02: PDF do guia dos afiliados reenviado ao CEO como arquivo e copiado para ~/Downloads
+- 2026-12-02: texto 01 de vídeo no modelo dos afiliados ("Essa máquina de café não é da empresa")
+- 2026-12-02: narração 01 "O café das três da tarde" para vídeo dos afiliados (história com revelação no fim, sem venda)
+- 2026-12-02: estudo de 3 publis @r07qxo (36 a 38): modelo atrai primeiro e o produto entra pela história; 3 roteiros das máquinas nesses formatos
+- 2026-12-02: guia dos afiliados com os 3 modelos de publi (9 páginas); mineração de publis em andamento; texto 02 (POV "de quem é essa máquina?") escrito
+- 2026-12-02: guia dos afiliados v3 (10 páginas): tela dividida opcional só no produto (regra do CEO) e página com os 3 exemplos de publi
+- 2026-12-02: Caio: 1º vídeo do avatar (HeyGen) em tela dividida com gráficos reais do TradingView entregue (62,8 s, portão PASSOU); aguardando aprovação
+- 2026-12-02: guia dos afiliados: página 2 e capa mostram a sequência tela cheia → máquina/dividida → tela cheia
+- 2026-12-02: guia dos afiliados: os ganchos viraram 10 fórmulas para qualquer esquete (correção do CEO)
+- 2026-12-02: vídeo do Caio v2 dinâmico (tela cheia até os valores, zoom por frase, gráfico animado), portão PASSOU; aguardando aprovação
+- 2026-12-02: vídeo de 1 min da Bia falando (Kling, para treinar o avatar no HeyGen) planejado: 6 clipes de 10 s grátis; aguardando OK
+- 2026-12-02: mineração de publis (7 validadas): fórmula "Aquele… que" no guia e texto 03 "Aquele colega que vive sumindo pra buscar café"
+- 2026-12-02: texto 04 para vídeo de exemplo com avatar sentada ("Aquele colega que vive sumindo pra buscar café")
+- 2026-12-02: PDF dos afiliados com 2 modelos simples (tela dividida o vídeo todo e Remix) e 14 ganchos de react
+- 2026-12-02: vídeo de 1 min da Bia falando (6 clipes do Kling 2.5, 0 crédito) entregue para treinar o avatar no HeyGen
+- 2026-12-02: 2º vídeo do Caio (café e soja em alta, dólar em queda) editado do mesmo jeito, 47,2 s, portão PASSOU; aguardando aprovação
+- 2026-12-02: CEO APROVOU o 2º vídeo do Caio (café e soja em alta); legenda entregue
+- 2026-12-02: vídeo aprovado do Caio e legenda na pasta VIDEOS-PRONTOS/2026-12-02/CAIO-CAFE/
+- 2026-12-02: PDF do guia dos influenciadores (12 páginas) entregue ao CEO; envio aos afiliados depende do OK dele
+- 2026-12-02: PDF dos influenciadores que não abria: arquivo inteiro, cópia limpa regravada e reenviada
+- 2026-12-02 — Caio: roteiro da tarde com o milho (ZC1!) no lugar do SJC1!, e textos do Caio sem diminutivo (regra do CEO).
+- 2026-12-02 — Caio: gancho forte em todo texto que fizer sentido (regra do CEO), com o roteiro da tarde refeito com verdade dura e manchete com número.
+- 2026-12-02 — Caio: vídeo da tarde editado (arábica dia + mês, robusta, soja, milho, dólar), com o portão aprovado e a cópia em Vídeos Prontos aguardando o OK.
+- 2026-12-02 — Caio: o vídeo da tarde foi APROVADO pelo CEO e está na pasta CAIO-CAFE de Vídeos Prontos, com a legenda.
+- 2026-12-02 — Caio: versão cafeteria do vídeo da tarde (mesma fala, outro visual do avatar) editada; o portão passou e ela aguarda o OK.
+- 2026-12-02 — Caio: a versão cafeteria do vídeo da tarde foi APROVADA e está na pasta CAIO-CAFE.
+- 2026-12-02 — Máquinas: criativos de tráfego (5 versões do 1º vídeo) passados para uma sessão própria, em andamento.
+- 2026-12-02 — Contador (Hélio) ampliado para o MEI do CEO: emite a NFS-e com OK e login do CEO, controla notas, limite, DAS e relatório mensal (`ferramentas/mei/mei.py`, dados em `financeiro/mei/`). Aguarda os dados do MEI.
+- 2026-12-02 — Máquinas: 5 versões do vídeo 1 para tráfego, prontas (portão passou), em VIDEOS-PRONTOS e no MAPA.md da entrega; aguardam o OK do CEO e as confirmações.
+- 2026-12-02 — Máquinas: 5 versões da máquina 1 prontas (portão passou), na PARA-APROVAR com o MAPA do anúncio; aguardam o OK do CEO.

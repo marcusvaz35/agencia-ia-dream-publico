@@ -1,0 +1,305 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/06-fundo-de-publicidade-fixo/Renders/fundo-de-publicidade-fixo_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:09:27",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [
+   "cena 1 sub: 2025 ('valor dito em 2025')"
+  ],
+  "sem_aviso": [
+   "cena 1 (R$ 680)",
+   "cena 9 (14)"
+  ]
+ },
+ "corte": {
+  "manual_sig": "1de679bebf0e8b78",
+  "respiros_fechados": 2,
+  "respiros_sobrando": [],
+  "avisos_onda": [
+   "aviso: f01 ('É nada de uma operação, é 680 reais.'): o fim em 72.19 s está em cima de fala; pode cortar palavra",
+   "aviso: f02 ('É muito pouco o que a gente cobra pra fa'): o começo em 72.91 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('nós criamos um MBA de franqueados. São 1'): o começo em 26.26 s está em cima de fala; pode cortar palavra",
+   "aviso: f07 ('Ele faz uma imersão dentro da loja.'): o fim em 40.96 s está em cima de fala; pode cortar palavra",
+   "aviso: f02 ('É muito pouco o que a gente cobra pra fa'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 76.20 s (30 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo",
+   "aviso: f05 ('e eu me envolvi com influenciadores,'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 111.29 s (27 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo",
+   "aviso: f06 ('nós criamos um MBA de franqueados. São 1'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 37.00 s (14 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo"
+  ],
+  "fala_baixa_recuperada": [
+   {
+    "fala": "f07",
+    "de": 38.575,
+    "ate": 38.71,
+    "ganho_db": 12.0
+   }
+  ],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 39.1,
+  "trechos": 20
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 2.8,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 2.8,
+   "ate": 8.83,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 8.83,
+   "ate": 18.0,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 18.0,
+   "ate": 23.9,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 23.9,
+   "ate": 25.9,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 25.9,
+   "ate": 37.1,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 37.1,
+   "ate": 39.1,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: COMUNICADO"
+  }
+ ],
+ "texto_da_gravacao": {
+  "ajustes": [
+   {
+    "tomada": 6,
+    "de": 37.1,
+    "ate": 39.1,
+    "texto": "COMUNICADO",
+    "recorte": {
+     "x": 63.0,
+     "y": 41.2,
+     "w": 1080.0,
+     "h": 880.0,
+     "e": 1.0
+    }
+   }
+  ],
+  "sobrou": [],
+  "leitor": "vision",
+  "erro": null
+ },
+ "som": {
+  "ganho_db": 7.21,
+  "tipo_normalizacao": "linear",
+  "entrada_lufs": -21.17,
+  "saida_lufs": -13.96,
+  "saida_pico": -2.05,
+  "nivel_voz_dbfs": -19.1,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 4.795,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-34",
+    "arquivo": "pack-34.wav",
+    "ganho_db": -23.2,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 1.95
+   },
+   {
+    "tipo": "cartao",
+    "t": 39.1,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-35",
+    "arquivo": "pack-35.wav",
+    "ganho_db": -21.8,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 0.88
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/06-fundo-de-publicidade-fixo/editavel",
+  "arquivos": [
+   "fundo-de-publicidade-fixo_v01.srt",
+   "fundo-de-publicidade-fixo_v01.xml",
+   "fundo-de-publicidade-fixo_v01_artes.mov",
+   "fundo-de-publicidade-fixo_v01_corte-limpo.mp4",
+   "fundo-de-publicidade-fixo_v01_efeitos.wav",
+   "fundo-de-publicidade-fixo_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1263,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "fundo-de-publicidade-fixo_v01_corte-limpo.mp4",
+     "quadros": 1263
+    },
+    "file-artes": {
+     "arquivo": "fundo-de-publicidade-fixo_v01_artes.mov",
+     "quadros": 1263
+    },
+    "file-voz": {
+     "arquivo": "fundo-de-publicidade-fixo_v01_voz.wav",
+     "quadros": 1263
+    },
+    "file-efeitos": {
+     "arquivo": "fundo-de-publicidade-fixo_v01_efeitos.wav",
+     "quadros": 1263
+    }
+   }
+  },
+  "tamanho_mb": 83.3
+ },
+ "medidas": {
+  "formato": "1080x1920 30/1 bt709/None",
+  "duracao": 42.1,
+  "tamanho_mb": 18.8,
+  "lufs": -14.0,
+  "pico_dbtp": -2.1
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · fundo-de-publicidade-fixo_v01.mp4 · 42.1 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -2.1 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/06-fundo-de-publicidade-fixo/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1263 quadros (48 s)\n  lidos 400 de 1263 quadros (64 s)\n  lidos 600 de 1263 quadros (81 s)\n  lidos 800 de 1263 quadros (97 s)\n  lidos 1000 de 1263 quadros (113 s)\n  lidos 1200 de 1263 quadros (130 s)\n  lidos 1263 de 1263 quadros (135 s)\nconferir_dados: 1263 quadros lidos (todos os quadros) de fundo-de-publicidade-fixo_v01.mp4, 00:00.00 a 00:42.10, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/06-fundo-de-publicidade-fixo/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "Você tem ideia? Meu fundo de publicidade. Chuta. Quanto que é? É nada de uma operação. É 680 reais. É muito pouco o que a gente cobra pra fazer o marketing. Eu tô em canal de televisão. E aí você fala, como é que você chega a isso, Eduardo? Com experiência de produto. As pessoas querem acherem bom nos lugares, nos eventos. Eu entrei nesse mundo do influenciador. Eu virei um influenciador também. Só que um influenciador do meu negócio. E eu me envolvi com influenciadores. E nós criamos um MBA de franqueados. São 14 franqueados profissionais. E esses caras dão aula pros outros caras. Então o cara tá com dificuldade. Ele faz uma imersão dentro da loja. Franqueado é mão dada.",
+  "igual_pct": 96.7,
+  "diferencas": [
+   "a cheirin bão → acherem bom",
+   "— → e",
+   "professores → profissionais"
+  ],
+  "por_trecho": [
+   {
+    "fala": 3,
+    "roteiro": "Eu tô em canal de televisão e aí você fala, como é que você chega a isso, Eduardo? Com experiência de produto. As pessoas querem a Cheirin Bão nos lugares, nos eventos.",
+    "ouvido": "Eu estou em canal de televisão e aí você fala: \"Como é que você chega a isso, Eduardo?\" Com experiência de produto. As pessoas querem a Xerimbão nos lugares, nos eventos.",
+    "faltou": [
+     "cheirin",
+     "bão"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 6,
+    "roteiro": "nós criamos um MBA de franqueados. São 14 franqueados professores. E esses caras dão aula pros outros caras, então o cara tá com dificuldade,",
+    "ouvido": "E nós criamos um MBA de franqueados. São 14 franqueados professores. E esses caras dão aula para os outros caras. Então o cara está com dificuldade...",
+    "faltou": [
+     "pros"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [
+   "fala 3: cheirin",
+   "fala 3: bão",
+   "fala 6: pros"
+  ],
+  "muletas_nao_ouvidas": [],
+  "numeros_ditos": [
+   "14",
+   "680"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/06-fundo-de-publicidade-fixo/Renders/fundo-de-publicidade-fixo_v01-leve.mp4",
+  "tamanho_mb": 7.0
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 32.8,
+  "palavras": 0.0,
+  "recorte": 7.3,
+  "base": 10.6,
+  "cenas": 0.0,
+  "render_artes": 83.3,
+  "texto_da_gravacao": 37.9,
+  "som": 2.1,
+  "final": 15.7,
+  "texto_no_final": 19.2,
+  "editavel": 0.3,
+  "conferencia": 135.8,
+  "leve (em paralelo)": 136.1,
+  "total": 345.1
+ },
+ "avisos": [
+  "numero na tela sem fala: cena 1 sub: 2025 ('valor dito em 2025')",
+  "sem aviso: cena 1 (R$ 680); cena 9 (14)",
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 3: cheirin', 'fala 3: bão', 'fala 6: pros']"
+ ]
+}

@@ -1,0 +1,51 @@
+=== Transcrição do corte (transcribe) · 25 s
+cut: 136 palavras, 43.8s de áudio, 24.6s (33.7s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v2/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 22 s
+Verificação do corte · cut.mp4
+Duração: 43.80s (1314 quadros) · áudio 43.80s · timeline 43.80s
+Loudness: -14.5 LUFS · pico real -1.26 dBTP · LRA 4.0 · amostras estouradas 0
+Junções: 21 · estalos 0 · pior 1.4x
+Bordas dos trechos: 44 · dentro da fala 1 · no meio de palavra 0
+Nível dos trechos: de -3.9 a +3.1 dB da referência (-17.0 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (2):
+  00:06.23  LOW-LEVEL       r002 está mais de 6 dB diferente do trecho r012 (3.9 dB abaixo da referência): use gain_db +3.9 nele no EDL (hoje +0.0)
+  00:37.60  EDGE-IN-SPEECH  r017 começa com som ainda saindo na palavra "fala" (fonte 169.62s, -40/-40 dB): ajuste o start para uma pausa
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v2/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 22 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v2/edit/verify/contact_cut.png (84 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Cheirin Bão, é isso mesmo, uma marca que já está presente em mais de 300 cidades acaba de aterrissar aonde? Aqui nos Estados Unidos."  ≠ confira: falta "aonde", a mais "onde"
+  00:00.00  Cheirin Bão, é isso mesmo, uma marca que já está presente em
+  00:02.92  mais de 300 cidades acaba de aterrissar onde?
+  00:05.64  Aqui nos Estados Unidos,
+00:07.50  PROVA · escrito: "em Ashland, numa região de Boston."
+  00:07.58  em Ashland, numa região de Boston,
+00:09.80  PROVA · escrito: "E a gente começa a nossa expansão aqui agora com muita força."
+  00:09.86  e a gente começa a nossa expansão aqui agora com muita força.
+00:12.67  PROVA · escrito: "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027."
+  00:12.66  Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia
+  00:16.72  de pé para abrir essas unidades agora ainda em 2027.
+00:20.57  OFERTA · escrito: "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América."  ≠ confira: a mais "eu estou"
+  00:20.78  Se você pretende investir fora do Brasil, clica aqui nesse anúncio,
+  00:24.88  vem falar direto comigo.
+  00:26.02  Eu sou o fundador da marca, eu tô...
+  00:27.82  Eu estou cuidando diretamente dessa expansão aqui nos Estados Unidos e eu
+  00:30.77  quero te conhecer mais, quero entender quais são os seus planos,
+  00:33.62  quero te apresentar o plano de investimento aqui na América.
+00:37.13  CTA · escrito: "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!"
+  00:37.16  Clica, fala comigo, quem sabe você não é o próximo
+  00:40.93  franqueado aqui dos Estados Unidos.
+  00:43.45  Vambora!
+
+2 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 25 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

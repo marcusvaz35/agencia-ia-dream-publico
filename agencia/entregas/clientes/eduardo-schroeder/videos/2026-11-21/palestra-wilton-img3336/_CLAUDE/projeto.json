@@ -1,0 +1,28 @@
+{
+ "projeto": "palestra-wilton-img3336",
+ "perfil": "agencia",
+ "tipo": "palestra",
+ "cliente": "wilton-bezerra",
+ "criado": "2026-11-21",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "aguardando_aprovacao",
+  "motion_mapa": "nao_precisa",
+  "assets": "nao_precisa",
+  "motion_render": "nao_precisa",
+  "camera": "nao_precisa",
+  "sfx": "nao_precisa",
+  "entrega": "aguardando_aprovacao"
+ },
+ "pendencias": [],
+ "cortes": {
+  "versao": 1,
+  "arquivo": "Renders/palestra-wilton-proximo-passo_v01.mp4",
+  "plano": "_CLAUDE/plano-corte.json"
+ },
+ "entrega": {
+  "arquivo": "Renders/palestra-wilton-proximo-passo_v01_topaz.mp4",
+  "leve": "Renders/palestra-wilton-proximo-passo_v01_topaz-leve.mp4"
+ }
+}

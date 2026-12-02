@@ -1,0 +1,149 @@
+[
+ {
+  "bloco": "gancho",
+  "fonte_ini": 14.4,
+  "fonte_fim": 16.467,
+  "saida_ini": 0.0,
+  "zoom": 1.85
+ },
+ {
+  "bloco": "desejo",
+  "fonte_ini": 0.933,
+  "fonte_fim": 2.333,
+  "saida_ini": 2.067,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "desejo",
+  "fonte_ini": 3.2,
+  "fonte_fim": 7.1,
+  "saida_ini": 3.467,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "verdade",
+  "fonte_ini": 7.367,
+  "fonte_fim": 10.167,
+  "saida_ini": 7.367,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "vida",
+  "fonte_ini": 10.467,
+  "fonte_fim": 13.1,
+  "saida_ini": 10.167,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "virada",
+  "fonte_ini": 14.233,
+  "fonte_fim": 16.467,
+  "saida_ini": 12.8,
+  "zoom": 1.85
+ },
+ {
+  "bloco": "virada",
+  "fonte_ini": 17.067,
+  "fonte_fim": 18.133,
+  "saida_ini": 15.033,
+  "zoom": 1.85
+ },
+ {
+  "bloco": "virada",
+  "fonte_ini": 18.367,
+  "fonte_fim": 20.8,
+  "saida_ini": 16.1,
+  "zoom": 1.85
+ },
+ {
+  "bloco": "aviao",
+  "fonte_ini": 34.567,
+  "fonte_fim": 37.833,
+  "saida_ini": 18.533,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "aviao",
+  "fonte_ini": 37.933,
+  "fonte_fim": 38.833,
+  "saida_ini": 21.8,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "aviao",
+  "fonte_ini": 39.733,
+  "fonte_fim": 41.4,
+  "saida_ini": 22.7,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "sem-ver",
+  "fonte_ini": 44.833,
+  "fonte_fim": 46.6,
+  "saida_ini": 24.367,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "sem-ver",
+  "fonte_ini": 47.467,
+  "fonte_fim": 48.567,
+  "saida_ini": 26.133,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "sem-ver",
+  "fonte_ini": 49.0,
+  "fonte_fim": 49.6,
+  "saida_ini": 27.233,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "sem-ver",
+  "fonte_ini": 50.267,
+  "fonte_fim": 51.067,
+  "saida_ini": 27.833,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "sem-ver",
+  "fonte_ini": 52.167,
+  "fonte_fim": 54.067,
+  "saida_ini": 28.633,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "sem-ver",
+  "fonte_ini": 54.467,
+  "fonte_fim": 55.667,
+  "saida_ini": 30.533,
+  "zoom": 1.65
+ },
+ {
+  "bloco": "tempestade",
+  "fonte_ini": 56.733,
+  "fonte_fim": 59.233,
+  "saida_ini": 31.733,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "tempestade",
+  "fonte_ini": 59.3,
+  "fonte_fim": 61.9,
+  "saida_ini": 34.233,
+  "zoom": 1.45
+ },
+ {
+  "bloco": "chegar",
+  "fonte_ini": 63.633,
+  "fonte_fim": 65.3,
+  "saida_ini": 36.833,
+  "zoom": 1.85
+ },
+ {
+  "bloco": "chegar",
+  "fonte_ini": 65.4,
+  "fonte_fim": 67.5,
+  "saida_ini": 38.5,
+  "zoom": 1.85
+ }
+]

@@ -1,0 +1,282 @@
+{
+ "id": "08-divida-10-milhoes-virada",
+ "nome_saida": "divida-10-milhoes-virada",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 294.48,
+   "fim": 297.62,
+   "texto": "Minha empresa devia 10 milhões de reais.",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:04:54"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 289.65,
+   "fim": 294.16,
+   "texto": "Lá em 2020, eu tava falido, eu tava quebrado.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:04:49"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 315.52,
+   "fim": 317.66,
+   "texto": "todos os meus bens já haviam sido penhorados,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:05:15"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 334.7,
+   "fim": 340.66,
+   "texto": "Eu me recordo que eu trouxe um investidor e esse investidor olhou a empresa e falou assim, quero não, cara, quero não, vai quebrar.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:05:34"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 767.26,
+   "fim": 771.53,
+   "texto": "eu dei um basta na minha vida e eu falei, a partir de hoje eu vou sentar para aprender.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:12:47"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 775.97,
+   "fim": 781.98,
+   "texto": "E foi me dito sobre vendas, eu falei, então deixa eu estudar vendas e eu virei o louco das vendas.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:12:55"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 799.38,
+   "fim": 802.0,
+   "texto": "O resultado disso foi que naquele mesmo ano, em outubro,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:13:19"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 806.9,
+   "fim": 812.2,
+   "texto": "Eu tinha até ali 80 franquias, que nós levamos 5 anos para crescer.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:13:26"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 828.13,
+   "fim": 829.99,
+   "texto": "Eu vendi 60 franquias,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:13:48"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 831.86,
+   "fim": 834.04,
+   "texto": "em dois meses e seis dias.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:13:51"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 849.43,
+   "fim": 857.96,
+   "texto": "No ano seguinte eu fiz 281 franquias, no outro ano eu fiz 283, no outro ano 277, no outro ano 201,",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:14:09"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 866.25,
+   "fim": 871.49,
+   "texto": "Número um, se eu não sentar pra aprender, ninguém vai fazer por mim.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:14:26"
+  },
+  {
+   "bruto": "bruto/a57645QgyrI_0.mp4",
+   "ini": 1018.38,
+   "fim": 1021.48,
+   "texto": "Aqui na rede de franquia a gente tem treinamentos o tempo inteiro.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:16:58"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "DEVIA R$ 10 MILHÕES.",
+    "O INVESTIDOR DISSE NÃO."
+   ],
+   "sub": "o que ele fez *depois*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 1,
+   "palavra": "falido",
+   "texto": "Em 2020: *falido, quebrado*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 2,
+   "palavra": "bens",
+   "texto": "Bens *penhorados*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 3,
+   "palavra": "investidor",
+   "texto": "Tentou *um investidor*"
+  },
+  {
+   "tipo": "citacao",
+   "fala": 3,
+   "palavra": "quero",
+   "rotulo": "A RESPOSTA DO INVESTIDOR",
+   "texto": "“Quero não. *Vai quebrar.*”"
+  },
+  {
+   "tipo": "frase",
+   "fala": 4,
+   "palavra": "basta",
+   "texto": "A virada: *sentar para aprender*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 5,
+   "palavra": "virei",
+   "texto": "Virou *o louco das vendas*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 7,
+   "palavra": "80",
+   "titulo": "ATÉ OUTUBRO DE 2020",
+   "num": "80 franquias",
+   "sub": "em *5 anos*",
+   "meta": false
+  },
+  {
+   "tipo": "numero",
+   "fala": 8,
+   "palavra": "60",
+   "titulo": "VENDIDAS DEPOIS DA VIRADA",
+   "num": "60 franquias",
+   "sub": "em *2 meses e 6 dias*",
+   "meta": false
+  },
+  {
+   "tipo": "lista",
+   "fala": 10,
+   "palavra": "281",
+   "titulo": "FRANQUIAS VENDIDAS NOS ANOS SEGUINTES",
+   "itens": [
+    {
+     "texto": "Ano seguinte: 281",
+     "palavra": "281"
+    },
+    {
+     "texto": "Depois: 283",
+     "palavra": "283"
+    },
+    {
+     "texto": "Depois: 277",
+     "palavra": "277"
+    },
+    {
+     "texto": "Depois: 201",
+     "palavra": "201"
+    }
+   ]
+  },
+  {
+   "tipo": "citacao",
+   "fala": 11,
+   "palavra": "sentar",
+   "rotulo": "EDUARDO SCHROEDER · CO-FUNDADOR",
+   "texto": "“Se eu não sentar pra aprender, *ninguém vai fazer por mim*”"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 12,
+   "texto": "Na rede: *treinamento o tempo inteiro*"
+  }
+ ],
+ "aviso": {
+  "texto": "Fala do fundador. Não é promessa de ganho.",
+  "nas_cenas": [
+   7,
+   8,
+   9
+  ]
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 8,
+   "palavra": "60"
+  }
+ ],
+ "cta": {
+  "frase": "Quer aprender com quem saiu dessa?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "usado": "misto: fala real “Minha empresa devia 10 milhões de reais.” [0:04:54] + caixa “DEVIA R$ 10 MILHÕES. / O INVESTIDOR DISSE NÃO.”",
+  "familia": "taxonomia 1 (número real que choca; aqui a dívida, não ganho) + taxonomia 3 (lacuna da reação de terceiro: o investidor recusou)",
+  "alternativas": [
+   "Taxonomia 3 pura: abrir com a fala do investidor “quero não, cara, quero não, vai quebrar” [0:05:37] e caixa “O INVESTIDOR OLHOU E DISSE: / ‘VAI QUEBRAR.’”.",
+   "Psicologia, molde 5 (“A pior prisão não é X, é Y”): caixa “O PROBLEMA NÃO ERA A DÍVIDA. / ERA NÃO SABER VENDER.” com a mesma fala de abertura. É leitura nossa da história: só com OK do CEO."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Neymar",
+  "Cristiano Ronaldo",
+  "mastermind",
+  "2011",
+  "R$ 100 mil",
+  "100.000",
+  "%",
+  "2X",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

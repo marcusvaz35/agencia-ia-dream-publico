@@ -1,0 +1,56 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-quanto-lucra-dono-mcdonalds/edit/cut.mp4",
+  "source_sig": "112492987:1795530559310000000",
+  "stem": "cut",
+  "duration": 92.92,
+  "noise_db": -22.9,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      36.204
+    ],
+    [
+      36.476,
+      37.194
+    ],
+    [
+      37.505,
+      73.242
+    ],
+    [
+      73.509,
+      92.92
+    ]
+  ],
+  "silences": [
+    [
+      36.204,
+      36.476
+    ],
+    [
+      37.194,
+      37.505
+    ],
+    [
+      73.242,
+      73.509
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -38.3,
+    "noise_peak_db": -19.9,
+    "speech_db": -16.9,
+    "threshold_db": -22.9
+  }
+}

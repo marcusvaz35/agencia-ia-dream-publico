@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3297-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3297-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "v2_01_chegou",
+   "source": "IMG_3297-sdr",
+   "start": 2.12,
+   "end": 3.86,
+   "beat": "GANCHO",
+   "quote": "Cheirin Bão chegou nos Estados Unidos",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_02_voce_brasil",
+   "source": "IMG_3297-sdr",
+   "start": 4.55,
+   "end": 7.5,
+   "beat": "CONTEXTO",
+   "quote": "você que é aí do Brasil, eu quero que você saiba de uma coisa,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_03_possivel",
+   "source": "IMG_3297-sdr",
+   "start": 7.8,
+   "end": 9.92,
+   "beat": "VIRADA",
+   "quote": "é possível empreender aqui nos Estados Unidos,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_04_mas_brasil",
+   "source": "IMG_3297-sdr",
+   "start": 9.95,
+   "end": 17.72,
+   "beat": "VIRADA",
+   "quote": "mas o Brasil ainda continua sendo um lugar incrível para empreender e a Cheirin Bão continua crescendo em todo o Brasil.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_05_nos_temos",
+   "source": "IMG_3297-sdr",
+   "start": 18.22,
+   "end": 23.5,
+   "beat": "PROVA",
+   "quote": "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_06_oportunidade",
+   "source": "IMG_3297-sdr",
+   "start": 24.0,
+   "end": 26.21,
+   "beat": "OFERTA",
+   "quote": "mas existe oportunidade para você ainda,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_07_fazer_parte",
+   "source": "IMG_3297-sdr",
+   "start": 26.22,
+   "end": 31.84,
+   "beat": "OFERTA",
+   "quote": "se você quiser fazer parte desse time campeão, de uma marca brasileira e agora multinacional,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_08_chama",
+   "source": "IMG_3297-sdr",
+   "start": 32.25,
+   "end": 34.8,
+   "beat": "CTA",
+   "quote": "chama aqui o nosso time e vem fazer parte",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_09_bora",
+   "source": "IMG_3297-sdr",
+   "start": 38.72,
+   "end": 39.2,
+   "beat": "CTA",
+   "quote": "bora!",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  }
+ ]
+}

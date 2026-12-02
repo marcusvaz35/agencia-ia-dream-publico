@@ -1,0 +1,845 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-20-funcionario-bom.mp4",
+  "source_sig": "58618709:1794747979230000000",
+  "stem": "16h-2026-11-20-funcionario-bom",
+  "duration": 37.933,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "O",
+      "start": 0.0,
+      "end": 0.14,
+      "prob": 0.691
+    },
+    {
+      "text": "funcionário",
+      "start": 0.14,
+      "end": 0.58,
+      "prob": 0.999
+    },
+    {
+      "text": "bom,",
+      "start": 0.58,
+      "end": 0.84,
+      "prob": 0.998
+    },
+    {
+      "text": "ele",
+      "start": 0.9,
+      "end": 1.2,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 1.2,
+      "end": 1.32,
+      "prob": 1.0
+    },
+    {
+      "text": "pede",
+      "start": 1.32,
+      "end": 1.62,
+      "prob": 0.997
+    },
+    {
+      "text": "demissão,",
+      "start": 1.62,
+      "end": 2.08,
+      "prob": 0.999
+    },
+    {
+      "text": "ele",
+      "start": 2.24,
+      "end": 2.42,
+      "prob": 0.997
+    },
+    {
+      "text": "já",
+      "start": 2.42,
+      "end": 2.58,
+      "prob": 1.0
+    },
+    {
+      "text": "saiu",
+      "start": 2.58,
+      "end": 2.82,
+      "prob": 1.0
+    },
+    {
+      "text": "há",
+      "start": 2.82,
+      "end": 2.9,
+      "prob": 0.99
+    },
+    {
+      "text": "muito",
+      "start": 2.9,
+      "end": 3.04,
+      "prob": 1.0
+    },
+    {
+      "text": "tempo.",
+      "start": 3.04,
+      "end": 3.4,
+      "prob": 1.0
+    },
+    {
+      "text": "Ok.",
+      "start": 4.04,
+      "end": 4.34,
+      "prob": 0.377
+    },
+    {
+      "text": "Só",
+      "start": 4.78,
+      "end": 4.96,
+      "prob": 0.995
+    },
+    {
+      "text": "faltou",
+      "start": 4.96,
+      "end": 5.24,
+      "prob": 1.0
+    },
+    {
+      "text": "entregar",
+      "start": 5.24,
+      "end": 5.52,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 5.52,
+      "end": 5.66,
+      "prob": 0.998
+    },
+    {
+      "text": "carta.",
+      "start": 5.66,
+      "end": 5.92,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 7.851,
+      "end": 8.02,
+      "prob": 0.977
+    },
+    {
+      "text": "vem",
+      "start": 8.02,
+      "end": 8.22,
+      "prob": 0.964
+    },
+    {
+      "text": "com",
+      "start": 8.22,
+      "end": 8.32,
+      "prob": 1.0
+    },
+    {
+      "text": "alguns",
+      "start": 8.32,
+      "end": 8.52,
+      "prob": 0.999
+    },
+    {
+      "text": "sinais,",
+      "start": 8.52,
+      "end": 8.82,
+      "prob": 1.0
+    },
+    {
+      "text": "né?",
+      "start": 8.86,
+      "end": 8.96,
+      "prob": 0.992
+    },
+    {
+      "text": "Ele",
+      "start": 10.471,
+      "end": 10.56,
+      "prob": 0.998
+    },
+    {
+      "text": "para",
+      "start": 10.56,
+      "end": 10.94,
+      "prob": 0.937
+    },
+    {
+      "text": "de",
+      "start": 10.94,
+      "end": 11.04,
+      "prob": 1.0
+    },
+    {
+      "text": "colaborar,",
+      "start": 11.04,
+      "end": 11.58,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 11.94,
+      "end": 12.04,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 12.04,
+      "end": 12.16,
+      "prob": 1.0
+    },
+    {
+      "text": "brigar,",
+      "start": 12.16,
+      "end": 12.44,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 12.54,
+      "end": 12.64,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 12.64,
+      "end": 12.74,
+      "prob": 1.0
+    },
+    {
+      "text": "questionar,",
+      "start": 12.74,
+      "end": 13.2,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 13.44,
+      "end": 13.76,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 13.76,
+      "end": 13.84,
+      "prob": 1.0
+    },
+    {
+      "text": "cara",
+      "start": 13.84,
+      "end": 13.98,
+      "prob": 1.0
+    },
+    {
+      "text": "bom,",
+      "start": 13.98,
+      "end": 14.16,
+      "prob": 0.999
+    },
+    {
+      "text": "ele",
+      "start": 14.18,
+      "end": 14.28,
+      "prob": 1.0
+    },
+    {
+      "text": "questiona.",
+      "start": 14.28,
+      "end": 14.82,
+      "prob": 1.0
+    },
+    {
+      "text": "Verdade.",
+      "start": 15.24,
+      "end": 15.62,
+      "prob": 0.997
+    },
+    {
+      "text": "Se",
+      "start": 15.76,
+      "end": 15.9,
+      "prob": 0.998
+    },
+    {
+      "text": "você",
+      "start": 15.9,
+      "end": 16.04,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 16.04,
+      "end": 16.2,
+      "prob": 1.0
+    },
+    {
+      "text": "gente",
+      "start": 16.2,
+      "end": 16.38,
+      "prob": 0.996
+    },
+    {
+      "text": "questionadora",
+      "start": 16.38,
+      "end": 16.78,
+      "prob": 0.998
+    },
+    {
+      "text": "na",
+      "start": 16.78,
+      "end": 16.92,
+      "prob": 0.838
+    },
+    {
+      "text": "sua",
+      "start": 16.92,
+      "end": 16.98,
+      "prob": 0.998
+    },
+    {
+      "text": "empresa,",
+      "start": 16.98,
+      "end": 17.2,
+      "prob": 1.0
+    },
+    {
+      "text": "valoriza,",
+      "start": 17.28,
+      "end": 17.66,
+      "prob": 0.999
+    },
+    {
+      "text": "tá?",
+      "start": 17.74,
+      "end": 17.82,
+      "prob": 0.997
+    },
+    {
+      "text": "Sabe",
+      "start": 18.46,
+      "end": 18.76,
+      "prob": 0.995
+    },
+    {
+      "text": "por",
+      "start": 18.76,
+      "end": 18.9,
+      "prob": 0.993
+    },
+    {
+      "text": "quê?",
+      "start": 18.9,
+      "end": 18.98,
+      "prob": 0.984
+    },
+    {
+      "text": "Esse",
+      "start": 19.456,
+      "end": 19.585,
+      "prob": 0.801
+    },
+    {
+      "text": "cara",
+      "start": 19.585,
+      "end": 19.725,
+      "prob": 1.0
+    },
+    {
+      "text": "tá",
+      "start": 19.725,
+      "end": 19.805,
+      "prob": 0.568
+    },
+    {
+      "text": "enxergando",
+      "start": 19.805,
+      "end": 20.165,
+      "prob": 1.0
+    },
+    {
+      "text": "coisas",
+      "start": 20.165,
+      "end": 20.405,
+      "prob": 0.993
+    },
+    {
+      "text": "que",
+      "start": 20.405,
+      "end": 20.525,
+      "prob": 0.992
+    },
+    {
+      "text": "às",
+      "start": 20.525,
+      "end": 20.645,
+      "prob": 0.826
+    },
+    {
+      "text": "vezes",
+      "start": 20.645,
+      "end": 20.765,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 20.765,
+      "end": 21.005,
+      "prob": 0.998
+    },
+    {
+      "text": "não",
+      "start": 21.005,
+      "end": 21.145,
+      "prob": 1.0
+    },
+    {
+      "text": "tá",
+      "start": 21.145,
+      "end": 21.225,
+      "prob": 0.997
+    },
+    {
+      "text": "enxergando,",
+      "start": 21.225,
+      "end": 21.565,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 21.645,
+      "end": 21.685,
+      "prob": 0.997
+    },
+    {
+      "text": "ninguém",
+      "start": 21.685,
+      "end": 21.865,
+      "prob": 1.0
+    },
+    {
+      "text": "tá",
+      "start": 21.865,
+      "end": 21.985,
+      "prob": 0.999
+    },
+    {
+      "text": "enxergando.",
+      "start": 21.985,
+      "end": 22.445,
+      "prob": 1.0
+    },
+    {
+      "text": "Olha",
+      "start": 22.505,
+      "end": 22.645,
+      "prob": 0.852
+    },
+    {
+      "text": "aí,",
+      "start": 22.645,
+      "end": 22.905,
+      "prob": 1.0
+    },
+    {
+      "text": "verdade.",
+      "start": 23.065,
+      "end": 23.325,
+      "prob": 0.75
+    },
+    {
+      "text": "E",
+      "start": 23.465,
+      "end": 23.525,
+      "prob": 0.987
+    },
+    {
+      "text": "ele",
+      "start": 23.525,
+      "end": 23.625,
+      "prob": 0.999
+    },
+    {
+      "text": "precisa",
+      "start": 23.625,
+      "end": 23.825,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 23.825,
+      "end": 23.945,
+      "prob": 0.62
+    },
+    {
+      "text": "esse",
+      "start": 23.945,
+      "end": 23.965,
+      "prob": 0.619
+    },
+    {
+      "text": "reconhecimento,",
+      "start": 23.965,
+      "end": 24.445,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 24.485,
+      "end": 24.565,
+      "prob": 1.0
+    },
+    {
+      "text": "as",
+      "start": 24.565,
+      "end": 24.645,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 24.645,
+      "end": 24.925,
+      "prob": 1.0
+    },
+    {
+      "text": "entendem,",
+      "start": 24.925,
+      "end": 25.485,
+      "prob": 0.999
+    },
+    {
+      "text": "ou",
+      "start": 25.645,
+      "end": 25.945,
+      "prob": 0.987
+    },
+    {
+      "text": "chamam",
+      "start": 25.945,
+      "end": 26.205,
+      "prob": 0.997
+    },
+    {
+      "text": "até",
+      "start": 26.205,
+      "end": 26.285,
+      "prob": 1.0
+    },
+    {
+      "text": "esse",
+      "start": 26.285,
+      "end": 26.445,
+      "prob": 0.999
+    },
+    {
+      "text": "cara",
+      "start": 26.445,
+      "end": 26.565,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 26.565,
+      "end": 26.665,
+      "prob": 1.0
+    },
+    {
+      "text": "narcisista.",
+      "start": 26.665,
+      "end": 27.265,
+      "prob": 1.0
+    },
+    {
+      "text": "Só",
+      "start": 28.725,
+      "end": 29.045,
+      "prob": 1.0
+    },
+    {
+      "text": "que,",
+      "start": 29.045,
+      "end": 29.365,
+      "prob": 1.0
+    },
+    {
+      "text": "quando",
+      "start": 29.565,
+      "end": 29.965,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 29.965,
+      "end": 30.085,
+      "prob": 1.0
+    },
+    {
+      "text": "pede",
+      "start": 30.085,
+      "end": 30.285,
+      "prob": 0.998
+    },
+    {
+      "text": "pra",
+      "start": 30.285,
+      "end": 30.365,
+      "prob": 0.987
+    },
+    {
+      "text": "ir",
+      "start": 30.365,
+      "end": 30.465,
+      "prob": 0.968
+    },
+    {
+      "text": "embora,",
+      "start": 30.465,
+      "end": 30.685,
+      "prob": 0.997
+    },
+    {
+      "text": "aí",
+      "start": 31.145,
+      "end": 31.425,
+      "prob": 0.996
+    },
+    {
+      "text": "a",
+      "start": 31.425,
+      "end": 31.765,
+      "prob": 0.978
+    },
+    {
+      "text": "pessoa",
+      "start": 31.765,
+      "end": 32.025,
+      "prob": 1.0
+    },
+    {
+      "text": "tenta",
+      "start": 32.025,
+      "end": 32.325,
+      "prob": 1.0
+    },
+    {
+      "text": "reter.",
+      "start": 32.325,
+      "end": 32.525,
+      "prob": 0.968
+    },
+    {
+      "text": "Não,",
+      "start": 32.645,
+      "end": 32.785,
+      "prob": 0.876
+    },
+    {
+      "text": "puxa,",
+      "start": 33.276,
+      "end": 33.485,
+      "prob": 0.599
+    },
+    {
+      "text": "quando",
+      "start": 33.545,
+      "end": 33.685,
+      "prob": 0.999
+    },
+    {
+      "text": "ele",
+      "start": 33.685,
+      "end": 33.845,
+      "prob": 1.0
+    },
+    {
+      "text": "tava",
+      "start": 33.845,
+      "end": 34.065,
+      "prob": 0.996
+    },
+    {
+      "text": "aqui,",
+      "start": 34.065,
+      "end": 34.545,
+      "prob": 1.0
+    },
+    {
+      "text": "rapaz,",
+      "start": 34.905,
+      "end": 35.305,
+      "prob": 0.987
+    },
+    {
+      "text": "esse",
+      "start": 35.365,
+      "end": 35.485,
+      "prob": 1.0
+    },
+    {
+      "text": "cara",
+      "start": 35.485,
+      "end": 35.645,
+      "prob": 1.0
+    },
+    {
+      "text": "ajudava,",
+      "start": 35.645,
+      "end": 36.085,
+      "prob": 0.999
+    },
+    {
+      "text": "era",
+      "start": 36.145,
+      "end": 36.225,
+      "prob": 0.997
+    },
+    {
+      "text": "o",
+      "start": 36.225,
+      "end": 36.385,
+      "prob": 0.962
+    },
+    {
+      "text": "primeiro",
+      "start": 36.385,
+      "end": 36.545,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 36.545,
+      "end": 36.685,
+      "prob": 1.0
+    },
+    {
+      "text": "chegar,",
+      "start": 36.685,
+      "end": 36.965,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 37.165,
+      "end": 37.165,
+      "prob": 0.751
+    },
+    {
+      "text": "último",
+      "start": 37.165,
+      "end": 37.345,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 37.345,
+      "end": 37.445,
+      "prob": 0.902
+    },
+    {
+      "text": "ir",
+      "start": 37.445,
+      "end": 37.545,
+      "prob": 0.993
+    },
+    {
+      "text": "embora.",
+      "start": 37.545,
+      "end": 37.745,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "O funcionário bom, ele não pede demissão, ele já saiu há muito tempo."
+    },
+    {
+      "start": 4.04,
+      "end": 4.34,
+      "text": "Ok."
+    },
+    {
+      "start": 4.78,
+      "end": 5.92,
+      "text": "Só faltou entregar a carta."
+    },
+    {
+      "start": 7.851,
+      "end": 8.96,
+      "text": "E vem com alguns sinais, né?"
+    },
+    {
+      "start": 10.471,
+      "end": 14.82,
+      "text": "Ele para de colaborar, para de brigar, para de questionar, porque o cara bom, ele questiona."
+    },
+    {
+      "start": 15.24,
+      "end": 15.62,
+      "text": "Verdade."
+    },
+    {
+      "start": 15.76,
+      "end": 17.82,
+      "text": "Se você tem gente questionadora na sua empresa, valoriza, tá?"
+    },
+    {
+      "start": 18.46,
+      "end": 18.98,
+      "text": "Sabe por quê?"
+    },
+    {
+      "start": 19.456,
+      "end": 22.445,
+      "text": "Esse cara tá enxergando coisas que às vezes você não tá enxergando, que ninguém tá enxergando."
+    },
+    {
+      "start": 22.505,
+      "end": 23.325,
+      "text": "Olha aí, verdade."
+    },
+    {
+      "start": 23.465,
+      "end": 27.265,
+      "text": "E ele precisa de esse reconhecimento, e as pessoas entendem, ou chamam até esse cara de narcisista."
+    },
+    {
+      "start": 28.725,
+      "end": 32.525,
+      "text": "Só que, quando ele pede pra ir embora, aí a pessoa tenta reter."
+    },
+    {
+      "start": 32.645,
+      "end": 37.745,
+      "text": "Não, puxa, quando ele tava aqui, rapaz, esse cara ajudava, era o primeiro a chegar, o último a ir embora."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.9,
+      -17.4
+    ],
+    "mix_db": -17.2,
+    "used": "mix",
+    "noise_db": -20.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 4
+  },
+  "timing": {
+    "audio_s": 0.3,
+    "whisper_s": 5.64,
+    "total_s": 5.94
+  },
+  "voz_s": 33.7
+}

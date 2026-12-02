@@ -1,0 +1,378 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/08-divida-10-milhoes-virada/Renders/divida-10-milhoes-virada_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:15:13",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [],
+  "sem_aviso": []
+ },
+ "corte": {
+  "manual_sig": "3a3841b3b19ea03e",
+  "respiros_fechados": 7,
+  "respiros_sobrando": [
+   [
+    4.67,
+    5.02
+   ]
+  ],
+  "avisos_onda": [
+   "aviso: f00 ('Minha empresa devia 10 milhões de reais.'): o começo em 294.48 s está em cima de fala; pode cortar palavra",
+   "aviso: f00 ('Minha empresa devia 10 milhões de reais.'): o fim em 297.62 s está em cima de fala; pode cortar palavra",
+   "aviso: f01 ('Lá em 2020, eu tava falido, eu tava queb'): o começo em 289.65 s está em cima de fala; pode cortar palavra",
+   "aviso: f02 ('todos os meus bens já haviam sido penhor'): o fim em 317.66 s está em cima de fala; pode cortar palavra",
+   "aviso: f03 ('Eu me recordo que eu trouxe um investido'): o fim em 340.66 s está em cima de fala; pode cortar palavra",
+   "aviso: f04 ('eu dei um basta na minha vida e eu falei'): o começo em 767.26 s está em cima de fala; pode cortar palavra",
+   "aviso: f05 ('E foi me dito sobre vendas, eu falei, en'): o começo em 775.97 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('O resultado disso foi que naquele mesmo '): o começo em 799.38 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('Eu vendi 60 franquias,'): o fim em 829.99 s está em cima de fala; pode cortar palavra",
+   "aviso: f09 ('em dois meses e seis dias.'): o fim em 834.04 s está em cima de fala; pode cortar palavra",
+   "aviso: f11 ('Número um, se eu não sentar pra aprender'): o fim em 871.49 s está em cima de fala; pode cortar palavra",
+   "aviso: f10 ('No ano seguinte eu fiz 281 franquias, no'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 857.97 s (11 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo"
+  ],
+  "fala_baixa_recuperada": [
+   {
+    "fala": "f01",
+    "de": 293.96,
+    "ate": 294.208,
+    "ganho_db": 9.0
+   },
+   {
+    "fala": "f07",
+    "de": 806.859,
+    "ate": 806.97,
+    "ganho_db": 12.0
+   },
+   {
+    "fala": "f09",
+    "de": 831.657,
+    "ate": 831.86,
+    "ganho_db": 12.0
+   },
+   {
+    "fala": "f12",
+    "de": 1018.344,
+    "ate": 1018.46,
+    "ganho_db": 12.0
+   }
+  ],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 52.9,
+  "trechos": 29
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 3.03,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 3.03,
+   "ate": 7.13,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 7.13,
+   "ate": 9.33,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 9.33,
+   "ate": 14.67,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 14.67,
+   "ate": 18.97,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 18.97,
+   "ate": 24.63,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 24.63,
+   "ate": 27.13,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 27.13,
+   "ate": 31.83,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 31.83,
+   "ate": 36.27,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 36.27,
+   "ate": 44.8,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 44.8,
+   "ate": 49.77,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 49.77,
+   "ate": 52.9,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  }
+ ],
+ "texto_da_gravacao": {
+  "ajustes": [],
+  "sobrou": [],
+  "leitor": "vision",
+  "erro": null
+ },
+ "som": {
+  "ganho_db": 7.84,
+  "tipo_normalizacao": "dynamic",
+  "entrada_lufs": -21.83,
+  "saida_lufs": -13.99,
+  "saida_pico": -1.6,
+  "nivel_voz_dbfs": -19.2,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 32.392,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-34",
+    "arquivo": "pack-34.wav",
+    "ganho_db": -23.3,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 1.95
+   },
+   {
+    "tipo": "cartao",
+    "t": 52.9,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-35",
+    "arquivo": "pack-35.wav",
+    "ganho_db": -21.9,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 0.88
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/08-divida-10-milhoes-virada/editavel",
+  "arquivos": [
+   "divida-10-milhoes-virada_v01.srt",
+   "divida-10-milhoes-virada_v01.xml",
+   "divida-10-milhoes-virada_v01_artes.mov",
+   "divida-10-milhoes-virada_v01_corte-limpo.mp4",
+   "divida-10-milhoes-virada_v01_efeitos.wav",
+   "divida-10-milhoes-virada_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1677,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "divida-10-milhoes-virada_v01_corte-limpo.mp4",
+     "quadros": 1677
+    },
+    "file-artes": {
+     "arquivo": "divida-10-milhoes-virada_v01_artes.mov",
+     "quadros": 1677
+    },
+    "file-voz": {
+     "arquivo": "divida-10-milhoes-virada_v01_voz.wav",
+     "quadros": 1677
+    },
+    "file-efeitos": {
+     "arquivo": "divida-10-milhoes-virada_v01_efeitos.wav",
+     "quadros": 1677
+    }
+   }
+  },
+  "tamanho_mb": 116.5
+ },
+ "medidas": {
+  "formato": "1080x1920 30/1 bt709/None",
+  "duracao": 55.9,
+  "tamanho_mb": 33.0,
+  "lufs": -14.0,
+  "pico_dbtp": -1.6
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · divida-10-milhoes-virada_v01.mp4 · 55.9 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -1.6 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 3.0 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/08-divida-10-milhoes-virada/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1677 quadros (54 s)\n  lidos 400 de 1677 quadros (72 s)\n  lidos 600 de 1677 quadros (88 s)\n  lidos 800 de 1677 quadros (104 s)\n  lidos 1000 de 1677 quadros (123 s)\n  lidos 1200 de 1677 quadros (143 s)\n  lidos 1400 de 1677 quadros (160 s)\n  lidos 1600 de 1677 quadros (172 s)\n  lidos 1677 de 1677 quadros (177 s)\nconferir_dados: 1677 quadros lidos (todos os quadros) de divida-10-milhoes-virada_v01.mp4, 00:00.00 a 00:55.90, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/08-divida-10-milhoes-virada/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "Minha empresa devia 10 milhões de reais. Lá em 2020, eu estava falido, eu estava quebrado. Todos os meus bens já haviam sido penhorados. Eu me recordo que eu trouxe um investidor. Esse investidor olhou a empresa e falou assim, quero não, quero não, vai quebrar. E eu dei um basta na minha vida. E eu falei, a partir de hoje, eu vou sentar para aprender. E foi me dito sobre vendas. Eu falei, então deixa eu estudar vendas. E eu virei o louco das vendas. O resultado disso foi que naquele mesmo ano, em outubro, eu tinha até ali 80 franquias. Cinco anos para crescer. Eu vendi 60 franquias em dois meses e seis dias. No ano seguinte, eu fiz 281 franquias. No outro ano, eu fiz 283. No outro ano, 277. No outro ano, 201. Número um. Se eu não sentar para aprender, ninguém vai fazer por mim. Aqui na rede franquias, a gente tem treinamentos o tempo inteiro.",
+  "igual_pct": 97.2,
+  "diferencas": [
+   "e → —",
+   "cara → —",
+   "— → e",
+   "que nós levamos → —",
+   "de franquia → franquias"
+  ],
+  "por_trecho": [
+   {
+    "fala": 3,
+    "roteiro": "Eu me recordo que eu trouxe um investidor e esse investidor olhou a empresa e falou assim, quero não, cara, quero não, vai quebrar.",
+    "ouvido": "Eu me recordo que eu trouxe um investidor e esse investidor olhou a empresa e falou assim: \"Quero não, cara. Quero não. Vai quebrar.\"",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 7,
+    "roteiro": "Eu tinha até ali 80 franquias, que nós levamos 5 anos para crescer.",
+    "ouvido": "Eu tinha até ali 80 franquias, que nós levamos 5 anos para crescer.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 12,
+    "roteiro": "Aqui na rede de franquia a gente tem treinamentos o tempo inteiro.",
+    "ouvido": "Aqui na rede de franquia a gente tem treinamentos o tempo inteiro.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [],
+  "muletas_nao_ouvidas": [],
+  "numeros_ditos": [
+   "10",
+   "201",
+   "2020",
+   "277",
+   "281",
+   "283",
+   "5",
+   "60",
+   "80"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/08-divida-10-milhoes-virada/Renders/divida-10-milhoes-virada_v01-leve.mp4",
+  "tamanho_mb": 12.5
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 142.7,
+  "palavras": 0.0,
+  "recorte": 9.9,
+  "base": 15.1,
+  "cenas": 0.0,
+  "render_artes": 109.9,
+  "texto_da_gravacao": 0.0,
+  "som": 7.3,
+  "final": 30.6,
+  "texto_no_final": 22.1,
+  "editavel": 0.3,
+  "conferencia": 177.2,
+  "leve (em paralelo)": 177.6,
+  "total": 515.2
+ },
+ "avisos": []
+}

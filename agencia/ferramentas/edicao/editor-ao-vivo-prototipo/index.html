@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Editor ao vivo — protótipo (replay do teste real)</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#09060a;--p:#140a0e;--l:#3b1a22;--r:#ff3b3b;--a:#ffb020;--g:#3ddc84;--b:#4aa3ff;--t:#f3eaea;--m:#9a8588}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 500px at 50% -10%,#2b0b10,var(--bg) 60%);color:var(--t);font:12px/1.4 -apple-system,system-ui,sans-serif;overflow:hidden}
+.top{display:flex;align-items:center;gap:16px;padding:8px 16px;border-bottom:1px solid var(--l);background:#0b0508}
+.top b{letter-spacing:.14em;font-size:12px}.live{color:var(--r);font:700 10px ui-monospace,monospace;letter-spacing:.12em}.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--r);margin-right:6px;animation:pi 1s infinite}@keyframes pi{50%{opacity:.2}}
+.top .tc{margin-left:auto;font:700 20px ui-monospace,monospace;letter-spacing:.06em}.pill{padding:3px 10px;border:1px solid var(--a);color:var(--a);border-radius:99px;font:700 10px ui-monospace,monospace}
+.pill.ok{border-color:var(--g);color:var(--g)}.aviso{font:10px ui-monospace,monospace;color:var(--m)}
+.main{display:grid;grid-template-columns:330px 1fr 330px;gap:10px;padding:10px 12px;height:410px}
+.card{background:var(--p);border:1px solid var(--l);border-radius:10px;padding:8px 10px;overflow:hidden;position:relative}
+.card h4{margin:0 0 6px;font:700 9px ui-monospace,monospace;letter-spacing:.16em;color:var(--m)}
+.bin{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.bin div{aspect-ratio:9/16;background-size:cover;background-position:center;border-radius:4px;opacity:0;transform:scale(.7);transition:.35s;position:relative}
+.bin div.on{opacity:1;transform:none}.bin div span{position:absolute;left:2px;bottom:1px;font:8px ui-monospace,monospace;color:#fff;text-shadow:0 0 3px #000}
+.prev{display:flex;gap:18px;justify-content:center;align-items:flex-start;padding-top:2px}
+.pv{text-align:center}.pv .fr{width:200px;height:355px;border-radius:12px;border:2px solid #4a2128;background:#000 center/cover;position:relative;overflow:hidden;box-shadow:0 0 26px #ff3b3b22}
+.pv small{display:block;margin-top:5px;font:700 9px ui-monospace,monospace;letter-spacing:.14em;color:var(--m)}
+.hl{position:absolute;left:50%;top:60%;transform:translateX(-50%);background:#fff;color:#000;font:800 13px/1.15 system-ui;padding:6px 9px;border-radius:8px;width:84%;text-align:center;opacity:0;transition:.3s}
+.cap{position:absolute;left:0;right:0;top:54%;text-align:center;font:800 17px system-ui;color:#fff;text-shadow:0 2px 6px #000}
+.tx{height:300px;overflow:hidden;line-height:1.75;font-size:11.5px}.w{display:inline-block;padding:0 2px;margin-right:2px;border-radius:3px;opacity:0;transition:.2s}.w.on{opacity:1}.w.cut.mk{background:#4a1015;color:#ff7b7b;text-decoration:line-through}.w.hk.mk{background:#4a3500;color:#ffd466}
+.met{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.m{background:#0e0709;border:1px solid var(--l);border-radius:8px;padding:5px 8px}.m span{display:block;font:700 8px ui-monospace,monospace;letter-spacing:.12em;color:var(--m)}.m b{font:700 15px ui-monospace,monospace}
+.bar{height:10px;border-radius:5px;background:#2a1216;overflow:hidden;margin:6px 0}.bar u{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--a));transition:width .5s}
+.chk{margin:3px 0;font-size:11.5px;opacity:.25}.chk.on{opacity:1}.chk i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#3a1a22;margin-right:7px;vertical-align:-2px}.chk.on i{background:var(--g)}
+.tl{margin:0 12px;border:1px solid var(--l);border-radius:10px;background:#0c0709;padding:6px 8px;position:relative}
+.row{display:flex;align-items:center;margin:3px 0}.lab{width:92px;font:700 9px ui-monospace,monospace;letter-spacing:.1em;color:var(--m)}.trk{position:relative;flex:1;height:44px;background:#120a0c;border:1px solid #2a1418;border-radius:5px;overflow:hidden}
+.trk.s{height:26px}.strip{position:absolute;inset:0;display:flex}.strip img{height:100%;flex:0 0 auto}
+.cutx{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(135deg,#a6202a99 0 4px,#5c101699 4px 8px);opacity:0;transition:.4s}.hkx{position:absolute;top:0;bottom:0;border:2px solid var(--a);background:#ffb02033;opacity:0;transition:.4s}
+.reveal{position:absolute;inset:0;overflow:hidden;width:0}.reveal .strip{position:absolute}
+.hlb{position:absolute;top:4px;height:18px;background:#fff;border-radius:4px;color:#000;font:800 9px/18px system-ui;text-align:center;overflow:hidden;white-space:nowrap;width:0;transition:width .5s}
+.tick{position:absolute;top:6px;height:12px;width:2px;background:#fff;opacity:0;transition:.15s}.tick.on{opacity:.9}
+.wv{position:absolute;inset:0;background-size:100% 100%;opacity:0;transition:.6s}
+.ph{position:absolute;top:0;bottom:0;width:2px;background:var(--r);box-shadow:0 0 8px var(--r);z-index:5}
+.exp{position:absolute;right:30px;top:60px;background:#0c1d14;border:1px solid #1d5a3a;border-radius:12px;padding:14px 20px;opacity:0;transition:.5s;z-index:9;box-shadow:0 0 40px #3ddc8444}.exp b{color:var(--g);font-size:15px}
+.log{margin:6px 12px;font:10.5px ui-monospace,monospace;color:var(--m);height:56px;overflow:hidden}.log div{opacity:0;transition:.3s}.log div.on{opacity:1}.log .ok{color:var(--g)}.log .aviso{color:var(--a)}
+</style></head><body>
+<div class="top"><b>EDITOR</b><span class="live"><i></i>AO VIVO</span><span id="proj">2026-11-17_carro-rapido-teste · eduardo-schroeder · tipo carro</span><span class="aviso">PROTÓTIPO: replay dos dados reais do teste (preparar 30 s + cortes/render 65 s), comprimido para ~28 s</span><div class="tc" id="tc">00:00:00</div><div class="pill" id="st">PREPARANDO</div></div>
+<div class="main">
+  <div class="card"><h4>MÍDIA · BRUTO (HDR→SDR bt709)</h4><div class="bin" id="bin"></div><div class="met"><div class="m"><span>DURAÇÃO</span><b>1:15</b></div><div class="m"><span>FORMATO</span><b>1080x1920</b></div></div></div>
+  <div class="card"><h4>PRÉVIA</h4><div class="prev"><div class="pv"><div class="fr" id="pb"></div><small>BRUTO</small></div><div class="pv"><div class="fr" id="pf"><div class="cap" id="cap"></div><div class="hl" id="hl">Sua história é maior que a que Deus escreveu?</div></div><small>CORTE FINAL</small></div></div></div>
+  <div class="card"><h4>FALA (TRANSCRIÇÃO REAL)</h4><div class="tx" id="tx"></div></div>
+</div>
+<div class="tl" id="tl">
+  <div class="row"><div class="lab">BRUTO</div><div class="trk" id="tb"><div class="strip" id="sb"></div></div></div>
+  <div class="row"><div class="lab">V1 · CORTE</div><div class="trk" id="v1"><div class="reveal" id="rv"><div class="strip" id="sf"></div></div></div></div>
+  <div class="row"><div class="lab">V2 · HEADLINE</div><div class="trk s" id="v2"><div class="hlb" id="hb">Sua história é maior que a que Deus escreveu?</div></div></div>
+  <div class="row"><div class="lab">V3 · LEGENDA</div><div class="trk s" id="v3"></div></div>
+  <div class="row"><div class="lab">A1 · ÁUDIO</div><div class="trk" id="a1"><div class="wv" id="wb" style="background-image:url(wav-bruto.png);opacity:1"></div><div class="wv" id="wf" style="background-image:url(wav-final.png)"></div></div></div>
+  <div class="ph" id="ph" style="left:92px"></div>
+  <div class="exp" id="exp"><b>VÍDEO EXPORTADO</b><br>carro-rapido-teste_final_v01.mp4<br><span class="aviso">66,3 s · 1080x1920 30 fps bt709 · −14,1 LUFS · 101 MB · nada foi postado</span></div>
+</div>
+<div class="log" id="log"></div>
+<div style="display:grid;grid-template-columns:330px 1fr;gap:10px;padding:0 12px"><div class="card" style="height:auto"><h4>VOLUME E CONFERÊNCIA</h4><div class="bar"><u id="lb"></u></div><div class="met"><div class="m"><span>VOLUME</span><b id="lufs">—</b></div><div class="m"><span>PICO</span><b id="pico">—</b></div></div></div>
+<div class="card" style="height:auto"><h4>PORTÃO DE CONFERÊNCIA</h4><div style="display:flex;gap:26px;flex-wrap:wrap"><div class="chk" id="c1"><i></i>sem quadro preto</div><div class="chk" id="c2"><i></i>sem respiro ≥ 0,25 s</div><div class="chk" id="c3"><i></i>texto na zona segura</div><div class="chk" id="c4"><i></i>formato bt709 · 30 fps</div><div class="chk" id="c5"><i></i>−14 LUFS</div></div></div></div>
+<script>
+const $=id=>document.getElementById(id);const T_FIM=30;
+let P,EV;
+const DUR=74.87,DF=66.3;
+async function init(){
+  P=await (await fetch('plano.json')).json();
+  // bin e tira do bruto (20 miniaturas a cada 3,75 s)
+  for(let i=1;i<=20;i++){const d=document.createElement('div');d.style.backgroundImage=`url(t/t${String(i).padStart(2,'0')}.jpg)`;d.innerHTML=`<span>${Math.round((i-1)*3.75)}s</span>`;$('bin').appendChild(d)}
+  $('sb').innerHTML=[...Array(20)].map((_,i)=>`<img src="t/t${String(i+1).padStart(2,'0')}.jpg" style="width:${100/20}%">`).join('');
+  $('sf').innerHTML=[...Array(22)].map((_,i)=>`<img src="f/f${String(i+1).padStart(2,'0')}.jpg" style="width:${100/22}%">`).join('');
+  $('sf').style.width='100%';
+  // transcrição
+  $('tx').innerHTML=P.palavras.map((w,k)=>`<span class="w ${w.cortar?'cut':''} ${w.i>=P.gancho[0]&&w.i<=P.gancho[1]?'hk':''}" id="w${k}">${w.texto}</span>`).join(' ');
+  // marcas de corte e gancho no bruto
+  const cuts=P.palavras.filter(w=>w.cortar);cuts.forEach((w,k)=>{const e=document.createElement('div');e.className='cutx';e.id='cx'+k;e.style.left=(w.ini/DUR*100)+'%';e.style.width=Math.max(.8,(w.fim-w.ini)/DUR*100)+'%';$('tb').appendChild(e)});
+  const g0=P.palavras[P.gancho[0]],g1=P.palavras[P.gancho[1]];const hk=document.createElement('div');hk.className='hkx';hk.id='hkx';hk.style.left=(g0.ini/DUR*100)+'%';hk.style.width=((g1.fim-g0.ini)/DUR*100)+'%';$('tb').appendChild(hk);
+  // legenda: ticks (uma por palavra do corte final, ordem: gancho primeiro)
+  const ord=[...P.palavras.slice(P.gancho[0],P.gancho[1]+1),...P.palavras.filter(w=>!w.cortar&&!(w.i>=P.gancho[0]&&w.i<=P.gancho[1]))];
+  ord.forEach((w,k)=>{const t=document.createElement('div');t.className='tick';t.id='tk'+k;t.style.left=(k/ord.length*100)+'%';$('v3').appendChild(t)});window.ORD=ord;
+  const q=new URLSearchParams(location.search);
+  if(q.has('t')){draw(parseFloat(q.get('t')))}else{let t0=performance.now();(function l(n){const t=((n-t0)/1000)%(T_FIM+4);draw(t);requestAnimationFrame(l)})(t0)}
+}
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const LOG=[[0.2,'iniciar','Projeto aberto (original intocado)','ok'],[1,'preparar','Convertendo HDR → SDR bt709 e transcrevendo palavra por palavra…','info'],[8,'preparar','193 palavras transcritas, 4 muletas marcadas','ok'],[9.5,'cortes','Gancho escolhido: “Qual foi o momento…”','ok'],[11,'cortes','Cortando e montando gancho + corpo…','info'],[19,'cortes','Corte renderizado','ok'],[23,'entrega','Volume −14,1 LUFS · pico −1,3 dBTP','ok'],[26,'entrega','Portão: PASSOU','ok'],[28,'entrega','PRONTO — aguardando sua aprovação (nada foi postado)','aviso']];
+function draw(t){
+  // relógio real mapeado (100 s reais em ~28 s)
+  const real=Math.min(100,t/28*100);$('tc').textContent='00:'+String(Math.floor(real/60)).padStart(2,'0')+':'+String(Math.floor(real%60)).padStart(2,'0');
+  const pronto=t>=28;$('st').className='pill '+(pronto?'ok':'');$('st').textContent=pronto?'AGUARDANDO VOCÊ':(t<9?'PREPARANDO':t<20?'CORTANDO':'ENTREGA');
+  // bin
+  [...$('bin').children].forEach((d,i)=>d.classList.toggle('on',t>i*0.14+0.3));
+  // palavras 3→8 s
+  P.palavras.forEach((w,k)=>$('w'+k).classList.toggle('on',t>3+k/P.palavras.length*5));
+  // marcas 8→9.5
+  P.palavras.forEach((w,k)=>{const e=$('w'+k);e.classList.toggle('mk',(w.cortar&&t>8.2)||(e.classList.contains('hk')&&t>9.5))});
+  document.querySelectorAll('.cutx').forEach(e=>e.style.opacity=t>8.5?1:0);$('hkx').style.opacity=t>9.5?1:0;
+  // v1 revela 11→19 e playhead
+  const rv=clamp((t-11)/8);$('rv').style.width=(rv*100)+'%';
+  const bx=clamp((t-11)/8);const x=t<11?(t<3?0:clamp((t-3)/8)*0):bx;
+  const tlw=$('tl').clientWidth-92-20;const px=92+8+(t<11?0:t<19?bx:(t<28?1:1))*tlw;$('ph').style.left=px+'px';$('ph').style.opacity=t>=3?1:.0;
+  // preview
+  const fi=clamp(Math.floor(rv*22)+1,1,22),bi=clamp(Math.floor((t<11?clamp((t-3)/8):bx)*20)+1,1,20);
+  $('pb').style.backgroundImage=`url(t/t${String(bi).padStart(2,'0')}.jpg)`;$('pf').style.backgroundImage=t>=11?`url(f/f${String(fi).padStart(2,'0')}.jpg)`:'';
+  $('hl').style.opacity=t>19.5?1:0;$('hb').style.width=t>19.5?(5/DF*100)+'%':'0';$('hb').parentElement.style.overflow='hidden';
+  // legenda ticks 21→23
+  window.ORD&&ORD.forEach((w,k)=>$('tk'+k).classList.toggle('on',t>21+k/ORD.length*2));
+  $('cap').textContent=t>19.5&&t<28?ORD[Math.floor(((t-19.5)/8.5)*Math.min(ORD.length,60))%ORD.length].texto:'';
+  // áudio e volume 23
+  $('wf').style.opacity=t>23?1:0;$('wb').style.opacity=t>23?.25:1;$('lb').style.width=t>23?'88%':'0';$('lufs').textContent=t>23?'−14,1 LUFS':'—';$('pico').textContent=t>23?'−1,3 dBTP':'—';
+  [['c1',24],['c2',24.6],['c3',25.2],['c4',25.8],['c5',26.4]].forEach(([id,at])=>$(id).classList.toggle('on',t>at));
+  $('exp').style.opacity=t>=28?1:0;
+  // log
+  $('log').innerHTML=LOG.filter(l=>t>l[0]).slice(-4).map(l=>`<div class="on ${l[3]}">${l[1].toUpperCase().padEnd(9,' ')} ${l[2]}</div>`).join('');
+}
+init();
+</script></body></html>

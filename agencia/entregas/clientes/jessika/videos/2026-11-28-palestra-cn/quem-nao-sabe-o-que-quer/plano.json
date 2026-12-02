@@ -1,0 +1,55 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/c-quem-nao-sabe-o-que-quer",
+ "fontes": {
+  "J": {
+   "video": "/Users/marcusbrito/Desktop/jessica completo.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/jessika-cn/palavras-jessika.json"
+  }
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "blocos": [
+  {
+   "nome": "gancho-quem-nao-sabe-o-que-quer",
+   "fonte": "J",
+   "palavras": "4464-4476"
+  },
+  {
+   "nome": "sem-descricao-contrata-parente",
+   "fonte": "J",
+   "palavras": "4486-4533"
+  },
+  {
+   "nome": "contratou-errado-vai-demitir",
+   "fonte": "J",
+   "palavras": "4534-4558"
+  },
+  {
+   "nome": "descricao-mais-estrategica",
+   "fonte": "J",
+   "palavras": "4559-4616"
+  },
+  {
+   "nome": "tempo-e-dinheiro",
+   "fonte": "J",
+   "palavras": "4617-4630"
+  }
+ ],
+ "cortar": {
+  "J": []
+ },
+ "trocar": {
+  "J": {}
+ }
+}

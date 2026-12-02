@@ -1,0 +1,240 @@
+[
+ {
+  "bloco": "gancho",
+  "fonte_ini": 65.967,
+  "fonte_fim": 67.6,
+  "saida_ini": 0.0,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "gancho",
+  "fonte_ini": 67.7,
+  "fonte_fim": 68.733,
+  "saida_ini": 1.633,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "gancho",
+  "fonte_ini": 68.767,
+  "fonte_fim": 69.433,
+  "saida_ini": 2.667,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "deus-espera",
+  "fonte_ini": 1.833,
+  "fonte_fim": 2.9,
+  "saida_ini": 3.333,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "deus-espera",
+  "fonte_ini": 2.933,
+  "fonte_fim": 6.0,
+  "saida_ini": 4.4,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "deus-espera",
+  "fonte_ini": 6.167,
+  "fonte_fim": 7.2,
+  "saida_ini": 7.467,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "deus-espera",
+  "fonte_ini": 7.3,
+  "fonte_fim": 8.6,
+  "saida_ini": 8.5,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "deus-espera",
+  "fonte_ini": 8.667,
+  "fonte_fim": 9.733,
+  "saida_ini": 9.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "proximo",
+  "fonte_ini": 12.3,
+  "fonte_fim": 15.2,
+  "saida_ini": 10.867,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "proximo",
+  "fonte_ini": 16.5,
+  "fonte_fim": 19.4,
+  "saida_ini": 13.767,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "decisao-dele",
+  "fonte_ini": 20.367,
+  "fonte_fim": 22.9,
+  "saida_ini": 16.667,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "decisao-dele",
+  "fonte_ini": 23.567,
+  "fonte_fim": 25.267,
+  "saida_ini": 19.2,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "decisao-dele",
+  "fonte_ini": 25.967,
+  "fonte_fim": 28.8,
+  "saida_ini": 20.9,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "decisao-dele",
+  "fonte_ini": 28.8,
+  "fonte_fim": 30.6,
+  "saida_ini": 23.733,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "decisao-dele",
+  "fonte_ini": 30.667,
+  "fonte_fim": 31.233,
+  "saida_ini": 25.533,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "negocios",
+  "fonte_ini": 34.333,
+  "fonte_fim": 36.133,
+  "saida_ini": 26.1,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "negocios",
+  "fonte_ini": 37.4,
+  "fonte_fim": 37.967,
+  "saida_ini": 27.9,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "negocios",
+  "fonte_ini": 38.067,
+  "fonte_fim": 40.2,
+  "saida_ini": 28.467,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 41.733,
+  "fonte_fim": 42.433,
+  "saida_ini": 30.6,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 42.433,
+  "fonte_fim": 44.4,
+  "saida_ini": 31.3,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 44.8,
+  "fonte_fim": 46.067,
+  "saida_ini": 33.267,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 46.2,
+  "fonte_fim": 47.467,
+  "saida_ini": 34.533,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 47.733,
+  "fonte_fim": 49.367,
+  "saida_ini": 35.8,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 49.667,
+  "fonte_fim": 52.733,
+  "saida_ini": 37.433,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "formula",
+  "fonte_ini": 52.767,
+  "fonte_fim": 53.733,
+  "saida_ini": 40.5,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "sem-explicacao",
+  "fonte_ini": 58.633,
+  "fonte_fim": 59.667,
+  "saida_ini": 41.467,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "sem-explicacao",
+  "fonte_ini": 59.7,
+  "fonte_fim": 62.1,
+  "saida_ini": 42.5,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "sem-explicacao",
+  "fonte_ini": 62.167,
+  "fonte_fim": 64.333,
+  "saida_ini": 44.9,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ancora",
+  "fonte_ini": 65.967,
+  "fonte_fim": 67.6,
+  "saida_ini": 47.067,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "ancora",
+  "fonte_ini": 67.7,
+  "fonte_fim": 68.733,
+  "saida_ini": 48.7,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "ancora",
+  "fonte_ini": 68.767,
+  "fonte_fim": 69.433,
+  "saida_ini": 49.733,
+  "zoom": 1.25
+ },
+ {
+  "bloco": "decisao",
+  "fonte_ini": 70.733,
+  "fonte_fim": 73.033,
+  "saida_ini": 50.4,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "decisao",
+  "fonte_ini": 73.633,
+  "fonte_fim": 77.633,
+  "saida_ini": 52.7,
+  "zoom": 1.12
+ },
+ {
+  "bloco": "decisao",
+  "fonte_ini": 78.133,
+  "fonte_fim": 78.933,
+  "saida_ini": 56.7,
+  "zoom": 1.12
+ }
+]

@@ -1,0 +1,51 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-28-react-melhor-funcionario/react-melhor-funcionario_v03.mp4",
+ "gancho": {
+  "id": "G43",
+  "ini": 111.48,
+  "fim": 114.26,
+  "texto": "Talvez você esteja cometendo esse erro sem perceber."
+ },
+ "gancho_pedacos": [
+  [
+   111.4,
+   114.42
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   21.52
+  ],
+  [
+   21.74,
+   25.42
+  ],
+  [
+   25.58,
+   26.28
+  ],
+  [
+   26.34,
+   32.66
+  ],
+  [
+   32.85,
+   36.95
+  ]
+ ],
+ "split_dur": 36.32,
+ "reacao_partes": [
+  [
+   0,
+   36.52
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 43.51
+}

@@ -1,0 +1,67 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/c-careca",
+ "nota": "Fonte = trecho sem recodificar da transmissão (começa em 6691.364 s da fonte_original). Tempos \"a\"/\"b\" dos blocos são do trecho; some deslocamento_s para ter o tempo na transmissão. Para refazer: recortar com ffmpeg -ss 6691.4 (quadro-chave) -c copy e usar palavras-cn.json deslocado.",
+ "fontes": {
+  "CN": {
+   "video": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/trechos/careca.mp4",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-28-cn/palavras-careca.json"
+  }
+ },
+ "trocar": {
+  "CN": {
+   "17156": "empresa."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-melhor-funcionario-pior-emprego",
+   "fonte": "CN",
+   "palavras": "16788-16802"
+  },
+  {
+   "nome": "competencia-acima-da-media",
+   "fonte": "CN",
+   "palavras": "16536-16567",
+   "a": 23.4
+  },
+  {
+   "nome": "empresa-exige-mais",
+   "fonte": "CN",
+   "palavras": "16581-16613"
+  },
+  {
+   "nome": "cresce-em-volta-de-mim",
+   "fonte": "CN",
+   "palavras": "16673-16786"
+  },
+  {
+   "nome": "empresidio",
+   "fonte": "CN",
+   "palavras": "16803-16823",
+   "a": 91.82
+  },
+  {
+   "nome": "conceito-de-proposito",
+   "fonte": "CN",
+   "palavras": "17103-17156"
+  }
+ ],
+ "cortar": {
+  "CN": []
+ },
+ "headline": "corte limpo",
+ "headline_ate": 0,
+ "sem_textos": true,
+ "camera_estavel": true,
+ "zoom_max": 1.0,
+ "rosto_largura": 960,
+ "rosto_y": 0.27,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "fonte_original": "/Volumes/HD 1TB/efeitos/CN BUSINESS CONF _ SUCESSO, PROPÓSITO E LEGADO _ ESPECIAL CN NEGÓCIOS - (27_11_2026) [V8Y6UOAwHJM].mp4",
+ "deslocamento_s": 6691.364
+}

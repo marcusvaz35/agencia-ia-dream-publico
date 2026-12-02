@@ -1,0 +1,286 @@
+{
+ "id": "03-modelo-pronto-joel-jota",
+ "nome_saida": "modelo-pronto-joel-jota",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 72.61,
+   "fim": 74.12,
+   "texto": "se você vai montar um negócio do zero,",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:12:13"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 76.04,
+   "fim": 81.64,
+   "texto": "você tem que pensar projeto, você tem que pensar onde colocar, você tem que pensar produto, fornecedor,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:12:16"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 82.2,
+   "fim": 91.23,
+   "texto": "depois de tudo isso pronto, treinamento de time, qual sistema, contratar, tudo isso pronto, você vai colocar para teste, você não sabe se aquilo ali vai dar certo.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:12:22"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 95.94,
+   "fim": 98.27,
+   "texto": "E é isso que mata os empreendedores.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:12:36"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 109.17,
+   "fim": 111.4,
+   "texto": "A franquia vem com tudo isso pronto.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:12:49"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 112.08,
+   "fim": 116.78,
+   "texto": "Eu sei quem é meu público-alvo. Se eu sei quem é meu público-alvo, eu sei onde eu devo colocar a loja.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:12:52"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 124.8,
+   "fim": 126.89,
+   "texto": "Eu já sei como que treina o colaborador,",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:13:05"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 131.85,
+   "fim": 134.05,
+   "texto": "eu sei qual é o produto ideal.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:13:12"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 134.57,
+   "fim": 137.88,
+   "texto": "esse café que a gente tá tomando aqui, a gente toma esse café vai fazer 10 anos,",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:13:15"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 140.52,
+   "fim": 144.06,
+   "texto": "esse mesmo blend, essa mesma torra.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:13:21"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_660.mp4",
+   "ini": 150.74,
+   "fim": 152.76,
+   "texto": "O cara lá não sabe, eu sei que ele não vai faltar.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:13:31"
+  },
+  {
+   "bruto": "bruto/X3RCyBME0F8_1250.mp4",
+   "ini": 50.73,
+   "fim": 58.17,
+   "texto": "o cara que compra a franquia achando que é bilhete de loteria premiado. Comprei, não preciso trabalhar.",
+   "quem": "eduardo",
+   "marca": "IF",
+   "recorte": "auto",
+   "original": "0:21:41"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "POR QUE FRANQUIA",
+    "E NÃO DO ZERO?"
+   ],
+   "sub": "o *cofundador* da Cheirin Bão responde"
+  },
+  {
+   "tipo": "lista",
+   "fala": 1,
+   "titulo": "DO ZERO, VOCÊ TEM QUE PENSAR",
+   "itens": [
+    {
+     "texto": "Projeto",
+     "palavra": "projeto"
+    },
+    {
+     "texto": "Onde colocar",
+     "palavra": "onde"
+    },
+    {
+     "texto": "Produto",
+     "palavra": "produto"
+    },
+    {
+     "texto": "Fornecedor",
+     "palavra": "fornecedor"
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "fala": 2,
+   "titulo": "DEPOIS, AINDA TEM",
+   "itens": [
+    {
+     "texto": "Treinar o time",
+     "palavra": "treinamento"
+    },
+    {
+     "texto": "Contratar",
+     "palavra": "contratar"
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "fala": 2,
+   "palavra": "teste",
+   "texto": "Tudo pronto… *e ainda é teste*",
+   "sub": "você não sabe se vai dar certo"
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "texto": "Isso *mata* o empreendedor"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 4,
+   "texto": "Na franquia, *tudo já vem pronto*"
+  },
+  {
+   "tipo": "lista",
+   "fala": 5,
+   "titulo": "NA FRANQUIA, VOCÊ JÁ SABE",
+   "itens": [
+    {
+     "texto": "Quem é o público",
+     "palavra": "público"
+    },
+    {
+     "texto": "Onde pôr a loja",
+     "palavra": "onde"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "fala": 6,
+   "texto": "Como *treinar o time*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 7,
+   "texto": "Qual é o *produto ideal*"
+  },
+  {
+   "tipo": "numero",
+   "fala": 8,
+   "palavra": "10",
+   "titulo": "O MESMO CAFÉ",
+   "num": "10 anos",
+   "sub": "mesmo *blend*, mesma *torra*",
+   "meta": false
+  },
+  {
+   "tipo": "caixa",
+   "fala": 10,
+   "texto": "Café que *não vai faltar*",
+   "sub": "fala do fundador, maio/2025"
+  },
+  {
+   "tipo": "frase",
+   "fala": 11,
+   "texto": "Tem quem compre franquia *achando que…*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 11,
+   "palavra": "bilhete",
+   "texto": "Franquia *não é bilhete de loteria*",
+   "sub": "O modelo vem pronto. *O trabalho é seu.*"
+  }
+ ],
+ "aviso": {
+  "texto": "Fala do fundador. Não é promessa de ganho.",
+  "nas_cenas": []
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 4,
+   "palavra": "pronto"
+  }
+ ],
+ "cta": {
+  "frase": "Quer começar com o modelo pronto?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "familia": "molde falado 1 (\"Se você vai montar um negócio do zero…\", fala real do Eduardo [0:12:13]) + taxonomia 2 na tela (pergunta de dor: \"Por que franquia e não do zero?\"). Precedente mais próximo: G001 (pergunta de dor, 4,6 mi · 140 mil · 36,3 mil); sem precedente validado de franquia no banco.",
+  "alternativas": [
+   "Falado, taxonomia 2: abrir com a pergunta do apresentador \"Por que ir pra uma franquia e não ter um negócio?\" [0:12:00] (bruto _660 60.48–62.83). Risco: o logo do podcast fica atrás dele e pode entrar no recorte.",
+   "Verdade dura, taxonomia 11: abrir com \"o cara que compra a franquia achando que é bilhete de loteria premiado\" [0:21:41] e texto \"FRANQUIA NÃO É BILHETE DE LOTERIA\"; fechar com \"A franquia vem com tudo isso pronto\" [0:12:49]."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Joel",
+  "Joel Jota",
+  "Jota Jota",
+  "JJ Podcast",
+  "Jorge",
+  "Wilton",
+  "Sebrae",
+  "Fernando Biasotto",
+  "Gabriel",
+  "payback",
+  "80%",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

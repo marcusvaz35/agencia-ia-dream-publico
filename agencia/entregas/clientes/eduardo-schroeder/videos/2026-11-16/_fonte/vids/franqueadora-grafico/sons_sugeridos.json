@@ -1,0 +1,56 @@
+{
+ "janela": [
+  0.0,
+  105.0
+ ],
+ "sons": [
+  {
+   "tipo": "whoosh",
+   "em": 4.25,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 25.45,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 37.85,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 48.317,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 62.017,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 72.883,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 84.083,
+   "db": -12,
+   "peca": "moldura"
+  },
+  {
+   "tipo": "whoosh",
+   "em": 95.683,
+   "db": -12,
+   "peca": "moldura"
+  }
+ ]
+}

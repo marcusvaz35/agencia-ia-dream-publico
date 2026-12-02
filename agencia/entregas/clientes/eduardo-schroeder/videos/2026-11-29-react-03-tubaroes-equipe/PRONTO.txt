@@ -1,0 +1,16 @@
+REACT 03 · tubaroes-equipe · PRONTO (v01) · 29/11/2026
+
+Arquivo: entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-03-tubaroes-equipe/react-tubaroes-equipe_v01.mp4
+Duração: 75,6 s (gancho 2,8 s + minerado 68,7 s + CTA 4,1 s) · 1080x1920 · 30 fps
+Volume: -14,0 LUFS · pico -1,4 dBTP · respiros.py: nenhum silêncio de 0,25 s ou mais
+Gancho: G33 "Você pode até discordar, mas precisa ouvir isso." (alt. G29)
+Topo: "encaixe", ya = 120, yb = 1260 (a caixa azul do título e a legenda de 2 linhas descem até y≈1235; laterais com o próprio vídeo desfocado)
+Faixas: [[0.0, 72.33]] do minerado de 90,7 s. Começa no "Todo líder que não tem tubarão na equipe..." e termina em "Então, tudo é um equilíbrio, inclusive contábil e financeiro." (frase completa; o argumento fecha: extraordinários + ordinários = equilíbrio). Fica de fora a continuação ("o extraordinário não precisa de líder..."), que abre outro assunto.
+Legenda do minerado: tem texto queimado em toda a fala (caixa azul do título nos primeiros ~4,7 s e legenda depois) -> minerado_sem_legenda = []
+Desfoque: a marca do podcast ("como você fez isso? podcast") na TV ao fundo, só nos 2 planos abertos (20,14–20,44 s e 46,07–50,10 s do original). O "borrar" da ferramenta vale para o vídeo todo e cobriria o rosto dela, então fiz uma cópia: _fonte/minerado-marca-borrada.mp4 (o original ficou intacto) e o plano usa essa cópia. Não há @ na imagem.
+Legenda do post: legenda-instagram.md
+
+DÚVIDAS:
+1. O minerado tem 5 "mergulhos no preto" de 0,2 s (é a edição original, no meio da fala). Ficam na metade de cima; tirar comeria palavras.
+2. Sugestão para a ferramenta: um "borrar" com início e fim (ex.: {"x","y","w","h","de","ate"}) evitaria a cópia do minerado nesses casos.
+3. A mineração avisou que o tema está perto do react de 20/11 ("funcionário bom").

@@ -1,0 +1,27 @@
+fala       src   0.53-  4.20 → out   0.00 | Olha,@0.08 um@0.50 dos@0.62 pontos@0.76 fundamentais@1.05 na@1.84 formatação@2.07 de@2.78 uma@2.93 franquia@3.04
+fala       src   4.57-  5.60 → out   3.67 | é@3.75 esse@3.83 aqui,@4.02 tá@4.32 vendo?@4.40
+fala       src   5.83-  6.37 → out   4.70 | É@4.76 Sysco.@5.03
+fala       src   7.00-  8.40 → out   5.23 | Distribuidor@5.26 logístico.@5.84
+fala       src   9.17- 11.97 → out   6.63 | Muita@6.71 gente@6.96 aí@7.13 faz@7.27 formatação@7.49 de@8.05 franquia,@8.25 olha@8.52 a@8.68 nossa@8.80 loja@8.94 lá.@9.18
+fala       src  13.67- 15.37 → out   9.43 | pega,@9.51 formata@9.87 um@10.19 papel,@10.31
+fala       src  17.47- 18.33 → out  11.13 | e@11.22 fala@11.33 vai.@11.53
+fala       src  18.67- 20.43 → out  12.00 | Mas@12.08 aí,@12.26 vai@12.43 pra@12.58 onde?@12.75 Vai@13.10 como?@13.25
+fala       src  20.77- 22.73 → out  13.77 | Nós@13.85 não,@14.15 Nossa@14.54 formatação@14.78 a@15.44 gente@15.55
+fala       src  22.80- 26.43 → out  15.73 | prepara,@15.81 Então@16.38 você@16.56 precisa@16.82 de@17.11 qual@17.26 fornecedor@17.36 logístico?@17.91 Nós@18.50 vamos@18.57 entender,@18.70
+fala       src  26.70- 28.47 → out  19.37 | nós@19.43 vamos@19.54 trazer,@19.64 No@20.07 caso@20.15 aqui@20.39 nos@20.54 Estados@20.61 Unidos,@20.77
+fala       src  28.80- 29.73 → out  21.13 | nós@21.20 estamos@21.36 com@21.50 a@21.62 Sysco,@21.76
+fala       src  30.37- 30.63 → out  22.07 | que@22.14
+fala       src  31.67- 34.83 → out  22.33 | tá@22.41 fazendo@22.47 essa@22.72 operação@22.95 logística,@23.47 no@24.05 Brasil@24.09 a@24.39 gente@24.55 faz@24.73 com@24.85 o@25.05 MD,@25.07
+fala       src  36.87- 39.13 → out  25.50 | Então@25.58 esse@25.74 é@26.08 um@26.16 dos@26.28 pontos@26.40 fundamentais.@26.78
+fala       src  39.50- 44.07 → out  27.77 | Segundo@27.84 ponto@28.13 fundamental:@28.35 a@29.01 gente@29.07 constrói@29.57 seu@30.24 plano@30.47 estratégico@30.81 de@31.55 expansão.@31.65
+fala       src  44.37- 49.03 → out  32.33 | Você@32.40 não@32.43 sai@32.57 expandindo@32.75 como@33.27 eu@33.59 faço,@33.75 recebo@34.03 aquele@34.29 papel@34.43 e@34.77 vai@34.91 pra@35.03 onde@35.17 agora,@35.45 Não.@35.79 Você@36.05 vai@36.11 pra@36.31 onde@36.49
+fala       src  49.27- 49.63 → out  37.00 | a@37.06 gente@37.14
+fala       src  49.70- 51.67 → out  37.37 | te@37.44 direciona,@37.49 você@38.35 vai@38.41 pra@38.59 onde@38.77
+fala       src  51.83- 53.03 → out  39.33 | a@39.39 gente@39.47 te@39.62 orienta,@39.87
+fala       src  53.27- 55.80 → out  40.53 | porque@40.62 saber@40.83 o@41.35 conceito@41.54 de@41.81 expansão@41.89 é@42.23 fundamental.@42.33
+fala       src  56.13- 57.27 → out  43.07 | Tá@43.13 aqui@43.18 na@43.36 sua@43.48 loja:@43.62
+fala       src  57.33- 58.27 → out  44.20 | isso@44.22 aqui@44.45 o@44.59 dia@44.71 inteiro,@44.81
+fala       src  58.63- 60.10 → out  45.13 | O@45.20 dia@45.42 inteiro@45.73 é@46.19
+fala       src  60.30- 60.93 → out  46.60 | isso@46.73 aqui.@46.93
+fala 47.23 s · total 47.73 s · 25 trechos
+voz do corte: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/eua-sysco-formatacao/_CLAUDE/corte-voz-v04.wav

@@ -1,0 +1,43 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-08-funcionario-cresce-junto/react-funcionario-cresce-junto_v02.mp4",
+ "gancho": {
+  "id": "G20",
+  "ini": 47.92,
+  "fim": 50.22,
+  "texto": "Poucos empresários estão prestando atenção nisso."
+ },
+ "gancho_pedacos": [
+  [
+   47.8,
+   50.36
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   27.49
+  ],
+  [
+   34.12,
+   74.18
+  ]
+ ],
+ "split_dur": 67.55,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   27.816667000000017
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 74.31
+}

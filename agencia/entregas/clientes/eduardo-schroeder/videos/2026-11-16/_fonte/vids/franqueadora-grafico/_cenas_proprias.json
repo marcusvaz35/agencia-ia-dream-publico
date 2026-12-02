@@ -1,0 +1,92 @@
+[
+ {
+  "arquivo": "compositions/cenas/s00_headline.html",
+  "de": 0.0,
+  "ate": 3.9,
+  "nome": "Cena · headline"
+ },
+ {
+  "arquivo": "compositions/cenas/s01_estrutura.html",
+  "de": 3.9,
+  "ate": 17.967,
+  "nome": "Cena · estrutura"
+ },
+ {
+  "arquivo": "compositions/cenas/s02_do_zero.html",
+  "de": 18.0,
+  "ate": 25.1,
+  "nome": "Cena · do_zero"
+ },
+ {
+  "arquivo": "compositions/cenas/s03_nao_confundir.html",
+  "de": 25.1,
+  "ate": 33.4,
+  "nome": "Cena · nao_confundir"
+ },
+ {
+  "arquivo": "compositions/cenas/s04_franquia_loja.html",
+  "de": 37.5,
+  "ate": 44.467,
+  "nome": "Cena · franquia_loja"
+ },
+ {
+  "arquivo": "compositions/cenas/s05_formatada.html",
+  "de": 44.5,
+  "ate": 47.97,
+  "nome": "Cena · formatada"
+ },
+ {
+  "arquivo": "compositions/cenas/s06_checklist.html",
+  "de": 47.967,
+  "ate": 58.967,
+  "nome": "Cena · checklist"
+ },
+ {
+  "arquivo": "compositions/cenas/s07_duas.html",
+  "de": 58.97,
+  "ate": 61.67,
+  "nome": "Cena · duas"
+ },
+ {
+  "arquivo": "compositions/cenas/s08_cof.html",
+  "de": 61.667,
+  "ate": 65.3,
+  "nome": "Cena · cof"
+ },
+ {
+  "arquivo": "compositions/cenas/s09_modelo_tem_que.html",
+  "de": 65.3,
+  "ate": 70.367,
+  "nome": "Cena · modelo_tem_que"
+ },
+ {
+  "arquivo": "compositions/cenas/s10_expansao.html",
+  "de": 72.533,
+  "ate": 79.333,
+  "nome": "Cena · expansao"
+ },
+ {
+  "arquivo": "compositions/cenas/s11_vende.html",
+  "de": 79.34,
+  "ate": 83.73,
+  "nome": "Cena · vende"
+ },
+ {
+  "arquivo": "compositions/cenas/s12_fluxo.html",
+  "de": 83.733,
+  "ate": 91.9,
+  "nome": "Cena · fluxo"
+ },
+ {
+  "arquivo": "compositions/cenas/s13_exemplo.html",
+  "de": 91.95,
+  "ate": 95.33,
+  "nome": "Cena · exemplo"
+ },
+ {
+  "arquivo": "compositions/cenas/s14_exemplo.html",
+  "de": 95.333,
+  "ate": 104.2,
+  "nome": "Cena · exemplo"
+ }
+]

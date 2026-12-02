@@ -1,0 +1,59 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-04-principio-antes-de-vender/react-principio-antes-de-vender_v02.mp4",
+ "gancho": {
+  "id": "G28",
+  "ini": 71.92,
+  "fim": 74.44,
+  "texto": "Esse cara acabou de dar uma aula sem perceber."
+ },
+ "gancho_pedacos": [
+  [
+   71.83,
+   74.62
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.34,
+   48.01
+  ],
+  [
+   48.24,
+   48.38
+  ],
+  [
+   48.48,
+   50.62
+  ],
+  [
+   50.89,
+   51.69
+  ],
+  [
+   51.76,
+   56.76
+  ],
+  [
+   56.89,
+   74.87
+  ]
+ ],
+ "split_dur": 73.73,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   33.996666999999995
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 80.67
+}

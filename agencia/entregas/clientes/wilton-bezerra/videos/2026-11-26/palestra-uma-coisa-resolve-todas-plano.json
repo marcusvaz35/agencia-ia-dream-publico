@@ -1,0 +1,106 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corteF723",
+ "fontes": {
+  "F723": {
+   "video": "/Users/marcusbrito/Downloads/A001_11261843_F723.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F723.json"
+  }
+ },
+ "trocar": {
+  "F723": {
+   "347": "Planejamento.",
+   "361": "Vendas.",
+   "488": "coisas.",
+   "500": "planejamento.",
+   "402": "fundo.",
+   "423": "procedimento."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-ou-faz-ou-morre",
+   "fonte": "F723",
+   "palavras": "111-129"
+  },
+  {
+   "nome": "dramatico",
+   "fonte": "F723",
+   "palavras": "184-216"
+  },
+  {
+   "nome": "uma-coisa-resolve-as-outras",
+   "fonte": "F723",
+   "palavras": "270-303"
+  },
+  {
+   "nome": "pergunta-plateia",
+   "fonte": "F723",
+   "palavras": "336-346",
+   "b": 150.48
+  },
+  {
+   "nome": "plateia-planejamento",
+   "fonte": "F723",
+   "palavras": "347"
+  },
+  {
+   "nome": "plateia-vendas",
+   "fonte": "F723",
+   "palavras": "361"
+  },
+  {
+   "nome": "metas",
+   "fonte": "F723",
+   "palavras": "364-366"
+  },
+  {
+   "nome": "qual-meta",
+   "fonte": "F723",
+   "palavras": "381-391"
+  },
+  {
+   "nome": "plateia-energia",
+   "fonte": "F723",
+   "palavras": "392-395"
+  },
+  {
+   "nome": "mais-fundo",
+   "fonte": "F723",
+   "palavras": "396-402"
+  },
+  {
+   "nome": "plateia-alinhamento",
+   "fonte": "F723",
+   "palavras": "408-423"
+  },
+  {
+   "nome": "cada-empresa",
+   "fonte": "F723",
+   "palavras": "431-444"
+  },
+  {
+   "nome": "conclusao",
+   "fonte": "F723",
+   "palavras": "474-500"
+  }
+ ],
+ "cortar": {
+  "F723": []
+ },
+ "headline": "Qual é a única coisa que resolve todas as outras na sua empresa?",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

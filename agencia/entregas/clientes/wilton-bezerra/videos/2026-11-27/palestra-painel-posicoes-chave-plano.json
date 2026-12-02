@@ -1,0 +1,93 @@
+{
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "rosto_preferir": "esquerda",
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/c5291",
+ "fontes": {
+  "5291": {
+   "video": "/Users/marcusbrito/Desktop/bilionaria/IMG_5291.MOV",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-5291.json"
+  }
+ },
+ "nivelar": true,
+ "trocar": {
+  "5291": {
+   "606": "vocês.",
+   "157": "time.",
+   "252": "vezes,",
+   "268": "encontra.",
+   "289": "core,",
+   "295": "se",
+   "309": "negócio,",
+   "310": "você",
+   "578": "cara.",
+   "253": "a",
+   "607": "Vocês"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-nao-economize",
+   "fonte": "5291",
+   "palavras": "582-606"
+  },
+  {
+   "nome": "pergunta-times",
+   "fonte": "5291",
+   "palavras": "129-133"
+  },
+  {
+   "nome": "dor-de-todo-mundo",
+   "fonte": "5291",
+   "palavras": "148-157"
+  },
+  {
+   "nome": "primeira-coisa-pessoas",
+   "fonte": "5291",
+   "palavras": "226-228"
+  },
+  {
+   "nome": "posicoes-chave",
+   "fonte": "5291",
+   "palavras": "231-268"
+  },
+  {
+   "nome": "gargalo",
+   "fonte": "5291",
+   "palavras": "272-323"
+  },
+  {
+   "nome": "gente-muito-boa",
+   "fonte": "5291",
+   "palavras": "398-419"
+  },
+  {
+   "nome": "melhor-do-mercado",
+   "fonte": "5291",
+   "palavras": "567-578"
+  },
+  {
+   "nome": "tres-lideres",
+   "fonte": "5291",
+   "palavras": "582-624"
+  }
+ ],
+ "cortar": {
+  "5291": [
+   "290-294"
+  ]
+ },
+ "headline": "Onde você não pode economizar quando monta um time."
+}

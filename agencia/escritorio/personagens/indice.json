@@ -1,0 +1,2813 @@
+{
+  "editor-de-palestras" : {
+    "comemorando" : {
+      "alturaRel" : 0.968,
+      "arquivo" : "editor-de-palestras\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 327,
+      "h" : 335,
+      "mPorPx" : 0.005385,
+      "olha" : "direita",
+      "origem" : [
+        898,
+        661
+      ],
+      "pe" : [
+        119.9,
+        331
+      ],
+      "tipo" : "pose",
+      "w" : 197
+    },
+    "costas" : {
+      "alturaRel" : 0.995,
+      "arquivo" : "editor-de-palestras\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 372,
+      "h" : 380,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        709,
+        8
+      ],
+      "pe" : [
+        77.2,
+        375
+      ],
+      "tipo" : "vista",
+      "w" : 159
+    },
+    "driblando" : {
+      "alturaRel" : 0.894,
+      "arquivo" : "editor-de-palestras\/driblando.png",
+      "espelhavel" : true,
+      "figuraPx" : 302,
+      "h" : 310,
+      "mPorPx" : 0.005385,
+      "olha" : "direita",
+      "origem" : [
+        8,
+        685
+      ],
+      "pe" : [
+        169.3,
+        306
+      ],
+      "tipo" : "pose",
+      "w" : 268
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-palestras\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 374,
+      "h" : 382,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        66,
+        7
+      ],
+      "pe" : [
+        79.2,
+        377
+      ],
+      "tipo" : "vista",
+      "w" : 160
+    },
+    "girando_bola" : {
+      "alturaRel" : 1.006,
+      "arquivo" : "editor-de-palestras\/girando_bola.png",
+      "espelhavel" : true,
+      "figuraPx" : 340,
+      "h" : 348,
+      "mPorPx" : 0.005385,
+      "olha" : "direita",
+      "origem" : [
+        496,
+        646
+      ],
+      "pe" : [
+        72.4,
+        344
+      ],
+      "tipo" : "pose",
+      "w" : 165
+    },
+    "perfil" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-palestras\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 374,
+      "h" : 382,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        534,
+        7
+      ],
+      "pe" : [
+        40.8,
+        377
+      ],
+      "tipo" : "vista",
+      "w" : 91
+    },
+    "retrato" : {
+      "arquivo" : "editor-de-palestras\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 427,
+      "h" : 435,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        1122,
+        3
+      ],
+      "pe" : [
+        209.3,
+        430
+      ],
+      "tipo" : "rosto",
+      "w" : 414
+    },
+    "rosto_bravo" : {
+      "arquivo" : "editor-de-palestras\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 231,
+      "h" : 239,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        732,
+        402
+      ],
+      "pe" : [
+        133.1,
+        234
+      ],
+      "tipo" : "rosto",
+      "w" : 262
+    },
+    "rosto_neutro" : {
+      "arquivo" : "editor-de-palestras\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 232,
+      "h" : 240,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        11,
+        401
+      ],
+      "pe" : [
+        135.3,
+        236
+      ],
+      "tipo" : "rosto",
+      "w" : 269
+    },
+    "rosto_pensando" : {
+      "arquivo" : "editor-de-palestras\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 231,
+      "h" : 239,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        996,
+        402
+      ],
+      "pe" : [
+        135.7,
+        234
+      ],
+      "tipo" : "rosto",
+      "w" : 263
+    },
+    "rosto_rindo" : {
+      "arquivo" : "editor-de-palestras\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 232,
+      "h" : 240,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        262,
+        401
+      ],
+      "pe" : [
+        131.9,
+        235
+      ],
+      "tipo" : "rosto",
+      "w" : 260
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "editor-de-palestras\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 232,
+      "h" : 240,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        502,
+        401
+      ],
+      "pe" : [
+        122.9,
+        235
+      ],
+      "tipo" : "rosto",
+      "w" : 248
+    },
+    "selfie" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-palestras\/selfie.png",
+      "espelhavel" : true,
+      "figuraPx" : 338,
+      "h" : 346,
+      "mPorPx" : 0.005385,
+      "olha" : "direita",
+      "origem" : [
+        307,
+        648
+      ],
+      "pe" : [
+        47.1,
+        342
+      ],
+      "tipo" : "pose",
+      "w" : 132
+    },
+    "sentado" : {
+      "alturaRel" : 0.766,
+      "arquivo" : "editor-de-palestras\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 259,
+      "h" : 267,
+      "mPorPx" : 0.005385,
+      "olha" : "direita",
+      "origem" : [
+        689,
+        729
+      ],
+      "pe" : [
+        96,
+        176
+      ],
+      "tipo" : "pose",
+      "w" : 202
+    },
+    "tres_quartos" : {
+      "alturaRel" : 0.995,
+      "arquivo" : "editor-de-palestras\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 372,
+      "h" : 380,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        293,
+        9
+      ],
+      "pe" : [
+        62.6,
+        375
+      ],
+      "tipo" : "vista",
+      "w" : 140
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-palestras\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 374,
+      "h" : 382,
+      "mPorPx" : 0.004866,
+      "olha" : "direita",
+      "origem" : [
+        934,
+        7
+      ],
+      "pe" : [
+        72.7,
+        377
+      ],
+      "tipo" : "vista",
+      "w" : 139
+    }
+  },
+  "editor-de-video" : {
+    "andando" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-video\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 323,
+      "h" : 331,
+      "mPorPx" : 0.005449,
+      "olha" : "direita",
+      "origem" : [
+        257,
+        664
+      ],
+      "pe" : [
+        92.5,
+        326
+      ],
+      "tipo" : "pose",
+      "w" : 175
+    },
+    "camera" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-video\/camera.png",
+      "espelhavel" : true,
+      "figuraPx" : 323,
+      "h" : 331,
+      "mPorPx" : 0.005449,
+      "olha" : "direita",
+      "origem" : [
+        30,
+        664
+      ],
+      "pe" : [
+        89,
+        326
+      ],
+      "tipo" : "pose",
+      "w" : 188
+    },
+    "comemorando" : {
+      "alturaRel" : 0.988,
+      "arquivo" : "editor-de-video\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 319,
+      "h" : 327,
+      "mPorPx" : 0.005449,
+      "olha" : "direita",
+      "origem" : [
+        936,
+        660
+      ],
+      "pe" : [
+        34.4,
+        323
+      ],
+      "tipo" : "pose",
+      "w" : 180
+    },
+    "costas" : {
+      "alturaRel" : 1.002,
+      "arquivo" : "editor-de-video\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 390,
+      "h" : 398,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        725,
+        9
+      ],
+      "pe" : [
+        81.6,
+        393
+      ],
+      "tipo" : "vista",
+      "w" : 170
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-video\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 389,
+      "h" : 397,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        59,
+        10
+      ],
+      "pe" : [
+        90.9,
+        392
+      ],
+      "tipo" : "vista",
+      "w" : 180
+    },
+    "mapa" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-de-video\/mapa.png",
+      "espelhavel" : true,
+      "figuraPx" : 323,
+      "h" : 331,
+      "mPorPx" : 0.005449,
+      "olha" : "direita",
+      "origem" : [
+        463,
+        664
+      ],
+      "pe" : [
+        77.8,
+        326
+      ],
+      "tipo" : "pose",
+      "w" : 182
+    },
+    "perfil" : {
+      "alturaRel" : 0.995,
+      "arquivo" : "editor-de-video\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 387,
+      "h" : 395,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        549,
+        13
+      ],
+      "pe" : [
+        44.9,
+        390
+      ],
+      "tipo" : "vista",
+      "w" : 134
+    },
+    "retrato" : {
+      "arquivo" : "editor-de-video\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 431,
+      "h" : 439,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        1140,
+        2
+      ],
+      "pe" : [
+        197.2,
+        434
+      ],
+      "tipo" : "rosto",
+      "w" : 395
+    },
+    "rosto_bravo" : {
+      "arquivo" : "editor-de-video\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        715,
+        423
+      ],
+      "pe" : [
+        114.9,
+        226
+      ],
+      "tipo" : "rosto",
+      "w" : 225
+    },
+    "rosto_neutro" : {
+      "arquivo" : "editor-de-video\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        16,
+        423
+      ],
+      "pe" : [
+        120.8,
+        226
+      ],
+      "tipo" : "rosto",
+      "w" : 239
+    },
+    "rosto_olhando" : {
+      "arquivo" : "editor-de-video\/rosto_olhando.png",
+      "espelhavel" : true,
+      "figuraPx" : 197,
+      "h" : 205,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        1195,
+        448
+      ],
+      "pe" : [
+        115.3,
+        201
+      ],
+      "tipo" : "rosto",
+      "w" : 231
+    },
+    "rosto_pensando" : {
+      "arquivo" : "editor-de-video\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        949,
+        423
+      ],
+      "pe" : [
+        116.2,
+        226
+      ],
+      "tipo" : "rosto",
+      "w" : 229
+    },
+    "rosto_rindo" : {
+      "arquivo" : "editor-de-video\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        268,
+        423
+      ],
+      "pe" : [
+        109.9,
+        226
+      ],
+      "tipo" : "rosto",
+      "w" : 215
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "editor-de-video\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 223,
+      "h" : 231,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        489,
+        422
+      ],
+      "pe" : [
+        112.7,
+        227
+      ],
+      "tipo" : "rosto",
+      "w" : 220
+    },
+    "sentado" : {
+      "alturaRel" : 0.876,
+      "arquivo" : "editor-de-video\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 283,
+      "h" : 291,
+      "mPorPx" : 0.005449,
+      "olha" : "direita",
+      "origem" : [
+        720,
+        706
+      ],
+      "pe" : [
+        40,
+        202
+      ],
+      "tipo" : "pose",
+      "w" : 200
+    },
+    "tres_quartos" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "editor-de-video\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 388,
+      "h" : 396,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        299,
+        13
+      ],
+      "pe" : [
+        82.4,
+        391
+      ],
+      "tipo" : "vista",
+      "w" : 170
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 0.995,
+      "arquivo" : "editor-de-video\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 387,
+      "h" : 395,
+      "mPorPx" : 0.004524,
+      "olha" : "direita",
+      "origem" : [
+        935,
+        12
+      ],
+      "pe" : [
+        89.4,
+        390
+      ],
+      "tipo" : "vista",
+      "w" : 157
+    }
+  },
+  "editor-viral-podcast" : {
+    "andando" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "editor-viral-podcast\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 345,
+      "h" : 353,
+      "mPorPx" : 0.005087,
+      "olha" : "direita",
+      "origem" : [
+        239,
+        652
+      ],
+      "pe" : [
+        113.8,
+        349
+      ],
+      "tipo" : "pose",
+      "w" : 204
+    },
+    "apresentando" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-viral-podcast\/apresentando.png",
+      "espelhavel" : true,
+      "figuraPx" : 346,
+      "h" : 354,
+      "mPorPx" : 0.005087,
+      "olha" : "direita",
+      "origem" : [
+        697,
+        652
+      ],
+      "pe" : [
+        122.9,
+        349
+      ],
+      "tipo" : "pose",
+      "w" : 200
+    },
+    "caderno" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-viral-podcast\/caderno.png",
+      "espelhavel" : true,
+      "figuraPx" : 346,
+      "h" : 354,
+      "mPorPx" : 0.005087,
+      "olha" : "direita",
+      "origem" : [
+        49,
+        652
+      ],
+      "pe" : [
+        67.5,
+        349
+      ],
+      "tipo" : "pose",
+      "w" : 139
+    },
+    "comemorando" : {
+      "alturaRel" : 0.994,
+      "arquivo" : "editor-viral-podcast\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 344,
+      "h" : 352,
+      "mPorPx" : 0.005087,
+      "olha" : "direita",
+      "origem" : [
+        963,
+        654
+      ],
+      "pe" : [
+        88.5,
+        347
+      ],
+      "tipo" : "pose",
+      "w" : 171
+    },
+    "costas" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-viral-podcast\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 391,
+      "h" : 399,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        739,
+        11
+      ],
+      "pe" : [
+        84.7,
+        394
+      ],
+      "tipo" : "vista",
+      "w" : 162
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-viral-podcast\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 391,
+      "h" : 399,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        63,
+        12
+      ],
+      "pe" : [
+        85,
+        394
+      ],
+      "tipo" : "vista",
+      "w" : 163
+    },
+    "perfil" : {
+      "alturaRel" : 1.002,
+      "arquivo" : "editor-viral-podcast\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 392,
+      "h" : 400,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        553,
+        12
+      ],
+      "pe" : [
+        42.9,
+        395
+      ],
+      "tipo" : "vista",
+      "w" : 110
+    },
+    "retrato" : {
+      "arquivo" : "editor-viral-podcast\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 412,
+      "h" : 420,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        1169,
+        3
+      ],
+      "pe" : [
+        187.3,
+        416
+      ],
+      "tipo" : "rosto",
+      "w" : 367
+    },
+    "rosto_bravo" : {
+      "arquivo" : "editor-viral-podcast\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 221,
+      "h" : 229,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        776,
+        419
+      ],
+      "pe" : [
+        118.1,
+        225
+      ],
+      "tipo" : "rosto",
+      "w" : 235
+    },
+    "rosto_neutro" : {
+      "arquivo" : "editor-viral-podcast\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        35,
+        419
+      ],
+      "pe" : [
+        124.4,
+        225
+      ],
+      "tipo" : "rosto",
+      "w" : 251
+    },
+    "rosto_pensando" : {
+      "arquivo" : "editor-viral-podcast\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        1027,
+        419
+      ],
+      "pe" : [
+        131.5,
+        225
+      ],
+      "tipo" : "rosto",
+      "w" : 263
+    },
+    "rosto_rindo" : {
+      "arquivo" : "editor-viral-podcast\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 221,
+      "h" : 229,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        288,
+        420
+      ],
+      "pe" : [
+        120.6,
+        224
+      ],
+      "tipo" : "rosto",
+      "w" : 241
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "editor-viral-podcast\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 220,
+      "h" : 228,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        548,
+        420
+      ],
+      "pe" : [
+        113.8,
+        224
+      ],
+      "tipo" : "rosto",
+      "w" : 227
+    },
+    "sentado" : {
+      "alturaRel" : 0.856,
+      "arquivo" : "editor-viral-podcast\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 296,
+      "h" : 304,
+      "mPorPx" : 0.005087,
+      "olha" : "direita",
+      "origem" : [
+        513,
+        707
+      ],
+      "pe" : [
+        62,
+        193
+      ],
+      "tipo" : "pose",
+      "w" : 177
+    },
+    "tres_quartos" : {
+      "alturaRel" : 1.002,
+      "arquivo" : "editor-viral-podcast\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 392,
+      "h" : 400,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        305,
+        12
+      ],
+      "pe" : [
+        68.6,
+        395
+      ],
+      "tipo" : "vista",
+      "w" : 148
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 1,
+      "arquivo" : "editor-viral-podcast\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 391,
+      "h" : 399,
+      "mPorPx" : 0.004501,
+      "olha" : "direita",
+      "origem" : [
+        966,
+        12
+      ],
+      "pe" : [
+        77.1,
+        394
+      ],
+      "tipo" : "vista",
+      "w" : 142
+    }
+  },
+  "especialista-frases" : {
+    "andando" : {
+      "alturaRel" : 1.015,
+      "arquivo" : "especialista-frases\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 343,
+      "h" : 351,
+      "mPorPx" : 0.005266,
+      "olha" : "direita",
+      "origem" : [
+        281,
+        636
+      ],
+      "pe" : [
+        127.3,
+        347
+      ],
+      "tipo" : "pose",
+      "w" : 211
+    },
+    "comemorando" : {
+      "alturaRel" : 0.982,
+      "arquivo" : "especialista-frases\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 332,
+      "h" : 340,
+      "mPorPx" : 0.005266,
+      "olha" : "direita",
+      "origem" : [
+        673,
+        649
+      ],
+      "pe" : [
+        133.7,
+        335
+      ],
+      "tipo" : "pose",
+      "w" : 261
+    },
+    "costas" : {
+      "alturaRel" : 1.003,
+      "arquivo" : "especialista-frases\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 369,
+      "h" : 377,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        713,
+        9
+      ],
+      "pe" : [
+        74.3,
+        373
+      ],
+      "tipo" : "vista",
+      "w" : 142
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-frases\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 368,
+      "h" : 376,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        62,
+        11
+      ],
+      "pe" : [
+        72,
+        371
+      ],
+      "tipo" : "vista",
+      "w" : 140
+    },
+    "perfil" : {
+      "alturaRel" : 1.011,
+      "arquivo" : "especialista-frases\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 372,
+      "h" : 380,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        534,
+        9
+      ],
+      "pe" : [
+        39,
+        375
+      ],
+      "tipo" : "vista",
+      "w" : 94
+    },
+    "pintando" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-frases\/pintando.png",
+      "espelhavel" : true,
+      "figuraPx" : 338,
+      "h" : 346,
+      "mPorPx" : 0.005266,
+      "olha" : "direita",
+      "origem" : [
+        123,
+        639
+      ],
+      "pe" : [
+        66.8,
+        341
+      ],
+      "tipo" : "pose",
+      "w" : 129
+    },
+    "retrato" : {
+      "arquivo" : "especialista-frases\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 413,
+      "h" : 421,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        1138,
+        2
+      ],
+      "pe" : [
+        189.7,
+        417
+      ],
+      "tipo" : "rosto",
+      "w" : 368
+    },
+    "rosto_bravo" : {
+      "arquivo" : "especialista-frases\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 224,
+      "h" : 232,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        742,
+        401
+      ],
+      "pe" : [
+        112.1,
+        227
+      ],
+      "tipo" : "rosto",
+      "w" : 220
+    },
+    "rosto_neutro" : {
+      "arquivo" : "especialista-frases\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 225,
+      "h" : 233,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        21,
+        401
+      ],
+      "pe" : [
+        114.1,
+        229
+      ],
+      "tipo" : "rosto",
+      "w" : 227
+    },
+    "rosto_pensando" : {
+      "arquivo" : "especialista-frases\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 217,
+      "h" : 225,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        974,
+        408
+      ],
+      "pe" : [
+        120.4,
+        220
+      ],
+      "tipo" : "rosto",
+      "w" : 243
+    },
+    "rosto_rindo" : {
+      "arquivo" : "especialista-frases\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 226,
+      "h" : 234,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        269,
+        400
+      ],
+      "pe" : [
+        113.4,
+        229
+      ],
+      "tipo" : "rosto",
+      "w" : 227
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "especialista-frases\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 222,
+      "h" : 230,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        501,
+        403
+      ],
+      "pe" : [
+        108,
+        225
+      ],
+      "tipo" : "rosto",
+      "w" : 219
+    },
+    "sentado" : {
+      "alturaRel" : 0.645,
+      "arquivo" : "especialista-frases\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 218,
+      "h" : 226,
+      "mPorPx" : 0.005266,
+      "olha" : "direita",
+      "origem" : [
+        520,
+        703
+      ],
+      "pe" : [
+        80,
+        194
+      ],
+      "tipo" : "pose",
+      "w" : 173
+    },
+    "skate" : {
+      "alturaRel" : 0.814,
+      "arquivo" : "especialista-frases\/skate.png",
+      "espelhavel" : true,
+      "figuraPx" : 275,
+      "h" : 283,
+      "mPorPx" : 0.005266,
+      "olha" : "direita",
+      "origem" : [
+        907,
+        695
+      ],
+      "pe" : [
+        81.3,
+        279
+      ],
+      "tipo" : "pose",
+      "w" : 238
+    },
+    "tres_quartos" : {
+      "alturaRel" : 1.011,
+      "arquivo" : "especialista-frases\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 372,
+      "h" : 380,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        293,
+        9
+      ],
+      "pe" : [
+        57,
+        375
+      ],
+      "tipo" : "vista",
+      "w" : 127
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 1.005,
+      "arquivo" : "especialista-frases\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 370,
+      "h" : 378,
+      "mPorPx" : 0.004837,
+      "olha" : "direita",
+      "origem" : [
+        931,
+        9
+      ],
+      "pe" : [
+        63.2,
+        373
+      ],
+      "tipo" : "vista",
+      "w" : 121
+    }
+  },
+  "especialista-ganchos" : {
+    "agachado" : {
+      "alturaRel" : 0.815,
+      "arquivo" : "especialista-ganchos\/agachado.png",
+      "espelhavel" : true,
+      "figuraPx" : 264,
+      "h" : 272,
+      "mPorPx" : 0.005309,
+      "olha" : "direita",
+      "origem" : [
+        978,
+        737
+      ],
+      "pe" : [
+        88.3,
+        267
+      ],
+      "tipo" : "pose",
+      "w" : 185
+    },
+    "apontando" : {
+      "alturaRel" : 0.969,
+      "arquivo" : "especialista-ganchos\/apontando.png",
+      "espelhavel" : true,
+      "figuraPx" : 314,
+      "h" : 322,
+      "mPorPx" : 0.005309,
+      "olha" : "direita",
+      "origem" : [
+        390,
+        684
+      ],
+      "pe" : [
+        80.4,
+        317
+      ],
+      "tipo" : "pose",
+      "w" : 165
+    },
+    "bracos_cruzados" : {
+      "alturaRel" : 0.978,
+      "arquivo" : "especialista-ganchos\/bracos_cruzados.png",
+      "espelhavel" : true,
+      "figuraPx" : 317,
+      "h" : 325,
+      "mPorPx" : 0.005309,
+      "olha" : "direita",
+      "origem" : [
+        246,
+        681
+      ],
+      "pe" : [
+        57.3,
+        320
+      ],
+      "tipo" : "pose",
+      "w" : 105
+    },
+    "caderno" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-ganchos\/caderno.png",
+      "espelhavel" : true,
+      "figuraPx" : 324,
+      "h" : 332,
+      "mPorPx" : 0.005309,
+      "olha" : "direita",
+      "origem" : [
+        45,
+        674
+      ],
+      "pe" : [
+        61.8,
+        327
+      ],
+      "tipo" : "pose",
+      "w" : 134
+    },
+    "comemorando" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "especialista-ganchos\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 323,
+      "h" : 331,
+      "mPorPx" : 0.005309,
+      "olha" : "direita",
+      "origem" : [
+        807,
+        672
+      ],
+      "pe" : [
+        77,
+        326
+      ],
+      "tipo" : "pose",
+      "w" : 140
+    },
+    "costas" : {
+      "alturaRel" : 1.002,
+      "arquivo" : "especialista-ganchos\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 408,
+      "h" : 416,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        727,
+        6
+      ],
+      "pe" : [
+        72,
+        411
+      ],
+      "tipo" : "vista",
+      "w" : 140
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-ganchos\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 407,
+      "h" : 415,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        70,
+        7
+      ],
+      "pe" : [
+        73.5,
+        410
+      ],
+      "tipo" : "vista",
+      "w" : 157
+    },
+    "perfil" : {
+      "alturaRel" : 1.002,
+      "arquivo" : "especialista-ganchos\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 408,
+      "h" : 416,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        541,
+        7
+      ],
+      "pe" : [
+        51.1,
+        412
+      ],
+      "tipo" : "vista",
+      "w" : 101
+    },
+    "retrato" : {
+      "arquivo" : "especialista-ganchos\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 434,
+      "h" : 442,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        1155,
+        1
+      ],
+      "pe" : [
+        196,
+        437
+      ],
+      "tipo" : "rosto",
+      "w" : 380
+    },
+    "rosto_bravo" : {
+      "arquivo" : "especialista-ganchos\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 228,
+      "h" : 236,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        794,
+        436
+      ],
+      "pe" : [
+        131.3,
+        232
+      ],
+      "tipo" : "rosto",
+      "w" : 244
+    },
+    "rosto_neutro" : {
+      "arquivo" : "especialista-ganchos\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 228,
+      "h" : 236,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        28,
+        437
+      ],
+      "pe" : [
+        114.9,
+        231
+      ],
+      "tipo" : "rosto",
+      "w" : 230
+    },
+    "rosto_pensando" : {
+      "arquivo" : "especialista-ganchos\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 223,
+      "h" : 231,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        1052,
+        442
+      ],
+      "pe" : [
+        112.7,
+        226
+      ],
+      "tipo" : "rosto",
+      "w" : 225
+    },
+    "rosto_rindo" : {
+      "arquivo" : "especialista-ganchos\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 231,
+      "h" : 239,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        297,
+        434
+      ],
+      "pe" : [
+        109.4,
+        234
+      ],
+      "tipo" : "rosto",
+      "w" : 222
+    },
+    "rosto_sorrindo" : {
+      "arquivo" : "especialista-ganchos\/rosto_sorrindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 219,
+      "h" : 227,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        1313,
+        445
+      ],
+      "pe" : [
+        104.5,
+        223
+      ],
+      "tipo" : "rosto",
+      "w" : 209
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "especialista-ganchos\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 225,
+      "h" : 233,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        549,
+        440
+      ],
+      "pe" : [
+        114,
+        228
+      ],
+      "tipo" : "rosto",
+      "w" : 221
+    },
+    "sentado" : {
+      "alturaRel" : 0.849,
+      "arquivo" : "especialista-ganchos\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 275,
+      "h" : 283,
+      "mPorPx" : 0.005309,
+      "olha" : "direita",
+      "origem" : [
+        606,
+        728
+      ],
+      "pe" : [
+        94,
+        202
+      ],
+      "tipo" : "pose",
+      "w" : 165
+    },
+    "tres_quartos" : {
+      "alturaRel" : 0.995,
+      "arquivo" : "especialista-ganchos\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 405,
+      "h" : 413,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        313,
+        9
+      ],
+      "pe" : [
+        68.2,
+        409
+      ],
+      "tipo" : "vista",
+      "w" : 131
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 1.007,
+      "arquivo" : "especialista-ganchos\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 410,
+      "h" : 418,
+      "mPorPx" : 0.004226,
+      "olha" : "direita",
+      "origem" : [
+        946,
+        5
+      ],
+      "pe" : [
+        63.2,
+        413
+      ],
+      "tipo" : "vista",
+      "w" : 125
+    }
+  },
+  "especialista-instagram" : {
+    "acenando" : {
+      "alturaRel" : 0.99,
+      "arquivo" : "especialista-instagram\/acenando.png",
+      "espelhavel" : true,
+      "figuraPx" : 294,
+      "h" : 302,
+      "mPorPx" : 0.005993,
+      "olha" : "direita",
+      "origem" : [
+        445,
+        690
+      ],
+      "pe" : [
+        63.7,
+        298
+      ],
+      "tipo" : "pose",
+      "w" : 148
+    },
+    "andando" : {
+      "alturaRel" : 0.955,
+      "arquivo" : "especialista-instagram\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 253,
+      "h" : 261,
+      "mPorPx" : 0.006717,
+      "olha" : "direita",
+      "origem" : [
+        1327,
+        739
+      ],
+      "pe" : [
+        72.7,
+        257
+      ],
+      "tipo" : "pose",
+      "w" : 166
+    },
+    "apontando" : {
+      "alturaRel" : 1.003,
+      "arquivo" : "especialista-instagram\/apontando.png",
+      "espelhavel" : true,
+      "figuraPx" : 298,
+      "h" : 306,
+      "mPorPx" : 0.005993,
+      "olha" : "direita",
+      "origem" : [
+        209,
+        689
+      ],
+      "pe" : [
+        123.3,
+        301
+      ],
+      "tipo" : "pose",
+      "w" : 193
+    },
+    "bracos_cruzados" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-instagram\/bracos_cruzados.png",
+      "espelhavel" : true,
+      "figuraPx" : 297,
+      "h" : 305,
+      "mPorPx" : 0.005993,
+      "olha" : "direita",
+      "origem" : [
+        60,
+        689
+      ],
+      "pe" : [
+        68.9,
+        300
+      ],
+      "tipo" : "pose",
+      "w" : 135
+    },
+    "comemorando" : {
+      "alturaRel" : 1.079,
+      "arquivo" : "especialista-instagram\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 274,
+      "h" : 282,
+      "mPorPx" : 0.007008,
+      "olha" : "direita",
+      "origem" : [
+        1031,
+        710
+      ],
+      "pe" : [
+        86.9,
+        277
+      ],
+      "tipo" : "pose",
+      "w" : 146
+    },
+    "costas" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-instagram\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 410,
+      "h" : 418,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        729,
+        14
+      ],
+      "pe" : [
+        91.9,
+        413
+      ],
+      "tipo" : "vista",
+      "w" : 174
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "especialista-instagram\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 410,
+      "h" : 418,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        65,
+        14
+      ],
+      "pe" : [
+        91.4,
+        413
+      ],
+      "tipo" : "vista",
+      "w" : 182
+    },
+    "perfil" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "especialista-instagram\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 409,
+      "h" : 417,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        568,
+        16
+      ],
+      "pe" : [
+        45.4,
+        412
+      ],
+      "tipo" : "vista",
+      "w" : 130
+    },
+    "retrato" : {
+      "arquivo" : "especialista-instagram\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 389,
+      "h" : 397,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        1152,
+        29
+      ],
+      "pe" : [
+        167.6,
+        393
+      ],
+      "tipo" : "rosto",
+      "w" : 350
+    },
+    "rosto_bravo" : {
+      "arquivo" : "especialista-instagram\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 208,
+      "h" : 216,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        721,
+        455
+      ],
+      "pe" : [
+        100,
+        211
+      ],
+      "tipo" : "rosto",
+      "w" : 197
+    },
+    "rosto_neutro" : {
+      "arquivo" : "especialista-instagram\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 209,
+      "h" : 217,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        44,
+        454
+      ],
+      "pe" : [
+        104.9,
+        212
+      ],
+      "tipo" : "rosto",
+      "w" : 209
+    },
+    "rosto_pensando" : {
+      "arquivo" : "especialista-instagram\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 223,
+      "h" : 231,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        948,
+        452
+      ],
+      "pe" : [
+        121.4,
+        227
+      ],
+      "tipo" : "rosto",
+      "w" : 209
+    },
+    "rosto_rindo" : {
+      "arquivo" : "especialista-instagram\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 210,
+      "h" : 218,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        284,
+        453
+      ],
+      "pe" : [
+        100,
+        213
+      ],
+      "tipo" : "rosto",
+      "w" : 197
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "especialista-instagram\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 210,
+      "h" : 218,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        498,
+        453
+      ],
+      "pe" : [
+        100.7,
+        213
+      ],
+      "tipo" : "rosto",
+      "w" : 197
+    },
+    "sentado" : {
+      "alturaRel" : 0.872,
+      "arquivo" : "especialista-instagram\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 259,
+      "h" : 267,
+      "mPorPx" : 0.005993,
+      "olha" : "direita",
+      "origem" : [
+        644,
+        727
+      ],
+      "pe" : [
+        71,
+        172
+      ],
+      "tipo" : "pose",
+      "w" : 114
+    },
+    "tres_quartos" : {
+      "alturaRel" : 1.005,
+      "arquivo" : "especialista-instagram\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 412,
+      "h" : 420,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        314,
+        14
+      ],
+      "pe" : [
+        80.5,
+        415
+      ],
+      "tipo" : "vista",
+      "w" : 169
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 0.98,
+      "arquivo" : "especialista-instagram\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 402,
+      "h" : 410,
+      "mPorPx" : 0.004341,
+      "olha" : "direita",
+      "origem" : [
+        942,
+        21
+      ],
+      "pe" : [
+        90.2,
+        406
+      ],
+      "tipo" : "vista",
+      "w" : 157
+    }
+  },
+  "gerente-geral" : {
+    "alongando" : {
+      "alturaRel" : 0.874,
+      "arquivo" : "gerente-geral\/alongando.png",
+      "espelhavel" : true,
+      "figuraPx" : 298,
+      "h" : 306,
+      "mPorPx" : 0.005337,
+      "olha" : "direita",
+      "origem" : [
+        936,
+        690
+      ],
+      "pe" : [
+        84.8,
+        301
+      ],
+      "tipo" : "pose",
+      "w" : 248
+    },
+    "andando" : {
+      "alturaRel" : 1.018,
+      "arquivo" : "gerente-geral\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 347,
+      "h" : 355,
+      "mPorPx" : 0.005337,
+      "olha" : "esquerda",
+      "origem" : [
+        23,
+        645
+      ],
+      "pe" : [
+        80.3,
+        350
+      ],
+      "tipo" : "pose",
+      "w" : 210
+    },
+    "apresentando" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "gerente-geral\/apresentando.png",
+      "espelhavel" : true,
+      "figuraPx" : 340,
+      "h" : 348,
+      "mPorPx" : 0.005337,
+      "olha" : "direita",
+      "origem" : [
+        258,
+        647
+      ],
+      "pe" : [
+        66.5,
+        344
+      ],
+      "tipo" : "pose",
+      "w" : 170
+    },
+    "comemorando" : {
+      "alturaRel" : 1.02,
+      "arquivo" : "gerente-geral\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 348,
+      "h" : 356,
+      "mPorPx" : 0.005337,
+      "olha" : "direita",
+      "origem" : [
+        749,
+        641
+      ],
+      "pe" : [
+        89.7,
+        351
+      ],
+      "tipo" : "pose",
+      "w" : 157
+    },
+    "costas" : {
+      "alturaRel" : 0.995,
+      "arquivo" : "gerente-geral\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 392,
+      "h" : 400,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        737,
+        12
+      ],
+      "pe" : [
+        75,
+        395
+      ],
+      "tipo" : "vista",
+      "w" : 155
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "gerente-geral\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 394,
+      "h" : 402,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        75,
+        11
+      ],
+      "pe" : [
+        76.6,
+        397
+      ],
+      "tipo" : "vista",
+      "w" : 160
+    },
+    "perfil" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "gerente-geral\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 393,
+      "h" : 401,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        570,
+        12
+      ],
+      "pe" : [
+        42.9,
+        396
+      ],
+      "tipo" : "vista",
+      "w" : 88
+    },
+    "retrato" : {
+      "arquivo" : "gerente-geral\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 420,
+      "h" : 428,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        1135,
+        2
+      ],
+      "pe" : [
+        204.1,
+        423
+      ],
+      "tipo" : "rosto",
+      "w" : 401
+    },
+    "rosto_bravo" : {
+      "arquivo" : "gerente-geral\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 204,
+      "h" : 212,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        777,
+        424
+      ],
+      "pe" : [
+        110.3,
+        207
+      ],
+      "tipo" : "rosto",
+      "w" : 222
+    },
+    "rosto_neutro" : {
+      "arquivo" : "gerente-geral\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 208,
+      "h" : 216,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        35,
+        420
+      ],
+      "pe" : [
+        119.2,
+        212
+      ],
+      "tipo" : "rosto",
+      "w" : 238
+    },
+    "rosto_pensando" : {
+      "arquivo" : "gerente-geral\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 206,
+      "h" : 214,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        1013,
+        422
+      ],
+      "pe" : [
+        111,
+        210
+      ],
+      "tipo" : "rosto",
+      "w" : 221
+    },
+    "rosto_rindo" : {
+      "arquivo" : "gerente-geral\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 209,
+      "h" : 217,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        295,
+        419
+      ],
+      "pe" : [
+        104.4,
+        213
+      ],
+      "tipo" : "rosto",
+      "w" : 212
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "gerente-geral\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 209,
+      "h" : 217,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        523,
+        419
+      ],
+      "pe" : [
+        116.3,
+        213
+      ],
+      "tipo" : "rosto",
+      "w" : 232
+    },
+    "sentado" : {
+      "alturaRel" : 0.88,
+      "arquivo" : "gerente-geral\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 300,
+      "h" : 308,
+      "mPorPx" : 0.005337,
+      "olha" : "direita",
+      "origem" : [
+        554,
+        686
+      ],
+      "pe" : [
+        76,
+        174
+      ],
+      "tipo" : "pose",
+      "w" : 194
+    },
+    "tres_quartos" : {
+      "alturaRel" : 1.002,
+      "arquivo" : "gerente-geral\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 395,
+      "h" : 403,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        316,
+        11
+      ],
+      "pe" : [
+        72.3,
+        398
+      ],
+      "tipo" : "vista",
+      "w" : 146
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 0.985,
+      "arquivo" : "gerente-geral\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 388,
+      "h" : 396,
+      "mPorPx" : 0.004619,
+      "olha" : "direita",
+      "origem" : [
+        949,
+        16
+      ],
+      "pe" : [
+        66.1,
+        391
+      ],
+      "tipo" : "vista",
+      "w" : 130
+    }
+  },
+  "social-media" : {
+    "andando" : {
+      "alturaRel" : 0.986,
+      "arquivo" : "social-media\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 354,
+      "h" : 362,
+      "mPorPx" : 0.004513,
+      "olha" : "esquerda",
+      "origem" : [
+        1007,
+        651
+      ],
+      "pe" : [
+        110.7,
+        357
+      ],
+      "tipo" : "pose",
+      "w" : 215
+    },
+    "cafe" : {
+      "alturaRel" : 0.989,
+      "arquivo" : "social-media\/cafe.png",
+      "espelhavel" : true,
+      "figuraPx" : 355,
+      "h" : 363,
+      "mPorPx" : 0.004513,
+      "olha" : "direita",
+      "origem" : [
+        230,
+        651
+      ],
+      "pe" : [
+        78.4,
+        359
+      ],
+      "tipo" : "pose",
+      "w" : 154
+    },
+    "caneta" : {
+      "alturaRel" : 0.983,
+      "arquivo" : "social-media\/caneta.png",
+      "espelhavel" : true,
+      "figuraPx" : 353,
+      "h" : 361,
+      "mPorPx" : 0.004513,
+      "olha" : "direita",
+      "origem" : [
+        406,
+        649
+      ],
+      "pe" : [
+        73.7,
+        357
+      ],
+      "tipo" : "pose",
+      "w" : 182
+    },
+    "comemorando" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "social-media\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 358,
+      "h" : 366,
+      "mPorPx" : 0.004513,
+      "olha" : "direita",
+      "origem" : [
+        812,
+        647
+      ],
+      "pe" : [
+        85.3,
+        361
+      ],
+      "tipo" : "pose",
+      "w" : 175
+    },
+    "costas" : {
+      "alturaRel" : 1,
+      "arquivo" : "social-media\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 398,
+      "h" : 406,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        730,
+        9
+      ],
+      "pe" : [
+        93.7,
+        401
+      ],
+      "tipo" : "vista",
+      "w" : 187
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "social-media\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 398,
+      "h" : 406,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        53,
+        9
+      ],
+      "pe" : [
+        85.8,
+        401
+      ],
+      "tipo" : "vista",
+      "w" : 187
+    },
+    "perfil" : {
+      "alturaRel" : 1,
+      "arquivo" : "social-media\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 398,
+      "h" : 406,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        536,
+        10
+      ],
+      "pe" : [
+        54.7,
+        401
+      ],
+      "tipo" : "vista",
+      "w" : 135
+    },
+    "retrato" : {
+      "arquivo" : "social-media\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 424,
+      "h" : 432,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        1136,
+        4
+      ],
+      "pe" : [
+        201.2,
+        427
+      ],
+      "tipo" : "rosto",
+      "w" : 400
+    },
+    "rosto_bravo" : {
+      "arquivo" : "social-media\/rosto_bravo.png",
+      "espelhavel" : true,
+      "figuraPx" : 211,
+      "h" : 219,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        751,
+        426
+      ],
+      "pe" : [
+        117.7,
+        214
+      ],
+      "tipo" : "rosto",
+      "w" : 237
+    },
+    "rosto_neutro" : {
+      "arquivo" : "social-media\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 210,
+      "h" : 218,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        27,
+        426
+      ],
+      "pe" : [
+        118,
+        214
+      ],
+      "tipo" : "rosto",
+      "w" : 237
+    },
+    "rosto_pensando" : {
+      "arquivo" : "social-media\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 213,
+      "h" : 221,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        985,
+        424
+      ],
+      "pe" : [
+        120.3,
+        216
+      ],
+      "tipo" : "rosto",
+      "w" : 241
+    },
+    "rosto_rindo" : {
+      "arquivo" : "social-media\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 213,
+      "h" : 221,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        273,
+        423
+      ],
+      "pe" : [
+        119.9,
+        217
+      ],
+      "tipo" : "rosto",
+      "w" : 240
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "social-media\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 213,
+      "h" : 221,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        518,
+        423
+      ],
+      "pe" : [
+        111.6,
+        217
+      ],
+      "tipo" : "rosto",
+      "w" : 225
+    },
+    "sentado" : {
+      "alturaRel" : 0.688,
+      "arquivo" : "social-media\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 247,
+      "h" : 255,
+      "mPorPx" : 0.004513,
+      "olha" : "direita",
+      "origem" : [
+        597,
+        705
+      ],
+      "pe" : [
+        88,
+        225
+      ],
+      "tipo" : "pose",
+      "w" : 197
+    },
+    "tablet" : {
+      "alturaRel" : 1,
+      "arquivo" : "social-media\/tablet.png",
+      "espelhavel" : true,
+      "figuraPx" : 359,
+      "h" : 367,
+      "mPorPx" : 0.004513,
+      "olha" : "direita",
+      "origem" : [
+        19,
+        647
+      ],
+      "pe" : [
+        83,
+        362
+      ],
+      "tipo" : "pose",
+      "w" : 169
+    },
+    "tres_quartos" : {
+      "alturaRel" : 1,
+      "arquivo" : "social-media\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 398,
+      "h" : 406,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        293,
+        10
+      ],
+      "pe" : [
+        80.4,
+        402
+      ],
+      "tipo" : "vista",
+      "w" : 163
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "social-media\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 397,
+      "h" : 405,
+      "mPorPx" : 0.00407,
+      "olha" : "direita",
+      "origem" : [
+        970,
+        11
+      ],
+      "pe" : [
+        77.6,
+        400
+      ],
+      "tipo" : "vista",
+      "w" : 139
+    }
+  },
+  "web-designer" : {
+    "agachada_foto" : {
+      "alturaRel" : 0.836,
+      "arquivo" : "web-designer\/agachada_foto.png",
+      "espelhavel" : true,
+      "figuraPx" : 285,
+      "h" : 293,
+      "mPorPx" : 0.004809,
+      "olha" : "direita",
+      "origem" : [
+        33,
+        696
+      ],
+      "pe" : [
+        104.5,
+        289
+      ],
+      "tipo" : "pose",
+      "w" : 197
+    },
+    "andando" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "web-designer\/andando.png",
+      "espelhavel" : true,
+      "figuraPx" : 340,
+      "h" : 348,
+      "mPorPx" : 0.004809,
+      "olha" : "direita",
+      "origem" : [
+        252,
+        639
+      ],
+      "pe" : [
+        90.1,
+        344
+      ],
+      "tipo" : "pose",
+      "w" : 192
+    },
+    "comemorando" : {
+      "alturaRel" : 0.985,
+      "arquivo" : "web-designer\/comemorando.png",
+      "espelhavel" : false,
+      "figuraPx" : 336,
+      "h" : 344,
+      "mPorPx" : 0.004809,
+      "olha" : "direita",
+      "origem" : [
+        963,
+        644
+      ],
+      "pe" : [
+        66.5,
+        340
+      ],
+      "tipo" : "pose",
+      "w" : 142
+    },
+    "costas" : {
+      "alturaRel" : 1.003,
+      "arquivo" : "web-designer\/costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 386,
+      "h" : 394,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        731,
+        8
+      ],
+      "pe" : [
+        66.3,
+        390
+      ],
+      "tipo" : "vista",
+      "w" : 141
+    },
+    "em_pe_camera" : {
+      "alturaRel" : 1,
+      "arquivo" : "web-designer\/em_pe_camera.png",
+      "espelhavel" : true,
+      "figuraPx" : 341,
+      "h" : 349,
+      "mPorPx" : 0.004809,
+      "olha" : "direita",
+      "origem" : [
+        758,
+        639
+      ],
+      "pe" : [
+        75.3,
+        344
+      ],
+      "tipo" : "pose",
+      "w" : 134
+    },
+    "frente" : {
+      "alturaRel" : 1,
+      "arquivo" : "web-designer\/frente.png",
+      "espelhavel" : true,
+      "figuraPx" : 385,
+      "h" : 393,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        74,
+        9
+      ],
+      "pe" : [
+        76.9,
+        389
+      ],
+      "tipo" : "vista",
+      "w" : 145
+    },
+    "perfil" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "web-designer\/perfil.png",
+      "espelhavel" : true,
+      "figuraPx" : 384,
+      "h" : 392,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        540,
+        11
+      ],
+      "pe" : [
+        48,
+        387
+      ],
+      "tipo" : "vista",
+      "w" : 119
+    },
+    "retrato" : {
+      "arquivo" : "web-designer\/retrato.png",
+      "espelhavel" : true,
+      "figuraPx" : 401,
+      "h" : 409,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        1155,
+        4
+      ],
+      "pe" : [
+        173.6,
+        403
+      ],
+      "tipo" : "rosto",
+      "w" : 353
+    },
+    "rosto_animada" : {
+      "arquivo" : "web-designer\/rosto_animada.png",
+      "espelhavel" : true,
+      "figuraPx" : 220,
+      "h" : 228,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        1044,
+        411
+      ],
+      "pe" : [
+        110.6,
+        224
+      ],
+      "tipo" : "rosto",
+      "w" : 207
+    },
+    "rosto_neutro" : {
+      "arquivo" : "web-designer\/rosto_neutro.png",
+      "espelhavel" : true,
+      "figuraPx" : 215,
+      "h" : 223,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        1287,
+        415
+      ],
+      "pe" : [
+        125.4,
+        218
+      ],
+      "tipo" : "rosto",
+      "w" : 215
+    },
+    "rosto_pensando" : {
+      "arquivo" : "web-designer\/rosto_pensando.png",
+      "espelhavel" : true,
+      "figuraPx" : 215,
+      "h" : 223,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        536,
+        415
+      ],
+      "pe" : [
+        118.9,
+        219
+      ],
+      "tipo" : "rosto",
+      "w" : 215
+    },
+    "rosto_piscando" : {
+      "arquivo" : "web-designer\/rosto_piscando.png",
+      "espelhavel" : true,
+      "figuraPx" : 217,
+      "h" : 225,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        794,
+        414
+      ],
+      "pe" : [
+        111.6,
+        220
+      ],
+      "tipo" : "rosto",
+      "w" : 214
+    },
+    "rosto_rindo" : {
+      "arquivo" : "web-designer\/rosto_rindo.png",
+      "espelhavel" : true,
+      "figuraPx" : 215,
+      "h" : 223,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        28,
+        415
+      ],
+      "pe" : [
+        120.2,
+        218
+      ],
+      "tipo" : "rosto",
+      "w" : 212
+    },
+    "rosto_surpreso" : {
+      "arquivo" : "web-designer\/rosto_surpreso.png",
+      "espelhavel" : true,
+      "figuraPx" : 215,
+      "h" : 223,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        282,
+        415
+      ],
+      "pe" : [
+        113.3,
+        219
+      ],
+      "tipo" : "rosto",
+      "w" : 210
+    },
+    "sentado" : {
+      "alturaRel" : 0.827,
+      "arquivo" : "web-designer\/sentado.png",
+      "espelhavel" : false,
+      "figuraPx" : 282,
+      "h" : 290,
+      "mPorPx" : 0.004809,
+      "olha" : "direita",
+      "origem" : [
+        471,
+        702
+      ],
+      "pe" : [
+        104,
+        266
+      ],
+      "tipo" : "pose",
+      "w" : 220
+    },
+    "tres_quartos" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "web-designer\/tres_quartos.png",
+      "espelhavel" : true,
+      "figuraPx" : 384,
+      "h" : 392,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        311,
+        11
+      ],
+      "pe" : [
+        62.2,
+        388
+      ],
+      "tipo" : "vista",
+      "w" : 129
+    },
+    "tres_quartos_costas" : {
+      "alturaRel" : 0.997,
+      "arquivo" : "web-designer\/tres_quartos_costas.png",
+      "espelhavel" : true,
+      "figuraPx" : 384,
+      "h" : 392,
+      "mPorPx" : 0.00426,
+      "olha" : "direita",
+      "origem" : [
+        958,
+        11
+      ],
+      "pe" : [
+        59.2,
+        387
+      ],
+      "tipo" : "vista",
+      "w" : 121
+    }
+  }
+}

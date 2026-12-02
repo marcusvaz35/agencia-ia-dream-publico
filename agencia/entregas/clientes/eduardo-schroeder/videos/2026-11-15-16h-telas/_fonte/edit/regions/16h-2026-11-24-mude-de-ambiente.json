@@ -1,0 +1,88 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-24-mude-de-ambiente.mp4",
+  "source_sig": "55642487:1794748611300000000",
+  "stem": "16h-2026-11-24-mude-de-ambiente",
+  "duration": 36.6,
+  "noise_db": -17.9,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      3.692
+    ],
+    [
+      3.964,
+      5.924
+    ],
+    [
+      6.193,
+      6.409
+    ],
+    [
+      6.978,
+      8.716
+    ],
+    [
+      8.984,
+      9.969
+    ],
+    [
+      10.508,
+      22.773
+    ],
+    [
+      23.27,
+      26.881
+    ],
+    [
+      27.726,
+      36.6
+    ]
+  ],
+  "silences": [
+    [
+      3.692,
+      3.964
+    ],
+    [
+      5.924,
+      6.193
+    ],
+    [
+      6.409,
+      6.978
+    ],
+    [
+      8.716,
+      8.984
+    ],
+    [
+      9.969,
+      10.508
+    ],
+    [
+      22.773,
+      23.27
+    ],
+    [
+      26.881,
+      27.726
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.0,
+      -16.9
+    ],
+    "mix_db": -17.2,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -28.3,
+    "noise_peak_db": -13.5,
+    "speech_db": -11.9,
+    "threshold_db": -17.9
+  }
+}

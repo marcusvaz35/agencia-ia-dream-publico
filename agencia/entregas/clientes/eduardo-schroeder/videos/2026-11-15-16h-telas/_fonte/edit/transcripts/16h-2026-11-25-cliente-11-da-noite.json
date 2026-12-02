@@ -1,0 +1,905 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-25-cliente-11-da-noite.mp4",
+  "source_sig": "57450547:1794749001680000000",
+  "stem": "16h-2026-11-25-cliente-11-da-noite",
+  "duration": 37.833,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Um",
+      "start": 0.0,
+      "end": 0.16,
+      "prob": 0.596
+    },
+    {
+      "text": "cliente",
+      "start": 0.16,
+      "end": 0.52,
+      "prob": 1.0
+    },
+    {
+      "text": "me",
+      "start": 0.52,
+      "end": 0.66,
+      "prob": 0.999
+    },
+    {
+      "text": "ligar",
+      "start": 0.66,
+      "end": 0.86,
+      "prob": 0.996
+    },
+    {
+      "text": "11",
+      "start": 0.86,
+      "end": 1.14,
+      "prob": 0.959
+    },
+    {
+      "text": "horas",
+      "start": 1.14,
+      "end": 1.42,
+      "prob": 0.986
+    },
+    {
+      "text": "da",
+      "start": 1.42,
+      "end": 1.56,
+      "prob": 1.0
+    },
+    {
+      "text": "noite",
+      "start": 1.56,
+      "end": 1.9,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 1.9,
+      "end": 2.12,
+      "prob": 0.881
+    },
+    {
+      "text": "eu",
+      "start": 2.12,
+      "end": 2.24,
+      "prob": 1.0
+    },
+    {
+      "text": "atender,",
+      "start": 2.24,
+      "end": 2.78,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 3.0,
+      "end": 3.2,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 3.2,
+      "end": 3.28,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 3.28,
+      "end": 3.38,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 3.38,
+      "end": 3.48,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 3.48,
+      "end": 3.54,
+      "prob": 1.0
+    },
+    {
+      "text": "folgado,",
+      "start": 3.54,
+      "end": 4.04,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 4.18,
+      "end": 4.26,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 4.26,
+      "end": 4.44,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 4.44,
+      "end": 4.56,
+      "prob": 1.0
+    },
+    {
+      "text": "sabe",
+      "start": 4.56,
+      "end": 4.76,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 4.76,
+      "end": 4.9,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 4.9,
+      "end": 4.98,
+      "prob": 1.0
+    },
+    {
+      "text": "vou",
+      "start": 4.98,
+      "end": 5.1,
+      "prob": 1.0
+    },
+    {
+      "text": "resolver",
+      "start": 5.1,
+      "end": 5.38,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 5.38,
+      "end": 5.48,
+      "prob": 1.0
+    },
+    {
+      "text": "problema",
+      "start": 5.48,
+      "end": 5.74,
+      "prob": 1.0
+    },
+    {
+      "text": "dele.",
+      "start": 5.74,
+      "end": 6.12,
+      "prob": 1.0
+    },
+    {
+      "text": "Isso",
+      "start": 6.38,
+      "end": 6.76,
+      "prob": 0.906
+    },
+    {
+      "text": "não",
+      "start": 6.76,
+      "end": 6.94,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 6.94,
+      "end": 7.12,
+      "prob": 1.0
+    },
+    {
+      "text": "preço.",
+      "start": 7.12,
+      "end": 7.44,
+      "prob": 1.0
+    },
+    {
+      "text": "Porque",
+      "start": 7.58,
+      "end": 7.76,
+      "prob": 1.0
+    },
+    {
+      "text": "quando",
+      "start": 7.76,
+      "end": 8.04,
+      "prob": 0.999
+    },
+    {
+      "text": "acontece",
+      "start": 8.04,
+      "end": 8.44,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 8.44,
+      "end": 8.6,
+      "prob": 1.0
+    },
+    {
+      "text": "situação",
+      "start": 8.6,
+      "end": 8.84,
+      "prob": 1.0
+    },
+    {
+      "text": "como",
+      "start": 8.84,
+      "end": 9.12,
+      "prob": 1.0
+    },
+    {
+      "text": "essa",
+      "start": 9.12,
+      "end": 9.36,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 9.36,
+      "end": 9.5,
+      "prob": 0.988
+    },
+    {
+      "text": "eu",
+      "start": 9.5,
+      "end": 9.62,
+      "prob": 1.0
+    },
+    {
+      "text": "atendo,",
+      "start": 9.62,
+      "end": 10.16,
+      "prob": 1.0
+    },
+    {
+      "text": "preço",
+      "start": 10.4,
+      "end": 10.9,
+      "prob": 0.978
+    },
+    {
+      "text": "não",
+      "start": 10.9,
+      "end": 11.54,
+      "prob": 1.0
+    },
+    {
+      "text": "entra",
+      "start": 11.54,
+      "end": 11.88,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 11.88,
+      "end": 12.04,
+      "prob": 1.0
+    },
+    {
+      "text": "nossa",
+      "start": 12.04,
+      "end": 12.24,
+      "prob": 1.0
+    },
+    {
+      "text": "conversa.",
+      "start": 12.24,
+      "end": 12.74,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 12.8,
+      "end": 12.88,
+      "prob": 1.0
+    },
+    {
+      "text": "igual",
+      "start": 12.88,
+      "end": 13.04,
+      "prob": 1.0
+    },
+    {
+      "text": "quando",
+      "start": 13.04,
+      "end": 13.24,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 13.24,
+      "end": 13.3,
+      "prob": 0.998
+    },
+    {
+      "text": "cliente",
+      "start": 13.3,
+      "end": 13.56,
+      "prob": 1.0
+    },
+    {
+      "text": "vira",
+      "start": 13.56,
+      "end": 13.72,
+      "prob": 0.998
+    },
+    {
+      "text": "pra",
+      "start": 13.72,
+      "end": 13.8,
+      "prob": 0.584
+    },
+    {
+      "text": "mim,",
+      "start": 13.8,
+      "end": 13.92,
+      "prob": 1.0
+    },
+    {
+      "text": "meu,",
+      "start": 13.98,
+      "end": 14.14,
+      "prob": 0.394
+    },
+    {
+      "text": "pelo",
+      "start": 14.36,
+      "end": 14.54,
+      "prob": 1.0
+    },
+    {
+      "text": "amor",
+      "start": 14.54,
+      "end": 14.84,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 14.84,
+      "end": 15.02,
+      "prob": 1.0
+    },
+    {
+      "text": "Deus,",
+      "start": 15.02,
+      "end": 15.22,
+      "prob": 1.0
+    },
+    {
+      "text": "me",
+      "start": 15.32,
+      "end": 15.42,
+      "prob": 1.0
+    },
+    {
+      "text": "ajuda.",
+      "start": 15.42,
+      "end": 15.9,
+      "prob": 1.0
+    },
+    {
+      "text": "Aí",
+      "start": 16.1,
+      "end": 16.22,
+      "prob": 0.992
+    },
+    {
+      "text": "eu",
+      "start": 16.22,
+      "end": 16.28,
+      "prob": 0.999
+    },
+    {
+      "text": "já",
+      "start": 16.28,
+      "end": 16.38,
+      "prob": 1.0
+    },
+    {
+      "text": "falo,",
+      "start": 16.38,
+      "end": 16.62,
+      "prob": 1.0
+    },
+    {
+      "text": "yes,",
+      "start": 16.7,
+      "end": 16.98,
+      "prob": 0.994
+    },
+    {
+      "text": "palavra",
+      "start": 17.26,
+      "end": 17.56,
+      "prob": 1.0
+    },
+    {
+      "text": "mágica.",
+      "start": 17.56,
+      "end": 18.16,
+      "prob": 1.0
+    },
+    {
+      "text": "Claro,",
+      "start": 18.36,
+      "end": 18.74,
+      "prob": 0.99
+    },
+    {
+      "text": "o",
+      "start": 18.94,
+      "end": 19.08,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 19.08,
+      "end": 19.16,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 19.16,
+      "end": 19.42,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa?",
+      "start": 19.42,
+      "end": 19.98,
+      "prob": 1.0
+    },
+    {
+      "text": "Tal",
+      "start": 20.225,
+      "end": 20.405,
+      "prob": 0.575
+    },
+    {
+      "text": "produto",
+      "start": 20.405,
+      "end": 20.885,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 20.885,
+      "end": 21.085,
+      "prob": 0.646
+    },
+    {
+      "text": "entregar,",
+      "start": 21.085,
+      "end": 21.505,
+      "prob": 1.0
+    },
+    {
+      "text": "tal",
+      "start": 21.625,
+      "end": 21.765,
+      "prob": 0.979
+    },
+    {
+      "text": "lugar,",
+      "start": 21.765,
+      "end": 22.105,
+      "prob": 1.0
+    },
+    {
+      "text": "tal",
+      "start": 22.265,
+      "end": 22.425,
+      "prob": 0.998
+    },
+    {
+      "text": "hora,",
+      "start": 22.425,
+      "end": 22.765,
+      "prob": 0.995
+    },
+    {
+      "text": "tal...",
+      "start": 22.885,
+      "end": 23.145,
+      "prob": 0.688
+    },
+    {
+      "text": "Pra",
+      "start": 23.145,
+      "end": 23.385,
+      "prob": 0.994
+    },
+    {
+      "text": "quando",
+      "start": 23.385,
+      "end": 23.665,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 23.665,
+      "end": 23.925,
+      "prob": 1.0
+    },
+    {
+      "text": "consegue?",
+      "start": 23.925,
+      "end": 24.485,
+      "prob": 1.0
+    },
+    {
+      "text": "Acabou.",
+      "start": 24.825,
+      "end": 25.185,
+      "prob": 0.999
+    },
+    {
+      "text": "Acabou,",
+      "start": 25.405,
+      "end": 25.765,
+      "prob": 0.993
+    },
+    {
+      "text": "música",
+      "start": 25.905,
+      "end": 26.225,
+      "prob": 0.999
+    },
+    {
+      "text": "no",
+      "start": 26.225,
+      "end": 26.405,
+      "prob": 1.0
+    },
+    {
+      "text": "ouvido.",
+      "start": 26.405,
+      "end": 26.945,
+      "prob": 1.0
+    },
+    {
+      "text": "Ele",
+      "start": 27.145,
+      "end": 27.405,
+      "prob": 0.857
+    },
+    {
+      "text": "não",
+      "start": 27.405,
+      "end": 27.565,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 27.565,
+      "end": 27.725,
+      "prob": 1.0
+    },
+    {
+      "text": "perguntar",
+      "start": 27.725,
+      "end": 28.105,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 28.105,
+      "end": 28.185,
+      "prob": 1.0
+    },
+    {
+      "text": "preço",
+      "start": 28.185,
+      "end": 28.585,
+      "prob": 1.0
+    },
+    {
+      "text": "nem",
+      "start": 28.585,
+      "end": 28.725,
+      "prob": 0.759
+    },
+    {
+      "text": "como",
+      "start": 28.725,
+      "end": 28.985,
+      "prob": 1.0
+    },
+    {
+      "text": "paga,",
+      "start": 28.985,
+      "end": 29.365,
+      "prob": 0.999
+    },
+    {
+      "text": "sabe",
+      "start": 29.445,
+      "end": 29.565,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 29.565,
+      "end": 29.765,
+      "prob": 0.887
+    },
+    {
+      "text": "quê?",
+      "start": 29.765,
+      "end": 29.845,
+      "prob": 0.994
+    },
+    {
+      "text": "Ele",
+      "start": 30.025,
+      "end": 30.205,
+      "prob": 0.99
+    },
+    {
+      "text": "já",
+      "start": 30.205,
+      "end": 30.365,
+      "prob": 1.0
+    },
+    {
+      "text": "tá",
+      "start": 30.365,
+      "end": 30.485,
+      "prob": 0.97
+    },
+    {
+      "text": "danado,",
+      "start": 30.485,
+      "end": 30.965,
+      "prob": 1.0
+    },
+    {
+      "text": "porque",
+      "start": 31.065,
+      "end": 31.165,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 31.165,
+      "end": 31.305,
+      "prob": 0.979
+    },
+    {
+      "text": "certeza",
+      "start": 31.305,
+      "end": 31.585,
+      "prob": 1.0
+    },
+    {
+      "text": "alguém",
+      "start": 31.585,
+      "end": 31.845,
+      "prob": 0.996
+    },
+    {
+      "text": "já",
+      "start": 31.845,
+      "end": 32.005,
+      "prob": 1.0
+    },
+    {
+      "text": "tava",
+      "start": 32.005,
+      "end": 32.185,
+      "prob": 0.988
+    },
+    {
+      "text": "na",
+      "start": 32.185,
+      "end": 32.305,
+      "prob": 1.0
+    },
+    {
+      "text": "bota",
+      "start": 32.305,
+      "end": 32.545,
+      "prob": 0.99
+    },
+    {
+      "text": "dele",
+      "start": 32.545,
+      "end": 32.765,
+      "prob": 1.0
+    },
+    {
+      "text": "pedindo",
+      "start": 32.765,
+      "end": 33.125,
+      "prob": 0.997
+    },
+    {
+      "text": "isso",
+      "start": 33.125,
+      "end": 33.285,
+      "prob": 1.0
+    },
+    {
+      "text": "faz",
+      "start": 33.285,
+      "end": 33.505,
+      "prob": 0.982
+    },
+    {
+      "text": "tempo,",
+      "start": 33.505,
+      "end": 33.845,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 34.025,
+      "end": 34.285,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 34.285,
+      "end": 34.465,
+      "prob": 1.0
+    },
+    {
+      "text": "fez,",
+      "start": 34.465,
+      "end": 34.945,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 35.145,
+      "end": 35.405,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 35.405,
+      "end": 35.525,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa",
+      "start": 35.525,
+      "end": 35.665,
+      "prob": 0.999
+    },
+    {
+      "text": "resolver.",
+      "start": 35.665,
+      "end": 36.085,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 36.365,
+      "end": 36.405,
+      "prob": 0.923
+    },
+    {
+      "text": "ele",
+      "start": 36.405,
+      "end": 36.505,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 36.505,
+      "end": 36.605,
+      "prob": 1.0
+    },
+    {
+      "text": "resolver.",
+      "start": 36.605,
+      "end": 36.945,
+      "prob": 1.0
+    },
+    {
+      "text": "Acabou.",
+      "start": 37.065,
+      "end": 37.185,
+      "prob": 0.977
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.04,
+      "text": "Um cliente me ligar 11 horas da noite e eu atender, não é porque ele é folgado,"
+    },
+    {
+      "start": 4.18,
+      "end": 6.12,
+      "text": "é porque ele sabe que eu vou resolver o problema dele."
+    },
+    {
+      "start": 6.38,
+      "end": 7.44,
+      "text": "Isso não tem preço."
+    },
+    {
+      "start": 7.58,
+      "end": 12.74,
+      "text": "Porque quando acontece uma situação como essa e eu atendo, preço não entra na nossa conversa."
+    },
+    {
+      "start": 12.8,
+      "end": 15.9,
+      "text": "É igual quando o cliente vira pra mim, meu, pelo amor de Deus, me ajuda."
+    },
+    {
+      "start": 16.1,
+      "end": 18.16,
+      "text": "Aí eu já falo, yes, palavra mágica."
+    },
+    {
+      "start": 18.36,
+      "end": 19.98,
+      "text": "Claro, o que você precisa?"
+    },
+    {
+      "start": 20.225,
+      "end": 24.485,
+      "text": "Tal produto pra entregar, tal lugar, tal hora, tal... Pra quando você consegue?"
+    },
+    {
+      "start": 24.825,
+      "end": 26.945,
+      "text": "Acabou. Acabou, música no ouvido."
+    },
+    {
+      "start": 27.145,
+      "end": 29.845,
+      "text": "Ele não vai perguntar o preço nem como paga, sabe por quê?"
+    },
+    {
+      "start": 30.025,
+      "end": 33.845,
+      "text": "Ele já tá danado, porque com certeza alguém já tava na bota dele pedindo isso faz tempo,"
+    },
+    {
+      "start": 34.025,
+      "end": 36.085,
+      "text": "ele não fez, e ele precisa resolver."
+    },
+    {
+      "start": 36.365,
+      "end": 37.185,
+      "text": "E ele vai resolver. Acabou."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.1,
+      -17.1
+    ],
+    "mix_db": -17.1,
+    "used": "mix",
+    "noise_db": -22.7,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 0
+  },
+  "timing": {
+    "audio_s": 0.32,
+    "whisper_s": 4.06,
+    "total_s": 4.38
+  },
+  "voz_s": 37.74
+}

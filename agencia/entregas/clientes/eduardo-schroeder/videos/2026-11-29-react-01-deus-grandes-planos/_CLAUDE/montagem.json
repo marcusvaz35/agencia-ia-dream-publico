@@ -1,0 +1,55 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-01-deus-grandes-planos/react-deus-grandes-planos_v02.mp4",
+ "gancho": {
+  "id": "G32",
+  "ini": 82.6,
+  "fim": 86.02,
+  "texto": "Esse vídeo tem uma das melhores reflexões que eu ouvi recentemente."
+ },
+ "gancho_pedacos": [
+  [
+   82.53,
+   86.16
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   5.2
+  ],
+  [
+   5.4,
+   30.15
+  ],
+  [
+   30.22,
+   33.15
+  ],
+  [
+   33.23,
+   36.92
+  ],
+  [
+   37.12,
+   45.31
+  ]
+ ],
+ "split_dur": 44.76,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   5.02666700000001
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 52.54
+}

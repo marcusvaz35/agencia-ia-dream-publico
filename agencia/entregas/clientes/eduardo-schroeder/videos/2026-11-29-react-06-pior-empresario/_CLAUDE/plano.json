@@ -1,0 +1,9 @@
+{"minerado": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-06-pior-empresario/_fonte/minerado-sem-marca.mp4",
+ "minerado_original": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-06-pior-empresario/_fonte/minerado.mp4",
+ "obs": "minerado-sem-marca.mp4 = cópia do original com a marca 'Wow Tech' do B-roll desfocada só de 5,7 a 12,7 s (ela anda pela imagem); o borrar do montar.py vale para o vídeo todo",
+ "faixas": [[0.0, 54.87]],
+ "gancho": "G59",
+ "topo": {"modo": "encaixe", "ya": 385, "yb": 1450},
+ "gancho_y": 360, "minerado_sem_legenda": [], "reacao_ini": 0, "reacao_y": 940, "reacao_zoom": 1.15,
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-06-pior-empresario/react-pior-empresario_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/react/build-B-06"}

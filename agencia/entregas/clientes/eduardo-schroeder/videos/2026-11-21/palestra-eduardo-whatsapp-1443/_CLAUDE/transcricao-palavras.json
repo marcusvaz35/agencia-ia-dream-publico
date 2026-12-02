@@ -1,0 +1,1714 @@
+{
+ "fonte": "/Users/marcusbrito/Movies/agencia-carro/eduardo-whatsapp-1443/eduardo-whatsapp-1443-sdr.mp4",
+ "headline": "",
+ "gancho": null,
+ "cortar_extra": [],
+ "manter": [],
+ "trocar": {},
+ "headline_seg": 5.0,
+ "palavras": [
+  {
+   "i": 0,
+   "texto": "Nunca",
+   "ini": 0.0,
+   "fim": 0.36,
+   "cortar": ""
+  },
+  {
+   "i": 1,
+   "texto": "foi",
+   "ini": 0.36,
+   "fim": 0.6,
+   "cortar": ""
+  },
+  {
+   "i": 2,
+   "texto": "separado,",
+   "ini": 0.6,
+   "fim": 1.26,
+   "cortar": ""
+  },
+  {
+   "i": 3,
+   "texto": "porque",
+   "ini": 1.4,
+   "fim": 1.76,
+   "cortar": ""
+  },
+  {
+   "i": 4,
+   "texto": "Deus",
+   "ini": 1.76,
+   "fim": 2.04,
+   "cortar": ""
+  },
+  {
+   "i": 5,
+   "texto": "é",
+   "ini": 2.04,
+   "fim": 2.2,
+   "cortar": ""
+  },
+  {
+   "i": 6,
+   "texto": "assim,",
+   "ini": 2.2,
+   "fim": 2.48,
+   "cortar": ""
+  },
+  {
+   "i": 7,
+   "texto": "por",
+   "ini": 2.8,
+   "fim": 3.1,
+   "cortar": ""
+  },
+  {
+   "i": 8,
+   "texto": "mais",
+   "ini": 3.1,
+   "fim": 3.36,
+   "cortar": ""
+  },
+  {
+   "i": 9,
+   "texto": "que",
+   "ini": 3.36,
+   "fim": 3.54,
+   "cortar": ""
+  },
+  {
+   "i": 10,
+   "texto": "você",
+   "ini": 3.54,
+   "fim": 3.74,
+   "cortar": ""
+  },
+  {
+   "i": 11,
+   "texto": "tente",
+   "ini": 3.74,
+   "fim": 4.02,
+   "cortar": ""
+  },
+  {
+   "i": 12,
+   "texto": "correr,",
+   "ini": 4.02,
+   "fim": 4.38,
+   "cortar": "repetição (fica a de #13)"
+  },
+  {
+   "i": 13,
+   "texto": "correr,",
+   "ini": 4.56,
+   "fim": 4.78,
+   "cortar": "repetição (fica a de #14)"
+  },
+  {
+   "i": 14,
+   "texto": "correr,",
+   "ini": 4.88,
+   "fim": 5.1,
+   "cortar": ""
+  },
+  {
+   "i": 15,
+   "texto": "se",
+   "ini": 5.24,
+   "fim": 5.26,
+   "cortar": ""
+  },
+  {
+   "i": 16,
+   "texto": "afastar,",
+   "ini": 5.26,
+   "fim": 5.76,
+   "cortar": ""
+  },
+  {
+   "i": 17,
+   "texto": "quando",
+   "ini": 6.06,
+   "fim": 6.34,
+   "cortar": ""
+  },
+  {
+   "i": 18,
+   "texto": "você",
+   "ini": 6.34,
+   "fim": 6.6,
+   "cortar": ""
+  },
+  {
+   "i": 19,
+   "texto": "parar",
+   "ini": 6.6,
+   "fim": 6.98,
+   "cortar": ""
+  },
+  {
+   "i": 20,
+   "texto": "e",
+   "ini": 6.98,
+   "fim": 7.4,
+   "cortar": ""
+  },
+  {
+   "i": 21,
+   "texto": "resolver",
+   "ini": 7.4,
+   "fim": 7.72,
+   "cortar": ""
+  },
+  {
+   "i": 22,
+   "texto": "olhar",
+   "ini": 7.72,
+   "fim": 7.96,
+   "cortar": ""
+  },
+  {
+   "i": 23,
+   "texto": "para",
+   "ini": 7.96,
+   "fim": 8.12,
+   "cortar": ""
+  },
+  {
+   "i": 24,
+   "texto": "o",
+   "ini": 8.12,
+   "fim": 8.18,
+   "cortar": ""
+  },
+  {
+   "i": 25,
+   "texto": "lado,",
+   "ini": 8.18,
+   "fim": 8.44,
+   "cortar": ""
+  },
+  {
+   "i": 26,
+   "texto": "ele",
+   "ini": 8.74,
+   "fim": 8.82,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #32)"
+  },
+  {
+   "i": 27,
+   "texto": "sempre",
+   "ini": 8.82,
+   "fim": 9.12,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #33)"
+  },
+  {
+   "i": 28,
+   "texto": "vai",
+   "ini": 9.12,
+   "fim": 9.22,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #33)"
+  },
+  {
+   "i": 29,
+   "texto": "estar",
+   "ini": 9.22,
+   "fim": 9.3,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #33)"
+  },
+  {
+   "i": 30,
+   "texto": "parado",
+   "ini": 9.3,
+   "fim": 9.62,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #33)"
+  },
+  {
+   "i": 31,
+   "texto": "esperando.",
+   "ini": 9.62,
+   "fim": 9.82,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #33)"
+  },
+  {
+   "i": 32,
+   "texto": "Ele",
+   "ini": 12.346,
+   "fim": 12.475,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #33)"
+  },
+  {
+   "i": 33,
+   "texto": "sempre",
+   "ini": 12.475,
+   "fim": 12.755,
+   "cortar": ""
+  },
+  {
+   "i": 34,
+   "texto": "vai",
+   "ini": 12.755,
+   "fim": 12.855,
+   "cortar": ""
+  },
+  {
+   "i": 35,
+   "texto": "estar",
+   "ini": 12.855,
+   "fim": 13.015,
+   "cortar": ""
+  },
+  {
+   "i": 36,
+   "texto": "muito",
+   "ini": 13.015,
+   "fim": 13.335,
+   "cortar": ""
+  },
+  {
+   "i": 37,
+   "texto": "mais",
+   "ini": 13.335,
+   "fim": 13.555,
+   "cortar": ""
+  },
+  {
+   "i": 38,
+   "texto": "próximo",
+   "ini": 13.555,
+   "fim": 13.975,
+   "cortar": ""
+  },
+  {
+   "i": 39,
+   "texto": "do",
+   "ini": 13.975,
+   "fim": 14.115,
+   "cortar": ""
+  },
+  {
+   "i": 40,
+   "texto": "que",
+   "ini": 14.115,
+   "fim": 14.195,
+   "cortar": ""
+  },
+  {
+   "i": 41,
+   "texto": "você",
+   "ini": 14.195,
+   "fim": 14.395,
+   "cortar": ""
+  },
+  {
+   "i": 42,
+   "texto": "imagina.",
+   "ini": 14.395,
+   "fim": 14.875,
+   "cortar": ""
+  },
+  {
+   "i": 43,
+   "texto": "Ele",
+   "ini": 16.553,
+   "fim": 16.655,
+   "cortar": ""
+  },
+  {
+   "i": 44,
+   "texto": "sempre",
+   "ini": 16.655,
+   "fim": 16.875,
+   "cortar": ""
+  },
+  {
+   "i": 45,
+   "texto": "vai",
+   "ini": 16.875,
+   "fim": 17.015,
+   "cortar": ""
+  },
+  {
+   "i": 46,
+   "texto": "estar",
+   "ini": 17.015,
+   "fim": 17.095,
+   "cortar": ""
+  },
+  {
+   "i": 47,
+   "texto": "muito",
+   "ini": 17.095,
+   "fim": 17.295,
+   "cortar": ""
+  },
+  {
+   "i": 48,
+   "texto": "mais",
+   "ini": 17.295,
+   "fim": 17.475,
+   "cortar": ""
+  },
+  {
+   "i": 49,
+   "texto": "conectado",
+   "ini": 17.475,
+   "fim": 18.215,
+   "cortar": ""
+  },
+  {
+   "i": 50,
+   "texto": "do",
+   "ini": 18.215,
+   "fim": 18.315,
+   "cortar": ""
+  },
+  {
+   "i": 51,
+   "texto": "que",
+   "ini": 18.315,
+   "fim": 18.415,
+   "cortar": ""
+  },
+  {
+   "i": 52,
+   "texto": "você",
+   "ini": 18.415,
+   "fim": 18.595,
+   "cortar": ""
+  },
+  {
+   "i": 53,
+   "texto": "imagina.",
+   "ini": 18.595,
+   "fim": 19.075,
+   "cortar": ""
+  },
+  {
+   "i": 54,
+   "texto": "Ele",
+   "ini": 20.398,
+   "fim": 20.53,
+   "cortar": ""
+  },
+  {
+   "i": 55,
+   "texto": "nunca",
+   "ini": 20.53,
+   "fim": 20.79,
+   "cortar": ""
+  },
+  {
+   "i": 56,
+   "texto": "afastou,",
+   "ini": 20.79,
+   "fim": 21.29,
+   "cortar": ""
+  },
+  {
+   "i": 57,
+   "texto": "ele",
+   "ini": 21.49,
+   "fim": 21.69,
+   "cortar": ""
+  },
+  {
+   "i": 58,
+   "texto": "nunca",
+   "ini": 21.69,
+   "fim": 21.87,
+   "cortar": ""
+  },
+  {
+   "i": 59,
+   "texto": "parou",
+   "ini": 21.87,
+   "fim": 22.15,
+   "cortar": ""
+  },
+  {
+   "i": 60,
+   "texto": "de",
+   "ini": 22.15,
+   "fim": 22.25,
+   "cortar": ""
+  },
+  {
+   "i": 61,
+   "texto": "ouvir.",
+   "ini": 22.25,
+   "fim": 22.59,
+   "cortar": ""
+  },
+  {
+   "i": 62,
+   "texto": "Nem",
+   "ini": 23.621,
+   "fim": 23.73,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #66)"
+  },
+  {
+   "i": 63,
+   "texto": "a",
+   "ini": 23.73,
+   "fim": 23.81,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #66)"
+  },
+  {
+   "i": 64,
+   "texto": "coisa",
+   "ini": 23.81,
+   "fim": 24.01,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #66)"
+  },
+  {
+   "i": 65,
+   "texto": "boa,",
+   "ini": 24.01,
+   "fim": 24.25,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #66)"
+  },
+  {
+   "i": 66,
+   "texto": "nem",
+   "ini": 24.33,
+   "fim": 24.41,
+   "cortar": ""
+  },
+  {
+   "i": 67,
+   "texto": "a",
+   "ini": 24.41,
+   "fim": 24.49,
+   "cortar": ""
+  },
+  {
+   "i": 68,
+   "texto": "coisa",
+   "ini": 24.49,
+   "fim": 24.67,
+   "cortar": ""
+  },
+  {
+   "i": 69,
+   "texto": "ruim.",
+   "ini": 24.67,
+   "fim": 24.89,
+   "cortar": ""
+  },
+  {
+   "i": 70,
+   "texto": "Ele",
+   "ini": 26.005,
+   "fim": 26.33,
+   "cortar": ""
+  },
+  {
+   "i": 71,
+   "texto": "sempre",
+   "ini": 26.33,
+   "fim": 26.77,
+   "cortar": ""
+  },
+  {
+   "i": 72,
+   "texto": "esteve",
+   "ini": 26.77,
+   "fim": 27.35,
+   "cortar": ""
+  },
+  {
+   "i": 73,
+   "texto": "ali",
+   "ini": 27.35,
+   "fim": 27.75,
+   "cortar": ""
+  },
+  {
+   "i": 74,
+   "texto": "te",
+   "ini": 27.75,
+   "fim": 27.97,
+   "cortar": ""
+  },
+  {
+   "i": 75,
+   "texto": "esperando,",
+   "ini": 27.97,
+   "fim": 28.43,
+   "cortar": ""
+  },
+  {
+   "i": 76,
+   "texto": "só",
+   "ini": 28.75,
+   "fim": 29.03,
+   "cortar": ""
+  },
+  {
+   "i": 77,
+   "texto": "esperando",
+   "ini": 29.03,
+   "fim": 29.49,
+   "cortar": ""
+  },
+  {
+   "i": 78,
+   "texto": "a",
+   "ini": 29.49,
+   "fim": 29.89,
+   "cortar": ""
+  },
+  {
+   "i": 79,
+   "texto": "sua",
+   "ini": 29.89,
+   "fim": 30.33,
+   "cortar": ""
+  },
+  {
+   "i": 80,
+   "texto": "decisão.",
+   "ini": 30.33,
+   "fim": 31.15,
+   "cortar": ""
+  },
+  {
+   "i": 81,
+   "texto": "É",
+   "ini": 33.87,
+   "fim": 34.07,
+   "cortar": ""
+  },
+  {
+   "i": 82,
+   "texto": "o",
+   "ini": 34.07,
+   "fim": 34.13,
+   "cortar": ""
+  },
+  {
+   "i": 83,
+   "texto": "Wilton,",
+   "ini": 34.13,
+   "fim": 34.35,
+   "cortar": ""
+  },
+  {
+   "i": 84,
+   "texto": "a",
+   "ini": 34.41,
+   "fim": 34.45,
+   "cortar": ""
+  },
+  {
+   "i": 85,
+   "texto": "gente",
+   "ini": 34.45,
+   "fim": 34.53,
+   "cortar": ""
+  },
+  {
+   "i": 86,
+   "texto": "poderia",
+   "ini": 34.53,
+   "fim": 34.89,
+   "cortar": ""
+  },
+  {
+   "i": 87,
+   "texto": "ficar",
+   "ini": 34.89,
+   "fim": 35.15,
+   "cortar": ""
+  },
+  {
+   "i": 88,
+   "texto": "contando",
+   "ini": 35.15,
+   "fim": 35.51,
+   "cortar": ""
+  },
+  {
+   "i": 89,
+   "texto": "histórias",
+   "ini": 35.51,
+   "fim": 35.97,
+   "cortar": ""
+  },
+  {
+   "i": 90,
+   "texto": "aqui",
+   "ini": 35.97,
+   "fim": 36.15,
+   "cortar": ""
+  },
+  {
+   "i": 91,
+   "texto": "de",
+   "ini": 36.15,
+   "fim": 36.31,
+   "cortar": "repetição (fica a de #93)"
+  },
+  {
+   "i": 92,
+   "texto": "negócios,",
+   "ini": 36.31,
+   "fim": 36.87,
+   "cortar": "repetição (fica a de #93)"
+  },
+  {
+   "i": 93,
+   "texto": "de",
+   "ini": 36.91,
+   "fim": 36.99,
+   "cortar": "repetição (fica a de #95)"
+  },
+  {
+   "i": 94,
+   "texto": "negócios,",
+   "ini": 36.99,
+   "fim": 37.33,
+   "cortar": "repetição (fica a de #95)"
+  },
+  {
+   "i": 95,
+   "texto": "de",
+   "ini": 37.43,
+   "fim": 37.43,
+   "cortar": ""
+  },
+  {
+   "i": 96,
+   "texto": "negócios,",
+   "ini": 37.43,
+   "fim": 37.77,
+   "cortar": ""
+  },
+  {
+   "i": 97,
+   "texto": "mas",
+   "ini": 37.97,
+   "fim": 38.19,
+   "cortar": ""
+  },
+  {
+   "i": 98,
+   "texto": "você",
+   "ini": 38.19,
+   "fim": 38.33,
+   "cortar": ""
+  },
+  {
+   "i": 99,
+   "texto": "sabe",
+   "ini": 38.33,
+   "fim": 38.51,
+   "cortar": ""
+  },
+  {
+   "i": 100,
+   "texto": "o",
+   "ini": 38.51,
+   "fim": 38.61,
+   "cortar": ""
+  },
+  {
+   "i": 101,
+   "texto": "que",
+   "ini": 38.61,
+   "fim": 38.61,
+   "cortar": ""
+  },
+  {
+   "i": 102,
+   "texto": "é",
+   "ini": 38.61,
+   "fim": 38.77,
+   "cortar": ""
+  },
+  {
+   "i": 103,
+   "texto": "o",
+   "ini": 38.77,
+   "fim": 38.85,
+   "cortar": ""
+  },
+  {
+   "i": 104,
+   "texto": "mais",
+   "ini": 38.85,
+   "fim": 39.07,
+   "cortar": ""
+  },
+  {
+   "i": 105,
+   "texto": "louco",
+   "ini": 39.07,
+   "fim": 39.31,
+   "cortar": ""
+  },
+  {
+   "i": 106,
+   "texto": "da",
+   "ini": 39.31,
+   "fim": 39.41,
+   "cortar": ""
+  },
+  {
+   "i": 107,
+   "texto": "nossa",
+   "ini": 39.41,
+   "fim": 39.61,
+   "cortar": ""
+  },
+  {
+   "i": 108,
+   "texto": "vida?",
+   "ini": 39.61,
+   "fim": 39.91,
+   "cortar": ""
+  },
+  {
+   "i": 109,
+   "texto": "Vamos",
+   "ini": 40.409,
+   "fim": 40.49,
+   "cortar": ""
+  },
+  {
+   "i": 110,
+   "texto": "só.",
+   "ini": 40.49,
+   "fim": 40.67,
+   "cortar": ""
+  },
+  {
+   "i": 111,
+   "texto": "É",
+   "ini": 41.742,
+   "fim": 41.82,
+   "cortar": ""
+  },
+  {
+   "i": 112,
+   "texto": "que,",
+   "ini": 41.82,
+   "fim": 42.08,
+   "cortar": ""
+  },
+  {
+   "i": 113,
+   "texto": "por",
+   "ini": 42.26,
+   "fim": 42.62,
+   "cortar": ""
+  },
+  {
+   "i": 114,
+   "texto": "mais",
+   "ini": 42.62,
+   "fim": 42.88,
+   "cortar": ""
+  },
+  {
+   "i": 115,
+   "texto": "que",
+   "ini": 42.88,
+   "fim": 43.08,
+   "cortar": ""
+  },
+  {
+   "i": 116,
+   "texto": "a",
+   "ini": 43.08,
+   "fim": 43.18,
+   "cortar": ""
+  },
+  {
+   "i": 117,
+   "texto": "gente",
+   "ini": 43.18,
+   "fim": 43.36,
+   "cortar": ""
+  },
+  {
+   "i": 118,
+   "texto": "tente",
+   "ini": 43.36,
+   "fim": 43.74,
+   "cortar": ""
+  },
+  {
+   "i": 119,
+   "texto": "achar",
+   "ini": 43.74,
+   "fim": 44.28,
+   "cortar": ""
+  },
+  {
+   "i": 120,
+   "texto": "fundamentos,",
+   "ini": 44.785,
+   "fim": 45.9,
+   "cortar": ""
+  },
+  {
+   "i": 121,
+   "texto": "métodos,",
+   "ini": 46.18,
+   "fim": 47.34,
+   "cortar": ""
+  },
+  {
+   "i": 122,
+   "texto": "fórmulas",
+   "ini": 47.8,
+   "fim": 49.14,
+   "cortar": ""
+  },
+  {
+   "i": 123,
+   "texto": "de",
+   "ini": 49.14,
+   "fim": 49.8,
+   "cortar": ""
+  },
+  {
+   "i": 124,
+   "texto": "como",
+   "ini": 49.8,
+   "fim": 50.2,
+   "cortar": ""
+  },
+  {
+   "i": 125,
+   "texto": "a",
+   "ini": 50.2,
+   "fim": 50.36,
+   "cortar": ""
+  },
+  {
+   "i": 126,
+   "texto": "gente",
+   "ini": 50.36,
+   "fim": 50.52,
+   "cortar": ""
+  },
+  {
+   "i": 127,
+   "texto": "fez",
+   "ini": 50.52,
+   "fim": 50.86,
+   "cortar": ""
+  },
+  {
+   "i": 128,
+   "texto": "para",
+   "ini": 50.86,
+   "fim": 51.04,
+   "cortar": ""
+  },
+  {
+   "i": 129,
+   "texto": "chegar",
+   "ini": 51.04,
+   "fim": 51.38,
+   "cortar": ""
+  },
+  {
+   "i": 130,
+   "texto": "a",
+   "ini": 51.38,
+   "fim": 51.56,
+   "cortar": ""
+  },
+  {
+   "i": 131,
+   "texto": "estar",
+   "ini": 51.56,
+   "fim": 51.78,
+   "cortar": ""
+  },
+  {
+   "i": 132,
+   "texto": "onde",
+   "ini": 51.78,
+   "fim": 52.04,
+   "cortar": ""
+  },
+  {
+   "i": 133,
+   "texto": "está,",
+   "ini": 52.04,
+   "fim": 52.34,
+   "cortar": ""
+  },
+  {
+   "i": 134,
+   "texto": "a",
+   "ini": 52.66,
+   "fim": 52.86,
+   "cortar": ""
+  },
+  {
+   "i": 135,
+   "texto": "gente",
+   "ini": 52.86,
+   "fim": 52.98,
+   "cortar": ""
+  },
+  {
+   "i": 136,
+   "texto": "não",
+   "ini": 52.98,
+   "fim": 53.14,
+   "cortar": ""
+  },
+  {
+   "i": 137,
+   "texto": "consegue.",
+   "ini": 53.14,
+   "fim": 53.54,
+   "cortar": ""
+  },
+  {
+   "i": 138,
+   "texto": "A",
+   "ini": 55.383,
+   "fim": 55.44,
+   "cortar": "repetição (fica a de #142)"
+  },
+  {
+   "i": 139,
+   "texto": "gente",
+   "ini": 55.44,
+   "fim": 55.56,
+   "cortar": "repetição (fica a de #142)"
+  },
+  {
+   "i": 140,
+   "texto": "já",
+   "ini": 55.56,
+   "fim": 55.68,
+   "cortar": "repetição (fica a de #142)"
+  },
+  {
+   "i": 141,
+   "texto": "tentou,",
+   "ini": 55.68,
+   "fim": 56.04,
+   "cortar": "repetição (fica a de #142)"
+  },
+  {
+   "i": 142,
+   "texto": "a",
+   "ini": 56.06,
+   "fim": 56.2,
+   "cortar": ""
+  },
+  {
+   "i": 143,
+   "texto": "gente",
+   "ini": 56.2,
+   "fim": 56.24,
+   "cortar": ""
+  },
+  {
+   "i": 144,
+   "texto": "já",
+   "ini": 56.24,
+   "fim": 56.4,
+   "cortar": ""
+  },
+  {
+   "i": 145,
+   "texto": "tentou",
+   "ini": 56.4,
+   "fim": 56.66,
+   "cortar": ""
+  },
+  {
+   "i": 146,
+   "texto": "abrir",
+   "ini": 56.66,
+   "fim": 56.9,
+   "cortar": ""
+  },
+  {
+   "i": 147,
+   "texto": "um",
+   "ini": 56.9,
+   "fim": 57.18,
+   "cortar": ""
+  },
+  {
+   "i": 148,
+   "texto": "ciclo",
+   "ini": 57.18,
+   "fim": 57.5,
+   "cortar": ""
+  },
+  {
+   "i": 149,
+   "texto": "como?",
+   "ini": 57.5,
+   "fim": 57.8,
+   "cortar": ""
+  },
+  {
+   "i": 150,
+   "texto": "Porque",
+   "ini": 58.649,
+   "fim": 58.8,
+   "cortar": ""
+  },
+  {
+   "i": 151,
+   "texto": "existe",
+   "ini": 58.8,
+   "fim": 59.36,
+   "cortar": ""
+  },
+  {
+   "i": 152,
+   "texto": "um",
+   "ini": 59.36,
+   "fim": 59.86,
+   "cortar": ""
+  },
+  {
+   "i": 153,
+   "texto": "extraordinário",
+   "ini": 59.86,
+   "fim": 60.94,
+   "cortar": ""
+  },
+  {
+   "i": 154,
+   "texto": "na",
+   "ini": 60.94,
+   "fim": 61.06,
+   "cortar": ""
+  },
+  {
+   "i": 155,
+   "texto": "nossa",
+   "ini": 61.06,
+   "fim": 61.34,
+   "cortar": ""
+  },
+  {
+   "i": 156,
+   "texto": "vida",
+   "ini": 61.34,
+   "fim": 61.76,
+   "cortar": ""
+  },
+  {
+   "i": 157,
+   "texto": "que",
+   "ini": 61.76,
+   "fim": 62.2,
+   "cortar": ""
+  },
+  {
+   "i": 158,
+   "texto": "não",
+   "ini": 62.2,
+   "fim": 62.36,
+   "cortar": ""
+  },
+  {
+   "i": 159,
+   "texto": "tem",
+   "ini": 62.36,
+   "fim": 62.52,
+   "cortar": ""
+  },
+  {
+   "i": 160,
+   "texto": "explicação,",
+   "ini": 62.52,
+   "fim": 63.12,
+   "cortar": ""
+  },
+  {
+   "i": 161,
+   "texto": "é",
+   "ini": 63.5,
+   "fim": 63.62,
+   "cortar": ""
+  },
+  {
+   "i": 162,
+   "texto": "só",
+   "ini": 63.62,
+   "fim": 63.8,
+   "cortar": ""
+  },
+  {
+   "i": 163,
+   "texto": "viver.",
+   "ini": 63.8,
+   "fim": 64.1,
+   "cortar": ""
+  },
+  {
+   "i": 164,
+   "texto": "O",
+   "ini": 65.324,
+   "fim": 66.11,
+   "cortar": ""
+  },
+  {
+   "i": 165,
+   "texto": "extraordinário",
+   "ini": 66.11,
+   "fim": 66.89,
+   "cortar": ""
+  },
+  {
+   "i": 166,
+   "texto": "de",
+   "ini": 66.89,
+   "fim": 67.05,
+   "cortar": ""
+  },
+  {
+   "i": 167,
+   "texto": "Deus",
+   "ini": 67.05,
+   "fim": 67.35,
+   "cortar": ""
+  },
+  {
+   "i": 168,
+   "texto": "não",
+   "ini": 67.35,
+   "fim": 67.87,
+   "cortar": ""
+  },
+  {
+   "i": 169,
+   "texto": "se",
+   "ini": 67.87,
+   "fim": 68.03,
+   "cortar": ""
+  },
+  {
+   "i": 170,
+   "texto": "explica",
+   "ini": 68.03,
+   "fim": 68.51,
+   "cortar": ""
+  },
+  {
+   "i": 171,
+   "texto": "se",
+   "ini": 68.51,
+   "fim": 68.95,
+   "cortar": ""
+  },
+  {
+   "i": 172,
+   "texto": "vive.",
+   "ini": 68.95,
+   "fim": 69.21,
+   "cortar": ""
+  },
+  {
+   "i": 173,
+   "texto": "O",
+   "ini": 70.776,
+   "fim": 70.95,
+   "cortar": ""
+  },
+  {
+   "i": 174,
+   "texto": "extraordinário",
+   "ini": 70.95,
+   "fim": 71.51,
+   "cortar": ""
+  },
+  {
+   "i": 175,
+   "texto": "de",
+   "ini": 71.51,
+   "fim": 71.63,
+   "cortar": ""
+  },
+  {
+   "i": 176,
+   "texto": "Deus",
+   "ini": 71.63,
+   "fim": 71.85,
+   "cortar": ""
+  },
+  {
+   "i": 177,
+   "texto": "é",
+   "ini": 71.85,
+   "fim": 71.99,
+   "cortar": "repetição (fica a de #180)"
+  },
+  {
+   "i": 178,
+   "texto": "uma",
+   "ini": 71.99,
+   "fim": 72.11,
+   "cortar": "repetição (fica a de #180)"
+  },
+  {
+   "i": 179,
+   "texto": "decisão.",
+   "ini": 72.11,
+   "fim": 72.79,
+   "cortar": "repetição (fica a de #180)"
+  },
+  {
+   "i": 180,
+   "texto": "É",
+   "ini": 73.616,
+   "fim": 73.73,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #186)"
+  },
+  {
+   "i": 181,
+   "texto": "uma",
+   "ini": 73.73,
+   "fim": 73.83,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #187)"
+  },
+  {
+   "i": 182,
+   "texto": "decisão",
+   "ini": 73.83,
+   "fim": 74.21,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #187)"
+  },
+  {
+   "i": 183,
+   "texto": "de",
+   "ini": 74.21,
+   "fim": 74.35,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #187)"
+  },
+  {
+   "i": 184,
+   "texto": "sacrifício",
+   "ini": 74.35,
+   "fim": 75.11,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #187)"
+  },
+  {
+   "i": 185,
+   "texto": "diário,",
+   "ini": 75.11,
+   "fim": 75.53,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #187)"
+  },
+  {
+   "i": 186,
+   "texto": "é",
+   "ini": 75.77,
+   "fim": 75.89,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #192)"
+  },
+  {
+   "i": 187,
+   "texto": "uma",
+   "ini": 75.89,
+   "fim": 75.97,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #192)"
+  },
+  {
+   "i": 188,
+   "texto": "decisão",
+   "ini": 75.97,
+   "fim": 76.33,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #192)"
+  },
+  {
+   "i": 189,
+   "texto": "de",
+   "ini": 76.33,
+   "fim": 76.45,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #192)"
+  },
+  {
+   "i": 190,
+   "texto": "direção",
+   "ini": 76.45,
+   "fim": 77.03,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #192)"
+  },
+  {
+   "i": 191,
+   "texto": "diária.",
+   "ini": 77.03,
+   "fim": 77.49,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #192)"
+  },
+  {
+   "i": 192,
+   "texto": "É",
+   "ini": 77.99,
+   "fim": 78.27,
+   "cortar": ""
+  },
+  {
+   "i": 193,
+   "texto": "uma",
+   "ini": 78.27,
+   "fim": 78.33,
+   "cortar": ""
+  },
+  {
+   "i": 194,
+   "texto": "decisão.",
+   "ini": 78.33,
+   "fim": 78.77,
+   "cortar": ""
+  },
+  {
+   "i": 195,
+   "texto": "E",
+   "ini": 78.95,
+   "fim": 79.15,
+   "cortar": ""
+  },
+  {
+   "i": 196,
+   "texto": "eu",
+   "ini": 79.15,
+   "fim": 79.23,
+   "cortar": ""
+  },
+  {
+   "i": 197,
+   "texto": "não",
+   "ini": 79.23,
+   "fim": 79.35,
+   "cortar": ""
+  },
+  {
+   "i": 198,
+   "texto": "estou",
+   "ini": 79.35,
+   "fim": 79.47,
+   "cortar": ""
+  },
+  {
+   "i": 199,
+   "texto": "dizendo",
+   "ini": 79.47,
+   "fim": 79.77,
+   "cortar": ""
+  },
+  {
+   "i": 200,
+   "texto": "que",
+   "ini": 79.77,
+   "fim": 79.95,
+   "cortar": ""
+  },
+  {
+   "i": 201,
+   "texto": "por",
+   "ini": 79.95,
+   "fim": 80.27,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #206)"
+  },
+  {
+   "i": 202,
+   "texto": "vezes",
+   "ini": 80.27,
+   "fim": 80.65,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #207)"
+  },
+  {
+   "i": 203,
+   "texto": "você",
+   "ini": 80.65,
+   "fim": 81.13,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #207)"
+  },
+  {
+   "i": 204,
+   "texto": "vai",
+   "ini": 81.13,
+   "fim": 81.29,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #207)"
+  },
+  {
+   "i": 205,
+   "texto": "fraquejar.",
+   "ini": 81.29,
+   "fim": 81.75,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #207)"
+  },
+  {
+   "i": 206,
+   "texto": "Por",
+   "ini": 82.894,
+   "fim": 83.01,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #207)"
+  },
+  {
+   "i": 207,
+   "texto": "vezes",
+   "ini": 83.01,
+   "fim": 83.21,
+   "cortar": ""
+  },
+  {
+   "i": 208,
+   "texto": "você",
+   "ini": 83.21,
+   "fim": 83.35,
+   "cortar": ""
+  },
+  {
+   "i": 209,
+   "texto": "vai",
+   "ini": 83.35,
+   "fim": 83.47,
+   "cortar": ""
+  },
+  {
+   "i": 210,
+   "texto": "acordar",
+   "ini": 83.47,
+   "fim": 83.79,
+   "cortar": ""
+  },
+  {
+   "i": 211,
+   "texto": "mal.",
+   "ini": 83.79,
+   "fim": 83.99,
+   "cortar": ""
+  },
+  {
+   "i": 212,
+   "texto": "Cara,",
+   "ini": 84.33,
+   "fim": 84.61,
+   "cortar": ""
+  },
+  {
+   "i": 213,
+   "texto": "ontem",
+   "ini": 84.97,
+   "fim": 85.17,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #219)"
+  },
+  {
+   "i": 214,
+   "texto": "eu",
+   "ini": 85.17,
+   "fim": 85.27,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #220)"
+  },
+  {
+   "i": 215,
+   "texto": "acordei",
+   "ini": 85.27,
+   "fim": 85.55,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #221)"
+  },
+  {
+   "i": 216,
+   "texto": "tão",
+   "ini": 85.55,
+   "fim": 85.67,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #221)"
+  },
+  {
+   "i": 217,
+   "texto": "mal,",
+   "ini": 85.67,
+   "fim": 85.87,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #221)"
+  },
+  {
+   "i": 218,
+   "texto": "velho.",
+   "ini": 85.97,
+   "fim": 86.17,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #221)"
+  },
+  {
+   "i": 219,
+   "texto": "Ontem",
+   "ini": 86.91,
+   "fim": 87.45,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #221)"
+  },
+  {
+   "i": 220,
+   "texto": "eu",
+   "ini": 87.45,
+   "fim": 87.55,
+   "cortar": "",
+   "sugestao": "talvez repetição (fica a de #221)"
+  },
+  {
+   "i": 221,
+   "texto": "acordei",
+   "ini": 87.55,
+   "fim": 87.83,
+   "cortar": ""
+  },
+  {
+   "i": 222,
+   "texto": "tão",
+   "ini": 87.83,
+   "fim": 87.97,
+   "cortar": "repetição (fica a de #224)"
+  },
+  {
+   "i": 223,
+   "texto": "mal.",
+   "ini": 87.97,
+   "fim": 88.23,
+   "cortar": "repetição (fica a de #224)"
+  },
+  {
+   "i": 224,
+   "texto": "Tão",
+   "ini": 89.879,
+   "fim": 90.01,
+   "cortar": ""
+  },
+  {
+   "i": 225,
+   "texto": "mal.",
+   "ini": 90.01,
+   "fim": 90.23,
+   "cortar": ""
+  },
+  {
+   "i": 226,
+   "texto": "Acordei,",
+   "ini": 92.55,
+   "fim": 92.87,
+   "cortar": ""
+  },
+  {
+   "i": 227,
+   "texto": "bicho.",
+   "ini": 92.91,
+   "fim": 93.092,
+   "cortar": ""
+  },
+  {
+   "i": 228,
+   "texto": "Acordei,",
+   "ini": 95.01,
+   "fim": 95.33,
+   "cortar": ""
+  },
+  {
+   "i": 229,
+   "texto": "levantei",
+   "ini": 95.33,
+   "fim": 95.65,
+   "cortar": ""
+  },
+  {
+   "i": 230,
+   "texto": "a",
+   "ini": 95.65,
+   "fim": 95.73,
+   "cortar": ""
+  },
+  {
+   "i": 231,
+   "texto": "orelha",
+   "ini": 95.73,
+   "fim": 95.95,
+   "cortar": ""
+  },
+  {
+   "i": 232,
+   "texto": "e",
+   "ini": 95.95,
+   "fim": 96.07,
+   "cortar": ""
+  },
+  {
+   "i": 233,
+   "texto": "falei,",
+   "ini": 96.07,
+   "fim": 96.17,
+   "cortar": ""
+  },
+  {
+   "i": 234,
+   "texto": "meu",
+   "ini": 96.19,
+   "fim": 96.39,
+   "cortar": ""
+  },
+  {
+   "i": 235,
+   "texto": "Deus",
+   "ini": 96.39,
+   "fim": 96.47,
+   "cortar": ""
+  },
+  {
+   "i": 236,
+   "texto": "do",
+   "ini": 96.47,
+   "fim": 96.47,
+   "cortar": ""
+  },
+  {
+   "i": 237,
+   "texto": "céu.",
+   "ini": 96.47,
+   "fim": 96.47,
+   "cortar": ""
+  }
+ ]
+}

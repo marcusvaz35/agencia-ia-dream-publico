@@ -1,0 +1,51 @@
+=== Transcrição do corte (transcribe) · 23 s
+cut: 108 palavras, 29.9s de áudio, 22.3s (44.7s por minuto) · /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v3/edit/transcripts/cut.json
+
+=== Respiros que sobraram (respiros) · 0 s
+respiros: nenhum silêncio de 0.25 s ou mais (abaixo de -30 dB)
+
+=== Bordas, volume e silêncio (verify_cut) · 16 s
+Verificação do corte · cut.mp4
+Duração: 29.90s (897 quadros) · áudio 29.90s · timeline 29.90s
+Loudness: -14.6 LUFS · pico real -1.24 dBTP · LRA 2.9 · amostras estouradas 0
+Junções: 16 · estalos 0 · pior 0.3x
+Bordas dos trechos: 34 · dentro da fala 0 · no meio de palavra 1
+Nível dos trechos: de -3.9 a +2.4 dB da referência (-17.0 dB)
+Silêncio >= 0.7s: 0 · tela preta: 0
+
+FLAGS (2):
+  00:22.40  EDGE-IN-WORD    r011 termina no meio da palavra "cidades," (fonte 14.37s, palavra 13.51-14.47s): mova o end para perto de 14.47s e confira no speech_regions.py
+  00:29.20  LOW-LEVEL       r017 está mais de 6 dB diferente do trecho r009 (3.9 dB abaixo da referência): use gain_db +6.6 nele no EDL (hoje +0.0)
+
+Relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v3/edit/verify/cut_report.json
+
+=== Folha das junções (contact_sheet) · 16 s
+folha salva: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/v3/edit/verify/contact_cut.png (64 quadros)
+
+=== Fala do corte, trecho a trecho (escrito = quote do edl; embaixo, o que o corte diz, com o tempo)
+00:00.00  GANCHO · escrito: "Tá vendo essa placa aqui atrás? Cheirin Bão, é isso mesmo. Cheirin Bão acaba de aterrissar aqui na América. Mas eu quero te chamar pra investir ainda no Brasil. Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,"  ≠ confira: a mais "o"
+  00:00.00  Tá vendo essa placa aqui atrás?
+  00:01.24  Cheirin Bão, é isso mesmo, Cheirin Bão acaba de aterrissar aqui na
+  00:04.26  América Mas eu quero te chamar pra investir ainda no Brasil Eu
+  00:07.46  quero que você tenha essa unidade aqui, Cheirin Bão,
+  00:10.50  aí perto da sua casa, na sua cidade, na sua região O
+00:13.97  TESE · escrito: "o brasileiro pode cortar algumas coisas, mas o cafezinho ele jamais vai cortar."  ≠ confira: falta "o", a mais "ele por"
+  00:14.06  brasileiro, ele pode cortar algumas coisas, mas o cafezinho,
+  00:16.44  ele jamais vai cortar Por
+00:17.47  TESE · escrito: "Por isso que"  ≠ confira: falta "por"
+  00:17.58  isso que
+00:17.97  TESE · escrito: "nós não paramos de crescer."  ≠ confira: a mais "nos"
+  00:18.04  nós não paramos de crescer Nós
+00:19.73  PROVA · escrito: "nós estamos presentes em mais de 300 cidades,"  ≠ confira: falta "nos", a mais "e"
+  00:19.88  estamos presentes em mais de...
+  00:21.02  300 cidades e
+00:22.40  OFERTA · escrito: "E a próxima pode ser a sua,"  ≠ confira: falta "e"
+  00:22.52  a próxima pode ser a sua.
+00:24.17  CTA · escrito: "Clica no link e vem falar comigo. Eu sou o fundador da marca e quero te explicar cada detalhe desse negócio."
+  00:24.18  Clica no link e vem falar comigo.
+  00:25.73  Eu sou o fundador da marca e quero te explicar cada detalhe
+  00:29.16  desse negócio.
+
+6 trecho(s) com palavras diferentes do quote: ouça esses pontos (borda mordendo palavra, resto de tomada, ou só o quote escrito de outro jeito).
+
+Tudo conferido em 23 s. Agora: leia a fala do corte acima contra o quote de cada trecho; depois meça o rosto e mostre o corte no estúdio (references/corte.md, passo 7).

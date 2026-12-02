@@ -1,0 +1,45 @@
+{
+ "episodio": "EP-0002 Codex Gigas",
+ "status": "REVISAO TECNICA (nada publicado)",
+ "arquivo": "render/EP0002-codex-gigas-final.mp4",
+ "video": {
+  "codec": "h264 high",
+  "resolucao": "1920x1080",
+  "fps": 30,
+  "quadros": 21508,
+  "duracao_s": 716.93,
+  "crf": 17,
+  "tamanho_MB": 806
+ },
+ "audio": {
+  "codec": "aac 192k",
+  "lufs_integrado": -16.0,
+  "pico_verdadeiro_dBTP": -1.4,
+  "LRA_LU": 6.0,
+  "fonte": "audio/narracao-EP0002-editada.wav (so narracao, sem musica)"
+ },
+ "edicao_do_audio": "repeticao da frase 'Escrever, para a mente medieval...' removida (4,26 s); original intacto",
+ "quadro_preto": "somente fade-in (0-0.33 s) e fade-out (716.6-716.9 s)",
+ "silencios_>=1.2s_a_-45dB": "nenhum",
+ "cenas": {
+  "imagens": 55,
+  "alinhamento": "whisper large-v3-turbo por palavra (2 trechos re-transcritos: 304-312 s e 578-594 s, onde o 1o passe errou ate 10 s; conferido contra silencios do audio) + roteiro; inicio de cada imagem = 1a palavra do trecho",
+  "movimento": "Ken Burns zoom ate ~6,5%, dissolves 0,9-1,4 s, grao leve, nitidez leve; imagens >13,8 s divididas em 2 enquadramentos",
+  "imagem_parada_max_s": "nenhuma sem mudanca de movimento acima de ~9,6 s"
+ },
+ "legendas": {
+  "srt": "render/legendas.srt",
+  "cues": 197,
+  "nomes": "Podlažice, Sedlec, Břevnov corrigidos (a fala usa grafia fonetica); Otacar, Tre Kronor, Teófilo, Herman conferidos"
+ },
+ "previas": [
+  "previa-720p (79 MB)",
+  "previa-legendada-720p (86 MB, legenda queimada discreta)"
+ ],
+ "portao_py": "NAO aplicavel (e de Reels: -14 LUFS, proibe pausas >= 0,25 s); conferencias equivalentes acima",
+ "nao_verificado": [
+  "pronuncia dos nomes na voz (nao ouvi)",
+  "sincronia conferida por silencios, quadros e legenda, nao ouvindo",
+  "outras possiveis repeticoes/omissoes do TTS: diff roteiro x transcricao so mostrou numerais e variacoes de grafia"
+ ]
+}

@@ -1,0 +1,3 @@
+O que tem: 13,9 s do gancho no estilo da ref 14 (palco preto com holofote, cartão de vidro atrás da Jéssika que vira ícone ✔ e volta com a barra amarela, frase a frase em letra mista no lugar da legenda, + e x amarelos, cometa, tela preta com arcos em "antes" e círculo amarelo em "humildade."); rosto sempre nítido, entrada com luz acendendo.
+Volume: -14,3 LUFS, pico -1,2 dBTP, só a voz.
+Rosto (YAVG medido no retângulo do rosto): 104,6 a 115,9 /255 em 6 quadros.

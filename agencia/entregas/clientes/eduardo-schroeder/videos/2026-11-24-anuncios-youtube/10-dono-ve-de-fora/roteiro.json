@@ -1,0 +1,270 @@
+{
+ "id": "10-dono-ve-de-fora",
+ "nome_saida": "dono-ve-de-fora",
+ "versao": "v01",
+ "fps": 30,
+ "falas": [
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 56.76,
+   "fim": 58.62,
+   "texto": "eu não gosto franqueado de barriga no balcão,",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:34:46"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 63.34,
+   "fim": 66.53,
+   "texto": "Ele só atrapalha, ele vê de dentro, ele não vê de fora.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:34:53"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 71.06,
+   "fim": 75.55,
+   "texto": "dono vê negócio por fora, dono não vê negócio de dentro.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:35:01"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 82.76,
+   "fim": 87.31,
+   "texto": "porque você, dentro, você tá ali preparando um café, você tá de costa pro seu cliente, amigo.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:35:12"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 134.22,
+   "fim": 138.54,
+   "texto": "recentemente, eu fui ao Rio, numa dessas palestras, e cheguei numa loja, eu cheguei sem avisar.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:36:04"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 150.45,
+   "fim": 152.72,
+   "texto": "Tava a minha franqueada sentada num cantinho de uma mesa,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:36:20"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 155.79,
+   "fim": 157.64,
+   "texto": "com o computador ali, trabalhando,",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:36:25"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 165.62,
+   "fim": 171.74,
+   "texto": "Ela, não, tô aqui nesse momento agora, porque é um momento que eu sei que é tranquilo, daqui 40 minutos essa loja não cabe mais ninguém.",
+   "quem": "eduardo",
+   "marca": "I",
+   "recorte": "auto",
+   "original": "0:36:35"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 173.67,
+   "fim": 176.93,
+   "texto": "Ela tava lá organizando estoque, ela tava organizando financeiro,",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:36:43"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 188.5,
+   "fim": 192.24,
+   "texto": "Chamava o gerente, olha, aquela mesa ali tá demorando. Não foi atendido.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:36:58"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 216.34,
+   "fim": 218.06,
+   "texto": "ela tem três lojas nossas no Rio de Janeiro",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:37:26"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 226.57,
+   "fim": 232.95,
+   "texto": "E aí, essa mulher nesse nível, cara, olhando pra loja de fora. Agora, se ela tá lá dentro, fazendo café,",
+   "quem": "eduardo",
+   "marca": "F",
+   "recorte": "auto",
+   "original": "0:37:36"
+  },
+  {
+   "bruto": "bruto/DN8P-e6PEZ4_2030.mp4",
+   "ini": 236.9,
+   "fim": 239.79,
+   "texto": "Ela não organiza nada, ela chega no final do dia e fala que ela não tem tempo pra nada.",
+   "quem": "eduardo",
+   "marca": "",
+   "recorte": "auto",
+   "original": "0:37:46"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fala": 0,
+   "linhas": [
+    "PARECE DEDICAÇÃO.",
+    "MAS SÓ ATRAPALHA."
+   ],
+   "sub": "o dono *com a barriga no balcão*"
+  },
+  {
+   "tipo": "citacao",
+   "fala": 2,
+   "rotulo": "EDUARDO SCHROEDER · CO-FUNDADOR",
+   "texto": "“Dono vê negócio *por fora*”"
+  },
+  {
+   "tipo": "frase",
+   "fala": 3,
+   "palavra": "costa",
+   "texto": "No balcão, *de costas pro cliente*"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 4,
+   "texto": "Visita *sem avisar*",
+   "sub": "numa loja da rede"
+  },
+  {
+   "tipo": "frase",
+   "fala": 5,
+   "palavra": "franqueada",
+   "texto": "A franqueada, *numa mesa no canto*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 6,
+   "palavra": "computador",
+   "texto": "*Trabalhando* no computador"
+  },
+  {
+   "tipo": "caixa",
+   "fala": 7,
+   "palavra": "40",
+   "texto": "Daqui *40 minutos*, a loja lota"
+  },
+  {
+   "tipo": "lista",
+   "fala": 8,
+   "palavra": "estoque",
+   "titulo": "DE FORA DO BALCÃO, ELA",
+   "itens": [
+    {
+     "texto": "Organiza o estoque",
+     "palavra": "estoque"
+    },
+    {
+     "texto": "Organiza o financeiro",
+     "palavra": "financeiro"
+    },
+    {
+     "texto": "Acompanha cada mesa",
+     "palavra": "demorando"
+    }
+   ]
+  },
+  {
+   "tipo": "numero",
+   "fala": 10,
+   "palavra": "três",
+   "titulo": "ESSA FRANQUEADA TEM",
+   "num": "3 lojas",
+   "sub": "da *rede*",
+   "meta": false
+  },
+  {
+   "tipo": "frase",
+   "fala": 11,
+   "texto": "Ela olha a loja *de fora*"
+  },
+  {
+   "tipo": "frase",
+   "fala": 11,
+   "palavra": "agora",
+   "texto": "Lá dentro, *fazendo café*…"
+  },
+  {
+   "tipo": "frase",
+   "fala": 12,
+   "texto": "Não organiza nada. *Não tem tempo.*"
+  }
+ ],
+ "aviso": {
+  "texto": "Fala do fundador. Não é promessa de ganho.",
+  "nas_cenas": [
+   8
+  ]
+ },
+ "sons": [
+  {
+   "tipo": "grave",
+   "fala": 10,
+   "palavra": "três"
+  }
+ ],
+ "cta": {
+  "frase": "Você tem perfil de dono?",
+  "marca": "Cheirin Bão",
+  "botao": "Fale com a gente",
+  "dur": 3.0
+ },
+ "gancho_info": {
+  "usado": "misto: fala real “eu não gosto franqueado de barriga no balcão” [0:34:46] + caixa “PARECE DEDICAÇÃO. / MAS SÓ ATRAPALHA.”",
+  "familia": "molde falado 6 (“Isso parece X, mas é Y”), aplicado ao dono que fica no balcão",
+  "alternativas": [
+   "Taxonomia 11 (verdade dura): abrir com “dono vê negócio por fora, dono não vê negócio de dentro” [0:35:01] e caixa “DONO NÃO VÊ O NEGÓCIO / DE DENTRO.”.",
+   "Taxonomia 3 (lacuna): abrir com “eu cheguei sem avisar” [0:36:07] e caixa “ELE CHEGOU SEM AVISAR. / OLHA ONDE ESTAVA A DONA.”."
+  ]
+ },
+ "proibidos_na_tela": [
+  "Alphaville",
+  "Google",
+  "WhatsApp",
+  "Wilton",
+  "Lugar Certo",
+  "14 até 18 mil",
+  "350",
+  "%",
+  "lucro",
+  "margem",
+  "SULTS"
+ ]
+}

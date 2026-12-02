@@ -1,0 +1,1490 @@
+[
+{
+"texto": "Se",
+"ini": 0.053,
+"fim": 0.213,
+"fonte": "J",
+"i_fonte": 1757,
+"ini_fonte": 695.02
+},
+{
+"texto": "eu",
+"ini": 0.213,
+"fim": 0.313,
+"fonte": "J",
+"i_fonte": 1758,
+"ini_fonte": 695.18
+},
+{
+"texto": "tenho",
+"ini": 0.313,
+"fim": 0.513,
+"fonte": "J",
+"i_fonte": 1759,
+"ini_fonte": 695.28
+},
+{
+"texto": "uma",
+"ini": 0.513,
+"fim": 0.753,
+"fonte": "J",
+"i_fonte": 1760,
+"ini_fonte": 695.48
+},
+{
+"texto": "cultura",
+"ini": 0.753,
+"fim": 1.253,
+"fonte": "J",
+"i_fonte": 1761,
+"ini_fonte": 695.72
+},
+{
+"texto": "fraca",
+"ini": 1.253,
+"fim": 1.693,
+"fonte": "J",
+"i_fonte": 1762,
+"ini_fonte": 696.22
+},
+{
+"texto": "na",
+"ini": 1.693,
+"fim": 1.833,
+"fonte": "J",
+"i_fonte": 1763,
+"ini_fonte": 696.66
+},
+{
+"texto": "minha",
+"ini": 1.833,
+"fim": 1.993,
+"fonte": "J",
+"i_fonte": 1764,
+"ini_fonte": 696.8
+},
+{
+"texto": "empresa,",
+"ini": 1.993,
+"fim": 2.513,
+"fonte": "J",
+"i_fonte": 1765,
+"ini_fonte": 696.96
+},
+{
+"texto": "a",
+"ini": 2.75,
+"fim": 2.84,
+"fonte": "J",
+"i_fonte": 1766,
+"ini_fonte": 698.05
+},
+{
+"texto": "cultura",
+"ini": 2.84,
+"fim": 3.26,
+"fonte": "J",
+"i_fonte": 1767,
+"ini_fonte": 698.14
+},
+{
+"texto": "fraca",
+"ini": 3.26,
+"fim": 3.74,
+"fonte": "J",
+"i_fonte": 1768,
+"ini_fonte": 698.56
+},
+{
+"texto": "devora",
+"ini": 3.74,
+"fim": 4.28,
+"fonte": "J",
+"i_fonte": 1769,
+"ini_fonte": 699.04
+},
+{
+"texto": "a",
+"ini": 4.28,
+"fim": 4.54,
+"fonte": "J",
+"i_fonte": 1770,
+"ini_fonte": 699.58
+},
+{
+"texto": "estratégia,",
+"ini": 4.54,
+"fim": 5.32,
+"fonte": "J",
+"i_fonte": 1771,
+"ini_fonte": 700.04
+},
+{
+"texto": "devora",
+"ini": 5.463,
+"fim": 5.873,
+"fonte": "J",
+"i_fonte": 1772,
+"ini_fonte": 701.13
+},
+{
+"texto": "os",
+"ini": 5.873,
+"fim": 6.153,
+"fonte": "J",
+"i_fonte": 1773,
+"ini_fonte": 701.54
+},
+{
+"texto": "resultados,",
+"ini": 6.153,
+"fim": 6.813,
+"fonte": "J",
+"i_fonte": 1774,
+"ini_fonte": 701.82
+},
+{
+"texto": "devora",
+"ini": 7.227,
+"fim": 7.627,
+"fonte": "J",
+"i_fonte": 1775,
+"ini_fonte": 703.06
+},
+{
+"texto": "o",
+"ini": 7.627,
+"fim": 7.827,
+"fonte": "J",
+"i_fonte": 1776,
+"ini_fonte": 703.46
+},
+{
+"texto": "marketing,",
+"ini": 7.827,
+"fim": 8.327,
+"fonte": "J",
+"i_fonte": 1777,
+"ini_fonte": 703.66
+},
+{
+"texto": "devora",
+"ini": 8.687,
+"fim": 9.027,
+"fonte": "J",
+"i_fonte": 1778,
+"ini_fonte": 704.52
+},
+{
+"texto": "o",
+"ini": 9.027,
+"fim": 9.167,
+"fonte": "J",
+"i_fonte": 1779,
+"ini_fonte": 704.86
+},
+{
+"texto": "comercial,",
+"ini": 9.167,
+"fim": 9.727,
+"fonte": "J",
+"i_fonte": 1780,
+"ini_fonte": 705.0
+},
+{
+"texto": "devora",
+"ini": 10.093,
+"fim": 10.453,
+"fonte": "J",
+"i_fonte": 1781,
+"ini_fonte": 706.16
+},
+{
+"texto": "você,",
+"ini": 10.453,
+"fim": 10.893,
+"fonte": "J",
+"i_fonte": 1782,
+"ini_fonte": 706.52
+},
+{
+"texto": "e",
+"ini": 11.123,
+"fim": 11.193,
+"fonte": "J",
+"i_fonte": 1783,
+"ini_fonte": 707.19
+},
+{
+"texto": "às",
+"ini": 11.193,
+"fim": 11.373,
+"fonte": "J",
+"i_fonte": 1784,
+"ini_fonte": 707.26
+},
+{
+"texto": "vezes",
+"ini": 11.373,
+"fim": 11.553,
+"fonte": "J",
+"i_fonte": 1785,
+"ini_fonte": 707.44
+},
+{
+"texto": "até",
+"ini": 11.553,
+"fim": 11.813,
+"fonte": "J",
+"i_fonte": 1786,
+"ini_fonte": 707.62
+},
+{
+"texto": "a",
+"ini": 11.813,
+"fim": 11.953,
+"fonte": "J",
+"i_fonte": 1787,
+"ini_fonte": 707.88
+},
+{
+"texto": "sua",
+"ini": 11.953,
+"fim": 12.133,
+"fonte": "J",
+"i_fonte": 1788,
+"ini_fonte": 708.02
+},
+{
+"texto": "família.",
+"ini": 12.133,
+"fim": 12.633,
+"fonte": "J",
+"i_fonte": 1789,
+"ini_fonte": 708.2
+},
+{
+"texto": "Porque",
+"ini": 12.797,
+"fim": 12.947,
+"fonte": "J",
+"i_fonte": 1790,
+"ini_fonte": 709.43
+},
+{
+"texto": "está",
+"ini": 12.947,
+"fim": 13.127,
+"fonte": "J",
+"i_fonte": 1791,
+"ini_fonte": 709.58
+},
+{
+"texto": "tão",
+"ini": 13.127,
+"fim": 13.373,
+"fonte": "J",
+"i_fonte": 1792,
+"ini_fonte": 709.76
+},
+{
+"texto": "ruim,",
+"ini": 13.373,
+"fim": 13.693,
+"fonte": "J",
+"i_fonte": 1793,
+"ini_fonte": 710.04
+},
+{
+"texto": "você",
+"ini": 13.793,
+"fim": 13.873,
+"fonte": "J",
+"i_fonte": 1794,
+"ini_fonte": 710.46
+},
+{
+"texto": "está",
+"ini": 13.873,
+"fim": 13.973,
+"fonte": "J",
+"i_fonte": 1795,
+"ini_fonte": 710.54
+},
+{
+"texto": "trabalhando",
+"ini": 13.973,
+"fim": 14.473,
+"fonte": "J",
+"i_fonte": 1796,
+"ini_fonte": 710.64
+},
+{
+"texto": "de",
+"ini": 14.473,
+"fim": 14.613,
+"fonte": "J",
+"i_fonte": 1797,
+"ini_fonte": 711.14
+},
+{
+"texto": "6",
+"ini": 14.613,
+"fim": 14.873,
+"fonte": "J",
+"i_fonte": 1798,
+"ini_fonte": 711.28
+},
+{
+"texto": "da",
+"ini": 14.873,
+"fim": 15.013,
+"fonte": "J",
+"i_fonte": 1799,
+"ini_fonte": 711.54
+},
+{
+"texto": "manhã",
+"ini": 15.013,
+"fim": 15.233,
+"fonte": "J",
+"i_fonte": 1800,
+"ini_fonte": 711.68
+},
+{
+"texto": "até",
+"ini": 15.233,
+"fim": 15.453,
+"fonte": "J",
+"i_fonte": 1801,
+"ini_fonte": 711.9
+},
+{
+"texto": "11",
+"ini": 15.453,
+"fim": 15.713,
+"fonte": "J",
+"i_fonte": 1802,
+"ini_fonte": 712.12
+},
+{
+"texto": "horas",
+"ini": 15.713,
+"fim": 15.953,
+"fonte": "J",
+"i_fonte": 1803,
+"ini_fonte": 712.38
+},
+{
+"texto": "da",
+"ini": 15.953,
+"fim": 16.093,
+"fonte": "J",
+"i_fonte": 1804,
+"ini_fonte": 712.62
+},
+{
+"texto": "noite,",
+"ini": 16.093,
+"fim": 16.293,
+"fonte": "J",
+"i_fonte": 1805,
+"ini_fonte": 712.76
+},
+{
+"texto": "que",
+"ini": 16.393,
+"fim": 16.433,
+"fonte": "J",
+"i_fonte": 1806,
+"ini_fonte": 713.06
+},
+{
+"texto": "você",
+"ini": 16.433,
+"fim": 16.633,
+"fonte": "J",
+"i_fonte": 1807,
+"ini_fonte": 713.1
+},
+{
+"texto": "não",
+"ini": 16.633,
+"fim": 16.753,
+"fonte": "J",
+"i_fonte": 1808,
+"ini_fonte": 713.3
+},
+{
+"texto": "está",
+"ini": 16.753,
+"fim": 16.853,
+"fonte": "J",
+"i_fonte": 1809,
+"ini_fonte": 713.42
+},
+{
+"texto": "tendo",
+"ini": 16.853,
+"fim": 17.073,
+"fonte": "J",
+"i_fonte": 1810,
+"ini_fonte": 713.52
+},
+{
+"texto": "tempo",
+"ini": 17.073,
+"fim": 17.333,
+"fonte": "J",
+"i_fonte": 1811,
+"ini_fonte": 713.74
+},
+{
+"texto": "nem",
+"ini": 17.427,
+"fim": 17.867,
+"fonte": "J",
+"i_fonte": 1812,
+"ini_fonte": 714.46
+},
+{
+"texto": "para",
+"ini": 17.867,
+"fim": 18.12,
+"fonte": "J",
+"i_fonte": 1813,
+"ini_fonte": 714.9
+},
+{
+"texto": "a",
+"ini": 18.12,
+"fim": 18.3,
+"fonte": "J",
+"i_fonte": 1814,
+"ini_fonte": 715.32
+},
+{
+"texto": "sua",
+"ini": 18.3,
+"fim": 18.5,
+"fonte": "J",
+"i_fonte": 1815,
+"ini_fonte": 715.5
+},
+{
+"texto": "família.",
+"ini": 18.633,
+"fim": 19.213,
+"fonte": "J",
+"i_fonte": 1816,
+"ini_fonte": 715.7
+},
+{
+"texto": "O",
+"ini": 19.213,
+"fim": 19.333,
+"fonte": "J",
+"i_fonte": 1739,
+"ini_fonte": 690.28
+},
+{
+"texto": "que",
+"ini": 19.333,
+"fim": 19.353,
+"fonte": "J",
+"i_fonte": 1740,
+"ini_fonte": 690.4
+},
+{
+"texto": "é",
+"ini": 19.353,
+"fim": 19.513,
+"fonte": "J",
+"i_fonte": 1741,
+"ini_fonte": 690.42
+},
+{
+"texto": "cultura?",
+"ini": 19.513,
+"fim": 19.833,
+"fonte": "J",
+"i_fonte": 1742,
+"ini_fonte": 690.58
+},
+{
+"texto": "É",
+"ini": 19.953,
+"fim": 20.013,
+"fonte": "J",
+"i_fonte": 973,
+"ini_fonte": 373.62
+},
+{
+"texto": "a",
+"ini": 20.013,
+"fim": 20.153,
+"fonte": "J",
+"i_fonte": 974,
+"ini_fonte": 373.68
+},
+{
+"texto": "identidade",
+"ini": 20.153,
+"fim": 21.093,
+"fonte": "J",
+"i_fonte": 975,
+"ini_fonte": 373.82
+},
+{
+"texto": "da",
+"ini": 21.093,
+"fim": 21.273,
+"fonte": "J",
+"i_fonte": 976,
+"ini_fonte": 374.76
+},
+{
+"texto": "sua",
+"ini": 21.273,
+"fim": 21.433,
+"fonte": "J",
+"i_fonte": 977,
+"ini_fonte": 374.94
+},
+{
+"texto": "empresa.",
+"ini": 21.433,
+"fim": 21.853,
+"fonte": "J",
+"i_fonte": 978,
+"ini_fonte": 375.1
+},
+{
+"texto": "É",
+"ini": 21.997,
+"fim": 22.087,
+"fonte": "J",
+"i_fonte": 979,
+"ini_fonte": 376.03
+},
+{
+"texto": "o.",
+"ini": 22.087,
+"fim": 22.187,
+"fonte": "J",
+"i_fonte": 980,
+"ini_fonte": 376.12
+},
+{
+"texto": "DNA",
+"ini": 22.187,
+"fim": 22.647,
+"fonte": "J",
+"i_fonte": 981,
+"ini_fonte": 376.22
+},
+{
+"texto": "da",
+"ini": 22.647,
+"fim": 22.927,
+"fonte": "J",
+"i_fonte": 982,
+"ini_fonte": 376.68
+},
+{
+"texto": "sua",
+"ini": 22.927,
+"fim": 23.107,
+"fonte": "J",
+"i_fonte": 983,
+"ini_fonte": 376.96
+},
+{
+"texto": "empresa.",
+"ini": 23.107,
+"fim": 23.547,
+"fonte": "J",
+"i_fonte": 984,
+"ini_fonte": 377.14
+},
+{
+"texto": "E",
+"ini": 23.67,
+"fim": 23.78,
+"fonte": "J",
+"i_fonte": 985,
+"ini_fonte": 378.17
+},
+{
+"texto": "é",
+"ini": 23.78,
+"fim": 23.88,
+"fonte": "J",
+"i_fonte": 986,
+"ini_fonte": 378.28
+},
+{
+"texto": "dentro",
+"ini": 23.88,
+"fim": 24.44,
+"fonte": "J",
+"i_fonte": 987,
+"ini_fonte": 378.38
+},
+{
+"texto": "desse.",
+"ini": 24.44,
+"fim": 24.8,
+"fonte": "J",
+"i_fonte": 988,
+"ini_fonte": 378.94
+},
+{
+"texto": "DNA",
+"ini": 24.8,
+"fim": 25.36,
+"fonte": "J",
+"i_fonte": 989,
+"ini_fonte": 379.3
+},
+{
+"texto": "que",
+"ini": 25.36,
+"fim": 25.54,
+"fonte": "J",
+"i_fonte": 990,
+"ini_fonte": 379.86
+},
+{
+"texto": "a",
+"ini": 25.54,
+"fim": 25.64,
+"fonte": "J",
+"i_fonte": 991,
+"ini_fonte": 380.04
+},
+{
+"texto": "gente",
+"ini": 25.64,
+"fim": 25.76,
+"fonte": "J",
+"i_fonte": 992,
+"ini_fonte": 380.14
+},
+{
+"texto": "define",
+"ini": 25.76,
+"fim": 26.12,
+"fonte": "J",
+"i_fonte": 993,
+"ini_fonte": 380.26
+},
+{
+"texto": "regras.",
+"ini": 26.12,
+"fim": 26.78,
+"fonte": "J",
+"i_fonte": 994,
+"ini_fonte": 380.62
+},
+{
+"texto": "Que",
+"ini": 26.927,
+"fim": 27.007,
+"fonte": "J",
+"i_fonte": 995,
+"ini_fonte": 381.86
+},
+{
+"texto": "é",
+"ini": 27.007,
+"fim": 27.107,
+"fonte": "J",
+"i_fonte": 996,
+"ini_fonte": 381.94
+},
+{
+"texto": "quais",
+"ini": 27.107,
+"fim": 27.427,
+"fonte": "J",
+"i_fonte": 997,
+"ini_fonte": 382.04
+},
+{
+"texto": "são",
+"ini": 27.427,
+"fim": 27.647,
+"fonte": "J",
+"i_fonte": 998,
+"ini_fonte": 382.36
+},
+{
+"texto": "os",
+"ini": 27.647,
+"fim": 27.847,
+"fonte": "J",
+"i_fonte": 999,
+"ini_fonte": 382.58
+},
+{
+"texto": "comportamentos",
+"ini": 27.847,
+"fim": 28.807,
+"fonte": "J",
+"i_fonte": 1000,
+"ini_fonte": 382.78
+},
+{
+"texto": "que",
+"ini": 28.807,
+"fim": 29.007,
+"fonte": "J",
+"i_fonte": 1001,
+"ini_fonte": 383.74
+},
+{
+"texto": "vai",
+"ini": 29.007,
+"fim": 29.127,
+"fonte": "J",
+"i_fonte": 1002,
+"ini_fonte": 383.94
+},
+{
+"texto": "ter",
+"ini": 29.127,
+"fim": 29.307,
+"fonte": "J",
+"i_fonte": 1003,
+"ini_fonte": 384.06
+},
+{
+"texto": "dentro",
+"ini": 29.307,
+"fim": 29.547,
+"fonte": "J",
+"i_fonte": 1004,
+"ini_fonte": 384.24
+},
+{
+"texto": "da",
+"ini": 29.547,
+"fim": 29.707,
+"fonte": "J",
+"i_fonte": 1005,
+"ini_fonte": 384.48
+},
+{
+"texto": "nossa",
+"ini": 29.707,
+"fim": 29.907,
+"fonte": "J",
+"i_fonte": 1006,
+"ini_fonte": 384.64
+},
+{
+"texto": "empresa.",
+"ini": 29.907,
+"fim": 30.247,
+"fonte": "J",
+"i_fonte": 1007,
+"ini_fonte": 384.84
+},
+{
+"texto": "Quais",
+"ini": 30.387,
+"fim": 30.567,
+"fonte": "J",
+"i_fonte": 1008,
+"ini_fonte": 385.32
+},
+{
+"texto": "são",
+"ini": 30.567,
+"fim": 30.687,
+"fonte": "J",
+"i_fonte": 1009,
+"ini_fonte": 385.5
+},
+{
+"texto": "as",
+"ini": 30.687,
+"fim": 30.847,
+"fonte": "J",
+"i_fonte": 1010,
+"ini_fonte": 385.62
+},
+{
+"texto": "regras?",
+"ini": 30.847,
+"fim": 31.267,
+"fonte": "J",
+"i_fonte": 1011,
+"ini_fonte": 385.78
+},
+{
+"texto": "O",
+"ini": 31.37,
+"fim": 31.46,
+"fonte": "J",
+"i_fonte": 1012,
+"ini_fonte": 386.67
+},
+{
+"texto": "que",
+"ini": 31.46,
+"fim": 31.48,
+"fonte": "J",
+"i_fonte": 1013,
+"ini_fonte": 386.76
+},
+{
+"texto": "eu",
+"ini": 31.48,
+"fim": 32.06,
+"fonte": "J",
+"i_fonte": 1014,
+"ini_fonte": 386.78
+},
+{
+"texto": "tolero?",
+"ini": 32.06,
+"fim": 33.077,
+"fonte": "J",
+"i_fonte": 1015,
+"ini_fonte": 387.36
+},
+{
+"texto": "O",
+"ini": 33.077,
+"fim": 33.107,
+"fonte": "J",
+"i_fonte": 1016,
+"ini_fonte": 389.01
+},
+{
+"texto": "que",
+"ini": 33.107,
+"fim": 33.167,
+"fonte": "J",
+"i_fonte": 1017,
+"ini_fonte": 389.04
+},
+{
+"texto": "eu",
+"ini": 33.167,
+"fim": 33.447,
+"fonte": "J",
+"i_fonte": 1018,
+"ini_fonte": 389.1
+},
+{
+"texto": "não",
+"ini": 33.447,
+"fim": 33.587,
+"fonte": "J",
+"i_fonte": 1019,
+"ini_fonte": 389.38
+},
+{
+"texto": "tolero?",
+"ini": 33.587,
+"fim": 34.207,
+"fonte": "J",
+"i_fonte": 1020,
+"ini_fonte": 389.52
+},
+{
+"texto": "O",
+"ini": 34.267,
+"fim": 34.347,
+"fonte": "J",
+"i_fonte": 1021,
+"ini_fonte": 390.2
+},
+{
+"texto": "que",
+"ini": 34.347,
+"fim": 34.367,
+"fonte": "J",
+"i_fonte": 1022,
+"ini_fonte": 390.28
+},
+{
+"texto": "eu",
+"ini": 34.367,
+"fim": 34.547,
+"fonte": "J",
+"i_fonte": 1023,
+"ini_fonte": 390.3
+},
+{
+"texto": "valorizo?",
+"ini": 34.547,
+"fim": 35.247,
+"fonte": "J",
+"i_fonte": 1024,
+"ini_fonte": 390.48
+},
+{
+"texto": "Isso",
+"ini": 35.437,
+"fim": 35.667,
+"fonte": "J",
+"i_fonte": 1102,
+"ini_fonte": 422.37
+},
+{
+"texto": "aqui,",
+"ini": 35.667,
+"fim": 35.907,
+"fonte": "J",
+"i_fonte": 1103,
+"ini_fonte": 422.6
+},
+{
+"texto": "gente,",
+"ini": 35.967,
+"fim": 36.187,
+"fonte": "J",
+"i_fonte": 1104,
+"ini_fonte": 422.9
+},
+{
+"texto": "define",
+"ini": 36.507,
+"fim": 36.727,
+"fonte": "J",
+"i_fonte": 1105,
+"ini_fonte": 423.44
+},
+{
+"texto": "tudo",
+"ini": 36.727,
+"fim": 37.173,
+"fonte": "J",
+"i_fonte": 1106,
+"ini_fonte": 423.66
+},
+{
+"texto": "daqui",
+"ini": 37.173,
+"fim": 37.453,
+"fonte": "J",
+"i_fonte": 1107,
+"ini_fonte": 424.14
+},
+{
+"texto": "para",
+"ini": 37.453,
+"fim": 37.633,
+"fonte": "J",
+"i_fonte": 1108,
+"ini_fonte": 424.42
+},
+{
+"texto": "frente.",
+"ini": 37.633,
+"fim": 38.013,
+"fonte": "J",
+"i_fonte": 1109,
+"ini_fonte": 424.6
+},
+{
+"texto": "Define",
+"ini": 38.18,
+"fim": 38.44,
+"fonte": "J",
+"i_fonte": 1110,
+"ini_fonte": 425.48
+},
+{
+"texto": "o",
+"ini": 38.44,
+"fim": 38.54,
+"fonte": "J",
+"i_fonte": 1111,
+"ini_fonte": 425.74
+},
+{
+"texto": "que",
+"ini": 38.54,
+"fim": 38.6,
+"fonte": "J",
+"i_fonte": 1112,
+"ini_fonte": 425.84
+},
+{
+"texto": "você",
+"ini": 38.6,
+"fim": 38.86,
+"fonte": "J",
+"i_fonte": 1113,
+"ini_fonte": 425.9
+},
+{
+"texto": "aceita",
+"ini": 38.86,
+"fim": 39.34,
+"fonte": "J",
+"i_fonte": 1114,
+"ini_fonte": 426.16
+},
+{
+"texto": "e",
+"ini": 39.34,
+"fim": 39.4,
+"fonte": "J",
+"i_fonte": 1115,
+"ini_fonte": 426.64
+},
+{
+"texto": "o",
+"ini": 39.4,
+"fim": 39.44,
+"fonte": "J",
+"i_fonte": 1116,
+"ini_fonte": 426.7
+},
+{
+"texto": "que",
+"ini": 39.44,
+"fim": 39.52,
+"fonte": "J",
+"i_fonte": 1117,
+"ini_fonte": 426.74
+},
+{
+"texto": "você",
+"ini": 39.52,
+"fim": 39.74,
+"fonte": "J",
+"i_fonte": 1118,
+"ini_fonte": 426.82
+},
+{
+"texto": "não",
+"ini": 39.74,
+"fim": 39.86,
+"fonte": "J",
+"i_fonte": 1119,
+"ini_fonte": 427.04
+},
+{
+"texto": "aceita.",
+"ini": 39.86,
+"fim": 40.32,
+"fonte": "J",
+"i_fonte": 1120,
+"ini_fonte": 427.16
+},
+{
+"texto": "Define",
+"ini": 40.453,
+"fim": 40.633,
+"fonte": "J",
+"i_fonte": 1121,
+"ini_fonte": 428.02
+},
+{
+"texto": "o",
+"ini": 40.633,
+"fim": 40.733,
+"fonte": "J",
+"i_fonte": 1122,
+"ini_fonte": 428.2
+},
+{
+"texto": "tipo",
+"ini": 40.733,
+"fim": 40.893,
+"fonte": "J",
+"i_fonte": 1123,
+"ini_fonte": 428.3
+},
+{
+"texto": "de",
+"ini": 40.893,
+"fim": 41.073,
+"fonte": "J",
+"i_fonte": 1124,
+"ini_fonte": 428.46
+},
+{
+"texto": "contratação",
+"ini": 41.073,
+"fim": 41.733,
+"fonte": "J",
+"i_fonte": 1125,
+"ini_fonte": 428.64
+},
+{
+"texto": "que",
+"ini": 41.733,
+"fim": 41.873,
+"fonte": "J",
+"i_fonte": 1126,
+"ini_fonte": 429.3
+},
+{
+"texto": "você",
+"ini": 41.873,
+"fim": 42.133,
+"fonte": "J",
+"i_fonte": 1127,
+"ini_fonte": 429.44
+},
+{
+"texto": "vai",
+"ini": 42.133,
+"fim": 42.313,
+"fonte": "J",
+"i_fonte": 1128,
+"ini_fonte": 429.7
+},
+{
+"texto": "ter",
+"ini": 42.313,
+"fim": 42.453,
+"fonte": "J",
+"i_fonte": 1129,
+"ini_fonte": 429.88
+},
+{
+"texto": "dentro",
+"ini": 42.453,
+"fim": 42.593,
+"fonte": "J",
+"i_fonte": 1130,
+"ini_fonte": 430.02
+},
+{
+"texto": "da",
+"ini": 42.593,
+"fim": 42.693,
+"fonte": "J",
+"i_fonte": 1131,
+"ini_fonte": 430.16
+},
+{
+"texto": "sua",
+"ini": 42.693,
+"fim": 42.853,
+"fonte": "J",
+"i_fonte": 1132,
+"ini_fonte": 430.26
+},
+{
+"texto": "empresa.",
+"ini": 42.853,
+"fim": 43.193,
+"fonte": "J",
+"i_fonte": 1133,
+"ini_fonte": 430.42
+},
+{
+"texto": "Qual",
+"ini": 43.373,
+"fim": 43.453,
+"fonte": "J",
+"i_fonte": 1831,
+"ini_fonte": 722.34
+},
+{
+"texto": "é",
+"ini": 43.453,
+"fim": 43.573,
+"fonte": "J",
+"i_fonte": 1832,
+"ini_fonte": 722.42
+},
+{
+"texto": "a",
+"ini": 43.573,
+"fim": 43.673,
+"fonte": "J",
+"i_fonte": 1833,
+"ini_fonte": 722.54
+},
+{
+"texto": "cultura",
+"ini": 43.763,
+"fim": 44.093,
+"fonte": "J",
+"i_fonte": 1834,
+"ini_fonte": 722.73
+},
+{
+"texto": "que",
+"ini": 44.093,
+"fim": 44.393,
+"fonte": "J",
+"i_fonte": 1835,
+"ini_fonte": 723.06
+},
+{
+"texto": "você",
+"ini": 44.393,
+"fim": 44.633,
+"fonte": "J",
+"i_fonte": 1836,
+"ini_fonte": 723.36
+},
+{
+"texto": "tem",
+"ini": 44.633,
+"fim": 44.833,
+"fonte": "J",
+"i_fonte": 1837,
+"ini_fonte": 723.6
+},
+{
+"texto": "levado",
+"ini": 44.833,
+"fim": 45.213,
+"fonte": "J",
+"i_fonte": 1838,
+"ini_fonte": 723.8
+},
+{
+"texto": "para",
+"ini": 45.213,
+"fim": 45.393,
+"fonte": "J",
+"i_fonte": 1839,
+"ini_fonte": 724.18
+},
+{
+"texto": "dentro",
+"ini": 45.393,
+"fim": 45.673,
+"fonte": "J",
+"i_fonte": 1840,
+"ini_fonte": 724.36
+},
+{
+"texto": "da",
+"ini": 45.673,
+"fim": 45.853,
+"fonte": "J",
+"i_fonte": 1841,
+"ini_fonte": 724.64
+},
+{
+"texto": "sua",
+"ini": 45.853,
+"fim": 46.013,
+"fonte": "J",
+"i_fonte": 1842,
+"ini_fonte": 724.82
+},
+{
+"texto": "empresa?",
+"ini": 46.013,
+"fim": 46.453,
+"fonte": "J",
+"i_fonte": 1843,
+"ini_fonte": 724.98
+},
+{
+"texto": "Jéssica,",
+"ini": 46.577,
+"fim": 46.867,
+"fonte": "J",
+"i_fonte": 1844,
+"ini_fonte": 726.11
+},
+{
+"texto": "mas",
+"ini": 46.927,
+"fim": 47.087,
+"fonte": "J",
+"i_fonte": 1845,
+"ini_fonte": 726.46
+},
+{
+"texto": "minha",
+"ini": 47.087,
+"fim": 47.247,
+"fonte": "J",
+"i_fonte": 1846,
+"ini_fonte": 726.62
+},
+{
+"texto": "cultura",
+"ini": 47.247,
+"fim": 47.607,
+"fonte": "J",
+"i_fonte": 1847,
+"ini_fonte": 726.78
+},
+{
+"texto": "ainda",
+"ini": 47.607,
+"fim": 47.887,
+"fonte": "J",
+"i_fonte": 1848,
+"ini_fonte": 727.14
+},
+{
+"texto": "é",
+"ini": 47.887,
+"fim": 48.027,
+"fonte": "J",
+"i_fonte": 1849,
+"ini_fonte": 727.42
+},
+{
+"texto": "pequena.",
+"ini": 48.027,
+"fim": 48.427,
+"fonte": "J",
+"i_fonte": 1850,
+"ini_fonte": 727.56
+},
+{
+"texto": "Mas",
+"ini": 48.513,
+"fim": 48.653,
+"fonte": "J",
+"i_fonte": 1851,
+"ini_fonte": 728.08
+},
+{
+"texto": "é",
+"ini": 48.653,
+"fim": 48.793,
+"fonte": "J",
+"i_fonte": 1852,
+"ini_fonte": 728.22
+},
+{
+"texto": "de",
+"ini": 48.793,
+"fim": 48.913,
+"fonte": "J",
+"i_fonte": 1853,
+"ini_fonte": 728.36
+},
+{
+"texto": "pequeno",
+"ini": 48.913,
+"fim": 49.313,
+"fonte": "J",
+"i_fonte": 1854,
+"ini_fonte": 728.48
+},
+{
+"texto": "mesmo",
+"ini": 49.313,
+"fim": 49.633,
+"fonte": "J",
+"i_fonte": 1855,
+"ini_fonte": 728.88
+},
+{
+"texto": "que",
+"ini": 49.633,
+"fim": 49.833,
+"fonte": "J",
+"i_fonte": 1856,
+"ini_fonte": 729.2
+},
+{
+"texto": "deve",
+"ini": 49.833,
+"fim": 50.053,
+"fonte": "J",
+"i_fonte": 1857,
+"ini_fonte": 729.4
+},
+{
+"texto": "começar.",
+"ini": 50.053,
+"fim": 50.573,
+"fonte": "J",
+"i_fonte": 1858,
+"ini_fonte": 729.62
+},
+{
+"texto": "Para",
+"ini": 50.687,
+"fim": 50.747,
+"fonte": "J",
+"i_fonte": 1859,
+"ini_fonte": 730.62
+},
+{
+"texto": "você",
+"ini": 50.747,
+"fim": 50.967,
+"fonte": "J",
+"i_fonte": 1860,
+"ini_fonte": 730.68
+},
+{
+"texto": "começar",
+"ini": 50.967,
+"fim": 51.467,
+"fonte": "J",
+"i_fonte": 1861,
+"ini_fonte": 730.9
+},
+{
+"texto": "certo.",
+"ini": 51.467,
+"fim": 52.017,
+"fonte": "J",
+"i_fonte": 1862,
+"ini_fonte": 731.4
+},
+{
+"texto": "Aquilo",
+"ini": 52.017,
+"fim": 52.267,
+"fonte": "J",
+"i_fonte": 1863,
+"ini_fonte": 732.45
+},
+{
+"texto": "que",
+"ini": 52.267,
+"fim": 52.387,
+"fonte": "J",
+"i_fonte": 1864,
+"ini_fonte": 732.7
+},
+{
+"texto": "começa",
+"ini": 52.387,
+"fim": 52.727,
+"fonte": "J",
+"i_fonte": 1865,
+"ini_fonte": 732.82
+},
+{
+"texto": "certo",
+"ini": 52.727,
+"fim": 53.187,
+"fonte": "J",
+"i_fonte": 1866,
+"ini_fonte": 733.16
+},
+{
+"texto": "termina",
+"ini": 53.187,
+"fim": 53.887,
+"fonte": "J",
+"i_fonte": 1867,
+"ini_fonte": 733.62
+},
+{
+"texto": "certo.",
+"ini": 54.083,
+"fim": 54.467,
+"fonte": "J",
+"i_fonte": 1868,
+"ini_fonte": 735.35
+}
+]

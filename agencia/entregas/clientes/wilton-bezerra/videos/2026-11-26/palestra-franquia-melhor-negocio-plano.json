@@ -1,0 +1,145 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corteF691",
+ "fontes": {
+  "F691": {
+   "video": "/Users/marcusbrito/Downloads/A001_11261448_F691.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F691.json"
+  }
+ },
+ "trocar": {
+  "F691": {
+   "97": "verdade.",
+   "114": "vocês.",
+   "126": "loja.",
+   "172": "ter.",
+   "173": "Você",
+   "185": "você.",
+   "236": "dou",
+   "243": "ano.",
+   "325": "dinheiro",
+   "340": "entrega.",
+   "419": "paramos.",
+   "326": "a",
+   "469": "Franquia"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-melhor-negocio",
+   "fonte": "F691",
+   "palavras": "469-479"
+  },
+  {
+   "nome": "franqueado-socio",
+   "fonte": "F691",
+   "palavras": "64-71"
+  },
+  {
+   "nome": "ganhar-dinheiro-de-verdade",
+   "fonte": "F691",
+   "palavras": "88-97"
+  },
+  {
+   "nome": "segunda-terceira-loja",
+   "fonte": "F691",
+   "palavras": "107-126"
+  },
+  {
+   "nome": "negocio-pro-cara-ganhar",
+   "fonte": "F691",
+   "palavras": "164-185"
+  },
+  {
+   "nome": "ganho-real-todo-ano",
+   "fonte": "F691",
+   "palavras": "234-243"
+  },
+  {
+   "nome": "meu-trabalho-e-fazer-ele-ganhar",
+   "fonte": "F691",
+   "palavras": "260-283"
+  },
+  {
+   "nome": "segundo-aprendizado",
+   "fonte": "F691",
+   "palavras": "284-295"
+  },
+  {
+   "nome": "so-entrega-o-que-consome",
+   "fonte": "F691",
+   "palavras": "296-304",
+   "zoom": 2.0,
+   "centro": [
+    0.39,
+    0.45
+   ],
+   "a": 95.07
+  },
+  {
+   "nome": "regua-alta",
+   "fonte": "F691",
+   "palavras": "305-312",
+   "zoom": 2.0,
+   "centro": [
+    0.39,
+    0.45
+   ]
+  },
+  {
+   "nome": "nao-entrega-meia-boca",
+   "fonte": "F691",
+   "palavras": "313-340",
+   "zoom": 2.0,
+   "centro": [
+    0.39,
+    0.45
+   ],
+   "a": 99.6
+  },
+  {
+   "nome": "escola-barata",
+   "fonte": "F691",
+   "palavras": "358-368",
+   "zoom": 2.0,
+   "centro": [
+    0.38,
+    0.49
+   ]
+  },
+  {
+   "nome": "la-no-peru",
+   "fonte": "F691",
+   "palavras": "369-371"
+  },
+  {
+   "nome": "peru-meia-boca",
+   "fonte": "F691",
+   "palavras": "382-419"
+  },
+  {
+   "nome": "licao-e-fecho",
+   "fonte": "F691",
+   "palavras": "441-479"
+  }
+ ],
+ "cortar": {
+  "F691": []
+ },
+ "headline": "Quer escalar franquia? Faça o franqueado ganhar dinheiro de verdade.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "rosto_preferir": "esquerda",
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "rosto_largura": 1080
+}

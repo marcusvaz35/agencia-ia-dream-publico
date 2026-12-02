@@ -1,0 +1,1996 @@
+{
+  "video": "/Users/marcusbrito/Movies/agencia-4hs/brutos/edit/cut.mp4",
+  "transcricao": "/Users/marcusbrito/Movies/agencia-4hs/brutos/edit/transcripts/cut.json",
+  "limiar_db": -30.0,
+  "palavras": [
+    {
+      "i": 0,
+      "text": "Todo",
+      "whisper": 0.0,
+      "start": 0.06,
+      "end": 0.24,
+      "dif": 0.06,
+      "como": "pausa"
+    },
+    {
+      "i": 1,
+      "text": "líder",
+      "whisper": 0.24,
+      "start": 0.25,
+      "end": 0.66,
+      "dif": 0.01,
+      "como": "vale"
+    },
+    {
+      "i": 2,
+      "text": "precisa",
+      "whisper": 0.66,
+      "start": 0.83,
+      "end": 1.12,
+      "dif": 0.17,
+      "como": "pausa"
+    },
+    {
+      "i": 3,
+      "text": "desenvolver",
+      "whisper": 1.12,
+      "start": 1.31,
+      "end": 1.8,
+      "dif": 0.19,
+      "como": "vale"
+    },
+    {
+      "i": 4,
+      "text": "4",
+      "whisper": 1.8,
+      "start": 2.01,
+      "end": 2.32,
+      "dif": 0.21,
+      "como": "vale"
+    },
+    {
+      "i": 5,
+      "text": "Hs.",
+      "whisper": 2.32,
+      "start": 2.31,
+      "end": 2.86,
+      "dif": -0.01,
+      "como": "pausa"
+    },
+    {
+      "i": 6,
+      "text": "Você",
+      "whisper": 2.96,
+      "start": 2.99,
+      "end": 3.16,
+      "dif": 0.03,
+      "como": "pausa"
+    },
+    {
+      "i": 7,
+      "text": "sabe",
+      "whisper": 3.16,
+      "start": 3.13,
+      "end": 3.42,
+      "dif": -0.03,
+      "como": "vale"
+    },
+    {
+      "i": 8,
+      "text": "quais",
+      "whisper": 3.42,
+      "start": 3.51,
+      "end": 3.6,
+      "dif": 0.09,
+      "como": "pausa"
+    },
+    {
+      "i": 9,
+      "text": "são?",
+      "whisper": 3.6,
+      "start": 3.74,
+      "end": 3.84,
+      "dif": 0.14,
+      "como": "vale"
+    },
+    {
+      "i": 10,
+      "text": "E",
+      "whisper": 4.0,
+      "start": 4.02,
+      "end": 4.08,
+      "dif": 0.02,
+      "como": "pausa"
+    },
+    {
+      "i": 11,
+      "text": "o",
+      "whisper": 4.08,
+      "start": 4.08,
+      "end": 4.16,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 12,
+      "text": "mais",
+      "whisper": 4.16,
+      "start": 4.16,
+      "end": 4.32,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 13,
+      "text": "curioso",
+      "whisper": 4.32,
+      "start": 4.41,
+      "end": 4.96,
+      "dif": 0.09,
+      "como": "pausa"
+    },
+    {
+      "i": 14,
+      "text": "é",
+      "whisper": 4.96,
+      "start": 5.02,
+      "end": 5.1,
+      "dif": 0.06,
+      "como": "vale"
+    },
+    {
+      "i": 15,
+      "text": "que",
+      "whisper": 5.1,
+      "start": 5.15,
+      "end": 5.22,
+      "dif": 0.05,
+      "como": "vale"
+    },
+    {
+      "i": 16,
+      "text": "muita",
+      "whisper": 5.22,
+      "start": 5.22,
+      "end": 5.62,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 17,
+      "text": "gente",
+      "whisper": 5.62,
+      "start": 5.63,
+      "end": 6.0,
+      "dif": 0.01,
+      "como": "pausa"
+    },
+    {
+      "i": 18,
+      "text": "acredita",
+      "whisper": 6.0,
+      "start": 6.19,
+      "end": 6.62,
+      "dif": 0.19,
+      "como": "pausa"
+    },
+    {
+      "i": 19,
+      "text": "que",
+      "whisper": 6.62,
+      "start": 6.58,
+      "end": 6.78,
+      "dif": -0.04,
+      "como": "pausa"
+    },
+    {
+      "i": 20,
+      "text": "o",
+      "whisper": 6.78,
+      "start": 6.76,
+      "end": 6.92,
+      "dif": -0.02,
+      "como": "vale"
+    },
+    {
+      "i": 21,
+      "text": "último",
+      "whisper": 6.92,
+      "start": 7.14,
+      "end": 7.26,
+      "dif": 0.22,
+      "como": "pausa"
+    },
+    {
+      "i": 22,
+      "text": "é",
+      "whisper": 7.26,
+      "start": 7.51,
+      "end": 7.58,
+      "dif": 0.25,
+      "como": "pausa"
+    },
+    {
+      "i": 23,
+      "text": "o",
+      "whisper": 7.58,
+      "start": 7.58,
+      "end": 7.68,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 24,
+      "text": "mais",
+      "whisper": 7.68,
+      "start": 7.68,
+      "end": 7.96,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 25,
+      "text": "importante.",
+      "whisper": 7.96,
+      "start": 8.15,
+      "end": 8.62,
+      "dif": 0.19,
+      "como": "pausa"
+    },
+    {
+      "i": 26,
+      "text": "Mas",
+      "whisper": 8.8,
+      "start": 8.82,
+      "end": 8.94,
+      "dif": 0.02,
+      "como": "pausa"
+    },
+    {
+      "i": 27,
+      "text": "a",
+      "whisper": 8.94,
+      "start": 8.96,
+      "end": 9.02,
+      "dif": 0.02,
+      "como": "vale"
+    },
+    {
+      "i": 28,
+      "text": "liderança",
+      "whisper": 9.02,
+      "start": 9.18,
+      "end": 9.54,
+      "dif": 0.16,
+      "como": "vale"
+    },
+    {
+      "i": 29,
+      "text": "começa",
+      "whisper": 9.54,
+      "start": 9.65,
+      "end": 9.96,
+      "dif": 0.11,
+      "como": "pausa"
+    },
+    {
+      "i": 30,
+      "text": "muito",
+      "whisper": 9.96,
+      "start": 10.01,
+      "end": 10.6,
+      "dif": 0.05,
+      "como": "vale"
+    },
+    {
+      "i": 31,
+      "text": "antes",
+      "whisper": 10.6,
+      "start": 10.63,
+      "end": 10.98,
+      "dif": 0.03,
+      "como": "pausa"
+    },
+    {
+      "i": 32,
+      "text": "da",
+      "whisper": 10.98,
+      "start": 10.97,
+      "end": 11.16,
+      "dif": -0.01,
+      "como": "vale"
+    },
+    {
+      "i": 33,
+      "text": "habilidade.",
+      "whisper": 11.16,
+      "start": 11.26,
+      "end": 11.72,
+      "dif": 0.1,
+      "como": "vale"
+    },
+    {
+      "i": 34,
+      "text": "O",
+      "whisper": 11.78,
+      "start": 11.78,
+      "end": 11.86,
+      "dif": 0.0,
+      "como": "pausa"
+    },
+    {
+      "i": 35,
+      "text": "primeiro",
+      "whisper": 11.86,
+      "start": 11.89,
+      "end": 12.16,
+      "dif": 0.03,
+      "como": "pausa"
+    },
+    {
+      "i": 36,
+      "text": "H",
+      "whisper": 12.16,
+      "start": 12.41,
+      "end": 12.46,
+      "dif": 0.25,
+      "como": "vale"
+    },
+    {
+      "i": 37,
+      "text": "é...",
+      "whisper": 12.46,
+      "start": 12.71,
+      "end": 12.94,
+      "dif": 0.25,
+      "como": "pausa"
+    },
+    {
+      "i": 38,
+      "text": "Humildade",
+      "whisper": 12.975,
+      "start": 13.0,
+      "end": 13.595,
+      "dif": 0.025,
+      "como": "pausa"
+    },
+    {
+      "i": 39,
+      "text": "É",
+      "whisper": 13.922,
+      "start": 13.92,
+      "end": 13.975,
+      "dif": -0.002,
+      "como": "pausa"
+    },
+    {
+      "i": 40,
+      "text": "ter",
+      "whisper": 13.975,
+      "start": 14.05,
+      "end": 14.135,
+      "dif": 0.075,
+      "como": "pausa"
+    },
+    {
+      "i": 41,
+      "text": "consciência",
+      "whisper": 14.135,
+      "start": 14.23,
+      "end": 14.835,
+      "dif": 0.095,
+      "como": "pausa"
+    },
+    {
+      "i": 42,
+      "text": "de",
+      "whisper": 14.835,
+      "start": 14.81,
+      "end": 14.955,
+      "dif": -0.025,
+      "como": "vale"
+    },
+    {
+      "i": 43,
+      "text": "que",
+      "whisper": 14.955,
+      "start": 15.0,
+      "end": 15.055,
+      "dif": 0.045,
+      "como": "vale"
+    },
+    {
+      "i": 44,
+      "text": "você",
+      "whisper": 15.055,
+      "start": 15.29,
+      "end": 15.315,
+      "dif": 0.235,
+      "como": "vale"
+    },
+    {
+      "i": 45,
+      "text": "nunca",
+      "whisper": 15.315,
+      "start": 15.315,
+      "end": 15.795,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 46,
+      "text": "sabe",
+      "whisper": 15.795,
+      "start": 15.76,
+      "end": 16.175,
+      "dif": -0.035,
+      "como": "vale"
+    },
+    {
+      "i": 47,
+      "text": "tudo",
+      "whisper": 16.175,
+      "start": 16.34,
+      "end": 16.555,
+      "dif": 0.165,
+      "como": "pausa"
+    },
+    {
+      "i": 48,
+      "text": "É",
+      "whisper": 16.555,
+      "start": 16.56,
+      "end": 16.795,
+      "dif": 0.005,
+      "como": "pausa"
+    },
+    {
+      "i": 49,
+      "text": "estar",
+      "whisper": 16.795,
+      "start": 16.95,
+      "end": 17.055,
+      "dif": 0.155,
+      "como": "pausa"
+    },
+    {
+      "i": 50,
+      "text": "disposto",
+      "whisper": 17.055,
+      "start": 17.41,
+      "end": 17.675,
+      "dif": 0.355,
+      "como": "pausa"
+    },
+    {
+      "i": 51,
+      "text": "a",
+      "whisper": 17.675,
+      "start": 17.7,
+      "end": 17.795,
+      "dif": 0.025,
+      "como": "pausa"
+    },
+    {
+      "i": 52,
+      "text": "ensinar,",
+      "whisper": 17.795,
+      "start": 17.97,
+      "end": 18.275,
+      "dif": 0.175,
+      "como": "vale"
+    },
+    {
+      "i": 53,
+      "text": "mas",
+      "whisper": 18.435,
+      "start": 18.46,
+      "end": 18.595,
+      "dif": 0.025,
+      "como": "pausa"
+    },
+    {
+      "i": 54,
+      "text": "também",
+      "whisper": 18.595,
+      "start": 18.66,
+      "end": 18.895,
+      "dif": 0.065,
+      "como": "pausa"
+    },
+    {
+      "i": 55,
+      "text": "ter",
+      "whisper": 18.895,
+      "start": 19.04,
+      "end": 19.155,
+      "dif": 0.145,
+      "como": "pausa"
+    },
+    {
+      "i": 56,
+      "text": "maturidade",
+      "whisper": 19.155,
+      "start": 19.49,
+      "end": 19.975,
+      "dif": 0.335,
+      "como": "pausa"
+    },
+    {
+      "i": 57,
+      "text": "para",
+      "whisper": 19.975,
+      "start": 20.11,
+      "end": 20.215,
+      "dif": 0.135,
+      "como": "pausa"
+    },
+    {
+      "i": 58,
+      "text": "aprender",
+      "whisper": 20.215,
+      "start": 20.34,
+      "end": 20.535,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 59,
+      "text": "com",
+      "whisper": 20.535,
+      "start": 20.74,
+      "end": 20.815,
+      "dif": 0.205,
+      "como": "pausa"
+    },
+    {
+      "i": 60,
+      "text": "qualquer",
+      "whisper": 20.815,
+      "start": 20.93,
+      "end": 21.275,
+      "dif": 0.115,
+      "como": "vale"
+    },
+    {
+      "i": 61,
+      "text": "pessoa",
+      "whisper": 21.275,
+      "start": 21.54,
+      "end": 21.935,
+      "dif": 0.265,
+      "como": "pausa"
+    },
+    {
+      "i": 62,
+      "text": "O",
+      "whisper": 21.935,
+      "start": 22.14,
+      "end": 22.215,
+      "dif": 0.205,
+      "como": "pausa"
+    },
+    {
+      "i": 63,
+      "text": "segundo",
+      "whisper": 22.215,
+      "start": 22.3,
+      "end": 22.615,
+      "dif": 0.085,
+      "como": "vale"
+    },
+    {
+      "i": 64,
+      "text": "é",
+      "whisper": 22.615,
+      "start": 22.9,
+      "end": 23.035,
+      "dif": 0.285,
+      "como": "pausa"
+    },
+    {
+      "i": 65,
+      "text": "humor",
+      "whisper": 23.035,
+      "start": 23.16,
+      "end": 23.515,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 66,
+      "text": "Um",
+      "whisper": 23.515,
+      "start": 23.67,
+      "end": 23.775,
+      "dif": 0.155,
+      "como": "pausa"
+    },
+    {
+      "i": 67,
+      "text": "líder",
+      "whisper": 23.775,
+      "start": 23.96,
+      "end": 24.015,
+      "dif": 0.185,
+      "como": "vale"
+    },
+    {
+      "i": 68,
+      "text": "que",
+      "whisper": 24.015,
+      "start": 24.15,
+      "end": 24.195,
+      "dif": 0.135,
+      "como": "pausa"
+    },
+    {
+      "i": 69,
+      "text": "sabe",
+      "whisper": 24.195,
+      "start": 24.29,
+      "end": 24.455,
+      "dif": 0.095,
+      "como": "vale"
+    },
+    {
+      "i": 70,
+      "text": "sorrir,",
+      "whisper": 24.455,
+      "start": 24.61,
+      "end": 25.055,
+      "dif": 0.155,
+      "como": "vale"
+    },
+    {
+      "i": 71,
+      "text": "que",
+      "whisper": 25.235,
+      "start": 25.25,
+      "end": 25.295,
+      "dif": 0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 72,
+      "text": "tem",
+      "whisper": 25.295,
+      "start": 25.35,
+      "end": 25.455,
+      "dif": 0.055,
+      "como": "pausa"
+    },
+    {
+      "i": 73,
+      "text": "leveza",
+      "whisper": 25.455,
+      "start": 25.455,
+      "end": 26.095,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 74,
+      "text": "e",
+      "whisper": 26.095,
+      "start": 26.07,
+      "end": 26.195,
+      "dif": -0.025,
+      "como": "vale"
+    },
+    {
+      "i": 75,
+      "text": "bom",
+      "whisper": 26.195,
+      "start": 26.26,
+      "end": 26.355,
+      "dif": 0.065,
+      "como": "vale"
+    },
+    {
+      "i": 76,
+      "text": "humor,",
+      "whisper": 26.355,
+      "start": 26.355,
+      "end": 26.675,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 77,
+      "text": "consegue",
+      "whisper": 26.775,
+      "start": 26.79,
+      "end": 27.075,
+      "dif": 0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 78,
+      "text": "conquistar",
+      "whisper": 27.075,
+      "start": 27.19,
+      "end": 27.715,
+      "dif": 0.115,
+      "como": "pausa"
+    },
+    {
+      "i": 79,
+      "text": "sua",
+      "whisper": 27.715,
+      "start": 27.83,
+      "end": 27.875,
+      "dif": 0.115,
+      "como": "vale"
+    },
+    {
+      "i": 80,
+      "text": "equipe,",
+      "whisper": 27.875,
+      "start": 28.07,
+      "end": 28.335,
+      "dif": 0.195,
+      "como": "pausa"
+    },
+    {
+      "i": 81,
+      "text": "gerar",
+      "whisper": 28.535,
+      "start": 28.55,
+      "end": 28.955,
+      "dif": 0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 82,
+      "text": "conexão",
+      "whisper": 28.955,
+      "start": 29.04,
+      "end": 29.595,
+      "dif": 0.085,
+      "como": "pausa"
+    },
+    {
+      "i": 83,
+      "text": "e",
+      "whisper": 29.775,
+      "start": 29.86,
+      "end": 29.935,
+      "dif": 0.085,
+      "como": "pausa"
+    },
+    {
+      "i": 84,
+      "text": "motivar",
+      "whisper": 29.935,
+      "start": 30.11,
+      "end": 30.455,
+      "dif": 0.175,
+      "como": "pausa"
+    },
+    {
+      "i": 85,
+      "text": "pessoas",
+      "whisper": 30.455,
+      "start": 30.54,
+      "end": 30.895,
+      "dif": 0.085,
+      "como": "pausa"
+    },
+    {
+      "i": 86,
+      "text": "sem",
+      "whisper": 30.895,
+      "start": 30.895,
+      "end": 31.295,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 87,
+      "text": "precisar",
+      "whisper": 31.295,
+      "start": 31.41,
+      "end": 31.835,
+      "dif": 0.115,
+      "como": "pausa"
+    },
+    {
+      "i": 88,
+      "text": "recorrer",
+      "whisper": 31.835,
+      "start": 32.05,
+      "end": 32.255,
+      "dif": 0.215,
+      "como": "pausa"
+    },
+    {
+      "i": 89,
+      "text": "à",
+      "whisper": 32.255,
+      "start": 32.255,
+      "end": 32.355,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 90,
+      "text": "pressão",
+      "whisper": 32.355,
+      "start": 32.42,
+      "end": 32.875,
+      "dif": 0.065,
+      "como": "pausa"
+    },
+    {
+      "i": 91,
+      "text": "ou",
+      "whisper": 32.875,
+      "start": 33.06,
+      "end": 33.195,
+      "dif": 0.185,
+      "como": "pausa"
+    },
+    {
+      "i": 92,
+      "text": "à",
+      "whisper": 33.195,
+      "start": 33.195,
+      "end": 33.335,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 93,
+      "text": "autoridade.",
+      "whisper": 33.335,
+      "start": 33.43,
+      "end": 33.841,
+      "dif": 0.095,
+      "como": "pausa"
+    },
+    {
+      "i": 94,
+      "text": "O",
+      "whisper": 34.107,
+      "start": 34.1,
+      "end": 34.175,
+      "dif": -0.007,
+      "como": "pausa"
+    },
+    {
+      "i": 95,
+      "text": "terceiro",
+      "whisper": 34.175,
+      "start": 34.23,
+      "end": 34.795,
+      "dif": 0.055,
+      "como": "pausa"
+    },
+    {
+      "i": 96,
+      "text": "é",
+      "whisper": 34.795,
+      "start": 34.89,
+      "end": 35.015,
+      "dif": 0.095,
+      "como": "vale"
+    },
+    {
+      "i": 97,
+      "text": "honestidade.",
+      "whisper": 35.015,
+      "start": 35.15,
+      "end": 35.933,
+      "dif": 0.135,
+      "como": "pausa"
+    },
+    {
+      "i": 98,
+      "text": "E",
+      "whisper": 36.284,
+      "start": 36.27,
+      "end": 36.355,
+      "dif": -0.014,
+      "como": "pausa"
+    },
+    {
+      "i": 99,
+      "text": "aqui",
+      "whisper": 36.355,
+      "start": 36.59,
+      "end": 36.635,
+      "dif": 0.235,
+      "como": "vale"
+    },
+    {
+      "i": 100,
+      "text": "não",
+      "whisper": 36.635,
+      "start": 36.635,
+      "end": 37.015,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 101,
+      "text": "existe",
+      "whisper": 37.015,
+      "start": 37.015,
+      "end": 37.535,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 102,
+      "text": "negociação.",
+      "whisper": 37.535,
+      "start": 37.55,
+      "end": 38.235,
+      "dif": 0.015,
+      "como": "vale"
+    },
+    {
+      "i": 103,
+      "text": "Um",
+      "whisper": 38.355,
+      "start": 38.38,
+      "end": 38.475,
+      "dif": 0.025,
+      "como": "pausa"
+    },
+    {
+      "i": 104,
+      "text": "líder",
+      "whisper": 38.475,
+      "start": 38.475,
+      "end": 38.775,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 105,
+      "text": "precisa",
+      "whisper": 38.775,
+      "start": 38.91,
+      "end": 39.155,
+      "dif": 0.135,
+      "como": "pausa"
+    },
+    {
+      "i": 106,
+      "text": "ser",
+      "whisper": 39.155,
+      "start": 39.32,
+      "end": 39.455,
+      "dif": 0.165,
+      "como": "pausa"
+    },
+    {
+      "i": 107,
+      "text": "transparente,",
+      "whisper": 39.455,
+      "start": 39.57,
+      "end": 40.375,
+      "dif": 0.115,
+      "como": "pausa"
+    },
+    {
+      "i": 108,
+      "text": "verdadeiro",
+      "whisper": 40.495,
+      "start": 40.46,
+      "end": 41.275,
+      "dif": -0.035,
+      "como": "pausa"
+    },
+    {
+      "i": 109,
+      "text": "e",
+      "whisper": 41.275,
+      "start": 41.4,
+      "end": 41.475,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 110,
+      "text": "coerente.",
+      "whisper": 41.475,
+      "start": 42.12,
+      "end": 42.195,
+      "dif": 0.645,
+      "como": "pausa"
+    },
+    {
+      "i": 111,
+      "text": "Honestidade",
+      "whisper": 42.415,
+      "start": 42.38,
+      "end": 42.995,
+      "dif": -0.035,
+      "como": "pausa"
+    },
+    {
+      "i": 112,
+      "text": "não",
+      "whisper": 42.995,
+      "start": 43.01,
+      "end": 43.275,
+      "dif": 0.015,
+      "como": "vale"
+    },
+    {
+      "i": 113,
+      "text": "é",
+      "whisper": 43.275,
+      "start": 43.34,
+      "end": 43.495,
+      "dif": 0.065,
+      "como": "vale"
+    },
+    {
+      "i": 114,
+      "text": "qualidade",
+      "whisper": 43.495,
+      "start": 43.6,
+      "end": 43.875,
+      "dif": 0.105,
+      "como": "pausa"
+    },
+    {
+      "i": 115,
+      "text": "extraordinária,",
+      "whisper": 43.875,
+      "start": 44.19,
+      "end": 44.855,
+      "dif": 0.315,
+      "como": "pausa"
+    },
+    {
+      "i": 116,
+      "text": "é",
+      "whisper": 44.995,
+      "start": 44.98,
+      "end": 45.055,
+      "dif": -0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 117,
+      "text": "o",
+      "whisper": 45.055,
+      "start": 45.055,
+      "end": 45.175,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 118,
+      "text": "mínimo",
+      "whisper": 45.175,
+      "start": 45.175,
+      "end": 45.555,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 119,
+      "text": "esperado",
+      "whisper": 45.555,
+      "start": 45.81,
+      "end": 46.155,
+      "dif": 0.255,
+      "como": "pausa"
+    },
+    {
+      "i": 120,
+      "text": "de",
+      "whisper": 46.155,
+      "start": 46.24,
+      "end": 46.275,
+      "dif": 0.085,
+      "como": "vale"
+    },
+    {
+      "i": 121,
+      "text": "quem",
+      "whisper": 46.275,
+      "start": 46.33,
+      "end": 46.435,
+      "dif": 0.055,
+      "como": "vale"
+    },
+    {
+      "i": 122,
+      "text": "lidera.",
+      "whisper": 46.435,
+      "start": 46.63,
+      "end": 46.895,
+      "dif": 0.195,
+      "como": "vale"
+    },
+    {
+      "i": 123,
+      "text": "E",
+      "whisper": 46.975,
+      "start": 46.98,
+      "end": 47.055,
+      "dif": 0.005,
+      "como": "pausa"
+    },
+    {
+      "i": 124,
+      "text": "o",
+      "whisper": 47.055,
+      "start": 47.055,
+      "end": 47.155,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 125,
+      "text": "quarto",
+      "whisper": 47.155,
+      "start": 47.21,
+      "end": 47.495,
+      "dif": 0.055,
+      "como": "pausa"
+    },
+    {
+      "i": 126,
+      "text": "H",
+      "whisper": 47.495,
+      "start": 47.5,
+      "end": 47.735,
+      "dif": 0.005,
+      "como": "pausa"
+    },
+    {
+      "i": 127,
+      "text": "é",
+      "whisper": 47.735,
+      "start": 48.02,
+      "end": 48.135,
+      "dif": 0.285,
+      "como": "pausa"
+    },
+    {
+      "i": 128,
+      "text": "habilidade.",
+      "whisper": 48.135,
+      "start": 48.27,
+      "end": 48.914,
+      "dif": 0.135,
+      "como": "pausa"
+    },
+    {
+      "i": 129,
+      "text": "É",
+      "whisper": 49.164,
+      "start": 49.16,
+      "end": 49.235,
+      "dif": -0.004,
+      "como": "vale"
+    },
+    {
+      "i": 130,
+      "text": "o",
+      "whisper": 49.235,
+      "start": 49.235,
+      "end": 49.315,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 131,
+      "text": "conhecimento,",
+      "whisper": 49.315,
+      "start": 49.33,
+      "end": 50.135,
+      "dif": 0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 132,
+      "text": "a",
+      "whisper": 50.315,
+      "start": 50.28,
+      "end": 50.395,
+      "dif": -0.035,
+      "como": "vale"
+    },
+    {
+      "i": 133,
+      "text": "experiência",
+      "whisper": 50.395,
+      "start": 50.56,
+      "end": 50.975,
+      "dif": 0.165,
+      "como": "pausa"
+    },
+    {
+      "i": 134,
+      "text": "e",
+      "whisper": 50.975,
+      "start": 51.24,
+      "end": 51.315,
+      "dif": 0.265,
+      "como": "pausa"
+    },
+    {
+      "i": 135,
+      "text": "a",
+      "whisper": 51.315,
+      "start": 51.315,
+      "end": 51.415,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 136,
+      "text": "capacidade",
+      "whisper": 51.415,
+      "start": 51.71,
+      "end": 52.255,
+      "dif": 0.295,
+      "como": "pausa"
+    },
+    {
+      "i": 137,
+      "text": "de",
+      "whisper": 52.255,
+      "start": 52.255,
+      "end": 52.415,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 138,
+      "text": "fazer",
+      "whisper": 52.415,
+      "start": 52.49,
+      "end": 52.655,
+      "dif": 0.075,
+      "como": "pausa"
+    },
+    {
+      "i": 139,
+      "text": "aquilo",
+      "whisper": 52.655,
+      "start": 52.91,
+      "end": 52.995,
+      "dif": 0.255,
+      "como": "pausa"
+    },
+    {
+      "i": 140,
+      "text": "que",
+      "whisper": 52.995,
+      "start": 53.12,
+      "end": 53.155,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 141,
+      "text": "você",
+      "whisper": 53.155,
+      "start": 53.36,
+      "end": 53.375,
+      "dif": 0.205,
+      "como": "vale"
+    },
+    {
+      "i": 142,
+      "text": "está",
+      "whisper": 53.375,
+      "start": 53.55,
+      "end": 53.575,
+      "dif": 0.175,
+      "como": "vale"
+    },
+    {
+      "i": 143,
+      "text": "liderando.",
+      "whisper": 53.575,
+      "start": 53.76,
+      "end": 54.135,
+      "dif": 0.185,
+      "como": "vale"
+    },
+    {
+      "i": 144,
+      "text": "Mas",
+      "whisper": 54.255,
+      "start": 54.3,
+      "end": 54.435,
+      "dif": 0.045,
+      "como": "pausa"
+    },
+    {
+      "i": 145,
+      "text": "preste",
+      "whisper": 54.435,
+      "start": 54.51,
+      "end": 54.735,
+      "dif": 0.075,
+      "como": "pausa"
+    },
+    {
+      "i": 146,
+      "text": "atenção,",
+      "whisper": 54.735,
+      "start": 54.83,
+      "end": 55.055,
+      "dif": 0.095,
+      "como": "pausa"
+    },
+    {
+      "i": 147,
+      "text": "não",
+      "whisper": 55.355,
+      "start": 55.38,
+      "end": 55.495,
+      "dif": 0.025,
+      "como": "pausa"
+    },
+    {
+      "i": 148,
+      "text": "adianta",
+      "whisper": 55.495,
+      "start": 55.71,
+      "end": 56.035,
+      "dif": 0.215,
+      "como": "vale"
+    },
+    {
+      "i": 149,
+      "text": "ter",
+      "whisper": 56.035,
+      "start": 55.98,
+      "end": 56.255,
+      "dif": -0.055,
+      "como": "pausa"
+    },
+    {
+      "i": 150,
+      "text": "MBA.",
+      "whisper": 56.255,
+      "start": 56.41,
+      "end": 56.795,
+      "dif": 0.155,
+      "como": "pausa"
+    },
+    {
+      "i": 151,
+      "text": "Mestrado",
+      "whisper": 57.175,
+      "start": 57.22,
+      "end": 57.735,
+      "dif": 0.045,
+      "como": "pausa"
+    },
+    {
+      "i": 152,
+      "text": "em",
+      "whisper": 57.735,
+      "start": 57.735,
+      "end": 57.855,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 153,
+      "text": "Harvard",
+      "whisper": 57.855,
+      "start": 57.96,
+      "end": 58.315,
+      "dif": 0.105,
+      "como": "vale"
+    },
+    {
+      "i": 154,
+      "text": "ou",
+      "whisper": 58.315,
+      "start": 58.44,
+      "end": 58.575,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 155,
+      "text": "um",
+      "whisper": 58.575,
+      "start": 58.575,
+      "end": 58.715,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 156,
+      "text": "currículo",
+      "whisper": 58.715,
+      "start": 59.02,
+      "end": 59.095,
+      "dif": 0.305,
+      "como": "pausa"
+    },
+    {
+      "i": 157,
+      "text": "impressionante",
+      "whisper": 59.095,
+      "start": 59.32,
+      "end": 60.035,
+      "dif": 0.225,
+      "como": "pausa"
+    },
+    {
+      "i": 158,
+      "text": "se",
+      "whisper": 60.035,
+      "start": 60.2,
+      "end": 60.255,
+      "dif": 0.165,
+      "como": "pausa"
+    },
+    {
+      "i": 159,
+      "text": "você",
+      "whisper": 60.255,
+      "start": 60.45,
+      "end": 60.495,
+      "dif": 0.195,
+      "como": "vale"
+    },
+    {
+      "i": 160,
+      "text": "não",
+      "whisper": 60.495,
+      "start": 60.495,
+      "end": 60.775,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 161,
+      "text": "sabe",
+      "whisper": 60.775,
+      "start": 60.85,
+      "end": 61.215,
+      "dif": 0.075,
+      "como": "pausa"
+    },
+    {
+      "i": 162,
+      "text": "tratar",
+      "whisper": 61.215,
+      "start": 61.31,
+      "end": 61.515,
+      "dif": 0.095,
+      "como": "pausa"
+    },
+    {
+      "i": 163,
+      "text": "as",
+      "whisper": 61.515,
+      "start": 61.49,
+      "end": 61.715,
+      "dif": -0.025,
+      "como": "pausa"
+    },
+    {
+      "i": 164,
+      "text": "pessoas",
+      "whisper": 61.715,
+      "start": 61.78,
+      "end": 62.115,
+      "dif": 0.065,
+      "como": "pausa"
+    },
+    {
+      "i": 165,
+      "text": "Você",
+      "whisper": 62.115,
+      "start": 62.46,
+      "end": 62.615,
+      "dif": 0.345,
+      "como": "pausa"
+    },
+    {
+      "i": 166,
+      "text": "pode",
+      "whisper": 62.615,
+      "start": 62.72,
+      "end": 62.875,
+      "dif": 0.105,
+      "como": "pausa"
+    },
+    {
+      "i": 167,
+      "text": "ser",
+      "whisper": 62.875,
+      "start": 62.99,
+      "end": 63.055,
+      "dif": 0.115,
+      "como": "vale"
+    },
+    {
+      "i": 168,
+      "text": "o",
+      "whisper": 63.055,
+      "start": 63.055,
+      "end": 63.155,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 169,
+      "text": "profissional",
+      "whisper": 63.155,
+      "start": 63.19,
+      "end": 63.675,
+      "dif": 0.035,
+      "como": "pausa"
+    },
+    {
+      "i": 170,
+      "text": "mais",
+      "whisper": 63.675,
+      "start": 63.675,
+      "end": 64.055,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 171,
+      "text": "capacitado",
+      "whisper": 64.055,
+      "start": 64.28,
+      "end": 64.755,
+      "dif": 0.225,
+      "como": "pausa"
+    },
+    {
+      "i": 172,
+      "text": "da",
+      "whisper": 64.755,
+      "start": 64.73,
+      "end": 64.895,
+      "dif": -0.025,
+      "como": "vale"
+    },
+    {
+      "i": 173,
+      "text": "sala,",
+      "whisper": 64.895,
+      "start": 65.05,
+      "end": 65.275,
+      "dif": 0.155,
+      "como": "vale"
+    },
+    {
+      "i": 174,
+      "text": "mas",
+      "whisper": 65.555,
+      "start": 65.555,
+      "end": 65.755,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 175,
+      "text": "se",
+      "whisper": 65.755,
+      "start": 65.98,
+      "end": 66.175,
+      "dif": 0.225,
+      "como": "pausa"
+    },
+    {
+      "i": 176,
+      "text": "entra",
+      "whisper": 66.175,
+      "start": 66.4,
+      "end": 66.435,
+      "dif": 0.225,
+      "como": "pausa"
+    },
+    {
+      "i": 177,
+      "text": "em",
+      "whisper": 66.435,
+      "start": 66.435,
+      "end": 66.535,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 178,
+      "text": "um",
+      "whisper": 66.535,
+      "start": 66.535,
+      "end": 66.635,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 179,
+      "text": "ambiente",
+      "whisper": 66.635,
+      "start": 66.635,
+      "end": 67.055,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 180,
+      "text": "sem",
+      "whisper": 67.055,
+      "start": 67.06,
+      "end": 67.395,
+      "dif": 0.005,
+      "como": "vale"
+    },
+    {
+      "i": 181,
+      "text": "cumprimentar",
+      "whisper": 67.395,
+      "start": 67.92,
+      "end": 68.055,
+      "dif": 0.525,
+      "como": "pausa"
+    },
+    {
+      "i": 182,
+      "text": "ninguém,",
+      "whisper": 68.055,
+      "start": 68.055,
+      "end": 68.375,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 183,
+      "text": "vive",
+      "whisper": 68.695,
+      "start": 68.86,
+      "end": 68.875,
+      "dif": 0.165,
+      "como": "vale"
+    },
+    {
+      "i": 184,
+      "text": "de",
+      "whisper": 68.875,
+      "start": 68.875,
+      "end": 69.015,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 185,
+      "text": "cara",
+      "whisper": 69.015,
+      "start": 69.05,
+      "end": 69.195,
+      "dif": 0.035,
+      "como": "pausa"
+    },
+    {
+      "i": 186,
+      "text": "fechada",
+      "whisper": 69.195,
+      "start": 69.32,
+      "end": 69.795,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 187,
+      "text": "e",
+      "whisper": 69.795,
+      "start": 69.9,
+      "end": 69.975,
+      "dif": 0.105,
+      "como": "pausa"
+    },
+    {
+      "i": 188,
+      "text": "trata",
+      "whisper": 69.975,
+      "start": 70.05,
+      "end": 70.235,
+      "dif": 0.075,
+      "como": "pausa"
+    },
+    {
+      "i": 189,
+      "text": "os",
+      "whisper": 70.235,
+      "start": 70.27,
+      "end": 70.415,
+      "dif": 0.035,
+      "como": "pausa"
+    },
+    {
+      "i": 190,
+      "text": "outros",
+      "whisper": 70.415,
+      "start": 70.62,
+      "end": 70.675,
+      "dif": 0.205,
+      "como": "vale"
+    },
+    {
+      "i": 191,
+      "text": "com",
+      "whisper": 70.675,
+      "start": 70.82,
+      "end": 70.875,
+      "dif": 0.145,
+      "como": "pausa"
+    },
+    {
+      "i": 192,
+      "text": "arrogância,",
+      "whisper": 70.875,
+      "start": 71.19,
+      "end": 71.555,
+      "dif": 0.315,
+      "como": "pausa"
+    },
+    {
+      "i": 193,
+      "text": "ninguém",
+      "whisper": 71.715,
+      "start": 71.7,
+      "end": 72.055,
+      "dif": -0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 194,
+      "text": "vai",
+      "whisper": 72.055,
+      "start": 72.03,
+      "end": 72.335,
+      "dif": -0.025,
+      "como": "vale"
+    },
+    {
+      "i": 195,
+      "text": "querer",
+      "whisper": 72.335,
+      "start": 72.42,
+      "end": 72.575,
+      "dif": 0.085,
+      "como": "pausa"
+    },
+    {
+      "i": 196,
+      "text": "caminhar",
+      "whisper": 72.575,
+      "start": 72.71,
+      "end": 73.015,
+      "dif": 0.135,
+      "como": "pausa"
+    },
+    {
+      "i": 197,
+      "text": "ao",
+      "whisper": 73.015,
+      "start": 73.02,
+      "end": 73.115,
+      "dif": 0.005,
+      "como": "vale"
+    },
+    {
+      "i": 198,
+      "text": "seu",
+      "whisper": 73.115,
+      "start": 73.2,
+      "end": 73.255,
+      "dif": 0.085,
+      "como": "vale"
+    },
+    {
+      "i": 199,
+      "text": "lado",
+      "whisper": 73.255,
+      "start": 73.255,
+      "end": 73.575,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 200,
+      "text": "Porque",
+      "whisper": 73.575,
+      "start": 73.7,
+      "end": 73.855,
+      "dif": 0.125,
+      "como": "pausa"
+    },
+    {
+      "i": 201,
+      "text": "liderança",
+      "whisper": 73.855,
+      "start": 73.84,
+      "end": 74.495,
+      "dif": -0.015,
+      "como": "pausa"
+    },
+    {
+      "i": 202,
+      "text": "não",
+      "whisper": 74.495,
+      "start": 74.49,
+      "end": 74.755,
+      "dif": -0.005,
+      "como": "vale"
+    },
+    {
+      "i": 203,
+      "text": "é",
+      "whisper": 74.755,
+      "start": 74.755,
+      "end": 74.935,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 204,
+      "text": "apenas",
+      "whisper": 74.935,
+      "start": 75.13,
+      "end": 75.315,
+      "dif": 0.195,
+      "como": "pausa"
+    },
+    {
+      "i": 205,
+      "text": "sobre",
+      "whisper": 75.315,
+      "start": 75.49,
+      "end": 75.635,
+      "dif": 0.175,
+      "como": "vale"
+    },
+    {
+      "i": 206,
+      "text": "o",
+      "whisper": 75.635,
+      "start": 75.635,
+      "end": 75.775,
+      "dif": 0.0,
+      "como": "whisper"
+    },
+    {
+      "i": 207,
+      "text": "quanto",
+      "whisper": 75.775,
+      "start": 75.87,
+      "end": 76.095,
+      "dif": 0.095,
+      "como": "pausa"
+    },
+    {
+      "i": 208,
+      "text": "você",
+      "whisper": 76.095,
+      "start": 76.1,
+      "end": 76.395,
+      "dif": 0.005,
+      "como": "pausa"
+    },
+    {
+      "i": 209,
+      "text": "sabe",
+      "whisper": 76.395,
+      "start": 76.52,
+      "end": 76.695,
+      "dif": 0.125,
+      "como": "vale"
+    },
+    {
+      "i": 210,
+      "text": "fazer,",
+      "whisper": 76.695,
+      "start": 76.8,
+      "end": 77.075,
+      "dif": 0.105,
+      "como": "pausa"
+    },
+    {
+      "i": 211,
+      "text": "é",
+      "whisper": 77.255,
+      "start": 77.26,
+      "end": 77.355,
+      "dif": 0.005,
+      "como": "pausa"
+    },
+    {
+      "i": 212,
+      "text": "sobre",
+      "whisper": 77.355,
+      "start": 77.43,
+      "end": 77.595,
+      "dif": 0.075,
+      "como": "vale"
+    },
+    {
+      "i": 213,
+      "text": "como",
+      "whisper": 77.595,
+      "start": 77.78,
+      "end": 78.015,
+      "dif": 0.185,
+      "como": "vale"
+    },
+    {
+      "i": 214,
+      "text": "as",
+      "whisper": 78.015,
+      "start": 78.03,
+      "end": 78.175,
+      "dif": 0.015,
+      "como": "vale"
+    },
+    {
+      "i": 215,
+      "text": "pessoas",
+      "whisper": 78.175,
+      "start": 78.24,
+      "end": 78.535,
+      "dif": 0.065,
+      "como": "pausa"
+    },
+    {
+      "i": 216,
+      "text": "se",
+      "whisper": 78.535,
+      "start": 78.75,
+      "end": 78.855,
+      "dif": 0.215,
+      "como": "vale"
+    },
+    {
+      "i": 217,
+      "text": "sentem",
+      "whisper": 78.855,
+      "start": 79.23,
+      "end": 79.295,
+      "dif": 0.375,
+      "como": "pausa"
+    },
+    {
+      "i": 218,
+      "text": "trabalhando",
+      "whisper": 79.295,
+      "start": 79.39,
+      "end": 79.835,
+      "dif": 0.095,
+      "como": "vale"
+    },
+    {
+      "i": 219,
+      "text": "com",
+      "whisper": 79.835,
+      "start": 79.91,
+      "end": 79.995,
+      "dif": 0.075,
+      "como": "vale"
+    },
+    {
+      "i": 220,
+      "text": "você",
+      "whisper": 79.995,
+      "start": 79.995,
+      "end": 80.335,
+      "dif": 0.0,
+      "como": "whisper"
+    }
+  ]
+}

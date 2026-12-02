@@ -1,0 +1,796 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3300-sdr.mp4",
+  "source_sig": "73972765:1795217319280000000",
+  "stem": "IMG_3300-sdr",
+  "duration": 37.217,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Nós",
+      "start": 0.479,
+      "end": 0.52,
+      "prob": 0.061
+    },
+    {
+      "text": "inaugurando",
+      "start": 0.52,
+      "end": 0.96,
+      "prob": 0.965
+    },
+    {
+      "text": "hoje",
+      "start": 0.96,
+      "end": 1.26,
+      "prob": 0.997
+    },
+    {
+      "text": "o",
+      "start": 1.26,
+      "end": 1.4,
+      "prob": 0.76
+    },
+    {
+      "text": "nosso",
+      "start": 1.4,
+      "end": 1.5,
+      "prob": 0.998
+    },
+    {
+      "text": "Cheirin",
+      "start": 1.5,
+      "end": 1.8,
+      "prob": 0.34
+    },
+    {
+      "text": "Bão,",
+      "start": 1.8,
+      "end": 2.06,
+      "prob": 0.502
+    },
+    {
+      "text": "faturamento",
+      "start": 2.16,
+      "end": 2.66,
+      "prob": 0.974
+    },
+    {
+      "text": "previsto",
+      "start": 2.66,
+      "end": 3.06,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 3.06,
+      "end": 3.16,
+      "prob": 0.684
+    },
+    {
+      "text": "o",
+      "start": 3.16,
+      "end": 3.26,
+      "prob": 0.999
+    },
+    {
+      "text": "primeiro",
+      "start": 3.26,
+      "end": 3.42,
+      "prob": 0.996
+    },
+    {
+      "text": "dia",
+      "start": 3.42,
+      "end": 3.66,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 3.66,
+      "end": 3.78,
+      "prob": 0.986
+    },
+    {
+      "text": "mais",
+      "start": 3.78,
+      "end": 3.96,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 3.96,
+      "end": 4.14,
+      "prob": 1.0
+    },
+    {
+      "text": "6",
+      "start": 4.14,
+      "end": 4.62,
+      "prob": 0.918
+    },
+    {
+      "text": "mil",
+      "start": 4.62,
+      "end": 4.94,
+      "prob": 0.989
+    },
+    {
+      "text": "dólares,",
+      "start": 4.94,
+      "end": 5.48,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 6.169,
+      "end": 6.2,
+      "prob": 0.999
+    },
+    {
+      "text": "aí",
+      "start": 6.2,
+      "end": 6.28,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 6.28,
+      "end": 6.46,
+      "prob": 1.0
+    },
+    {
+      "text": "pode",
+      "start": 6.46,
+      "end": 6.7,
+      "prob": 1.0
+    },
+    {
+      "text": "estar",
+      "start": 6.7,
+      "end": 6.82,
+      "prob": 0.995
+    },
+    {
+      "text": "pensando,",
+      "start": 6.82,
+      "end": 7.2,
+      "prob": 1.0
+    },
+    {
+      "text": "poxa,",
+      "start": 7.32,
+      "end": 7.58,
+      "prob": 0.996
+    },
+    {
+      "text": "vou",
+      "start": 7.62,
+      "end": 7.72,
+      "prob": 0.982
+    },
+    {
+      "text": "embora",
+      "start": 7.72,
+      "end": 8.02,
+      "prob": 0.996
+    },
+    {
+      "text": "para",
+      "start": 8.02,
+      "end": 8.18,
+      "prob": 0.999
+    },
+    {
+      "text": "os",
+      "start": 8.18,
+      "end": 8.28,
+      "prob": 0.998
+    },
+    {
+      "text": "Estados",
+      "start": 8.28,
+      "end": 8.46,
+      "prob": 0.998
+    },
+    {
+      "text": "Unidos,",
+      "start": 8.46,
+      "end": 8.88,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 9.1,
+      "end": 9.22,
+      "prob": 0.872
+    },
+    {
+      "text": "eu",
+      "start": 9.22,
+      "end": 9.28,
+      "prob": 1.0
+    },
+    {
+      "text": "digo",
+      "start": 9.28,
+      "end": 9.5,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 9.5,
+      "end": 9.66,
+      "prob": 0.995
+    },
+    {
+      "text": "você,",
+      "start": 9.66,
+      "end": 9.96,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 10.06,
+      "end": 10.22,
+      "prob": 1.0
+    },
+    {
+      "text": "possível",
+      "start": 10.22,
+      "end": 10.68,
+      "prob": 1.0
+    },
+    {
+      "text": "fazer",
+      "start": 10.68,
+      "end": 10.98,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 10.98,
+      "end": 11.1,
+      "prob": 1.0
+    },
+    {
+      "text": "resultado",
+      "start": 11.1,
+      "end": 11.56,
+      "prob": 1.0
+    },
+    {
+      "text": "muito",
+      "start": 12.073,
+      "end": 12.28,
+      "prob": 1.0
+    },
+    {
+      "text": "semelhante",
+      "start": 12.28,
+      "end": 12.76,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 12.76,
+      "end": 12.88,
+      "prob": 1.0
+    },
+    {
+      "text": "esse",
+      "start": 12.88,
+      "end": 13.08,
+      "prob": 1.0
+    },
+    {
+      "text": "aí",
+      "start": 13.08,
+      "end": 13.5,
+      "prob": 0.919
+    },
+    {
+      "text": "no",
+      "start": 13.5,
+      "end": 13.66,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil,",
+      "start": 13.66,
+      "end": 14.14,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 14.636,
+      "end": 14.7,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 14.7,
+      "end": 14.96,
+      "prob": 1.0
+    },
+    {
+      "text": "ama",
+      "start": 14.96,
+      "end": 15.32,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 15.32,
+      "end": 15.44,
+      "prob": 1.0
+    },
+    {
+      "text": "país,",
+      "start": 15.44,
+      "end": 15.72,
+      "prob": 0.999
+    },
+    {
+      "text": "se",
+      "start": 15.9,
+      "end": 16.0,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 16.0,
+      "end": 16.2,
+      "prob": 1.0
+    },
+    {
+      "text": "quer",
+      "start": 16.2,
+      "end": 16.42,
+      "prob": 1.0
+    },
+    {
+      "text": "ficar",
+      "start": 16.42,
+      "end": 16.62,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 16.62,
+      "end": 16.74,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil,",
+      "start": 16.74,
+      "end": 17.12,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 17.638,
+      "end": 17.78,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 17.78,
+      "end": 18.14,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 18.14,
+      "end": 18.6,
+      "prob": 1.0
+    },
+    {
+      "text": "enxerga",
+      "start": 18.6,
+      "end": 19.12,
+      "prob": 1.0
+    },
+    {
+      "text": "oportunidades",
+      "start": 19.12,
+      "end": 19.94,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 19.94,
+      "end": 20.14,
+      "prob": 1.0
+    },
+    {
+      "text": "empreender",
+      "start": 20.14,
+      "end": 20.66,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 20.66,
+      "end": 20.82,
+      "prob": 0.976
+    },
+    {
+      "text": "para",
+      "start": 20.82,
+      "end": 20.88,
+      "prob": 0.992
+    },
+    {
+      "text": "ganhar",
+      "start": 20.88,
+      "end": 21.1,
+      "prob": 1.0
+    },
+    {
+      "text": "dinheiro,",
+      "start": 21.1,
+      "end": 21.48,
+      "prob": 1.0
+    },
+    {
+      "text": "Cheirin",
+      "start": 21.58,
+      "end": 21.92,
+      "prob": 0.88
+    },
+    {
+      "text": "Bão",
+      "start": 21.92,
+      "end": 22.16,
+      "prob": 0.996
+    },
+    {
+      "text": "é",
+      "start": 22.16,
+      "end": 22.202,
+      "prob": 0.994
+    },
+    {
+      "text": "a",
+      "start": 22.56,
+      "end": 22.64,
+      "prob": 0.985
+    },
+    {
+      "text": "oportunidade",
+      "start": 22.64,
+      "end": 23.02,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 23.02,
+      "end": 23.14,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 23.14,
+      "end": 23.32,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa.",
+      "start": 23.32,
+      "end": 23.8,
+      "prob": 1.0
+    },
+    {
+      "text": "Se",
+      "start": 24.278,
+      "end": 24.685,
+      "prob": 0.648
+    },
+    {
+      "text": "você",
+      "start": 24.685,
+      "end": 24.845,
+      "prob": 0.999
+    },
+    {
+      "text": "quiser",
+      "start": 24.845,
+      "end": 25.025,
+      "prob": 0.998
+    },
+    {
+      "text": "conhecer",
+      "start": 25.025,
+      "end": 25.325,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 25.325,
+      "end": 25.625,
+      "prob": 0.999
+    },
+    {
+      "text": "sobre",
+      "start": 25.625,
+      "end": 25.845,
+      "prob": 0.99
+    },
+    {
+      "text": "o",
+      "start": 25.845,
+      "end": 25.925,
+      "prob": 0.998
+    },
+    {
+      "text": "nosso",
+      "start": 25.925,
+      "end": 26.065,
+      "prob": 1.0
+    },
+    {
+      "text": "modelo",
+      "start": 26.065,
+      "end": 26.345,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 26.345,
+      "end": 26.465,
+      "prob": 1.0
+    },
+    {
+      "text": "negócio,",
+      "start": 26.465,
+      "end": 26.905,
+      "prob": 0.999
+    },
+    {
+      "text": "como",
+      "start": 27.425,
+      "end": 27.705,
+      "prob": 1.0
+    },
+    {
+      "text": "essa",
+      "start": 27.705,
+      "end": 27.925,
+      "prob": 1.0
+    },
+    {
+      "text": "lucratividade",
+      "start": 27.925,
+      "end": 28.505,
+      "prob": 1.0
+    },
+    {
+      "text": "acontece,",
+      "start": 28.505,
+      "end": 28.965,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 29.145,
+      "end": 29.225,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 29.225,
+      "end": 29.305,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 29.305,
+      "end": 29.445,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 29.445,
+      "end": 29.665,
+      "prob": 1.0
+    },
+    {
+      "text": "trás",
+      "start": 29.665,
+      "end": 30.005,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 30.005,
+      "end": 30.165,
+      "prob": 0.807
+    },
+    {
+      "text": "faz",
+      "start": 30.165,
+      "end": 30.525,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 30.525,
+      "end": 30.645,
+      "prob": 0.971
+    },
+    {
+      "text": "Cheirin",
+      "start": 30.645,
+      "end": 30.885,
+      "prob": 0.333
+    },
+    {
+      "text": "Bão",
+      "start": 30.885,
+      "end": 31.085,
+      "prob": 0.492
+    },
+    {
+      "text": "ser",
+      "start": 31.495,
+      "end": 31.705,
+      "prob": 0.996
+    },
+    {
+      "text": "a",
+      "start": 31.705,
+      "end": 31.845,
+      "prob": 1.0
+    },
+    {
+      "text": "maior",
+      "start": 31.845,
+      "end": 32.005,
+      "prob": 1.0
+    },
+    {
+      "text": "rede",
+      "start": 32.005,
+      "end": 32.265,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 32.265,
+      "end": 32.385,
+      "prob": 1.0
+    },
+    {
+      "text": "cafeteria",
+      "start": 32.385,
+      "end": 32.765,
+      "prob": 0.994
+    },
+    {
+      "text": "do",
+      "start": 32.765,
+      "end": 32.965,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil,",
+      "start": 32.965,
+      "end": 33.325,
+      "prob": 1.0
+    },
+    {
+      "text": "convido",
+      "start": 33.792,
+      "end": 34.005,
+      "prob": 0.998
+    },
+    {
+      "text": "você",
+      "start": 34.005,
+      "end": 34.265,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 34.265,
+      "end": 34.425,
+      "prob": 1.0
+    },
+    {
+      "text": "clicar",
+      "start": 34.425,
+      "end": 34.705,
+      "prob": 1.0
+    },
+    {
+      "text": "aqui",
+      "start": 34.705,
+      "end": 34.965,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 34.965,
+      "end": 35.026,
+      "prob": 1.0
+    },
+    {
+      "text": "falar",
+      "start": 35.405,
+      "end": 35.625,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 35.625,
+      "end": 35.745,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 35.745,
+      "end": 35.865,
+      "prob": 0.996
+    },
+    {
+      "text": "nosso",
+      "start": 35.865,
+      "end": 35.945,
+      "prob": 1.0
+    },
+    {
+      "text": "time.",
+      "start": 35.945,
+      "end": 36.265,
+      "prob": 1.0
+    },
+    {
+      "text": "Vamos",
+      "start": 36.425,
+      "end": 36.565,
+      "prob": 0.997
+    },
+    {
+      "text": "lá!",
+      "start": 36.565,
+      "end": 36.725,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.479,
+      "end": 23.8,
+      "text": "Nós inaugurando hoje o nosso Cheirin Bão, faturamento previsto para o primeiro dia de mais de 6 mil dólares, e aí você pode estar pensando, poxa, vou embora para os Estados Unidos, e eu digo para você, é possível fazer um resultado muito semelhante a esse aí no Brasil, se você ama o país, se você quer ficar no Brasil, mas você não enxerga oportunidades para empreender e para ganhar dinheiro, Cheirin Bão é a oportunidade que você precisa."
+    },
+    {
+      "start": 24.278,
+      "end": 36.725,
+      "text": "Se você quiser conhecer mais sobre o nosso modelo de negócio, como essa lucratividade acontece, o que tem por trás que faz a Cheirin Bão ser a maior rede de cafeteria do Brasil, convido você a clicar aqui e falar com o nosso time. Vamos lá!"
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Cheirin Bão, XFranchising, Ashland, Boston, Massachusetts, franquia, franqueado, pão de queijo, Empório Mineiro",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -26.0,
+      -26.0
+    ],
+    "mix_db": -26.0,
+    "used": "mix",
+    "noise_db": -38.3,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 11
+  },
+  "timing": {
+    "audio_s": 0.14,
+    "whisper_s": 1.97,
+    "total_s": 2.11
+  },
+  "voz_s": 32.54
+}

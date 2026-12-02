@@ -1,0 +1,242 @@
+[
+ {
+  "bloco": "gancho-melhor-negocio",
+  "fonte": "F691",
+  "fonte_ini": 151.033,
+  "fonte_fim": 152.3,
+  "saida_ini": 0.0,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "gancho-melhor-negocio",
+  "fonte": "F691",
+  "fonte_ini": 153.167,
+  "fonte_fim": 154.167,
+  "saida_ini": 1.267,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "franqueado-socio",
+  "fonte": "F691",
+  "fonte_ini": 21.033,
+  "fonte_fim": 23.0,
+  "saida_ini": 2.267,
+  "zoom": 1.994
+ },
+ {
+  "bloco": "ganhar-dinheiro-de-verdade",
+  "fonte": "F691",
+  "fonte_ini": 30.267,
+  "fonte_fim": 32.833,
+  "saida_ini": 4.233,
+  "zoom": 1.877
+ },
+ {
+  "bloco": "segunda-terceira-loja",
+  "fonte": "F691",
+  "fonte_ini": 38.933,
+  "fonte_fim": 43.367,
+  "saida_ini": 6.8,
+  "zoom": 1.766
+ },
+ {
+  "bloco": "negocio-pro-cara-ganhar",
+  "fonte": "F691",
+  "fonte_ini": 56.167,
+  "fonte_fim": 59.567,
+  "saida_ini": 11.233,
+  "zoom": 1.489
+ },
+ {
+  "bloco": "ganho-real-todo-ano",
+  "fonte": "F691",
+  "fonte_ini": 77.167,
+  "fonte_fim": 78.367,
+  "saida_ini": 14.633,
+  "zoom": 1.595
+ },
+ {
+  "bloco": "ganho-real-todo-ano",
+  "fonte": "F691",
+  "fonte_ini": 78.433,
+  "fonte_fim": 80.233,
+  "saida_ini": 15.833,
+  "zoom": 1.595
+ },
+ {
+  "bloco": "meu-trabalho-e-fazer-ele-ganhar",
+  "fonte": "F691",
+  "fonte_ini": 85.5,
+  "fonte_fim": 87.233,
+  "saida_ini": 17.633,
+  "zoom": 1.488
+ },
+ {
+  "bloco": "meu-trabalho-e-fazer-ele-ganhar",
+  "fonte": "F691",
+  "fonte_ini": 87.4,
+  "fonte_fim": 90.3,
+  "saida_ini": 19.367,
+  "zoom": 1.488
+ },
+ {
+  "bloco": "meu-trabalho-e-fazer-ele-ganhar",
+  "fonte": "F691",
+  "fonte_ini": 90.633,
+  "fonte_fim": 91.833,
+  "saida_ini": 22.267,
+  "zoom": 1.488
+ },
+ {
+  "bloco": "segundo-aprendizado",
+  "fonte": "F691",
+  "fonte_ini": 92.667,
+  "fonte_fim": 94.633,
+  "saida_ini": 23.467,
+  "zoom": 1.589
+ },
+ {
+  "bloco": "so-entrega-o-que-consome",
+  "fonte": "F691",
+  "fonte_ini": 95.067,
+  "fonte_fim": 96.733,
+  "saida_ini": 25.433,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "regua-alta",
+  "fonte": "F691",
+  "fonte_ini": 97.8,
+  "fonte_fim": 99.1,
+  "saida_ini": 27.1,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-entrega-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 99.6,
+  "fonte_fim": 100.367,
+  "saida_ini": 28.4,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-entrega-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 100.733,
+  "fonte_fim": 103.767,
+  "saida_ini": 29.167,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-entrega-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 104.233,
+  "fonte_fim": 106.967,
+  "saida_ini": 32.2,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "escola-barata",
+  "fonte": "F691",
+  "fonte_ini": 112.5,
+  "fonte_fim": 114.467,
+  "saida_ini": 34.933,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "escola-barata",
+  "fonte": "F691",
+  "fonte_ini": 115.767,
+  "fonte_fim": 116.367,
+  "saida_ini": 36.9,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "la-no-peru",
+  "fonte": "F691",
+  "fonte_ini": 117.2,
+  "fonte_fim": 117.8,
+  "saida_ini": 37.5,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "peru-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 121.667,
+  "fonte_fim": 123.0,
+  "saida_ini": 38.1,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "peru-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 123.567,
+  "fonte_fim": 127.2,
+  "saida_ini": 39.433,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "peru-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 127.567,
+  "fonte_fim": 131.133,
+  "saida_ini": 43.067,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "peru-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 132.0,
+  "fonte_fim": 133.367,
+  "saida_ini": 46.633,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "peru-meia-boca",
+  "fonte": "F691",
+  "fonte_ini": 133.6,
+  "fonte_fim": 134.267,
+  "saida_ini": 48.0,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "licao-e-fecho",
+  "fonte": "F691",
+  "fonte_ini": 140.767,
+  "fonte_fim": 143.067,
+  "saida_ini": 48.667,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "licao-e-fecho",
+  "fonte": "F691",
+  "fonte_ini": 143.733,
+  "fonte_fim": 146.633,
+  "saida_ini": 50.967,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "licao-e-fecho",
+  "fonte": "F691",
+  "fonte_ini": 146.9,
+  "fonte_fim": 149.4,
+  "saida_ini": 53.867,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "licao-e-fecho",
+  "fonte": "F691",
+  "fonte_ini": 151.033,
+  "fonte_fim": 152.3,
+  "saida_ini": 56.367,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "licao-e-fecho",
+  "fonte": "F691",
+  "fonte_ini": 153.167,
+  "fonte_fim": 154.167,
+  "saida_ini": 57.633,
+  "zoom": 2.0
+ }
+]

@@ -1,0 +1,167 @@
+{
+ "id": "1",
+ "fonte": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Brutos/episodio-completo.mp4",
+ "palavras": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/palavras-precisas.json",
+ "trilhas": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/trilhas.json",
+ "audio16k": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/_CLAUDE/transcricao/audio16k.wav",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Cortes/corte-1-devia-10-milhoes-entreguei-pra-jesus_v01.mp4",
+ "tmp": "/private/tmp/claude-501/-Volumes-HD-1TB-Agencia-IA-Dream/2ae8b6f0-0364-4840-a452-7fc7ed9c475d/scratchpad/ep/render/t1",
+ "gancho": [
+  "Eu devia 10 milhões",
+  "e entreguei a",
+  "empresa pra Jesus"
+ ],
+ "correcoes": {
+  "Cheirin": "Cheirin",
+  "aqui.@1379.10": "aquilo",
+  "franchising.": "Franchising",
+  "escola": "Escola",
+  "heteroma": "ateroma",
+  "Domins,": "Domino's",
+  "Dominus,": "Domino's"
+ },
+ "segs": [
+  {
+   "modo": "split",
+   "primeira": 992.22,
+   "ultima": 996.58,
+   "reacao": 1012.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 969.08,
+   "ultima": 973.04
+  },
+  {
+   "modo": "feed",
+   "primeira": 974.32,
+   "ultima": 977.99
+  },
+  {
+   "modo": "split",
+   "primeira": 978.8,
+   "ultima": 980.93,
+   "reacao": 1003.0
+  },
+  {
+   "modo": "split",
+   "primeira": 984.22,
+   "ultima": 985.76,
+   "reacao": 1005.6
+  },
+  {
+   "modo": "feed",
+   "primeira": 998.14,
+   "ultima": 1002.33
+  },
+  {
+   "modo": "feed",
+   "primeira": 1006.39,
+   "ultima": 1009.94
+  },
+  {
+   "modo": "split",
+   "primeira": 1010.34,
+   "ultima": 1017.81,
+   "reacao": 1338.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1196.76,
+   "ultima": 1198.11
+  },
+  {
+   "modo": "feed",
+   "primeira": 1200.7,
+   "ultima": 1205.52
+  },
+  {
+   "modo": "split",
+   "primeira": 1206.78,
+   "ultima": 1212.85,
+   "reacao": 1186.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1215.3,
+   "ultima": 1216.54,
+   "reacao": 1224.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1217.94,
+   "ultima": 1219.18,
+   "reacao": 1226.25
+  },
+  {
+   "modo": "feed",
+   "primeira": 1222.52,
+   "ultima": 1228.2
+  },
+  {
+   "modo": "feed",
+   "primeira": 1229.4,
+   "ultima": 1231.01
+  },
+  {
+   "modo": "split",
+   "primeira": 1234.84,
+   "ultima": 1238.03,
+   "reacao": 1049.0
+  },
+  {
+   "modo": "split",
+   "primeira": 1239.38,
+   "ultima": 1240.35,
+   "reacao": 1052.6
+  },
+  {
+   "modo": "feed",
+   "primeira": 1242.12,
+   "ultima": 1248.01
+  },
+  {
+   "modo": "feed",
+   "primeira": 1248.86,
+   "ultima": 1250.37
+  },
+  {
+   "modo": "split",
+   "primeira": 1250.84,
+   "ultima": 1257.94,
+   "reacao": 1410.0
+  },
+  {
+   "modo": "feed",
+   "primeira": 1259.11,
+   "ultima": 1261.88
+  },
+  {
+   "modo": "feed",
+   "primeira": 1264.2,
+   "ultima": 1265.74
+  }
+ ],
+ "pausas_extra": [
+  [
+   981.353,
+   981.4
+  ],
+  [
+   984.267,
+   984.4
+  ],
+  [
+   985.31,
+   985.58
+  ],
+  [
+   1208.943,
+   1209.173
+  ],
+  [
+   1242.973,
+   1243.173
+  ]
+ ]
+}

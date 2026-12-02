@@ -1,0 +1,7 @@
+  lidos 200 de 690 quadros (24 s)
+  lidos 400 de 690 quadros (41 s)
+  lidos 600 de 690 quadros (57 s)
+  lidos 690 de 690 quadros (67 s)
+conferir_dados: 690 quadros lidos (4 por segundo) de doc-cheirin-bao_final.mp4, 00:00.00 a 02:52.50, leitor vision · 0 achado(s)
+  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.
+relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/doc-cheirin-bao-img3262/doc/renders/dados_pessoais.json

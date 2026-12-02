@@ -1,0 +1,2035 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-pare-de-defender-o-seu-preco/bruto/eduardo-preco.mp4",
+  "source_sig": "132881658:1795538647320000000",
+  "stem": "eduardo-preco",
+  "duration": 110.64,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Quando",
+      "start": 0.846,
+      "end": 1.0,
+      "prob": 0.883
+    },
+    {
+      "text": "alguém",
+      "start": 1.0,
+      "end": 1.3,
+      "prob": 0.998
+    },
+    {
+      "text": "tenta",
+      "start": 1.3,
+      "end": 1.66,
+      "prob": 0.995
+    },
+    {
+      "text": "pagar",
+      "start": 1.66,
+      "end": 1.92,
+      "prob": 0.998
+    },
+    {
+      "text": "menos",
+      "start": 1.92,
+      "end": 2.46,
+      "prob": 0.994
+    },
+    {
+      "text": "do",
+      "start": 2.46,
+      "end": 2.62,
+      "prob": 0.993
+    },
+    {
+      "text": "que",
+      "start": 2.62,
+      "end": 2.72,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 2.72,
+      "end": 2.96,
+      "prob": 0.999
+    },
+    {
+      "text": "cobra,",
+      "start": 2.96,
+      "end": 3.36,
+      "prob": 0.998
+    },
+    {
+      "text": "nunca",
+      "start": 3.62,
+      "end": 4.14,
+      "prob": 0.982
+    },
+    {
+      "text": "fique",
+      "start": 4.14,
+      "end": 4.52,
+      "prob": 0.99
+    },
+    {
+      "text": "defendendo",
+      "start": 4.52,
+      "end": 5.06,
+      "prob": 0.997
+    },
+    {
+      "text": "seu",
+      "start": 5.06,
+      "end": 5.22,
+      "prob": 0.811
+    },
+    {
+      "text": "preço.",
+      "start": 5.22,
+      "end": 5.58,
+      "prob": 0.998
+    },
+    {
+      "text": "Em",
+      "start": 5.928,
+      "end": 6.02,
+      "prob": 0.993
+    },
+    {
+      "text": "vez",
+      "start": 6.02,
+      "end": 6.2,
+      "prob": 1.0
+    },
+    {
+      "text": "disso,",
+      "start": 6.2,
+      "end": 6.6,
+      "prob": 0.997
+    },
+    {
+      "text": "diga",
+      "start": 6.88,
+      "end": 7.04,
+      "prob": 0.934
+    },
+    {
+      "text": "o",
+      "start": 7.04,
+      "end": 7.12,
+      "prob": 1.0
+    },
+    {
+      "text": "seguinte.",
+      "start": 7.12,
+      "end": 7.46,
+      "prob": 1.0
+    },
+    {
+      "text": "Ao",
+      "start": 8.005,
+      "end": 8.1,
+      "prob": 0.999
+    },
+    {
+      "text": "longo",
+      "start": 8.1,
+      "end": 8.28,
+      "prob": 1.0
+    },
+    {
+      "text": "dos",
+      "start": 8.28,
+      "end": 8.46,
+      "prob": 1.0
+    },
+    {
+      "text": "anos,",
+      "start": 8.46,
+      "end": 8.76,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 8.96,
+      "end": 9.06,
+      "prob": 0.984
+    },
+    {
+      "text": "vi",
+      "start": 9.06,
+      "end": 9.22,
+      "prob": 1.0
+    },
+    {
+      "text": "muitas",
+      "start": 9.22,
+      "end": 9.72,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 9.72,
+      "end": 10.16,
+      "prob": 0.999
+    },
+    {
+      "text": "boas",
+      "start": 10.16,
+      "end": 10.72,
+      "prob": 1.0
+    },
+    {
+      "text": "perderem",
+      "start": 10.72,
+      "end": 11.32,
+      "prob": 0.999
+    },
+    {
+      "text": "negócios",
+      "start": 11.32,
+      "end": 11.84,
+      "prob": 0.997
+    },
+    {
+      "text": "por",
+      "start": 11.84,
+      "end": 12.04,
+      "prob": 1.0
+    },
+    {
+      "text": "causa",
+      "start": 12.04,
+      "end": 12.26,
+      "prob": 1.0
+    },
+    {
+      "text": "disso.",
+      "start": 12.26,
+      "end": 12.6,
+      "prob": 1.0
+    },
+    {
+      "text": "Alguém",
+      "start": 12.959,
+      "end": 13.185,
+      "prob": 0.955
+    },
+    {
+      "text": "chega",
+      "start": 13.185,
+      "end": 13.405,
+      "prob": 0.996
+    },
+    {
+      "text": "e",
+      "start": 13.405,
+      "end": 13.545,
+      "prob": 0.993
+    },
+    {
+      "text": "diz,",
+      "start": 13.545,
+      "end": 13.905,
+      "prob": 0.999
+    },
+    {
+      "text": "nossa,",
+      "start": 14.045,
+      "end": 14.565,
+      "prob": 0.819
+    },
+    {
+      "text": "está",
+      "start": 14.765,
+      "end": 14.845,
+      "prob": 0.953
+    },
+    {
+      "text": "muito",
+      "start": 14.845,
+      "end": 15.285,
+      "prob": 1.0
+    },
+    {
+      "text": "caro!",
+      "start": 15.285,
+      "end": 15.839,
+      "prob": 1.0
+    },
+    {
+      "text": "Ou",
+      "start": 16.103,
+      "end": 16.225,
+      "prob": 0.988
+    },
+    {
+      "text": "faz",
+      "start": 16.225,
+      "end": 16.445,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 16.445,
+      "end": 16.585,
+      "prob": 1.0
+    },
+    {
+      "text": "proposta",
+      "start": 16.585,
+      "end": 17.045,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 17.045,
+      "end": 17.185,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 17.185,
+      "end": 17.325,
+      "prob": 0.992
+    },
+    {
+      "text": "valor",
+      "start": 17.325,
+      "end": 17.525,
+      "prob": 1.0
+    },
+    {
+      "text": "tão",
+      "start": 17.525,
+      "end": 17.805,
+      "prob": 0.999
+    },
+    {
+      "text": "baixo",
+      "start": 17.805,
+      "end": 18.285,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 18.285,
+      "end": 18.485,
+      "prob": 0.984
+    },
+    {
+      "text": "chega",
+      "start": 18.485,
+      "end": 18.705,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 18.705,
+      "end": 18.785,
+      "prob": 0.999
+    },
+    {
+      "text": "ser",
+      "start": 18.785,
+      "end": 18.905,
+      "prob": 1.0
+    },
+    {
+      "text": "ofensivo.",
+      "start": 18.905,
+      "end": 19.624,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 19.943,
+      "end": 19.985,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 19.985,
+      "end": 20.065,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 20.065,
+      "end": 20.125,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 20.125,
+      "end": 20.225,
+      "prob": 1.0
+    },
+    {
+      "text": "maioria",
+      "start": 20.225,
+      "end": 20.465,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 20.465,
+      "end": 20.685,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 20.685,
+      "end": 20.965,
+      "prob": 1.0
+    },
+    {
+      "text": "faz?",
+      "start": 20.965,
+      "end": 21.305,
+      "prob": 1.0
+    },
+    {
+      "text": "Começa",
+      "start": 21.706,
+      "end": 22.005,
+      "prob": 0.971
+    },
+    {
+      "text": "a",
+      "start": 22.005,
+      "end": 22.085,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 22.085,
+      "end": 22.165,
+      "prob": 0.997
+    },
+    {
+      "text": "explicar,",
+      "start": 22.165,
+      "end": 22.585,
+      "prob": 1.0
+    },
+    {
+      "text": "listar",
+      "start": 22.925,
+      "end": 23.265,
+      "prob": 0.999
+    },
+    {
+      "text": "tudo",
+      "start": 23.265,
+      "end": 23.665,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 23.665,
+      "end": 23.805,
+      "prob": 0.543
+    },
+    {
+      "text": "que",
+      "start": 23.805,
+      "end": 23.845,
+      "prob": 1.0
+    },
+    {
+      "text": "justifica",
+      "start": 23.845,
+      "end": 24.385,
+      "prob": 1.0
+    },
+    {
+      "text": "aquele",
+      "start": 24.385,
+      "end": 24.605,
+      "prob": 1.0
+    },
+    {
+      "text": "preço,",
+      "start": 24.605,
+      "end": 25.025,
+      "prob": 1.0
+    },
+    {
+      "text": "falar",
+      "start": 25.225,
+      "end": 25.405,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 25.405,
+      "end": 25.665,
+      "prob": 1.0
+    },
+    {
+      "text": "rápido",
+      "start": 25.665,
+      "end": 26.125,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 26.125,
+      "end": 26.265,
+      "prob": 0.996
+    },
+    {
+      "text": "tentar",
+      "start": 26.265,
+      "end": 26.465,
+      "prob": 0.999
+    },
+    {
+      "text": "convencer",
+      "start": 26.465,
+      "end": 27.125,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 27.125,
+      "end": 27.265,
+      "prob": 1.0
+    },
+    {
+      "text": "outro",
+      "start": 27.265,
+      "end": 27.505,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 27.505,
+      "end": 27.645,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 27.645,
+      "end": 27.765,
+      "prob": 1.0
+    },
+    {
+      "text": "vale",
+      "start": 27.765,
+      "end": 27.945,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 27.945,
+      "end": 28.065,
+      "prob": 1.0
+    },
+    {
+      "text": "pena.",
+      "start": 28.065,
+      "end": 28.305,
+      "prob": 1.0
+    },
+    {
+      "text": "Mas",
+      "start": 28.63,
+      "end": 28.785,
+      "prob": 1.0
+    },
+    {
+      "text": "entenda",
+      "start": 28.785,
+      "end": 29.265,
+      "prob": 0.997
+    },
+    {
+      "text": "o",
+      "start": 29.265,
+      "end": 29.345,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 29.345,
+      "end": 29.405,
+      "prob": 1.0
+    },
+    {
+      "text": "acabou",
+      "start": 29.405,
+      "end": 29.725,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 29.725,
+      "end": 29.885,
+      "prob": 1.0
+    },
+    {
+      "text": "acontecer.",
+      "start": 29.885,
+      "end": 30.345,
+      "prob": 1.0
+    },
+    {
+      "text": "Você",
+      "start": 30.736,
+      "end": 31.165,
+      "prob": 1.0
+    },
+    {
+      "text": "passou",
+      "start": 31.165,
+      "end": 31.525,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 31.525,
+      "end": 31.645,
+      "prob": 1.0
+    },
+    {
+      "text": "ser",
+      "start": 31.645,
+      "end": 31.805,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 31.805,
+      "end": 31.905,
+      "prob": 0.999
+    },
+    {
+      "text": "candidato",
+      "start": 31.905,
+      "end": 32.562,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 32.848,
+      "end": 32.885,
+      "prob": 0.77
+    },
+    {
+      "text": "a",
+      "start": 32.885,
+      "end": 32.985,
+      "prob": 1.0
+    },
+    {
+      "text": "outra",
+      "start": 32.985,
+      "end": 33.265,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoa",
+      "start": 33.265,
+      "end": 33.725,
+      "prob": 1.0
+    },
+    {
+      "text": "virou",
+      "start": 33.725,
+      "end": 34.085,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 34.085,
+      "end": 34.205,
+      "prob": 0.999
+    },
+    {
+      "text": "avaliador.",
+      "start": 34.205,
+      "end": 34.694,
+      "prob": 1.0
+    },
+    {
+      "text": "Então,",
+      "start": 35.076,
+      "end": 35.365,
+      "prob": 1.0
+    },
+    {
+      "text": "inverta",
+      "start": 35.605,
+      "end": 36.205,
+      "prob": 0.988
+    },
+    {
+      "text": "esse",
+      "start": 36.205,
+      "end": 36.345,
+      "prob": 0.994
+    },
+    {
+      "text": "jogo.",
+      "start": 36.345,
+      "end": 36.536,
+      "prob": 1.0
+    },
+    {
+      "text": "São",
+      "start": 36.886,
+      "end": 37.045,
+      "prob": 1.0
+    },
+    {
+      "text": "três",
+      "start": 37.045,
+      "end": 37.345,
+      "prob": 0.938
+    },
+    {
+      "text": "movimentos.",
+      "start": 37.345,
+      "end": 37.905,
+      "prob": 1.0
+    },
+    {
+      "text": "Primeiro,",
+      "start": 38.356,
+      "end": 38.629,
+      "prob": 0.958
+    },
+    {
+      "text": "repita",
+      "start": 38.975,
+      "end": 39.445,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 39.445,
+      "end": 39.565,
+      "prob": 1.0
+    },
+    {
+      "text": "valor",
+      "start": 39.565,
+      "end": 39.785,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 39.785,
+      "end": 39.925,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 39.925,
+      "end": 39.985,
+      "prob": 0.999
+    },
+    {
+      "text": "pessoa",
+      "start": 39.985,
+      "end": 40.245,
+      "prob": 1.0
+    },
+    {
+      "text": "ofereceu",
+      "start": 40.245,
+      "end": 40.825,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 40.825,
+      "end": 41.065,
+      "prob": 0.999
+    },
+    {
+      "text": "fique",
+      "start": 41.065,
+      "end": 41.325,
+      "prob": 0.948
+    },
+    {
+      "text": "em",
+      "start": 41.325,
+      "end": 41.465,
+      "prob": 1.0
+    },
+    {
+      "text": "silêncio.",
+      "start": 41.465,
+      "end": 41.935,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 42.316,
+      "end": 42.365,
+      "prob": 0.999
+    },
+    {
+      "text": "pessoa",
+      "start": 42.365,
+      "end": 42.625,
+      "prob": 1.0
+    },
+    {
+      "text": "diz,",
+      "start": 42.625,
+      "end": 43.085,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 43.225,
+      "end": 43.485,
+      "prob": 0.993
+    },
+    {
+      "text": "pago",
+      "start": 43.485,
+      "end": 43.745,
+      "prob": 1.0
+    },
+    {
+      "text": "40.",
+      "start": 43.745,
+      "end": 44.205,
+      "prob": 0.924
+    },
+    {
+      "text": "Você",
+      "start": 44.612,
+      "end": 44.785,
+      "prob": 1.0
+    },
+    {
+      "text": "responde",
+      "start": 44.785,
+      "end": 45.245,
+      "prob": 1.0
+    },
+    {
+      "text": "calmamente,",
+      "start": 45.245,
+      "end": 45.886,
+      "prob": 0.995
+    },
+    {
+      "text": "40.",
+      "start": 46.182,
+      "end": 46.428,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 46.997,
+      "end": 47.065,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 47.065,
+      "end": 47.405,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 47.405,
+      "end": 47.565,
+      "prob": 1.0
+    },
+    {
+      "text": "falar.",
+      "start": 47.565,
+      "end": 47.865,
+      "prob": 1.0
+    },
+    {
+      "text": "Deixe",
+      "start": 48.285,
+      "end": 48.565,
+      "prob": 0.991
+    },
+    {
+      "text": "o",
+      "start": 48.565,
+      "end": 48.685,
+      "prob": 1.0
+    },
+    {
+      "text": "silêncio",
+      "start": 48.685,
+      "end": 49.105,
+      "prob": 1.0
+    },
+    {
+      "text": "tomar",
+      "start": 49.105,
+      "end": 49.345,
+      "prob": 1.0
+    },
+    {
+      "text": "conta.",
+      "start": 49.345,
+      "end": 49.785,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 50.106,
+      "end": 50.165,
+      "prob": 1.0
+    },
+    {
+      "text": "maioria",
+      "start": 50.165,
+      "end": 50.425,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 50.425,
+      "end": 50.665,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 50.665,
+      "end": 51.025,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 51.025,
+      "end": 51.205,
+      "prob": 1.0
+    },
+    {
+      "text": "consegue",
+      "start": 51.205,
+      "end": 51.705,
+      "prob": 1.0
+    },
+    {
+      "text": "sustentar",
+      "start": 51.705,
+      "end": 52.225,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 52.225,
+      "end": 52.385,
+      "prob": 1.0
+    },
+    {
+      "text": "próprio",
+      "start": 52.385,
+      "end": 52.705,
+      "prob": 1.0
+    },
+    {
+      "text": "silêncio",
+      "start": 52.705,
+      "end": 53.265,
+      "prob": 1.0
+    },
+    {
+      "text": "diante",
+      "start": 53.265,
+      "end": 53.565,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 53.565,
+      "end": 53.705,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 53.705,
+      "end": 53.805,
+      "prob": 1.0
+    },
+    {
+      "text": "proposta",
+      "start": 53.805,
+      "end": 54.245,
+      "prob": 1.0
+    },
+    {
+      "text": "tão",
+      "start": 54.245,
+      "end": 54.545,
+      "prob": 1.0
+    },
+    {
+      "text": "baixa",
+      "start": 54.545,
+      "end": 54.965,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 54.965,
+      "end": 55.205,
+      "prob": 0.989
+    },
+    {
+      "text": "acaba",
+      "start": 55.205,
+      "end": 55.445,
+      "prob": 1.0
+    },
+    {
+      "text": "começando",
+      "start": 55.445,
+      "end": 55.925,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 55.925,
+      "end": 56.005,
+      "prob": 1.0
+    },
+    {
+      "text": "negociar",
+      "start": 56.005,
+      "end": 56.505,
+      "prob": 1.0
+    },
+    {
+      "text": "contra",
+      "start": 56.505,
+      "end": 56.725,
+      "prob": 1.0
+    },
+    {
+      "text": "si",
+      "start": 56.725,
+      "end": 57.005,
+      "prob": 0.996
+    },
+    {
+      "text": "mesma.",
+      "start": 57.005,
+      "end": 57.345,
+      "prob": 0.996
+    },
+    {
+      "text": "Segundo,",
+      "start": 57.725,
+      "end": 58.112,
+      "prob": 0.998
+    },
+    {
+      "text": "se",
+      "start": 58.392,
+      "end": 58.505,
+      "prob": 1.0
+    },
+    {
+      "text": "quiser",
+      "start": 58.505,
+      "end": 58.805,
+      "prob": 1.0
+    },
+    {
+      "text": "continuar",
+      "start": 58.805,
+      "end": 59.225,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 59.225,
+      "end": 59.405,
+      "prob": 1.0
+    },
+    {
+      "text": "negociação,",
+      "start": 59.405,
+      "end": 60.025,
+      "prob": 1.0
+    },
+    {
+      "text": "faça",
+      "start": 60.265,
+      "end": 60.485,
+      "prob": 1.0
+    },
+    {
+      "text": "apenas",
+      "start": 60.485,
+      "end": 60.825,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 60.825,
+      "end": 61.185,
+      "prob": 0.999
+    },
+    {
+      "text": "pergunta.",
+      "start": 61.185,
+      "end": 61.557,
+      "prob": 1.0
+    },
+    {
+      "text": "Me",
+      "start": 62.05,
+      "end": 62.145,
+      "prob": 1.0
+    },
+    {
+      "text": "ajuda",
+      "start": 62.145,
+      "end": 62.345,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 62.345,
+      "end": 62.445,
+      "prob": 1.0
+    },
+    {
+      "text": "entender",
+      "start": 62.445,
+      "end": 62.705,
+      "prob": 1.0
+    },
+    {
+      "text": "como",
+      "start": 62.705,
+      "end": 63.165,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 63.165,
+      "end": 63.445,
+      "prob": 1.0
+    },
+    {
+      "text": "chegou",
+      "start": 63.445,
+      "end": 63.745,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 63.745,
+      "end": 63.845,
+      "prob": 0.999
+    },
+    {
+      "text": "esse",
+      "start": 63.845,
+      "end": 63.945,
+      "prob": 0.998
+    },
+    {
+      "text": "valor?",
+      "start": 63.945,
+      "end": 64.205,
+      "prob": 1.0
+    },
+    {
+      "text": "Agora",
+      "start": 64.637,
+      "end": 64.895,
+      "prob": 0.846
+    },
+    {
+      "text": "é",
+      "start": 64.895,
+      "end": 65.055,
+      "prob": 0.942
+    },
+    {
+      "text": "a",
+      "start": 65.055,
+      "end": 65.215,
+      "prob": 0.964
+    },
+    {
+      "text": "outra",
+      "start": 65.215,
+      "end": 65.495,
+      "prob": 0.998
+    },
+    {
+      "text": "pessoa",
+      "start": 65.495,
+      "end": 65.955,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 65.955,
+      "end": 66.135,
+      "prob": 0.997
+    },
+    {
+      "text": "precisa",
+      "start": 66.135,
+      "end": 66.475,
+      "prob": 0.996
+    },
+    {
+      "text": "explicar",
+      "start": 66.475,
+      "end": 66.975,
+      "prob": 0.998
+    },
+    {
+      "text": "e",
+      "start": 66.975,
+      "end": 67.255,
+      "prob": 0.988
+    },
+    {
+      "text": "justificar",
+      "start": 67.255,
+      "end": 67.835,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 67.835,
+      "end": 67.975,
+      "prob": 0.996
+    },
+    {
+      "text": "proposta",
+      "start": 67.975,
+      "end": 68.415,
+      "prob": 0.999
+    },
+    {
+      "text": "dela.",
+      "start": 68.415,
+      "end": 68.695,
+      "prob": 0.998
+    },
+    {
+      "text": "E",
+      "start": 68.935,
+      "end": 68.995,
+      "prob": 0.992
+    },
+    {
+      "text": "quem",
+      "start": 68.995,
+      "end": 69.195,
+      "prob": 0.993
+    },
+    {
+      "text": "está",
+      "start": 69.195,
+      "end": 69.395,
+      "prob": 0.998
+    },
+    {
+      "text": "se",
+      "start": 69.395,
+      "end": 69.535,
+      "prob": 0.993
+    },
+    {
+      "text": "explicando",
+      "start": 69.535,
+      "end": 70.075,
+      "prob": 1.0
+    },
+    {
+      "text": "passa",
+      "start": 70.075,
+      "end": 70.455,
+      "prob": 0.907
+    },
+    {
+      "text": "a",
+      "start": 70.455,
+      "end": 70.555,
+      "prob": 0.993
+    },
+    {
+      "text": "ocupar",
+      "start": 70.555,
+      "end": 70.895,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 70.895,
+      "end": 71.015,
+      "prob": 0.998
+    },
+    {
+      "text": "posição",
+      "start": 71.015,
+      "end": 71.395,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 71.395,
+      "end": 71.735,
+      "prob": 0.998
+    },
+    {
+      "text": "vulnerável",
+      "start": 71.735,
+      "end": 72.395,
+      "prob": 0.999
+    },
+    {
+      "text": "na",
+      "start": 72.395,
+      "end": 72.515,
+      "prob": 0.998
+    },
+    {
+      "text": "negociação.",
+      "start": 72.515,
+      "end": 73.072,
+      "prob": 1.0
+    },
+    {
+      "text": "Terceiro,",
+      "start": 73.478,
+      "end": 73.857,
+      "prob": 0.899
+    },
+    {
+      "text": "se",
+      "start": 74.15,
+      "end": 74.235,
+      "prob": 0.997
+    },
+    {
+      "text": "a",
+      "start": 74.235,
+      "end": 74.315,
+      "prob": 1.0
+    },
+    {
+      "text": "proposta",
+      "start": 74.315,
+      "end": 74.715,
+      "prob": 1.0
+    },
+    {
+      "text": "for",
+      "start": 74.715,
+      "end": 74.935,
+      "prob": 0.999
+    },
+    {
+      "text": "realmente",
+      "start": 74.935,
+      "end": 75.515,
+      "prob": 1.0
+    },
+    {
+      "text": "desrespeitosa,",
+      "start": 75.515,
+      "end": 76.415,
+      "prob": 1.0
+    },
+    {
+      "text": "simplesmente",
+      "start": 76.575,
+      "end": 77.155,
+      "prob": 1.0
+    },
+    {
+      "text": "encerre",
+      "start": 77.155,
+      "end": 77.815,
+      "prob": 0.991
+    },
+    {
+      "text": "a",
+      "start": 77.815,
+      "end": 77.895,
+      "prob": 1.0
+    },
+    {
+      "text": "conversa.",
+      "start": 77.895,
+      "end": 78.375,
+      "prob": 1.0
+    },
+    {
+      "text": "Diga,",
+      "start": 78.67,
+      "end": 78.965,
+      "prob": 0.912
+    },
+    {
+      "text": "olha,",
+      "start": 79.165,
+      "end": 79.505,
+      "prob": 0.992
+    },
+    {
+      "text": "nesse",
+      "start": 79.785,
+      "end": 80.025,
+      "prob": 0.997
+    },
+    {
+      "text": "valor",
+      "start": 80.025,
+      "end": 80.365,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 80.365,
+      "end": 80.725,
+      "prob": 0.803
+    },
+    {
+      "text": "somos",
+      "start": 80.725,
+      "end": 81.085,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 81.085,
+      "end": 81.205,
+      "prob": 1.0
+    },
+    {
+      "text": "escolha",
+      "start": 81.205,
+      "end": 81.525,
+      "prob": 1.0
+    },
+    {
+      "text": "certa",
+      "start": 81.525,
+      "end": 81.825,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 81.825,
+      "end": 81.985,
+      "prob": 0.352
+    },
+    {
+      "text": "você,",
+      "start": 81.985,
+      "end": 82.298,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 82.58,
+      "end": 82.845,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 82.845,
+      "end": 83.185,
+      "prob": 0.943
+    },
+    {
+      "text": "isso",
+      "start": 83.185,
+      "end": 83.365,
+      "prob": 1.0
+    },
+    {
+      "text": "mudar,",
+      "start": 83.365,
+      "end": 83.705,
+      "prob": 1.0
+    },
+    {
+      "text": "sabe",
+      "start": 83.985,
+      "end": 84.205,
+      "prob": 0.997
+    },
+    {
+      "text": "onde",
+      "start": 84.205,
+      "end": 84.345,
+      "prob": 1.0
+    },
+    {
+      "text": "me",
+      "start": 84.345,
+      "end": 84.465,
+      "prob": 0.999
+    },
+    {
+      "text": "encontrar.",
+      "start": 84.465,
+      "end": 84.825,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 85.151,
+      "end": 85.225,
+      "prob": 1.0
+    },
+    {
+      "text": "pronto,",
+      "start": 85.225,
+      "end": 85.625,
+      "prob": 1.0
+    },
+    {
+      "text": "sem",
+      "start": 85.96,
+      "end": 86.145,
+      "prob": 1.0
+    },
+    {
+      "text": "raiva,",
+      "start": 86.145,
+      "end": 86.645,
+      "prob": 1.0
+    },
+    {
+      "text": "sem",
+      "start": 86.805,
+      "end": 86.985,
+      "prob": 1.0
+    },
+    {
+      "text": "discursos,",
+      "start": 86.985,
+      "end": 87.745,
+      "prob": 1.0
+    },
+    {
+      "text": "sem",
+      "start": 87.885,
+      "end": 88.005,
+      "prob": 1.0
+    },
+    {
+      "text": "tentar",
+      "start": 88.005,
+      "end": 88.305,
+      "prob": 1.0
+    },
+    {
+      "text": "provar",
+      "start": 88.305,
+      "end": 88.725,
+      "prob": 1.0
+    },
+    {
+      "text": "nada,",
+      "start": 88.725,
+      "end": 89.035,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 89.406,
+      "end": 89.565,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 89.565,
+      "end": 89.685,
+      "prob": 1.0
+    },
+    {
+      "text": "está",
+      "start": 89.685,
+      "end": 89.905,
+      "prob": 1.0
+    },
+    {
+      "text": "ofendido.",
+      "start": 89.905,
+      "end": 90.416,
+      "prob": 1.0
+    },
+    {
+      "text": "Simplesmente",
+      "start": 90.925,
+      "end": 91.405,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 91.405,
+      "end": 91.565,
+      "prob": 0.999
+    },
+    {
+      "text": "está",
+      "start": 91.565,
+      "end": 91.765,
+      "prob": 1.0
+    },
+    {
+      "text": "disponível",
+      "start": 91.765,
+      "end": 92.325,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 92.325,
+      "end": 92.525,
+      "prob": 0.998
+    },
+    {
+      "text": "negociar",
+      "start": 92.525,
+      "end": 93.065,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 93.065,
+      "end": 93.205,
+      "prob": 1.0
+    },
+    {
+      "text": "aquele",
+      "start": 93.205,
+      "end": 93.445,
+      "prob": 1.0
+    },
+    {
+      "text": "preço.",
+      "start": 93.445,
+      "end": 93.785,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 94.104,
+      "end": 94.145,
+      "prob": 1.0
+    },
+    {
+      "text": "sabe",
+      "start": 94.145,
+      "end": 94.325,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 94.325,
+      "end": 94.425,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 94.425,
+      "end": 94.525,
+      "prob": 1.0
+    },
+    {
+      "text": "coisa?",
+      "start": 94.525,
+      "end": 94.845,
+      "prob": 1.0
+    },
+    {
+      "text": "Quem",
+      "start": 95.025,
+      "end": 95.245,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 95.245,
+      "end": 95.465,
+      "prob": 1.0
+    },
+    {
+      "text": "está",
+      "start": 95.465,
+      "end": 95.745,
+      "prob": 1.0
+    },
+    {
+      "text": "disponível",
+      "start": 95.745,
+      "end": 96.325,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 96.325,
+      "end": 96.425,
+      "prob": 1.0
+    },
+    {
+      "text": "qualquer",
+      "start": 96.425,
+      "end": 96.805,
+      "prob": 1.0
+    },
+    {
+      "text": "custo",
+      "start": 96.805,
+      "end": 97.445,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 97.445,
+      "end": 97.665,
+      "prob": 0.623
+    },
+    {
+      "text": "torna",
+      "start": 97.665,
+      "end": 98.025,
+      "prob": 1.0
+    },
+    {
+      "text": "muito",
+      "start": 98.025,
+      "end": 98.505,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 98.505,
+      "end": 98.825,
+      "prob": 1.0
+    },
+    {
+      "text": "valorizado.",
+      "start": 98.825,
+      "end": 99.379,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 99.805,
+      "end": 99.895,
+      "prob": 0.937
+    },
+    {
+      "text": "grande",
+      "start": 99.895,
+      "end": 100.255,
+      "prob": 0.996
+    },
+    {
+      "text": "lição",
+      "start": 100.255,
+      "end": 100.635,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 100.635,
+      "end": 100.815,
+      "prob": 0.995
+    },
+    {
+      "text": "esta.",
+      "start": 100.815,
+      "end": 101.064,
+      "prob": 0.991
+    },
+    {
+      "text": "O",
+      "start": 101.402,
+      "end": 101.475,
+      "prob": 0.998
+    },
+    {
+      "text": "primeiro",
+      "start": 101.475,
+      "end": 101.875,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 101.875,
+      "end": 102.075,
+      "prob": 0.996
+    },
+    {
+      "text": "começar",
+      "start": 102.075,
+      "end": 102.355,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 102.355,
+      "end": 102.535,
+      "prob": 0.993
+    },
+    {
+      "text": "defender",
+      "start": 102.535,
+      "end": 102.835,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 102.835,
+      "end": 103.055,
+      "prob": 0.999
+    },
+    {
+      "text": "próprio",
+      "start": 103.055,
+      "end": 103.415,
+      "prob": 0.996
+    },
+    {
+      "text": "preço",
+      "start": 103.415,
+      "end": 103.835,
+      "prob": 0.999
+    },
+    {
+      "text": "geralmente",
+      "start": 103.835,
+      "end": 104.675,
+      "prob": 0.905
+    },
+    {
+      "text": "perde",
+      "start": 104.675,
+      "end": 105.075,
+      "prob": 0.996
+    },
+    {
+      "text": "força",
+      "start": 105.075,
+      "end": 105.595,
+      "prob": 0.992
+    },
+    {
+      "text": "na",
+      "start": 105.595,
+      "end": 105.735,
+      "prob": 0.996
+    },
+    {
+      "text": "negociação.",
+      "start": 105.735,
+      "end": 106.343,
+      "prob": 1.0
+    },
+    {
+      "text": "Então,",
+      "start": 106.635,
+      "end": 106.935,
+      "prob": 0.998
+    },
+    {
+      "text": "faça",
+      "start": 107.255,
+      "end": 107.435,
+      "prob": 0.999
+    },
+    {
+      "text": "questão",
+      "start": 107.435,
+      "end": 107.975,
+      "prob": 0.992
+    },
+    {
+      "text": "de",
+      "start": 107.975,
+      "end": 108.215,
+      "prob": 0.997
+    },
+    {
+      "text": "que",
+      "start": 108.215,
+      "end": 108.375,
+      "prob": 0.999
+    },
+    {
+      "text": "nunca",
+      "start": 108.375,
+      "end": 108.815,
+      "prob": 0.995
+    },
+    {
+      "text": "seja",
+      "start": 108.815,
+      "end": 109.215,
+      "prob": 1.0
+    },
+    {
+      "text": "você.",
+      "start": 109.215,
+      "end": 109.503,
+      "prob": 0.999
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.846,
+      "end": 5.58,
+      "text": "Quando alguém tenta pagar menos do que você cobra, nunca fique defendendo seu preço."
+    },
+    {
+      "start": 5.928,
+      "end": 7.46,
+      "text": "Em vez disso, diga o seguinte."
+    },
+    {
+      "start": 8.005,
+      "end": 12.6,
+      "text": "Ao longo dos anos, já vi muitas pessoas boas perderem negócios por causa disso."
+    },
+    {
+      "start": 12.959,
+      "end": 19.624,
+      "text": "Alguém chega e diz, nossa, está muito caro! Ou faz uma proposta com um valor tão baixo que chega a ser ofensivo."
+    },
+    {
+      "start": 19.943,
+      "end": 25.025,
+      "text": "E o que a maioria das pessoas faz? Começa a se explicar, listar tudo o que justifica aquele preço,"
+    },
+    {
+      "start": 25.225,
+      "end": 28.305,
+      "text": "falar mais rápido e tentar convencer o outro de que vale a pena."
+    },
+    {
+      "start": 28.63,
+      "end": 34.694,
+      "text": "Mas entenda o que acabou de acontecer. Você passou a ser o candidato e a outra pessoa virou o avaliador."
+    },
+    {
+      "start": 35.076,
+      "end": 37.905,
+      "text": "Então, inverta esse jogo. São três movimentos."
+    },
+    {
+      "start": 38.356,
+      "end": 41.935,
+      "text": "Primeiro, repita o valor que a pessoa ofereceu e fique em silêncio."
+    },
+    {
+      "start": 42.316,
+      "end": 46.428,
+      "text": "A pessoa diz, eu pago 40. Você responde calmamente, 40."
+    },
+    {
+      "start": 46.997,
+      "end": 49.785,
+      "text": "E para de falar. Deixe o silêncio tomar conta."
+    },
+    {
+      "start": 50.106,
+      "end": 54.965,
+      "text": "A maioria das pessoas não consegue sustentar o próprio silêncio diante de uma proposta tão baixa"
+    },
+    {
+      "start": 54.965,
+      "end": 57.345,
+      "text": "e acaba começando a negociar contra si mesma."
+    },
+    {
+      "start": 57.725,
+      "end": 61.557,
+      "text": "Segundo, se quiser continuar a negociação, faça apenas uma pergunta."
+    },
+    {
+      "start": 62.05,
+      "end": 64.205,
+      "text": "Me ajuda a entender como você chegou a esse valor?"
+    },
+    {
+      "start": 64.637,
+      "end": 68.695,
+      "text": "Agora é a outra pessoa que precisa explicar e justificar a proposta dela."
+    },
+    {
+      "start": 68.935,
+      "end": 73.072,
+      "text": "E quem está se explicando passa a ocupar uma posição mais vulnerável na negociação."
+    },
+    {
+      "start": 73.478,
+      "end": 78.375,
+      "text": "Terceiro, se a proposta for realmente desrespeitosa, simplesmente encerre a conversa."
+    },
+    {
+      "start": 78.67,
+      "end": 84.825,
+      "text": "Diga, olha, nesse valor não somos a escolha certa pra você, mas se isso mudar, sabe onde me encontrar."
+    },
+    {
+      "start": 85.151,
+      "end": 90.416,
+      "text": "E pronto, sem raiva, sem discursos, sem tentar provar nada, você não está ofendido."
+    },
+    {
+      "start": 90.925,
+      "end": 93.785,
+      "text": "Simplesmente não está disponível para negociar por aquele preço."
+    },
+    {
+      "start": 94.104,
+      "end": 99.379,
+      "text": "E sabe de uma coisa? Quem não está disponível a qualquer custo se torna muito mais valorizado."
+    },
+    {
+      "start": 99.805,
+      "end": 109.503,
+      "text": "A grande lição é esta. O primeiro a começar a defender o próprio preço geralmente perde força na negociação. Então, faça questão de que nunca seja você."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Eduardo Schroeder, Escola do Franchising",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -28.8,
+      -28.8
+    ],
+    "mix_db": -28.8,
+    "used": "mix",
+    "noise_db": -35.5,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 51
+  },
+  "timing": {
+    "audio_s": 0.79,
+    "whisper_s": 12.53,
+    "total_s": 13.33
+  },
+  "voz_s": 96.82
+}

@@ -1,0 +1,48 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-21-ouca-sua-mulher.mp4",
+  "source_sig": "53574580:1794748004400000000",
+  "stem": "16h-2026-11-21-ouca-sua-mulher",
+  "duration": 35.367,
+  "noise_db": -18.3,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      13.514
+    ],
+    [
+      13.804,
+      28.548
+    ],
+    [
+      28.803,
+      35.367
+    ]
+  ],
+  "silences": [
+    [
+      13.514,
+      13.804
+    ],
+    [
+      28.548,
+      28.803
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.5,
+      -17.5
+    ],
+    "mix_db": -17.5,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -28.8,
+    "noise_peak_db": -12.3,
+    "speech_db": -12.3,
+    "threshold_db": -18.3
+  }
+}

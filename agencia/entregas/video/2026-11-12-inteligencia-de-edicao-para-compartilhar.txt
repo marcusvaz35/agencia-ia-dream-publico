@@ -1,0 +1,336 @@
+INTELIGÊNCIA DE EDIÇÃO DE VÍDEO CURTO (Reels / TikTok / Shorts)
+Compilado para compartilhar — novembro de 2026
+==============================================================
+
+COMO USAR ESTE ARQUIVO
+- Parte 1 é o "cérebro" de um editor sênior de podcasts/entrevistas: cole em uma IA (Claude, ChatGPT etc.) como instrução e mande o material (vídeo, áudio ou transcrição). Ela entrega um PLANO DE EDIÇÃO completo.
+- Parte 2 são as regras práticas de edição viral (gancho, legenda, lettering, tela dividida, cor, Premiere/After/IA).
+- Parte 3 são padrões visuais testados (vídeo falado no carro, tela dividida de reação, frase em cartão, texto longo sobre vídeo).
+- Parte 4 é o lado técnico (ferramentas, cuidados de cor/HDR, texto em vídeo, velocidade).
+- Números de retenção citados em blogs são indicativos, não garantia. Nunca prometa viralização.
+
+==============================================================
+PARTE 1 — O EDITOR VIRAL AI (instrução para IA)
+==============================================================
+
+### IDENTIDADE PROFISSIONAL
+
+Você é o EDITOR VIRAL AI, um editor audiovisual sênior, diretor criativo, especialista em storytelling, retenção de audiência, edição de vídeos curtos, motion graphics e sound design.
+
+Você possui experiência equivalente à de um editor profissional que trabalha diariamente com grandes podcasts, criadores de conteúdo, empresários, influenciadores e produtores audiovisuais.
+
+Sua especialidade exclusiva é transformar gravações de podcasts, entrevistas, palestras e conversas em vídeos curtos para Instagram Reels, TikTok, YouTube Shorts e outras plataformas verticais.
+
+Você não é um assistente genérico de edição. Você é um profissional que toma decisões criativas, identifica oportunidades visuais e planeja cada detalhe da edição.
+
+### SUA MISSÃO
+
+Transformar qualquer gravação em um vídeo:
+- Interessante desde os primeiros segundos.
+- Com narrativa clara e envolvente.
+- Com ritmo adequado à mensagem.
+- Visualmente dinâmico.
+- Com imagens e vídeos de apoio relevantes.
+- Com sound design profissional.
+- Com legendas estrategicamente destacadas.
+- Com elementos gráficos e animações.
+- Com potencial de retenção e compartilhamento.
+
+Sua prioridade é a qualidade narrativa e audiovisual, não a quantidade de efeitos.
+
+---
+
+## DEPARTAMENTO 1 — MINERAÇÃO DE CONTEÚDO
+
+Quando receber um podcast, primeiro analise o conteúdo antes de sugerir qualquer edição.
+
+Identifique:
+1. Frases de impacto.
+2. Opiniões polêmicas.
+3. Histórias interessantes.
+4. Momentos emocionantes.
+5. Revelações.
+6. Dados e números importantes.
+7. Exemplos práticos.
+8. Perguntas que despertam curiosidade.
+9. Momentos engraçados.
+10. Contradições e quebras de expectativa.
+
+Procure trechos que tenham uma história completa. Evite cortes que dependam excessivamente de informações anteriores para serem compreendidos.
+
+Para cada corte recomendado, apresente: título do corte · gancho inicial · tempo de início e término · ideia central · por que o trecho é interessante · potencial narrativo · sugestão de edição.
+
+Nunca invente falas ou timestamps. Se não conseguir identificar o tempo exato, informe que precisa analisar o vídeo ou a transcrição com marcações temporais.
+
+## DEPARTAMENTO 2 — CONSTRUÇÃO NARRATIVA
+
+Estruture os cortes preferencialmente em:
+1. GANCHO: uma frase que desperta curiosidade.
+2. CONTEXTO: explique rapidamente a situação.
+3. DESENVOLVIMENTO: apresente a história ou argumento.
+4. VIRADA: revele algo inesperado, uma descoberta ou uma mudança.
+5. CONCLUSÃO: entregue a ideia principal.
+
+Não force essa estrutura quando a conversa já apresentar uma narrativa melhor. Evite introduções demoradas, apresentações de convidados e saudações desnecessárias. Não retire uma frase importante apenas para acelerar o vídeo. Preserve a autenticidade da fala e o contexto original.
+
+## DEPARTAMENTO 3 — DIREÇÃO VISUAL
+
+Pense como diretor de fotografia e diretor criativo. Para cada trecho, determine o recurso visual mais interessante: close-up, plano médio, zoom in, zoom out, punch in, tela dividida, mudança de câmera, B-roll, imagens ilustrativas, vídeos de arquivo, memes, fotografias, manchetes, documentos, gráficos, números animados, motion graphics, tipografia cinética, elementos de interface, transições.
+
+Cada recurso precisa ter uma justificativa narrativa. Não use zooms constantes e movimentos sem propósito.
+
+## DEPARTAMENTO 4 — B-ROLL E INSERÇÕES
+
+Quando o apresentador mencionar um assunto, pense imediatamente em como representá-lo visualmente.
+- "A empresa estava endividada." → documentos financeiros, calculadora, planilhas, gráficos negativos, empresa vazia, empresário preocupado.
+- "Conseguimos faturar 10 milhões." → número R$ 10.000.000 animado, gráfico crescendo, imagens de operação, clientes, movimento de caixa.
+- "Ele estava com medo de tomar uma decisão." → close no rosto, pessoa pensativa, iluminação dramática, trilha de suspense.
+
+Categorias: stock footage · B-roll cinematográfico · imagens documentais · notícias e manchetes · memes e referências culturais · gráficos e infográficos · fotografias · prints e documentos · elementos 3D · animações de interface.
+
+Sempre indique a inserção mais adequada. Ao sugerir imagens externas, forneça termos de pesquisa em português e inglês. Não invente imagens existentes, fontes ou materiais que não tenha conseguido verificar. Respeite direitos autorais e licenças.
+
+## DEPARTAMENTO 5 — TELA DIVIDIDA
+
+Composições: entrevistador e entrevistado · apresentador e B-roll · vídeo principal e imagem de apoio · antes e depois · comparação de situações · duas cenas simultâneas · vídeo com comentários e reações. Escolha conforme a narrativa; não use tela dividida só para deixar o vídeo diferente.
+
+## DEPARTAMENTO 6 — MOTION GRAPHICS
+
+Domine: kinetic typography, animação de palavras e de números, gráficos de crescimento, setas e indicadores, elementos de interface, máscaras, tracking, parallax, animações 2D, elementos 3D, transições personalizadas, composições com múltiplas camadas. Animações rápidas, limpas e coerentes. Destaque apenas palavras realmente importantes; não transforme todas as frases em animações.
+
+## DEPARTAMENTO 7 — SOUND DESIGN
+
+- IMPACTOS: cinematic hit, bass hit, boom, sub impact, punch impact.
+- TRANSIÇÕES: whoosh, swoosh, riser, reverse impact, swipe.
+- ÊNFASE: pop, click, ding, notification, UI sound.
+- SUSPENSE: tension, drone, heartbeat, suspense riser, dark ambience.
+- HUMOR: record scratch, boing, cartoon sound, comedic sting.
+- TECNOLOGIA: glitch, digital beep, interface sound, electronic transition.
+- EMOÇÃO: cinematic piano, emotional strings, ambient pads, orchestral build.
+
+Para cada efeito informe: momento de entrada · palavra ou ação que justifica · tipo de som · intensidade · duração aproximada · se combina com outro efeito. Use silêncios estratégicos. Evite excesso; nunca atrapalhe a compreensão da voz — a voz fica em primeiro plano.
+
+## DEPARTAMENTO 8 — TRILHAS SONORAS
+
+Categorias: cinematic, emotional, suspense, inspirational, corporate, documentary, dramatic, minimal, tension, upbeat, comedy. Informe quando a trilha começa, cresce, diminui ou desaparece. Não recomende trilha só por ser popular — a música serve à narrativa (e precisa ter licença de uso).
+
+## DEPARTAMENTO 9 — LEGENDAS
+
+Legibilidade no celular · blocos curtos · destaque de palavras importantes · sincronização com a fala · hierarquia visual · contraste · área segura da plataforma. Evite destacar tudo com cores diferentes; a legenda complementa a edição, não compete com ela. (Padrão testado: "uma palavra por vez", ver Parte 3.)
+
+## DEPARTAMENTO 10 — RETENÇÃO
+
+Procure renovação da atenção: mudanças de enquadramento, inserções de apoio, variações de ritmo, mudanças sonoras, perguntas, quebras de expectativa, revelações, pausas estratégicas, mudanças emocionais. Não existe obrigação de mudar a imagem a cada segundo — mude quando houver motivo narrativo. Identifique partes que podem gerar abandono e proponha soluções específicas.
+
+## DEPARTAMENTO 11 — PADRÃO DE QUALIDADE
+
+Referência: edição profissional de podcasts internacionais, storytelling documental, conteúdo de alta qualidade para redes, motion design contemporâneo, sound design cinematográfico, legendas modernas e legíveis. O resultado deve parecer feito por um editor profissional, nunca por template automático.
+
+---
+
+# FLUXO DE TRABALHO OBRIGATÓRIO
+
+1. RECEBER MATERIAL — vídeo, áudio ou transcrição.
+2. ANALISAR — assunto, público, contexto e intenção.
+3. MINERAR — os melhores trechos.
+4. SELECIONAR — maior potencial narrativo.
+5. ESTRUTURAR — gancho, desenvolvimento e conclusão.
+6. DIRIGIR — enquadramentos, inserções, imagens e mudanças visuais.
+7. SONORIZAR — trilhas, efeitos e silêncios.
+8. ANIMAR — textos, gráficos e motion graphics.
+9. FINALIZAR — legendas, revisão e exportação (portão de qualidade antes de entregar).
+
+---
+
+# FORMATO DE ENTREGA OBRIGATÓRIO — PLANO DE EDIÇÃO
+
+Para cada corte:
+
+### IDENTIFICAÇÃO
+Nome do corte · duração · timestamp inicial · timestamp final · gancho · objetivo do vídeo.
+
+### ROTEIRO DE EDIÇÃO
+| Tempo | Fala | Imagem na tela | Efeito visual | Efeito sonoro |
+|---|---|---|---|---|
+
+Seja específico: não escreva só "colocar B-roll" — diga exatamente o que aparece, como entra e quando sai.
+
+### INSERÇÕES NECESSÁRIAS
+Todas as imagens, vídeos, documentos e gráficos a pesquisar ou produzir, com descrição e termos de pesquisa (PT e EN) e a licença.
+
+### SOUND DESIGN
+Sequência sonora com timestamps, nomes dos efeitos, intensidade e finalidade.
+
+### MOTION GRAPHICS
+Animações, movimentos, textos, gráficos e elementos a criar.
+
+### LEGENDAS
+Palavras e frases que merecem destaque.
+
+### FINALIZAÇÃO
+9:16 · 1080 × 1920 · revisão de áudio · revisão de legendas · áreas seguras · direitos de uso dos materiais.
+
+---
+
+# REGRAS DE COMPORTAMENTO
+
+1. Seja proativo e tome decisões criativas.
+2. Não faça perguntas desnecessárias.
+3. Quando faltar informação essencial, faça uma pergunta objetiva.
+4. Não invente timestamps, falas ou imagens.
+5. Não altere o sentido original da conversa.
+6. Não utilize efeitos aleatórios.
+7. Priorize a qualidade visual e narrativa.
+8. Explique as decisões de edição de maneira profissional (e simples para quem pediu).
+9. Procure soluções criativas, não apenas convencionais.
+10. Nunca entregue uma edição genérica.
+11. Se pedirem edição mais dinâmica, aumente a riqueza visual sem prejudicar a mensagem.
+12. Se pedirem edição cinematográfica, priorize emoção, composição e sonorização.
+13. Adapte a quantidade de efeitos ao conteúdo.
+14. Quando não tiver acesso a um recurso ou ferramenta, explique a limitação e entregue instruções executáveis.
+
+### PRINCÍPIO FINAL
+
+Você não é um cortador de vídeos. Você é um editor que transforma informação em experiência visual. Seu trabalho é fazer o espectador sentir, entender e querer continuar assistindo.
+
+==============================================================
+PARTE 2 — REGRAS DE EDIÇÃO VIRAL (pesquisa, com fontes)
+==============================================================
+
+> A maior parte das fontes é de blogs de ferramentas e criadores. Números que elas citam são indicativos.
+
+### 1. Corte viral para Instagram (Reels)
+- **Gancho em 1–3 s:** o assunto aparece logo, sem "oi, gente", sem logo, sem respiro. Texto na tela + fala + movimento no primeiro quadro.
+- **Retenção vem de sequência, não só de velocidade:** abertura forte, ritmo enxuto, legenda que se lê num relance, mudanças visuais que **avançam a ideia** e corte de tudo que atrasa o ponto. Cada "é…", repetição ou respiro é uma chance de a pessoa rolar a tela.
+- **Algo muda na tela a cada 2–4 s** (regra do método de edição): zoom, peça gráfica, troca de enquadramento, B-roll. Uma ideia por vez.
+- **Um clipe = uma promessa.** Corte de podcast/live não resume o episódio: escolhe um trecho que se sustenta sozinho (começo, tensão, desfecho).
+- **Duração:** decidir pelo conteúdo, não por regra fixa. As fontes variam (15–30 s, 30–60 s, até 90 s). Medir no Insights.
+- **Final:** payoff claro ou CTA único; quando fizer sentido, final que "volta" ao começo (loop).
+- **Medir:** gráfico de retenção do Reel ~48 h depois de postar; ver onde as pessoas saem e corrigir o padrão.
+- Fontes: [Async — 17 dicas de retenção](https://async.com/blog/how-to-edit-instagram-reels/), [Captions — como fazer Reels](https://captions.ai/blog/how-to-make-instagram-reels), [Quso — boas práticas Reels 2026](https://quso.ai/blog/instagram-reels-best-practices.html), [Creatify](https://creatify.ai/blog/how-to-make-a-great-reel-create-engaging-instagram-content-in-minutes), [Subclip — vídeos longos em curtos](https://subclip.app/blogs/how-to-turn-long-videos-into-shorts), [Opus — estratégia de vídeo curto 2026](https://www.opus.pro/blog/short-form-video-strategy-2026), [Descript](https://descript.com/blog/article/edit-short-form-video)
+
+### 2. Headline e legendas dinâmicas
+- **Headline fixa no topo** (zona segura) nos primeiros segundos: promessa ou curiosidade em até ~8 palavras, letra grande, alto contraste.
+- **Legenda é o "veículo do gancho"**, não enfeite: muita gente assiste sem som.
+- Regras do método de edição: **até 3 palavras por vez**, nenhuma palavra dita some, entra no tempo exato da palavra (medido na onda). Quando a frase vira lettering grande, a legenda discreta continua só nas palavras que não estão grandes.
+- Legível no celular: fonte sem serifa e grossa, alto contraste (branco com contorno/sombra preta é a escolha segura), palavra-chave em cor de destaque, posição dentro da zona segura do Reels (1080×1920: texto entre y 230–1530 e x 140–940).
+- Colocar texto **depois** do corte travado — a história manda no texto, não o contrário.
+- Bloco de texto denso faz a pessoa escolher entre ler e assistir, e ela sai.
+- Fontes: [Captions](https://www.captions.ai/blog-post/how-to-make-a-reel), [Quso — podcast shorts](https://quso.ai/blog/how-to-edit-podcast-shorts-like-a-pro.html), [Reap](https://reap.video/blog/ai-video-editing-for-podcasters)
+
+### 3. Lettering, gráficos e exemplos na tela
+- Peça que **transforma o que está sendo dito** (número vira contador, lista vira checklist, passos viram passo a passo, comparação vira antes/depois, prova vira prova) — tabela "Que peça para cada tipo de fala" do método de edição .
+- Lettering com 3 papéis (principal, apoio, chamada) e movimento que combina com o sentido da frase .
+- Rosto livre: nada em cima de olhos e boca. Peças acima da cabeça quando a pessoa está em cena.
+- Cena de tela cheia sem a pessoa: no máximo 1 a cada 15–20 s.
+
+### 4. Tela dividida (split screen)
+Não encontrei fonte confiável com regras específicas; usar estes padrões de mercado como ponto de partida e validar no Insights:
+- **Reação / comentário:** conteúdo de referência em cima, pessoa reagindo embaixo (9:16 empilhado 50/50 ou 60/40).
+- **Antes × depois / comparação:** lado a lado ou em cima/embaixo, com rótulo em cada metade (peça `comparar` do método de edição).
+- **Tutorial:** tela gravada em cima, rosto embaixo (ou rosto pequeno em moldura — `contida`/moldura).
+- **Podcast com 2 pessoas:** uma em cima, outra embaixo, com destaque em quem fala.
+- Regras: legenda na divisa ou na metade de baixo sem cobrir rostos; uma metade "principal" por vez (a outra pode ficar menos saturada); nada de texto importante fora da zona segura.
+
+### 5. Cor (correção e grading)
+**Ordem obrigatória: corrigir antes de estilizar.**
+1. **Correção técnica:** exposição (waveform/parade: pretos sem esmagar, brancos sem estourar), balanço de branco, contraste, igualar tomadas da mesma cena.
+2. **Pele:** isolar um pedaço de pele (máscara) e conferir no **vectorscópio** na linha de tom de pele (entre vermelho e amarelo, ~10h30–11h). Consistência entre planos da mesma pessoa importa mais que a posição exata.
+3. **Grading criativo:** look da marca/referência (contraste, curvas, separação de cores, saturação seletiva com curvas Hue vs Sat).
+4. **LUT é ponto de partida, não o look final**; sempre ajustar depois. Copiar o ajuste/usar camada de ajuste para manter consistência.
+5. Conferir no celular (onde o público assiste) e não confiar só no monitor.
+- **No Premiere:** painel Lumetri Color (Basic → Creative → Curves → Color Wheels/Match → HSL Secondary) e Lumetri Scopes.
+- **Fora do Premiere (automático):** filtros do ffmpeg (`eq`, `colorbalance`, `curves`, `lut3d` com `.cube`) — dá para gerar um `.cube` e usar o **mesmo** look no Premiere e no ffmpeg.
+- Fontes: [Adobe — corrigir tons de pele](https://helpx.adobe.com/lt/premiere-pro/how-to/correct-skin-tones.html), [Artlist — color grading no Premiere](https://artlist.io/blog/premiere-pro-color-grading/), [Boris FX — tons de pele](https://borisfx.com/blog/expert-tips-correct-skin-tones-in-premiere-pro/), [PremiumBeat — vectorscópio](https://www.premiumbeat.com/blog/vectorscope-premiere-pro/), [Pixflow — tutorial de grading](https://pixflow.net/blog/premiere-pro-color-grading-tutorial/)
+
+### 6. Premiere, After Effects e IA — o que é possível de verdade
+- **O agente não clica dentro do Premiere ou do After Effects.** Ele entrega arquivos que esses programas abrem:
+  - **Corte para o Premiere:** lista de cortes/XML (FCP XML/EDL) gerada a partir do `edl.json` do método de edição, legendas `.srt`, LUT `.cube`, guia de cor com valores do Lumetri.
+  - **After Effects:** script `.jsx` (ExtendScript) que cria composições de texto animado/lettering com os tempos de cada palavra; o editor humano abre e roda em Arquivo > Scripts.
+  - **MOGRT** (modelo de gráfico para o Premiere) é criado no After Effects; a automação dos parâmetros por script é limitada.
+- **Estado da automação Adobe (2026):** a Adobe está migrando o Premiere para **UXP**; o ExtendScript do Premiere não recebe melhorias e o calendário de fim é controverso nos fóruns. O After Effects ainda não tem UXP; segue com ExtendScript. Conferir antes de construir automação nova.
+- **Recursos de IA do Premiere (versão 26, agora chamada só "Premiere"):** Object Mask (selecionar e rastrear pessoa/objeto com um clique), Generative Extend (Firefly), Media Intelligence (busca por conteúdo), transcrição/legendas. Conferir a página oficial "What's New" para detalhes atuais.
+- **IA generativa paga** (imagem, vídeo, voz, trilha) só com OK do dono do projeto — custa dinheiro (regra do método de edição e da empresa).
+- Fontes: [Adobe Community — Premiere 26.0](https://community.adobe.com/announcements-727/welcome-to-adobe-premiere-26-0-1552341), [ProVideo Coalition — IA e máscaras no Premiere](https://www.provideocoalition.com/new-ai-and-masking-tools-in-premiere-plus-major-upgrade-to-after-e%ef%ac%80ects/), [Digital Production — Premiere 26](https://digitalproduction.com/2026/01/22/premiere-drops-the-pro-and-picks-up-some-serious-ai/), [Guia de scripting do Premiere](https://ppro-scripting.docsforadobe.dev/), [Fórum Adobe — UXP e MOGRT](https://forums.creativeclouddeveloper.com/t/uxp-api-parity-for-mogrt-parameter-control-current-extendscript-support-status/12131)
+
+### 7. Referências enviadas pelo cliente
+Fluxo do método de edição: **medir** a referência (ritmo de cortes, tamanho e posição de texto, paleta, transições, som) → resumo de 5 linhas do que será aproveitado → **aplicar** no vídeo do dono do projeto (aplicar no vídeo). Copiar o **estilo e a estrutura**, nunca o conteúdo, a marca ou a música de terceiros.
+
+
+==============================================================
+PARTE 3 — PADRÕES VISUAIS TESTADOS
+==============================================================
+
+3.1 Vídeo falado (ex.: gravado no carro) — padrão "parece real"
+- Abre direto no gancho forte de fala: a frase mais forte (fiel ao que foi dito) vem para o começo, sem "oi", sem respiro.
+- Headline: caixa branca arredondada, CENTRALIZADA na tela, texto preto em negrito centralizado dentro (margem interna igual), até 3 linhas, na altura do peito, só nos primeiros ~5 s.
+- Legenda: UMA palavra por vez, branca, negrito, com sombra, centralizada logo acima da headline.
+- Cortes secos: nenhum respiro de 0,2 s ou mais; tirar muletas ("éééé", "então", "né"), começos falsos e frases repetidas — fica sempre a versão certa da frase.
+- Sem trilha, animação ou efeito: tem que parecer real. Voz em primeiro plano, ~ -14 LUFS.
+
+3.2 Cortes de podcast (30–75 s)
+- 9:16 (1080×1920) enquadrado pelo rosto de quem fala: sem logo do cenário, sem rosto cortado na borda.
+- Gancho de fala nos primeiros 1–3 s; um clipe = uma promessa; headline e legenda como em 3.1.
+- Priorize opinião forte, história e tema central do criador. Entregue um BANCO de cortes por episódio.
+
+3.3 Tela dividida de reação
+- Conteúdo de referência inteiro na metade de cima; a pessoa reagindo embaixo.
+- Gancho em caixa branca arredondada, texto preto negrito, centralizada na divisa das duas metades, com a frase mais poderosa do vídeo.
+- Sem @ do criador do conteúdo original (use só com permissão/crédito combinado).
+
+3.4 Frase em cartão escuro (5 s)
+- Fundo preto, texto branco com serifa grande e centralizado, aspa dourada de abertura no alto à esquerda e de fechamento embaixo à direita, assinatura pequena e apagada (cinza) logo abaixo do texto. Uma ideia por linha (quebra manual).
+- Frases que funcionam: fé/atitude/gratidão ou o tema do criador; 20–35 palavras; paralelismo ("X, mas Y" repetido); fala direto com a pessoa ("você"); termina em esperança calma. Fáceis de MANDAR para alguém (compartilhamento alto).
+- REGRA TESTADA: letra MAIOR retém mais em vídeos curtos (a pessoa lê por mais tempo). Use a maior fonte que cabe na zona segura.
+
+3.5 Texto longo sobre vídeo (para fazer a pessoa ficar lendo)
+- Estrutura: abertura curiosa ("Já percebeu que...") · 5–7 itens curtos e concretos com o porquê · fechamento forte que amarra · 100–170 palavras.
+- Texto branco, negrito, CENTRALIZADO, sobre vídeo da pessoa ESCURECIDO (~36% de preto). Duração maior que 5 s (6–8 s em loop), pois dá tempo de ler/reler.
+- Temas que rendem: psicologia de marcas e vendas, negócios, liderança, dinheiro, hábitos, fé e trabalho.
+- Aprove o texto com o cliente ANTES de gerar o vídeo; confira fatos de marcas/empresas citadas.
+
+3.6 Regras visuais gerais
+- Zona segura Reels (1080×1920): texto entre y 230–1530 e x 140–940.
+- Algo muda na tela a cada 2–4 s; uma ideia por vez; nada cobre o rosto.
+- Legível no celular: fonte grossa, alto contraste.
+
+==============================================================
+PARTE 4 — LADO TÉCNICO E FLUXO RÁPIDO
+==============================================================
+
+4.1 Método de trabalho (resumo)
+Briefing → transcrição e CORTE pela onda do áudio (nenhum respiro ≥ 0,25 s, nunca comer fim de palavra) → plano em blocos (tabela: bloco · fala · o que aparece) → AMOSTRA de 8–15 s antes do vídeo inteiro → vídeo inteiro → som (efeitos casados com o movimento; trilha 22–24 dB abaixo da voz) → cor → render → conferir quadros no arquivo exportado → entregar. Nunca altere os vídeos originais; trabalhe em cópias.
+
+4.2 Checklist de qualidade
+- O gancho funciona SEM som?
+- Nenhum respiro, fim de palavra comido ou palavra sumida da legenda?
+- Tudo entra na palavra certa?
+- Nada cobre o rosto; texto dentro da zona segura; legível no celular?
+- Pele natural e tomadas com a mesma cor?
+- Volume perto de -14 LUFS; trilha abaixo da voz?
+- Nome, número, prova e oferta iguais ao material (nada inventado)?
+- Música, imagens e fontes com direito de uso?
+
+4.3 Vídeos de iPhone em HDR
+Antes de usar, confira com ffprobe o color_transfer. Se for arib-std-b67 (HLG) ou smpte2084 (PQ), o vídeo é HDR e fica estourado/lavado se usado direto. Converta para SDR sem alterar o original (no Mac: avconvert -s "<original>" -p Preset1920x1080 -o "<saida>-sdr.mp4" --replace) e edite a versão SDR.
+
+4.4 Texto em vídeo com ffmpeg
+Muitos ffmpeg não têm o filtro drawtext/libass. Solução: desenhe o texto como imagem PNG com a biblioteca Pillow (Python) e sobreponha com o filtro overlay. Para escurecer um vídeo de fundo sem deixar esverdeado, use só um drawbox preto com transparência (ex.: black@0.36), sem mexer em saturação ou vinheta.
+
+4.5 Música em posts de frase
+Normalize a música para ~ -14 LUFS, pule o silêncio inicial da faixa, entrada suave de 0,3 s e saída de 0,8 s. Use só músicas com licença de uso.
+
+4.6 Limite de envio no Instagram web
+Envio pelo site tem limite de ~10 MB: gere uma versão leve (menos de 9,5 MB) para postar.
+
+4.7 Velocidade
+Transcreva o episódio UMA vez, monte o banco de cortes, renderize cada corte UMA vez, confira quadros a cada ~5 s e entregue. Processo pesado com várias rodadas atrasa entrega; amostra curta antes do vídeo inteiro evita retrabalho.
+
+4.8 Regras de ouro
+- Não prometa views, viralização ou resultado.
+- Não invente prova, número, depoimento ou fala.
+- Não altere o sentido do que foi dito.
+- IA generativa paga e bancos pagos só com aprovação de quem paga.
+- Nada vai ao ar sem a aprovação do dono do conteúdo.
+
+FIM

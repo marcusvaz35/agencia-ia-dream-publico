@@ -1,0 +1,183 @@
+[
+ {
+  "n": "01",
+  "nome": "visita-de-interior",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/01-visita_pexels-29119703.mp4",
+  "linhas": [
+   "Que a semana chegue",
+   "igual visita de interior:",
+   "bate palma no portão,",
+   "entra sorrindo",
+   "e só traz notícia boa.",
+   "Amém."
+  ],
+  "ini": 6.0,
+  "vel": 1,
+  "dur": 11,
+  "curva": "0/0 0.25/0.24 0.5/0.48 0.75/0.70 1/0.88",
+  "sat": 0.95,
+  "veu": 0.36
+ },
+ {
+  "n": "02",
+  "nome": "roupa-no-varal",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/07-varal_pexels-38454304.mp4",
+  "linhas": [
+   "Choveu na roupa",
+   "do varal e minha avó",
+   "agradeceu.",
+   "Eu vi a roupa.",
+   "Ela viu a horta."
+  ],
+  "ini": 0,
+  "vel": 0.95,
+  "dur": 10.2,
+  "curva": "0/0 0.25/0.24 0.5/0.48 0.75/0.70 1/0.88",
+  "sat": 0.92,
+  "veu": 0.55
+ },
+ {
+  "n": "03",
+  "nome": "carona",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/05-carona_pexels-35070132.mp4",
+  "linhas": [
+   "Esperar ter certeza",
+   "é igual esperar carona",
+   "em estrada vazia.",
+   "Uma hora",
+   "você vai a pé."
+  ],
+  "ini": 0,
+  "vel": 0.9,
+  "dur": 10.4,
+  "curva": "0/0 0.25/0.18 0.5/0.35 0.75/0.51 1/0.66",
+  "sat": 1.0,
+  "veu": 0.4
+ },
+ {
+  "n": "04",
+  "nome": "lugar-apertado",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/04-apertado_pexels-27700444.mp4",
+  "linhas": [
+   "Você não ficou difícil.",
+   "Você só parou de caber",
+   "em lugar apertado."
+  ],
+  "ini": 3,
+  "vel": 1,
+  "dur": 10.5,
+  "curva": "0/0 0.25/0.21 0.5/0.41 0.75/0.60 1/0.78",
+  "sat": 0.9,
+  "veu": 0.62
+ },
+ {
+  "n": "05",
+  "nome": "croche",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/06-croche_pexels-30701039.mp4",
+  "linhas": [
+   "Desmanchar o crochê",
+   "não estraga a linha.",
+   "Recomeçar também",
+   "não estraga você."
+  ],
+  "ini": 0.2,
+  "vel": 1,
+  "dur": 10.5,
+  "curva": "0/0 0.25/0.18 0.5/0.35 0.75/0.51 1/0.66",
+  "sat": 1.0,
+  "veu": 0.5
+ },
+ {
+  "n": "06",
+  "nome": "chegou-bem",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/08-chegou-bem_pexels-32197843.mp4",
+  "linhas": [
+   "Obrigada, Deus,",
+   "pelo que eu nem pedi:",
+   "o ônibus que esperou,",
+   "a chuva que segurou",
+   "e o “chegou bem?”",
+   "de alguém."
+  ],
+  "ini": 1,
+  "vel": 1,
+  "dur": 11,
+  "curva": "0/0 0.25/0.21 0.5/0.41 0.75/0.60 1/0.78",
+  "sat": 0.95,
+  "veu": 0.48
+ },
+ {
+  "n": "07",
+  "nome": "contar-rindo",
+  "fundo": "09_sdr.mov (gerar do 09 com avconvert -p Preset1920x1080)",
+  "linhas": [
+   "Um dia você vai",
+   "contar essa fase rindo,",
+   "com um café na mão.",
+   "E alguém vai perguntar:",
+   "“como você",
+   "teve coragem?”"
+  ],
+  "ini": 0.1,
+  "vel": 0.69,
+  "dur": 10.6,
+  "curva": "0/0 0.25/0.21 0.5/0.41 0.75/0.60 1/0.78",
+  "sat": 0.95,
+  "veu": 0.5
+ },
+ {
+  "n": "08",
+  "nome": "chave-na-porta",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/02-chave_pexels-15674227.mp4",
+  "linhas": [
+   "Antes de você",
+   "virar a chave na porta:",
+   "“O Senhor guardará",
+   "a tua saída",
+   "e a tua entrada…”",
+   "Salmo 121:8",
+   "Bom dia."
+  ],
+  "ini": 4.45,
+  "vel": 0.46,
+  "dur": 10.1,
+  "curva": "0/0 0.25/0.21 0.5/0.41 0.75/0.60 1/0.78",
+  "sat": 0.9,
+  "veu": 0.45,
+  "fusao": true
+ },
+ {
+  "n": "09",
+  "nome": "licenca-pro-medo",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/10-licenca_pexels-36974946.mp4",
+  "linhas": [
+   "O próximo capítulo",
+   "se chama:",
+   "“Ela pediu licença",
+   "pro medo e passou.”"
+  ],
+  "ini": 3,
+  "vel": 1,
+  "dur": 10.5,
+  "curva": "0/0 0.25/0.21 0.5/0.41 0.75/0.60 1/0.78",
+  "sat": 1.0,
+  "veu": 0.45
+ },
+ {
+  "n": "10",
+  "nome": "macaneta",
+  "fundo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/projetos/2026-11-26-influenciadora-ia-cafe/frases-manha/paisagens-pexels/03-macaneta_pexels-28647802.mp4",
+  "linhas": [
+   "Deus, se for meu,",
+   "que chegue.",
+   "Se não for, me ajuda",
+   "a soltar a maçaneta."
+  ],
+  "ini": 2,
+  "vel": 1,
+  "dur": 10.5,
+  "curva": "0/0 0.25/0.18 0.5/0.35 0.75/0.51 1/0.66",
+  "sat": 1.0,
+  "veu": 0.3
+ }
+]

@@ -1,0 +1,1 @@
+Modelo com textura frontal diretamente da imagem, com volume aproximado. Nao e escultura 3D totalmente fiel em 360 graus, nem possui rig humanoide ou animacoes articuladas. Abra visualizar_personagem_fiel.html com conexao de internet, ou importe personagem_fiel_referencia.glb no Blender/Unity/Godot.

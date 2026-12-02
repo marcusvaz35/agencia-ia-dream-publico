@@ -1,0 +1,222 @@
+{
+ "videos": {
+  "gravar": {
+   "src": "2026-11-17-gravar-combo-3-truques.mp4",
+   "a": 0.0,
+   "b": 30.4,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "3 truques pra gravar",
+    "com o celular"
+   ],
+   "r0": 0.0,
+   "lufs": -16.0,
+   "tema": "gravar-3-truques",
+   "data": "2026-11-17",
+   "hora": "edicao",
+   "sem_respiro_off": true
+  },
+  "capcut": {
+   "src": "2026-11-17-editar-celular-marcustiko.mp4",
+   "a": 0.0,
+   "b": 50.4,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Você termina seu",
+    "vídeo assim?"
+   ],
+   "r0": 40.0,
+   "tema": "capcut-final-do-video",
+   "data": "2026-11-17",
+   "hora": "edicao",
+   "fala": true
+  },
+  "silencio": {
+   "src": "2026-11-17-editar-celular-diztoni.mp4",
+   "a": 0.0,
+   "b": 33.3,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Cortar silêncio",
+    "em 1 segundo"
+   ],
+   "r0": null,
+   "tema": "cortar-silencio",
+   "data": "2026-11-17",
+   "hora": "edicao",
+   "sem_respiro_off": true,
+   "fala": true
+  },
+  "template": {
+   "src": "2026-11-17-editar-celular-srm-template.mp4",
+   "a": 0.0,
+   "b": 21.3,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Esse vlog cinema saiu",
+    "de um template"
+   ],
+   "r0": 60.0,
+   "tema": "vlog-template",
+   "data": "2026-11-17",
+   "hora": "edicao",
+   "sem_respiro_off": true
+  },
+  "ia": {
+   "src": "2026-11-17-ia-gabrielsaab.mp4",
+   "a": 0.0,
+   "b": 48.9,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Editado por IA",
+    "em 5 minutos?"
+   ],
+   "r0": 30.0,
+   "tema": "editado-por-ia",
+   "data": "2026-11-17",
+   "hora": "edicao",
+   "fala": true
+  },
+  "c-alex": {
+   "src": "2026-11-17-claude-eualexalvesdc.mp4",
+   "a": 0.0,
+   "b": 7.0,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Eu entre um prompt",
+    "e outro do Claude"
+   ],
+   "r0": 70.0,
+   "tema": "claude-entre-um-prompt-e-outro",
+   "data": "2026-11-17",
+   "hora": "1200",
+   "sem_respiro_off": true
+  },
+  "c-sergio": {
+   "src": "2026-11-17-claude-sergiovitalhq.mp4",
+   "a": 0.0,
+   "b": 6.7,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "A empresa do Claude",
+    "tem 27 cursos grátis"
+   ],
+   "r0": 50.0,
+   "tema": "claude-27-cursos-gratis",
+   "data": "2026-11-17",
+   "hora": "1200",
+   "sem_respiro_off": true
+  },
+  "c-osint": {
+   "src": "2026-11-17-claude-osintesetech.mp4",
+   "a": 0.0,
+   "b": 45.9,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Tem vírus que se esconde",
+    "até do Gerenciador"
+   ],
+   "r0": 30.0,
+   "tema": "claude-virus-gerenciador",
+   "data": "2026-11-17",
+   "hora": "1200",
+   "fala": true
+  },
+  "c-cobaia": {
+   "src": "2026-11-17-claude-cobaia-dev.mp4",
+   "a": 0.0,
+   "b": 40.6,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Esse notebook velho",
+    "virou outra máquina"
+   ],
+   "r0": 15.0,
+   "tema": "claude-notebook-velho-dev",
+   "data": "2026-11-17",
+   "hora": "1200",
+   "sem_respiro_off": true,
+   "delogo": [
+    485,
+    168,
+    150,
+    32
+   ]
+  },
+  "c-igao": {
+   "src": "2026-11-17-claude-igao-ia.mp4",
+   "a": 0.0,
+   "b": 80.4,
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Como editar vídeo",
+    "com o Claude"
+   ],
+   "r0": null,
+   "tema": "claude-editar-video",
+   "data": "2026-11-17",
+   "hora": "1200",
+   "fala": true
+  }
+ }
+}

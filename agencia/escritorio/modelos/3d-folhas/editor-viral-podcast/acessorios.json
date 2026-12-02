@@ -1,0 +1,44 @@
+{
+  "_ajuda": "editor-viral-podcast: medidas em px de entradas/frente_hd.png (grade). Óculos retangulares escuros -> tubo.",
+  "oculos": {
+    "lentes": [
+      [
+        446,
+        149,
+        504,
+        179
+      ],
+      [
+        512,
+        145,
+        560,
+        177
+      ]
+    ],
+    "espessura": 3.6,
+    "raio": 8,
+    "ponte": [
+      151,
+      156
+    ],
+    "hastes_x": [
+      440,
+      566
+    ],
+    "hastes_y": [
+      148,
+      154
+    ],
+    "estilo": "tubo",
+    "raio_tubo_m": 0.0032,
+    "raio_haste_m": 0.0019,
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.006,
+    "cor": [
+      0.02,
+      0.017,
+      0.015
+    ],
+    "rugosidade": 0.55
+  }
+}

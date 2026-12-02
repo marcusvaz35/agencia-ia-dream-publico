@@ -1,0 +1,39 @@
+{
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-06-pior-empresario/react-pior-empresario_v03.mp4",
+ "gancho": {
+  "id": "G59",
+  "ini": 159.78,
+  "fim": 162.24,
+  "texto": "Se você é empresário, precisa ouvir isso."
+ },
+ "gancho_pedacos": [
+  [
+   159.66,
+   162.34
+  ]
+ ],
+ "minerado_pedacos": [
+  [
+   0.0,
+   54.73
+  ]
+ ],
+ "split_dur": 54.73,
+ "reacao_partes": [
+  [
+   0,
+   40.433333
+  ],
+  [
+   0.0,
+   14.996667000000002
+  ]
+ ],
+ "cta_pedacos": [
+  [
+   0.77,
+   4.91
+  ]
+ ],
+ "dur_total": 61.57
+}

@@ -1,0 +1,298 @@
+[
+ {
+  "bloco": "gancho-b-ruim-pra-vender",
+  "fonte": "F753",
+  "fonte_ini": 122.867,
+  "fonte_fim": 123.933,
+  "saida_ini": 0.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-b-ruim-pra-vender",
+  "fonte": "F753",
+  "fonte_ini": 123.967,
+  "fonte_fim": 124.467,
+  "saida_ini": 1.067,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-b-ruim-pra-vender",
+  "fonte": "F753",
+  "fonte_ini": 124.967,
+  "fonte_fim": 125.8,
+  "saida_ini": 1.567,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "maior-impulsionador",
+  "fonte": "F753",
+  "fonte_ini": 39.2,
+  "fonte_fim": 43.933,
+  "saida_ini": 2.4,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "maior-impulsionador",
+  "fonte": "F753",
+  "fonte_ini": 43.967,
+  "fonte_fim": 48.3,
+  "saida_ini": 7.133,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "vai-la-faz",
+  "fonte": "F753",
+  "fonte_ini": 49.033,
+  "fonte_fim": 49.3,
+  "saida_ini": 11.467,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "vai-la-faz",
+  "fonte": "F753",
+  "fonte_ini": 49.333,
+  "fonte_fim": 49.6,
+  "saida_ini": 11.733,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "vai-la-faz",
+  "fonte": "F753",
+  "fonte_ini": 50.133,
+  "fonte_fim": 50.633,
+  "saida_ini": 12.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "vai-la-faz",
+  "fonte": "F753",
+  "fonte_ini": 50.733,
+  "fonte_fim": 51.167,
+  "saida_ini": 12.5,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voce-tem-que-fazer",
+  "fonte": "F753",
+  "fonte_ini": 57.333,
+  "fonte_fim": 59.5,
+  "saida_ini": 12.933,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "voce-tem-que-fazer",
+  "fonte": "F753",
+  "fonte_ini": 59.533,
+  "fonte_fim": 60.167,
+  "saida_ini": 15.1,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "motor-na-sua-vida",
+  "fonte": "F753",
+  "fonte_ini": 73.1,
+  "fonte_fim": 76.933,
+  "saida_ini": 15.733,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gratidao",
+  "fonte": "F753",
+  "fonte_ini": 78.733,
+  "fonte_fim": 79.1,
+  "saida_ini": 19.567,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gratidao",
+  "fonte": "F753",
+  "fonte_ini": 79.167,
+  "fonte_fim": 79.933,
+  "saida_ini": 19.933,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gratidao",
+  "fonte": "F753",
+  "fonte_ini": 80.067,
+  "fonte_fim": 80.3,
+  "saida_ini": 20.7,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gratidao",
+  "fonte": "F753",
+  "fonte_ini": 80.3,
+  "fonte_fim": 80.733,
+  "saida_ini": 20.933,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gratidao",
+  "fonte": "F753",
+  "fonte_ini": 80.833,
+  "fonte_fim": 82.0,
+  "saida_ini": 21.367,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 104.6,
+  "fonte_fim": 106.133,
+  "saida_ini": 22.533,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 106.133,
+  "fonte_fim": 106.733,
+  "saida_ini": 24.067,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 107.1,
+  "fonte_fim": 108.7,
+  "saida_ini": 24.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 109.1,
+  "fonte_fim": 110.867,
+  "saida_ini": 26.267,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 111.2,
+  "fonte_fim": 113.1,
+  "saida_ini": 28.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 113.3,
+  "fonte_fim": 114.2,
+  "saida_ini": 29.933,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 114.533,
+  "fonte_fim": 115.5,
+  "saida_ini": 30.833,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 116.067,
+  "fonte_fim": 116.3,
+  "saida_ini": 31.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 116.3,
+  "fonte_fim": 118.933,
+  "saida_ini": 32.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 118.933,
+  "fonte_fim": 119.3,
+  "saida_ini": 34.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-franquias-devo-a-voce",
+  "fonte": "F753",
+  "fonte_ini": 119.733,
+  "fonte_fim": 120.933,
+  "saida_ini": 35.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-ruim-pra-vender",
+  "fonte": "F753",
+  "fonte_ini": 122.867,
+  "fonte_fim": 123.933,
+  "saida_ini": 36.233,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-ruim-pra-vender",
+  "fonte": "F753",
+  "fonte_ini": 123.967,
+  "fonte_fim": 124.467,
+  "saida_ini": 37.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-ruim-pra-vender",
+  "fonte": "F753",
+  "fonte_ini": 124.967,
+  "fonte_fim": 125.8,
+  "saida_ini": 37.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-motor-na-minha-vida",
+  "fonte": "F753",
+  "fonte_ini": 95.667,
+  "fonte_fim": 96.367,
+  "saida_ini": 38.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-motor-na-minha-vida",
+  "fonte": "F753",
+  "fonte_ini": 96.4,
+  "fonte_fim": 96.933,
+  "saida_ini": 39.333,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-motor-na-minha-vida",
+  "fonte": "F753",
+  "fonte_ini": 96.933,
+  "fonte_fim": 97.367,
+  "saida_ini": 39.867,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-motor-na-minha-vida",
+  "fonte": "F753",
+  "fonte_ini": 97.6,
+  "fonte_fim": 97.967,
+  "saida_ini": 40.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-motor-na-minha-vida",
+  "fonte": "F753",
+  "fonte_ini": 98.067,
+  "fonte_fim": 99.8,
+  "saida_ini": 40.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "convidado-motor-na-minha-vida",
+  "fonte": "F753",
+  "fonte_ini": 100.067,
+  "fonte_fim": 101.533,
+  "saida_ini": 42.4,
+  "zoom": 1.0
+ }
+]

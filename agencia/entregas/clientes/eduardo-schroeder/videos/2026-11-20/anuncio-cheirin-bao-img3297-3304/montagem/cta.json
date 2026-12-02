@@ -1,0 +1,8 @@
+{
+ "_leia": "TEXTO DO CARTÃO FINAL (CTA) DE CADA VERSÃO — troque aqui e rode: montar.py <versão> html e sfx, depois ./produzir.sh <versão> <nome>. 'titulo' = frase grande; 'amarelo' = palavras do título em amarelo; 'botao' = texto do botão. Destino do clique ainda não definido: textos genéricos.",
+ "v1": {"titulo": "Conheça o modelo de negócio", "amarelo": ["NEGÓCIO"], "botao": "Saiba mais"},
+ "v2": {"titulo": "Faça parte do time Cheirin Bão", "amarelo": ["TIME"], "botao": "Fale com a gente"},
+ "v3": {"titulo": "Seja um franqueado Cheirin Bão", "amarelo": ["FRANQUEADO"], "botao": "Fale com a gente"},
+ "v4": {"titulo": "Empreenda com a Cheirin Bão no Brasil", "amarelo": ["BRASIL"], "botao": "Saiba mais"},
+ "v5": {"titulo": "Conheça a franquia Cheirin Bão", "amarelo": ["FRANQUIA"], "botao": "Saiba mais"}
+}

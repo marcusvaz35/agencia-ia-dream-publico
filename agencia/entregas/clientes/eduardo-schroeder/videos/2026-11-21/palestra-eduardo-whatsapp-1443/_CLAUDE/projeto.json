@@ -1,0 +1,27 @@
+{
+ "projeto": "palestra-eduardo-whatsapp-1443",
+ "perfil": "agencia",
+ "tipo": "palestra",
+ "cliente": "eduardo-schroeder",
+ "criado": "2026-11-21",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "aguardando_aprovacao",
+  "motion_mapa": "nao_precisa",
+  "assets": "nao_precisa",
+  "motion_render": "nao_precisa",
+  "camera": "nao_precisa",
+  "sfx": "nao_precisa",
+  "entrega": "aguardando_aprovacao"
+ },
+ "pendencias": [],
+ "cortes": {
+  "versao": 1,
+  "plano": "_CLAUDE/plano-corte.json"
+ },
+ "entrega": {
+  "arquivo": "Renders/palestra-eduardo-extraordinario_v01_topaz.mp4",
+  "leve": "Renders/palestra-eduardo-extraordinario_v01_topaz-leve.mp4"
+ }
+}

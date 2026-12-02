@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3281-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/brutos/IMG_3281-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "v4_01_america",
+   "source": "IMG_3281-sdr",
+   "start": 194.46,
+   "end": 196.58,
+   "beat": "GANCHO",
+   "quote": "Nós chegamos na América, pessoal.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_02_convite",
+   "source": "IMG_3281-sdr",
+   "start": 54.59,
+   "end": 59.72,
+   "beat": "VIRADA",
+   "quote": "Mas eu quero te convidar ainda para investir aí no Brasil, porque ainda cabe muita unidade",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_03_perto",
+   "source": "IMG_3281-sdr",
+   "start": 280.94,
+   "end": 287.98,
+   "beat": "OFERTA",
+   "quote": "Eu quero que você tenha essa unidade aqui, Cheirin Bão, aí perto da sua casa, na sua cidade, na sua região,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_04_presentes",
+   "source": "IMG_3281-sdr",
+   "start": 11.7,
+   "end": 14.35,
+   "beat": "PROVA",
+   "quote": "nós estamos presentes em mais de 300 cidades,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_05_cafe_a",
+   "source": "IMG_3281-sdr",
+   "start": 225.34,
+   "end": 230.0,
+   "beat": "TESE",
+   "quote": "O brasileiro pode até cortar algumas coisas, mas o cafezinho ele nunca vai cortar.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_06_solido",
+   "source": "IMG_3281-sdr",
+   "start": 102.86,
+   "end": 106.85,
+   "beat": "OFERTA",
+   "quote": "Então se você quer investir num negócio sólido, num negócio que não para de crescer,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_07_achou2",
+   "source": "IMG_3281-sdr",
+   "start": 109.52,
+   "end": 111.88,
+   "beat": "OFERTA",
+   "quote": "você acabou de achar Empório Mineiro, Cheirin Bão",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_08_proxima",
+   "source": "IMG_3281-sdr",
+   "start": 59.75,
+   "end": 61.72,
+   "beat": "OFERTA",
+   "quote": "E a próxima pode ser a sua,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v4_09_cta_link4",
+   "source": "IMG_3281-sdr",
+   "start": 122.16,
+   "end": 127.49,
+   "beat": "CTA",
+   "quote": "clica aqui no link e vem conhecer mais que eu, como fundador, faço questão de te atender.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  }
+ ]
+}

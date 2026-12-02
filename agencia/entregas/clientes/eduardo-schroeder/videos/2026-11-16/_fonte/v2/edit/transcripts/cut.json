@@ -1,0 +1,1438 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-16/_fonte/v2/edit/cut.mp4",
+  "source_sig": "60927374:1794857757710000000",
+  "stem": "cut",
+  "duration": 69.433,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "E",
+      "start": 0.0,
+      "end": 0.08,
+      "prob": 0.928
+    },
+    {
+      "text": "a",
+      "start": 0.08,
+      "end": 0.2,
+      "prob": 1.0
+    },
+    {
+      "text": "grande",
+      "start": 0.2,
+      "end": 0.5,
+      "prob": 0.999
+    },
+    {
+      "text": "maioria",
+      "start": 0.5,
+      "end": 1.08,
+      "prob": 1.0
+    },
+    {
+      "text": "dos",
+      "start": 1.08,
+      "end": 1.38,
+      "prob": 1.0
+    },
+    {
+      "text": "caras",
+      "start": 1.38,
+      "end": 1.76,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 1.76,
+      "end": 1.88,
+      "prob": 0.999
+    },
+    {
+      "text": "franquiam,",
+      "start": 1.88,
+      "end": 2.28,
+      "prob": 0.855
+    },
+    {
+      "text": "eles",
+      "start": 2.42,
+      "end": 2.68,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 2.68,
+      "end": 2.94,
+      "prob": 1.0
+    },
+    {
+      "text": "sabem",
+      "start": 2.94,
+      "end": 3.6,
+      "prob": 1.0
+    },
+    {
+      "text": "estruturar",
+      "start": 3.6,
+      "end": 4.26,
+      "prob": 0.996
+    },
+    {
+      "text": "essas",
+      "start": 4.26,
+      "end": 4.44,
+      "prob": 0.998
+    },
+    {
+      "text": "duas",
+      "start": 4.44,
+      "end": 4.62,
+      "prob": 1.0
+    },
+    {
+      "text": "coisas",
+      "start": 4.62,
+      "end": 4.98,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 4.98,
+      "end": 5.24,
+      "prob": 0.0
+    },
+    {
+      "text": "são",
+      "start": 5.24,
+      "end": 5.5,
+      "prob": 0.877
+    },
+    {
+      "text": "duas",
+      "start": 5.5,
+      "end": 5.96,
+      "prob": 0.999
+    },
+    {
+      "text": "estruturas",
+      "start": 5.96,
+      "end": 6.88,
+      "prob": 1.0
+    },
+    {
+      "text": "numa",
+      "start": 6.88,
+      "end": 7.06,
+      "prob": 0.815
+    },
+    {
+      "text": "formatação",
+      "start": 7.06,
+      "end": 7.7,
+      "prob": 0.996
+    },
+    {
+      "text": "O",
+      "start": 7.7,
+      "end": 7.94,
+      "prob": 0.829
+    },
+    {
+      "text": "que",
+      "start": 7.94,
+      "end": 8.06,
+      "prob": 0.996
+    },
+    {
+      "text": "é",
+      "start": 8.06,
+      "end": 8.26,
+      "prob": 0.9
+    },
+    {
+      "text": "a",
+      "start": 8.26,
+      "end": 8.44,
+      "prob": 0.755
+    },
+    {
+      "text": "franqueadora?",
+      "start": 8.44,
+      "end": 8.96,
+      "prob": 0.974
+    },
+    {
+      "text": "A",
+      "start": 9.08,
+      "end": 9.18,
+      "prob": 0.928
+    },
+    {
+      "text": "franqueadora",
+      "start": 9.18,
+      "end": 9.62,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 9.62,
+      "end": 9.74,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 9.74,
+      "end": 9.86,
+      "prob": 0.94
+    },
+    {
+      "text": "estrutura",
+      "start": 9.86,
+      "end": 10.32,
+      "prob": 1.0
+    },
+    {
+      "text": "comercial",
+      "start": 10.32,
+      "end": 10.88,
+      "prob": 0.998
+    },
+    {
+      "text": "É",
+      "start": 10.88,
+      "end": 11.34,
+      "prob": 0.317
+    },
+    {
+      "text": "a",
+      "start": 11.34,
+      "end": 11.48,
+      "prob": 0.999
+    },
+    {
+      "text": "estrutura",
+      "start": 11.48,
+      "end": 11.92,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 11.92,
+      "end": 12.16,
+      "prob": 1.0
+    },
+    {
+      "text": "busca",
+      "start": 12.16,
+      "end": 12.66,
+      "prob": 0.977
+    },
+    {
+      "text": "de",
+      "start": 12.66,
+      "end": 12.82,
+      "prob": 1.0
+    },
+    {
+      "text": "ponto,",
+      "start": 12.82,
+      "end": 13.18,
+      "prob": 0.96
+    },
+    {
+      "text": "é",
+      "start": 13.36,
+      "end": 13.38,
+      "prob": 0.992
+    },
+    {
+      "text": "a",
+      "start": 13.38,
+      "end": 13.42,
+      "prob": 0.994
+    },
+    {
+      "text": "estrutura",
+      "start": 13.42,
+      "end": 13.74,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 13.74,
+      "end": 13.86,
+      "prob": 0.952
+    },
+    {
+      "text": "suporte",
+      "start": 13.86,
+      "end": 14.32,
+      "prob": 0.999
+    },
+    {
+      "text": "ao",
+      "start": 14.32,
+      "end": 14.46,
+      "prob": 0.983
+    },
+    {
+      "text": "franqueado,",
+      "start": 14.46,
+      "end": 14.92,
+      "prob": 0.979
+    },
+    {
+      "text": "é",
+      "start": 15.06,
+      "end": 15.08,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 15.08,
+      "end": 15.22,
+      "prob": 0.997
+    },
+    {
+      "text": "estrutura",
+      "start": 15.22,
+      "end": 15.4,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 15.4,
+      "end": 15.54,
+      "prob": 1.0
+    },
+    {
+      "text": "marcas",
+      "start": 15.54,
+      "end": 15.86,
+      "prob": 0.481
+    },
+    {
+      "text": "estrutura",
+      "start": 15.975,
+      "end": 16.295,
+      "prob": 0.865
+    },
+    {
+      "text": "jurídica,",
+      "start": 16.295,
+      "end": 16.835,
+      "prob": 1.0
+    },
+    {
+      "text": "administrativa.",
+      "start": 16.955,
+      "end": 17.975,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 18.115,
+      "end": 18.235,
+      "prob": 0.943
+    },
+    {
+      "text": "a",
+      "start": 18.235,
+      "end": 18.315,
+      "prob": 0.952
+    },
+    {
+      "text": "empresa",
+      "start": 18.315,
+      "end": 18.555,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 18.555,
+      "end": 18.735,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 18.735,
+      "end": 18.915,
+      "prob": 1.0
+    },
+    {
+      "text": "nascer",
+      "start": 18.915,
+      "end": 19.575,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 19.575,
+      "end": 20.155,
+      "prob": 0.979
+    },
+    {
+      "text": "o",
+      "start": 20.155,
+      "end": 20.295,
+      "prob": 0.952
+    },
+    {
+      "text": "processo",
+      "start": 20.295,
+      "end": 20.455,
+      "prob": 0.984
+    },
+    {
+      "text": "de",
+      "start": 20.455,
+      "end": 20.595,
+      "prob": 1.0
+    },
+    {
+      "text": "formatação.",
+      "start": 20.595,
+      "end": 21.175,
+      "prob": 0.993
+    },
+    {
+      "text": "Essa",
+      "start": 21.295,
+      "end": 21.475,
+      "prob": 0.635
+    },
+    {
+      "text": "empresa",
+      "start": 21.475,
+      "end": 21.815,
+      "prob": 0.991
+    },
+    {
+      "text": "é",
+      "start": 21.815,
+      "end": 21.935,
+      "prob": 0.959
+    },
+    {
+      "text": "do",
+      "start": 21.935,
+      "end": 21.995,
+      "prob": 0.999
+    },
+    {
+      "text": "zero.",
+      "start": 21.995,
+      "end": 22.215,
+      "prob": 0.981
+    },
+    {
+      "text": "Essa",
+      "start": 22.355,
+      "end": 22.575,
+      "prob": 1.0
+    },
+    {
+      "text": "empresa",
+      "start": 22.575,
+      "end": 22.995,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 22.995,
+      "end": 23.215,
+      "prob": 1.0
+    },
+    {
+      "text": "pode",
+      "start": 23.215,
+      "end": 23.495,
+      "prob": 1.0
+    },
+    {
+      "text": "ser",
+      "start": 23.495,
+      "end": 23.655,
+      "prob": 1.0
+    },
+    {
+      "text": "confundida",
+      "start": 23.655,
+      "end": 24.435,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 24.435,
+      "end": 24.735,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 24.735,
+      "end": 25.075,
+      "prob": 1.0
+    },
+    {
+      "text": "loja",
+      "start": 25.075,
+      "end": 25.615,
+      "prob": 1.0
+    },
+    {
+      "text": "física",
+      "start": 25.615,
+      "end": 26.275,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 26.275,
+      "end": 26.675,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 26.675,
+      "end": 26.915,
+      "prob": 0.999
+    },
+    {
+      "text": "tem",
+      "start": 26.915,
+      "end": 27.255,
+      "prob": 1.0
+    },
+    {
+      "text": "lá",
+      "start": 27.255,
+      "end": 27.595,
+      "prob": 0.996
+    },
+    {
+      "text": "na",
+      "start": 27.595,
+      "end": 27.755,
+      "prob": 1.0
+    },
+    {
+      "text": "ponta.",
+      "start": 27.755,
+      "end": 28.115,
+      "prob": 0.999
+    },
+    {
+      "text": "É",
+      "start": 28.215,
+      "end": 28.335,
+      "prob": 0.727
+    },
+    {
+      "text": "uma",
+      "start": 28.335,
+      "end": 28.475,
+      "prob": 0.999
+    },
+    {
+      "text": "outra",
+      "start": 28.475,
+      "end": 28.715,
+      "prob": 1.0
+    },
+    {
+      "text": "coisa.",
+      "start": 28.715,
+      "end": 29.055,
+      "prob": 1.0
+    },
+    {
+      "text": "Já",
+      "start": 29.275,
+      "end": 29.455,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 29.455,
+      "end": 29.695,
+      "prob": 1.0
+    },
+    {
+      "text": "outro",
+      "start": 29.695,
+      "end": 29.935,
+      "prob": 1.0
+    },
+    {
+      "text": "lado",
+      "start": 29.935,
+      "end": 30.175,
+      "prob": 1.0
+    },
+    {
+      "text": "aqui,",
+      "start": 30.175,
+      "end": 30.375,
+      "prob": 0.986
+    },
+    {
+      "text": "ele",
+      "start": 30.435,
+      "end": 30.515,
+      "prob": 0.998
+    },
+    {
+      "text": "tem",
+      "start": 30.515,
+      "end": 30.615,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 30.615,
+      "end": 30.715,
+      "prob": 0.959
+    },
+    {
+      "text": "negócio",
+      "start": 30.715,
+      "end": 30.875,
+      "prob": 1.0
+    },
+    {
+      "text": "chamado",
+      "start": 30.875,
+      "end": 31.095,
+      "prob": 0.99
+    },
+    {
+      "text": "franquia.",
+      "start": 31.095,
+      "end": 31.795,
+      "prob": 0.958
+    },
+    {
+      "text": "O",
+      "start": 31.915,
+      "end": 32.055,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 32.055,
+      "end": 32.175,
+      "prob": 0.998
+    },
+    {
+      "text": "é",
+      "start": 32.175,
+      "end": 32.415,
+      "prob": 0.968
+    },
+    {
+      "text": "a",
+      "start": 32.415,
+      "end": 32.615,
+      "prob": 1.0
+    },
+    {
+      "text": "franquia?",
+      "start": 32.615,
+      "end": 33.115,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 33.215,
+      "end": 33.395,
+      "prob": 1.0
+    },
+    {
+      "text": "franquia",
+      "start": 33.395,
+      "end": 33.955,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 33.955,
+      "end": 34.155,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 34.155,
+      "end": 34.395,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 34.395,
+      "end": 34.675,
+      "prob": 0.935
+    },
+    {
+      "text": "loja",
+      "start": 34.675,
+      "end": 35.115,
+      "prob": 1.0
+    },
+    {
+      "text": "dele,",
+      "start": 35.115,
+      "end": 35.455,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 35.675,
+      "end": 35.795,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 35.795,
+      "end": 35.975,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 35.975,
+      "end": 36.075,
+      "prob": 0.999
+    },
+    {
+      "text": "modelo",
+      "start": 36.075,
+      "end": 36.655,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 36.655,
+      "end": 36.855,
+      "prob": 1.0
+    },
+    {
+      "text": "negócio",
+      "start": 36.855,
+      "end": 37.355,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 37.355,
+      "end": 37.535,
+      "prob": 1.0
+    },
+    {
+      "text": "loja.",
+      "start": 37.535,
+      "end": 38.055,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 38.175,
+      "end": 38.275,
+      "prob": 0.978
+    },
+    {
+      "text": "público-alvo,",
+      "start": 38.275,
+      "end": 38.995,
+      "prob": 0.813
+    },
+    {
+      "text": "sistemas,",
+      "start": 39.235,
+      "end": 39.755,
+      "prob": 0.997
+    },
+    {
+      "text": "processo",
+      "start": 40.015,
+      "end": 40.275,
+      "prob": 0.918
+    },
+    {
+      "text": "de",
+      "start": 40.275,
+      "end": 40.495,
+      "prob": 1.0
+    },
+    {
+      "text": "implantação,",
+      "start": 40.495,
+      "end": 41.175,
+      "prob": 0.967
+    },
+    {
+      "text": "marketing,",
+      "start": 41.475,
+      "end": 42.055,
+      "prob": 1.0
+    },
+    {
+      "text": "difunde",
+      "start": 42.355,
+      "end": 42.735,
+      "prob": 0.851
+    },
+    {
+      "text": "publicidade.",
+      "start": 42.735,
+      "end": 43.115,
+      "prob": 0.987
+    },
+    {
+      "text": "e",
+      "start": 43.925,
+      "end": 44.045,
+      "prob": 0.039
+    },
+    {
+      "text": "tudo",
+      "start": 44.045,
+      "end": 44.185,
+      "prob": 0.973
+    },
+    {
+      "text": "que",
+      "start": 44.185,
+      "end": 44.365,
+      "prob": 0.851
+    },
+    {
+      "text": "precisa.",
+      "start": 44.365,
+      "end": 44.765,
+      "prob": 0.489
+    },
+    {
+      "text": "O",
+      "start": 44.885,
+      "end": 44.945,
+      "prob": 0.972
+    },
+    {
+      "text": "que",
+      "start": 44.945,
+      "end": 44.965,
+      "prob": 0.979
+    },
+    {
+      "text": "a",
+      "start": 44.965,
+      "end": 45.125,
+      "prob": 0.746
+    },
+    {
+      "text": "gente",
+      "start": 45.125,
+      "end": 45.245,
+      "prob": 1.0
+    },
+    {
+      "text": "faz?",
+      "start": 45.245,
+      "end": 45.545,
+      "prob": 0.998
+    },
+    {
+      "text": "A",
+      "start": 45.705,
+      "end": 45.805,
+      "prob": 0.996
+    },
+    {
+      "text": "gente",
+      "start": 45.805,
+      "end": 45.945,
+      "prob": 1.0
+    },
+    {
+      "text": "pega",
+      "start": 45.945,
+      "end": 46.325,
+      "prob": 0.998
+    },
+    {
+      "text": "isso",
+      "start": 46.325,
+      "end": 46.465,
+      "prob": 0.995
+    },
+    {
+      "text": "aqui",
+      "start": 46.465,
+      "end": 46.645,
+      "prob": 0.992
+    },
+    {
+      "text": "tudo",
+      "start": 46.645,
+      "end": 46.865,
+      "prob": 0.873
+    },
+    {
+      "text": "e",
+      "start": 46.865,
+      "end": 47.005,
+      "prob": 0.965
+    },
+    {
+      "text": "joga",
+      "start": 47.005,
+      "end": 47.245,
+      "prob": 1.0
+    },
+    {
+      "text": "dentro",
+      "start": 47.245,
+      "end": 47.525,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 47.525,
+      "end": 47.725,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 47.725,
+      "end": 47.905,
+      "prob": 0.893
+    },
+    {
+      "text": "COF.",
+      "start": 47.905,
+      "end": 48.365,
+      "prob": 0.246
+    },
+    {
+      "text": "Com",
+      "start": 48.445,
+      "end": 48.645,
+      "prob": 0.996
+    },
+    {
+      "text": "essa",
+      "start": 48.645,
+      "end": 48.905,
+      "prob": 0.979
+    },
+    {
+      "text": "COF",
+      "start": 48.905,
+      "end": 49.285,
+      "prob": 0.983
+    },
+    {
+      "text": "feita,",
+      "start": 49.285,
+      "end": 49.665,
+      "prob": 0.994
+    },
+    {
+      "text": "o",
+      "start": 49.705,
+      "end": 49.805,
+      "prob": 0.988
+    },
+    {
+      "text": "que",
+      "start": 49.805,
+      "end": 49.825,
+      "prob": 0.996
+    },
+    {
+      "text": "eu",
+      "start": 49.825,
+      "end": 50.005,
+      "prob": 0.857
+    },
+    {
+      "text": "faço?",
+      "start": 50.005,
+      "end": 50.465,
+      "prob": 0.999
+    },
+    {
+      "text": "Eu",
+      "start": 50.625,
+      "end": 50.825,
+      "prob": 0.999
+    },
+    {
+      "text": "devolvo",
+      "start": 50.825,
+      "end": 51.725,
+      "prob": 0.999
+    },
+    {
+      "text": "esse",
+      "start": 51.725,
+      "end": 52.025,
+      "prob": 0.998
+    },
+    {
+      "text": "modelo",
+      "start": 52.025,
+      "end": 52.565,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 52.565,
+      "end": 52.805,
+      "prob": 1.0
+    },
+    {
+      "text": "negócio",
+      "start": 52.805,
+      "end": 53.565,
+      "prob": 0.999
+    },
+    {
+      "text": "para",
+      "start": 53.565,
+      "end": 53.945,
+      "prob": 0.538
+    },
+    {
+      "text": "onde?",
+      "start": 53.945,
+      "end": 54.345,
+      "prob": 0.977
+    },
+    {
+      "text": "Para",
+      "start": 54.505,
+      "end": 54.625,
+      "prob": 0.989
+    },
+    {
+      "text": "o",
+      "start": 54.625,
+      "end": 54.685,
+      "prob": 1.0
+    },
+    {
+      "text": "primeiro",
+      "start": 54.685,
+      "end": 55.045,
+      "prob": 0.997
+    },
+    {
+      "text": "departamento",
+      "start": 55.045,
+      "end": 55.745,
+      "prob": 0.998
+    },
+    {
+      "text": "aqui,",
+      "start": 55.745,
+      "end": 55.925,
+      "prob": 0.446
+    },
+    {
+      "text": "que",
+      "start": 55.925,
+      "end": 56.065,
+      "prob": 0.998
+    },
+    {
+      "text": "é",
+      "start": 56.065,
+      "end": 56.185,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 56.185,
+      "end": 56.245,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 56.245,
+      "end": 56.445,
+      "prob": 0.998
+    },
+    {
+      "text": "expansão.",
+      "start": 56.445,
+      "end": 57.325,
+      "prob": 0.995
+    },
+    {
+      "text": "O",
+      "start": 57.425,
+      "end": 57.505,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 57.505,
+      "end": 57.525,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 57.525,
+      "end": 58.065,
+      "prob": 0.983
+    },
+    {
+      "text": "o",
+      "start": 58.065,
+      "end": 58.165,
+      "prob": 0.708
+    },
+    {
+      "text": "meu",
+      "start": 58.165,
+      "end": 58.325,
+      "prob": 0.995
+    },
+    {
+      "text": "negócio?",
+      "start": 58.325,
+      "end": 58.685,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 58.745,
+      "end": 58.805,
+      "prob": 0.737
+    },
+    {
+      "text": "Cheirin",
+      "start": 58.805,
+      "end": 59.125,
+      "prob": 0.456
+    },
+    {
+      "text": "Bão.",
+      "start": 59.125,
+      "end": 59.305,
+      "prob": 0.016
+    },
+    {
+      "text": "O",
+      "start": 59.405,
+      "end": 59.445,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 59.445,
+      "end": 59.505,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 59.505,
+      "end": 59.645,
+      "prob": 0.814
+    },
+    {
+      "text": "a",
+      "start": 59.645,
+      "end": 59.745,
+      "prob": 0.987
+    },
+    {
+      "text": "franquia",
+      "start": 59.745,
+      "end": 60.165,
+      "prob": 0.951
+    },
+    {
+      "text": "Cheirin",
+      "start": 60.165,
+      "end": 60.525,
+      "prob": 0.958
+    },
+    {
+      "text": "Bão?",
+      "start": 60.525,
+      "end": 60.745,
+      "prob": 0.982
+    },
+    {
+      "text": "Essa",
+      "start": 60.825,
+      "end": 61.045,
+      "prob": 0.984
+    },
+    {
+      "text": "lojinha",
+      "start": 61.045,
+      "end": 61.545,
+      "prob": 1.0
+    },
+    {
+      "text": "aberta",
+      "start": 61.545,
+      "end": 62.145,
+      "prob": 0.997
+    },
+    {
+      "text": "que",
+      "start": 62.145,
+      "end": 62.285,
+      "prob": 0.954
+    },
+    {
+      "text": "vocês",
+      "start": 62.285,
+      "end": 62.425,
+      "prob": 0.954
+    },
+    {
+      "text": "veem",
+      "start": 62.425,
+      "end": 62.565,
+      "prob": 0.813
+    },
+    {
+      "text": "toma",
+      "start": 62.565,
+      "end": 62.765,
+      "prob": 0.486
+    },
+    {
+      "text": "café.",
+      "start": 62.765,
+      "end": 63.085,
+      "prob": 0.998
+    },
+    {
+      "text": "O",
+      "start": 63.225,
+      "end": 63.345,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 63.345,
+      "end": 63.625,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 63.625,
+      "end": 63.925,
+      "prob": 0.853
+    },
+    {
+      "text": "a",
+      "start": 63.925,
+      "end": 64.125,
+      "prob": 0.995
+    },
+    {
+      "text": "franqueadora",
+      "start": 64.125,
+      "end": 65.025,
+      "prob": 0.919
+    },
+    {
+      "text": "Chequembo?",
+      "start": 65.025,
+      "end": 65.585,
+      "prob": 0.583
+    },
+    {
+      "text": "É",
+      "start": 65.705,
+      "end": 65.705,
+      "prob": 0.232
+    },
+    {
+      "text": "a",
+      "start": 65.705,
+      "end": 65.805,
+      "prob": 0.844
+    },
+    {
+      "text": "gestão",
+      "start": 65.805,
+      "end": 66.185,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 66.185,
+      "end": 66.325,
+      "prob": 1.0
+    },
+    {
+      "text": "marcas",
+      "start": 66.325,
+      "end": 66.685,
+      "prob": 0.998
+    },
+    {
+      "text": "e",
+      "start": 66.685,
+      "end": 66.805,
+      "prob": 0.695
+    },
+    {
+      "text": "patentes.",
+      "start": 66.805,
+      "end": 67.065,
+      "prob": 0.09
+    },
+    {
+      "text": "O",
+      "start": 67.145,
+      "end": 67.185,
+      "prob": 0.565
+    },
+    {
+      "text": "que",
+      "start": 67.185,
+      "end": 67.185,
+      "prob": 0.999
+    },
+    {
+      "text": "eu",
+      "start": 67.185,
+      "end": 67.305,
+      "prob": 0.96
+    },
+    {
+      "text": "faço?",
+      "start": 67.305,
+      "end": 67.585,
+      "prob": 0.979
+    },
+    {
+      "text": "A",
+      "start": 67.645,
+      "end": 67.705,
+      "prob": 0.985
+    },
+    {
+      "text": "gestão",
+      "start": 67.705,
+      "end": 68.565,
+      "prob": 1.0
+    },
+    {
+      "text": "dessa",
+      "start": 68.565,
+      "end": 69.025,
+      "prob": 0.993
+    },
+    {
+      "text": "tocha.",
+      "start": 69.025,
+      "end": 69.405,
+      "prob": 0.895
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.98,
+      "text": "E a grande maioria dos caras que franquiam, eles não sabem estruturar essas duas coisas"
+    },
+    {
+      "start": 4.98,
+      "end": 7.7,
+      "text": "Então são duas estruturas numa formatação"
+    },
+    {
+      "start": 7.7,
+      "end": 10.88,
+      "text": "O que é a franqueadora? A franqueadora é a estrutura comercial"
+    },
+    {
+      "start": 10.88,
+      "end": 15.86,
+      "text": "É a estrutura de busca de ponto, é a estrutura de suporte ao franqueado, é a estrutura de marcas"
+    },
+    {
+      "start": 15.975,
+      "end": 17.975,
+      "text": "estrutura jurídica, administrativa."
+    },
+    {
+      "start": 18.115,
+      "end": 21.175,
+      "text": "É a empresa que vai nascer com o processo de formatação."
+    },
+    {
+      "start": 21.295,
+      "end": 22.215,
+      "text": "Essa empresa é do zero."
+    },
+    {
+      "start": 22.355,
+      "end": 28.115,
+      "text": "Essa empresa não pode ser confundida com a loja física que ele tem lá na ponta."
+    },
+    {
+      "start": 28.215,
+      "end": 29.055,
+      "text": "É uma outra coisa."
+    },
+    {
+      "start": 29.275,
+      "end": 31.795,
+      "text": "Já do outro lado aqui, ele tem um negócio chamado franquia."
+    },
+    {
+      "start": 31.915,
+      "end": 33.115,
+      "text": "O que é a franquia?"
+    },
+    {
+      "start": 33.215,
+      "end": 38.055,
+      "text": "A franquia já é a loja dele, já é o modelo de negócio da loja."
+    },
+    {
+      "start": 38.175,
+      "end": 43.115,
+      "text": "É público-alvo, sistemas, processo de implantação, marketing, difunde publicidade."
+    },
+    {
+      "start": 43.925,
+      "end": 69.405,
+      "text": "e tudo que precisa. O que a gente faz? A gente pega isso aqui tudo e joga dentro de um COF. Com essa COF feita, o que eu faço? Eu devolvo esse modelo de negócio para onde? Para o primeiro departamento aqui, que é o de expansão. O que é o meu negócio? A Cheirin Bão. O que é a franquia Cheirin Bão? Essa lojinha aberta que vocês veem toma café. O que é a franqueadora Chequembo? É a gestão de marcas e patentes. O que eu faço? A gestão dessa tocha."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe? Cheirin Bão, COF, franqueadora, franquia, formatação, marcas e patentes",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.8,
+      -16.9
+    ],
+    "mix_db": -16.9,
+    "used": "mix",
+    "noise_db": -22.9,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 0
+  },
+  "timing": {
+    "audio_s": 0.17,
+    "whisper_s": 8.68,
+    "total_s": 8.85
+  },
+  "voz_s": 69.44
+}

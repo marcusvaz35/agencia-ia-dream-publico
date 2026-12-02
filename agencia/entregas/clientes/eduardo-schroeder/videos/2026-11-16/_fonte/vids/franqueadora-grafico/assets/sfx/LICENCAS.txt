@@ -1,0 +1,3 @@
+Sons deste projeto (escrito pelo helpers/plano_sfx.py do editor-video)
+
+fast-whoosh.wav: woven:fast-whoosh · Woven SFX, CC0 1.0 (domínio público); LICENCA-woven.md

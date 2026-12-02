@@ -1,0 +1,15 @@
+  lidos 200 de 2338 quadros (21 s)
+  lidos 400 de 2338 quadros (53 s)
+  lidos 600 de 2338 quadros (76 s)
+  lidos 800 de 2338 quadros (93 s)
+  lidos 1000 de 2338 quadros (114 s)
+  lidos 1200 de 2338 quadros (143 s)
+  lidos 1400 de 2338 quadros (185 s)
+  lidos 1600 de 2338 quadros (203 s)
+  lidos 1800 de 2338 quadros (224 s)
+  lidos 2000 de 2338 quadros (244 s)
+  lidos 2200 de 2338 quadros (265 s)
+  lidos 2338 de 2338 quadros (277 s)
+conferir_dados: 2338 quadros lidos (todos os quadros) de quanto-lucra-dono-mcdonalds_v01.mp4, 00:00.00 a 01:33.52, leitor vision · 0 achado(s)
+  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.
+relatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-quanto-lucra-dono-mcdonalds/montagem/conferir_dados.json

@@ -1,0 +1,355 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/05-suporte-do-ponto-a-inauguracao/Renders/suporte-do-ponto-a-inauguracao_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:11:08",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [],
+  "sem_aviso": [
+   "cena 4 (+ de 1.000)",
+   "cena 7 (3 meses)"
+  ]
+ },
+ "corte": {
+  "manual_sig": "8de8b64f5bdb54b0",
+  "respiros_fechados": 1,
+  "respiros_sobrando": [],
+  "avisos_onda": [
+   "aviso: f00 ('Primeira coisa que eu te entrego é uma a'): o fim em 57.96 s está em cima de fala; pode cortar palavra",
+   "aviso: f03 ('Ele achou, eu falo, agora me dá, deixa q'): o fim em 99.40 s está em cima de fala; pode cortar palavra",
+   "aviso: f04 ('Eu já negociei mais de mil pontos, então'): o começo em 114.23 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('aí vai inaugurar, aí eu mando um funcion'): o começo em 208.22 s está em cima de fala; pode cortar palavra",
+   "aviso: f07 ('aí eu tenho um time que fica os primeiro'): o fim em 226.16 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('toda semana, dois treinamentos,'): o começo em 241.27 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('aí vai inaugurar, aí eu mando um funcion'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 215.07 s (24 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo"
+  ],
+  "fala_baixa_recuperada": [],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 37.17,
+  "trechos": 13
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 2.33,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 2.33,
+   "ate": 8.37,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 8.37,
+   "ate": 11.67,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 11.67,
+   "ate": 14.87,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 14.87,
+   "ate": 20.67,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 20.67,
+   "ate": 25.4,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 25.4,
+   "ate": 29.97,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 29.97,
+   "ate": 31.43,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 31.43,
+   "ate": 37.17,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  }
+ ],
+ "texto_da_gravacao": {
+  "ajustes": [],
+  "sobrou": [],
+  "leitor": "vision",
+  "erro": null
+ },
+ "som": {
+  "ganho_db": 7.35,
+  "tipo_normalizacao": "dynamic",
+  "entrada_lufs": -21.35,
+  "saida_lufs": -14.0,
+  "saida_pico": -1.6,
+  "nivel_voz_dbfs": -19.1,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 15.738,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-41",
+    "arquivo": "pack-41.wav",
+    "ganho_db": -25.9,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 0.1
+   },
+   {
+    "tipo": "cartao",
+    "t": 37.166666666666664,
+    "db": 0.0,
+    "auto": true,
+    "som": "swoosh",
+    "arquivo": "swoosh.wav",
+    "ganho_db": -18.1,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 0.25
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/05-suporte-do-ponto-a-inauguracao/editavel",
+  "arquivos": [
+   "suporte-do-ponto-a-inauguracao_v01.srt",
+   "suporte-do-ponto-a-inauguracao_v01.xml",
+   "suporte-do-ponto-a-inauguracao_v01_artes.mov",
+   "suporte-do-ponto-a-inauguracao_v01_corte-limpo.mp4",
+   "suporte-do-ponto-a-inauguracao_v01_efeitos.wav",
+   "suporte-do-ponto-a-inauguracao_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1205,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "suporte-do-ponto-a-inauguracao_v01_corte-limpo.mp4",
+     "quadros": 1205
+    },
+    "file-artes": {
+     "arquivo": "suporte-do-ponto-a-inauguracao_v01_artes.mov",
+     "quadros": 1206
+    },
+    "file-voz": {
+     "arquivo": "suporte-do-ponto-a-inauguracao_v01_voz.wav",
+     "quadros": 1205
+    },
+    "file-efeitos": {
+     "arquivo": "suporte-do-ponto-a-inauguracao_v01_efeitos.wav",
+     "quadros": 1205
+    }
+   }
+  },
+  "tamanho_mb": 70.4
+ },
+ "medidas": {
+  "formato": "1080x1920 30/1 bt709/None",
+  "duracao": 40.17,
+  "tamanho_mb": 11.2,
+  "lufs": -14.0,
+  "pico_dbtp": -1.6
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · suporte-do-ponto-a-inauguracao_v01.mp4 · 40.2 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -1.6 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/05-suporte-do-ponto-a-inauguracao/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1206 quadros (34 s)\n  lidos 400 de 1206 quadros (50 s)\n  lidos 600 de 1206 quadros (65 s)\n  lidos 800 de 1206 quadros (82 s)\n  lidos 1000 de 1206 quadros (98 s)\n  lidos 1200 de 1206 quadros (115 s)\n  lidos 1205 de 1206 quadros (115 s)\nconferir_dados: 1205 quadros lidos (todos os quadros) de suporte-do-ponto-a-inauguracao_v01.mp4, 00:00.00 a 00:40.17, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/05-suporte-do-ponto-a-inauguracao/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "Primeira coisa que eu te entregue é uma análise. Segunda coisa que eu vou te entregar. Nós vamos fazer uma análise do lugar que você quer implantar a franquia. Mas eu ensino ele como ir lá e achar esse ponto naquela região. Ele achou, eu falo agora, me dá, deixa que eu negocie o aluguel. Eu já negociei mais de mil pontos, então eu tenho experiência. Eu vou negociar preço, eu vou negociar carência pra ele só pagar a deputada. E vai inaugurar, eu mando um funcionário meu pra inaugurar a loja pra ele. Com ele. Aí a gente inaugura junto. E aí eu tenho um time que fica os primeiros três meses, que é o mês que a gente chama de arranque dele. Toda semana dois treinamentos. Toda sexta-feira, dez horas da manhã, tem uma reunião de propósito comigo, meu sócio. Eu dou a cara toda semana pra minha rede.",
+  "igual_pct": 95.0,
+  "diferencas": [
+   "entrego → entregue",
+   "sua → —",
+   "— → mas",
+   "negocio → negocie",
+   "depois aí → a deputada e",
+   "aí → —",
+   "— → e",
+   "às → —",
+   "e → —"
+  ],
+  "por_trecho": [
+   {
+    "fala": 0,
+    "roteiro": "Primeira coisa que eu te entrego é uma análise sua.",
+    "ouvido": "A primeira coisa que eu te entregue é uma análise",
+    "faltou": [
+     "sua"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": [
+     "entrego"
+    ]
+   },
+   {
+    "fala": 3,
+    "roteiro": "Ele achou, eu falo, agora me dá, deixa que eu negocio o aluguel.",
+    "ouvido": "Ele achou, eu falo agora, me dá, deixa que eu negocie o aluguel.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": [
+     "negocio"
+    ]
+   },
+   {
+    "fala": 5,
+    "roteiro": "Eu vou negociar preço, eu vou negociar carência pra ele só pagar depois.",
+    "ouvido": "Eu vou negociar preço, eu vou negociar carência pra ele só pagar deputado.",
+    "faltou": [
+     "depois"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 6,
+    "roteiro": "aí vai inaugurar, aí eu mando um funcionário meu pra inaugurar a loja pra ele, com ele. Aí a gente inaugura junto,",
+    "ouvido": "Aí vai inaugurar, eu mando um funcionário meu pra inaugurar a loja pra ele. Com ele. Aí a gente inaugura junto.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [
+     "aí"
+    ],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 9,
+    "roteiro": "toda sexta-feira às dez horas da manhã, tem uma reunião de propósito",
+    "ouvido": "Toda sexta-feira, 10 horas da manhã, tem uma reunião de propósito comigo.",
+    "faltou": [
+     "às"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 10,
+    "roteiro": "comigo e meu sócio, eu dou a cara toda semana pra minha rede.",
+    "ouvido": "comigo, meus sócios. Eu dou a cara toda semana pra minha rede.",
+    "faltou": [
+     "e"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": [
+     "meu",
+     "sócio"
+    ]
+   }
+  ],
+  "palavras_faltando": [
+   "fala 0: sua",
+   "fala 5: depois",
+   "fala 9: às",
+   "fala 10: e"
+  ],
+  "muletas_nao_ouvidas": [
+   "aí"
+  ],
+  "numeros_ditos": [],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/05-suporte-do-ponto-a-inauguracao/Renders/suporte-do-ponto-a-inauguracao_v01-leve.mp4",
+  "tamanho_mb": 4.7
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 42.5,
+  "palavras": 0.0,
+  "recorte": 6.6,
+  "base": 9.8,
+  "cenas": 0.0,
+  "render_artes": 0.0,
+  "texto_da_gravacao": 26.4,
+  "som": 6.1,
+  "final": 13.6,
+  "texto_no_final": 23.2,
+  "editavel": 0.3,
+  "conferencia": 115.8,
+  "leve (em paralelo)": 116.1,
+  "total": 244.4
+ },
+ "avisos": [
+  "sem aviso: cena 4 (+ de 1.000); cena 7 (3 meses)",
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 0: sua', 'fala 5: depois', 'fala 9: às', 'fala 10: e']"
+ ]
+}

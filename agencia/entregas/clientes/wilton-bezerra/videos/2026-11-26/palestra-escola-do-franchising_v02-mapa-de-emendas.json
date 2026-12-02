@@ -1,0 +1,154 @@
+[
+ {
+  "bloco": "gancho-nunca-tinha-visto",
+  "fonte": "F698",
+  "fonte_ini": 44.033,
+  "fonte_fim": 45.567,
+  "saida_ini": 0.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "revolucionario",
+  "fonte": "F698",
+  "fonte_ini": 47.033,
+  "fonte_fim": 47.833,
+  "saida_ini": 1.533,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "revolucionario",
+  "fonte": "F698",
+  "fonte_ini": 47.867,
+  "fonte_fim": 49.567,
+  "saida_ini": 2.333,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "era-dificil",
+  "fonte": "F698",
+  "fonte_ini": 50.733,
+  "fonte_fim": 56.2,
+  "saida_ini": 4.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "olhar-pro-lado",
+  "fonte": "F698",
+  "fonte_ini": 62.3,
+  "fonte_fim": 64.367,
+  "saida_ini": 9.5,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 76.433,
+  "fonte_fim": 78.5,
+  "saida_ini": 11.567,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 78.867,
+  "fonte_fim": 81.033,
+  "saida_ini": 13.633,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 81.733,
+  "fonte_fim": 82.3,
+  "saida_ini": 15.8,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 82.633,
+  "fonte_fim": 84.4,
+  "saida_ini": 16.367,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 84.867,
+  "fonte_fim": 85.033,
+  "saida_ini": 18.133,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 85.1,
+  "fonte_fim": 85.533,
+  "saida_ini": 18.3,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "nao-ta-disponivel",
+  "fonte": "F698",
+  "fonte_ini": 85.9,
+  "fonte_fim": 87.833,
+  "saida_ini": 18.733,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 98.067,
+  "fonte_fim": 101.1,
+  "saida_ini": 20.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 101.467,
+  "fonte_fim": 103.833,
+  "saida_ini": 23.7,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 104.8,
+  "fonte_fim": 105.967,
+  "saida_ini": 26.067,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 106.0,
+  "fonte_fim": 108.2,
+  "saida_ini": 27.233,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "ecossistema",
+  "fonte": "F698",
+  "fonte_ini": 108.5,
+  "fonte_fim": 111.567,
+  "saida_ini": 29.433,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "cresce-com-voces",
+  "fonte": "F698",
+  "fonte_ini": 210.233,
+  "fonte_fim": 211.967,
+  "saida_ini": 32.5,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "cresce-com-voces",
+  "fonte": "F698",
+  "fonte_ini": 211.967,
+  "fonte_fim": 213.033,
+  "saida_ini": 34.233,
+  "zoom": 2.0
+ }
+]

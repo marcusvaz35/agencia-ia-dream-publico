@@ -1,0 +1,86 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF768",
+ "fontes": {
+  "F768": {
+   "video": "/Users/marcusbrito/Downloads/A001_11271346_F768.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F768.json"
+  }
+ },
+ "trocar": {
+  "F768": {
+   "611": "Jesus,",
+   "591": "invistam"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-marca-jesus",
+   "fonte": "F768",
+   "palavras": "384-400"
+  },
+  {
+   "nome": "por-que-fazem-franquia",
+   "fonte": "F768",
+   "palavras": "162-213"
+  },
+  {
+   "nome": "erros-e-acertos",
+   "fonte": "F768",
+   "palavras": "297-326"
+  },
+  {
+   "nome": "todas-as-marcas",
+   "fonte": "F768",
+   "palavras": "334-365"
+  },
+  {
+   "nome": "antes-e-depois",
+   "fonte": "F768",
+   "palavras": "366-377"
+  },
+  {
+   "nome": "simbolo-da-cruz",
+   "fonte": "F768",
+   "palavras": "384-400"
+  },
+  {
+   "nome": "mudou-minha-vida",
+   "fonte": "F768",
+   "palavras": "468-537"
+  },
+  {
+   "nome": "o-que-e-bom",
+   "fonte": "F768",
+   "palavras": "568-573"
+  },
+  {
+   "nome": "por-isso",
+   "fonte": "F768",
+   "palavras": "574-577"
+  },
+  {
+   "nome": "invistam-na-marca",
+   "fonte": "F768",
+   "palavras": "583-616"
+  }
+ ],
+ "cortar": {
+  "F768": []
+ },
+ "headline": "A marca mais forte do mundo não é uma empresa.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "borrar_qr": false
+}

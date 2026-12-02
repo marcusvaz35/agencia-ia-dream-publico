@@ -1,0 +1,25 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corte1",
+ "fontes": {"F669": {"video": "/Users/marcusbrito/Downloads/A001_11260955_F669.mov", "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F669.json"}},
+ "trocar": {"F669": {"202": "fácil", "203": "não,", "566": "plano.", "389": "Bob's", "409": "Bob's", "464": "Bob's"}},
+ "blocos": [
+  {"nome": "gancho-vento", "fonte": "F669", "palavras": "179-191"},
+  {"nome": "ano-dificil", "fonte": "F669", "palavras": "193-208"},
+  {"nome": "anos-que-mais-crescemos", "fonte": "F669", "palavras": "209-230"},
+  {"nome": "pato-banco", "fonte": "F669", "palavras": "246-258"},
+  {"nome": "guarda-chuva", "fonte": "F669", "palavras": "277-308"},
+  {"nome": "realidade", "fonte": "F669", "palavras": "336-347"},
+  {"nome": "virada-crise", "fonte": "F669", "palavras": "348-367"},
+  {"nome": "prova-bobs-1", "fonte": "F669", "palavras": "368-378"},
+  {"nome": "prova-bobs-2", "fonte": "F669", "palavras": "385-402"},
+  {"nome": "prova-globo", "fonte": "F669", "palavras": "407-432"},
+  {"nome": "foi-na-crise", "fonte": "F669", "palavras": "454-471"},
+  {"nome": "so-surgiram-ai", "fonte": "F669", "palavras": "514-519"},
+  {"nome": "conclusao-plano", "fonte": "F669", "palavras": "520-612"}
+ ],
+ "cortar": {"F669": ["259-276", "567"]},
+ "headline": "2027 não vai ser fácil.\nO que você faz na crise?",
+ "headline_ate": 8.0, "hl_bottom": 1500, "hl_largura": 800, "hl_size": 52,
+ "leg_y": 1230, "leg_size": 96, "rosto_y": 0.27, "rosto_alvo": 0.10, "zoom_max": 2.0,
+ "pad_ini": 0.04, "pad_fim": 0.06, "gap_max": 0.12, "onda_mais_db": 4, "crf": 17
+}

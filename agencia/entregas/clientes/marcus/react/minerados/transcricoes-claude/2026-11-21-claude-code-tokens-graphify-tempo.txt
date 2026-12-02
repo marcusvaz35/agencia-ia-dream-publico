@@ -1,0 +1,18 @@
+
+[00:00:00.000 --> 00:00:02.000]   O CEO da Anthropic tá muito puto agora.
+[00:00:02.120 --> 00:00:03.000]   E por que não estaria?
+[00:00:03.080 --> 00:00:06.480]   Porque todo desenvolvedor de Cloud Code tá cancelando o plano max de 100 dólares.
+[00:00:06.620 --> 00:00:10.300]   Tudo por causa de um dev que soltou uma ferramenta gratuita que mata o problema de token pra sempre.
+[00:00:10.420 --> 00:00:11.380]   O nome é Graphify.
+[00:00:11.440 --> 00:00:12.220]   O problema é esse.
+[00:00:12.320 --> 00:00:15.000]   Toda sessão nova de Cloud Code, o Cloud releia o teu código inteiro.
+[00:00:15.100 --> 00:00:16.400]   Cada arquivo e cada função.
+[00:00:16.620 --> 00:00:19.760]   São milhares de tokens queimados antes mesmo de você fazer uma pergunta.
+[00:00:19.900 --> 00:00:21.080]   O Graphify resolve isso.
+[00:00:21.160 --> 00:00:21.980]   Ele roda uma vez.
+[00:00:22.180 --> 00:00:25.440]   Escaneia todo o teu código e monta um Knowledge Graph completo de tudo que tem dentro.
+[00:00:25.440 --> 00:00:28.440]   Cada conexão, cada relação e cada decisão de arquitetura.
+[00:00:28.560 --> 00:00:31.360]   Aí na próxima sessão o Cloud navega no grafo em vez de reler os arquivos.
+[00:00:31.460 --> 00:00:33.760]   A gente tá falando de 70% menos consumo de token.
+[00:00:33.920 --> 00:00:36.840]   O teu plano de 20 dólares basicamente vira um de 100 de graça.
+[00:00:36.960 --> 00:00:39.620]   Me segue e comenta aqui embaixo o repositório que eu te mando o link do GitHub.

@@ -1,0 +1,60 @@
+portão · casa-de-bolos-carro_v02-seco.mp4 · 255.5 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.0 LUFS, pico -1.6 dBTP
+  respiros de 0,25 s ou mais: 1
+  texto fora da zona segura ou na borda: 51 (leitor vision)
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-casa-de-bolos-carro/_CLAUDE/portao-v02.png
+REPROVOU:
+  - respiro: 04:14.82 (0.66 s)
+  - texto fora da zona segura: "Bolos cnseiros foitos com carinho" em 00:00.00
+  - texto fora da zona segura: "www.casadebolos.com.br" em 00:00.00
+  - texto fora da zona segura: "Fone: 3621-5707 www.casadebolos.com.br" em 00:00.33
+  - texto fora da zona segura: "Fone: 3621-5707www.casadebolos.com.br" em 00:00.67
+  - texto fora da zona segura: "Bolos caseiros feltas com carinho" em 00:01.00
+  - texto fora da zona segura: "Fone: 3621-5707 www.casadebolos.com.br" em 00:01.00
+  - texto fora da zona segura: "Bolos cassiros feitos com carinho" em 00:01.33
+  - texto fora da zona segura: "www.casadebolos.com.br" em 00:01.33 a 00:03.67
+  - texto fora da zona segura: "Bolos caseiros feitos com carinho" em 00:01.67
+  - texto fora da zona segura: "Bolos caseiros feltos com carinho" em 00:02.00
+  - texto fora da zona segura: "Bolos cassiros feitos com carinho" em 00:02.33
+  - texto fora da zona segura: "Bolos caseiros feltas com carinho" em 00:02.67
+  - texto fora da zona segura: "Bolas caseiros feltos com carinho" em 00:03.00
+  - texto fora da zona segura: "Bolos caseiros feitos com carinho" em 00:03.33
+  - texto fora da zona segura: "Bolos caseiros feltos com carinho" em 00:03.67
+  - texto encostado na borda: "Casa de Bolos" em 00:25.67
+  - texto encostado na borda: "Casa de bolos" em 00:25.67 a 00:26.67
+  - texto encostado na borda: "RESPEIT" em 00:36.33 a 00:37.33
+  - texto encostado na borda: "AGRADE" em 00:36.67
+  - texto encostado na borda: "AGRAD" em 00:38.00
+  - texto encostado na borda: "AGRAO" em 00:38.67
+  - texto encostado na borda: "RESPET" em 00:38.67
+  - texto encostado na borda: "Casa de Bolos" em 00:39.00
+  - texto encostado na borda: "RESPEI" em 00:40.00
+  - texto encostado na borda: "CR" em 00:59.33
+  - texto encostado na borda: "FERM" em 00:59.33
+  - texto encostado na borda: "FLEISCI" em 00:59.33
+  - texto encostado na borda: "MELHORADO" em 00:59.33
+  - texto encostado na borda: "PREPARADO EM PO PARA!" em 00:59.33
+  - texto encostado na borda: "SUI" em 00:59.33
+  - texto fora da zona segura: "13g" em 00:59.67 a 01:00.00
+  - texto encostado na borda: "FER" em 00:59.67
+  - texto encostado na borda: "FLEIS" em 00:59.67
+  - texto encostado na borda: "MELHORA" em 00:59.67
+  - texto encostado na borda: "PREPARADO EM PO PAS" em 00:59.67
+  - texto encostado na borda: "SL" em 00:59.67
+  - texto encostado na borda: "PREPARADO EM POR" em 01:00.00
+  - texto fora da zona segura: "www.casadebolos.com.br" em 01:23.33
+  - texto fora da zona segura: "Fone: 3621-5707www.casadebolos.com.br" em 01:23.67 a 01:24.33
+  - texto fora da zona segura: "Bolos caseiras feltas com carinho" em 01:24.00
+  - texto fora da zona segura: "Bolos caseiros feltos com carinho" em 01:24.33
+  - texto fora da zona segura: "Bolos caseiros feitos com carinho" em 01:24.67
+  - texto fora da zona segura: "www.casadebolos.com.br" em 01:24.67 a 01:26.33
+  - texto fora da zona segura: "Bolos cassiros feltas com carinho" em 01:25.00
+  - texto fora da zona segura: "Bolos caseiros feltos com carinho" em 01:25.33 a 01:25.67
+  - texto fora da zona segura: "Bolos caseiros feitos com carinho" em 01:26.00
+  - texto fora da zona segura: "10" em 01:31.33
+  - texto encostado na borda: "DESSERT" em 02:13.33 a 02:14.00
+  - texto fora da zona segura: "mino" em 02:23.33
+  - texto fora da zona segura: "ino's" em 02:24.67
+  - texto fora da zona segura: "ino" em 02:25.67
+Conserte o que está acima, renderize de novo e rode o portão outra vez. Não entregue assim.

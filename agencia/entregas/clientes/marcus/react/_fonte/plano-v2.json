@@ -1,0 +1,761 @@
+{
+ "videos": {
+  "chatgpt": {
+   "src": "2026-11-15-ia-chatgpt-velhinho.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "O ChatGPT",
+    "se aposentou?"
+   ],
+   "tema": "ia-chatgpt-aposentou",
+   "fala": false,
+   "r0": 4
+  },
+  "atalhos": {
+   "src": "2026-11-16-atalhos-windows.mp4",
+   "crop": [
+    "caber",
+    0,
+    100,
+    1080,
+    1720
+   ],
+   "gancho": [
+    "Seu PC faz isso e",
+    "ninguém te contou"
+   ],
+   "tema": "atalhos-windows",
+   "fala": true,
+   "r0": 15
+  },
+  "pug": {
+   "src": "2026-11-17-ia-pug-dragao.mp4",
+   "crop": [
+    "caber",
+    0,
+    656,
+    1080,
+    608
+   ],
+   "gancho": [
+    "A IA fez um pug",
+    "enfrentar um dragão"
+   ],
+   "tema": "ia-pug-dragao",
+   "fala": false,
+   "r0": 2.5,
+   "ambiente": true
+  },
+  "iphone": {
+   "src": "2026-11-18-iphone-foto-profissional.mp4",
+   "crop": [
+    "caber",
+    0,
+    100,
+    1080,
+    1720
+   ],
+   "gancho": [
+    "Pare de fotografar o",
+    "pôr do sol assim"
+   ],
+   "tema": "por-do-sol-iphone",
+   "fala": false,
+   "r0": 21
+  },
+  "perfis": {
+   "src": "2026-11-19-ia-perfis-falsos-saude.mp4",
+   "crop": [
+    "cheio",
+    0,
+    420,
+    1080
+   ],
+   "gancho": [
+    "Sua avó pode estar",
+    "seguindo uma IA"
+   ],
+   "tema": "ia-perfis-falsos",
+   "fala": true,
+   "r0": 27
+  },
+  "notebook": {
+   "src": "2026-11-20-notebook-velho.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Não jogue fora seu",
+    "notebook velho"
+   ],
+   "tema": "notebook-velho",
+   "fala": false,
+   "r0": 33
+  },
+  "lista": {
+   "src": "2026-11-21-ia-lista-ferramentas.mp4",
+   "crop": [
+    "cheio",
+    0,
+    "'340+310*min(1,max(0,(t-6)/14))'",
+    1080
+   ],
+   "gancho": [
+    "Uma IA pra cada tarefa",
+    "(salva isso)"
+   ],
+   "tema": "ia-lista-ferramentas",
+   "fala": false,
+   "r0": 7
+  },
+  "tokens": {
+   "src": "2026-11-15-claude-tokens-acabaram.mp4",
+   "crop": [
+    "caber",
+    120,
+    730,
+    840,
+    459
+   ],
+   "gancho": [
+    "Quando os tokens",
+    "do Claude acabam…"
+   ],
+   "tema": "tokens-acabaram",
+   "fala": false,
+   "r0": 20,
+   "vfim": 8.6,
+   "congela": 1.8,
+   "lufs": -15.0
+  },
+  "motion": {
+   "src": "2026-11-16-claude-motion-sem-after.mp4",
+   "crop": [
+    "caber",
+    0,
+    200,
+    1080,
+    1300
+   ],
+   "gancho": [
+    "Esse motion não passou",
+    "pelo After Effects"
+   ],
+   "tema": "motion-sem-after",
+   "fala": true,
+   "r0": 39
+  },
+  "saas": {
+   "src": "2026-11-17-claude-app-saas-explicado.mp4",
+   "crop": [
+    "caber",
+    0,
+    200,
+    1080,
+    1560
+   ],
+   "gancho": [
+    "O Claude fez seu app.",
+    "E agora?"
+   ],
+   "tema": "app-saas-explicado",
+   "fala": true,
+   "r0": 45
+  },
+  "agentes": {
+   "src": "2026-11-18-claude-agentes-4h-da-manha.mp4",
+   "crop": [
+    "cheio",
+    0,
+    480,
+    1080
+   ],
+   "gancho": [
+    "Eu às 4h da manhã",
+    "pedindo app pra IA"
+   ],
+   "tema": "agentes-4h-da-manha",
+   "fala": false,
+   "r0": 0.6,
+   "pre": "highpass=f=120,equalizer=f=250:t=q:w=1.2:g=-4,equalizer=f=800:t=q:w=1.5:g=-2,equalizer=f=2800:t=q:w=1.2:g=4"
+  },
+  "demitir": {
+   "src": "2026-11-19-claude-code-demitir-social-media.mp4",
+   "crop": [
+    "cheio",
+    0,
+    "'if(lt(t,6.43),240,if(lt(t,29.13),680,if(lt(t,33.63),240,640)))'",
+    1080
+   ],
+   "gancho": [
+    "Dá pra demitir",
+    "o social media?"
+   ],
+   "tema": "demitir-social-media",
+   "fala": true,
+   "r0": 51
+  },
+  "anthropic": {
+   "src": "2026-11-20-claude-anthropic-alerta-ex-funcionario.mp4",
+   "crop": [
+    "caber",
+    0,
+    500,
+    1080,
+    1360
+   ],
+   "gancho": [
+    "Ex-funcionário da Anthropic",
+    "fez um alerta"
+   ],
+   "tema": "anthropic-alerta",
+   "fala": true,
+   "r0": 57
+  },
+  "skills": {
+   "src": "2026-11-21-claude-instagram-skills.mp4",
+   "crop": [
+    "caber",
+    0,
+    100,
+    1080,
+    1700
+   ],
+   "gancho": [
+    "O Claude vai tocar",
+    "o seu Instagram?"
+   ],
+   "tema": "instagram-skills",
+   "fala": false,
+   "r0": 63
+  },
+  "gravar": {
+   "src": "2026-11-17-gravar-combo-3-truques.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "3 truques pra gravar",
+    "com o celular"
+   ],
+   "tema": "gravar-3-truques",
+   "fala": false,
+   "r0": 0.0,
+   "lufs": -16.0
+  },
+  "capcut": {
+   "src": "2026-11-17-editar-celular-marcustiko.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Você termina seu",
+    "vídeo assim?"
+   ],
+   "tema": "capcut-final-do-video",
+   "fala": true,
+   "r0": 40.0,
+   "vfim": 63.0
+  },
+  "silencio": {
+   "src": "2026-11-17-editar-celular-diztoni.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Cortar silêncio",
+    "em 1 segundo"
+   ],
+   "tema": "cortar-silencio",
+   "fala": true,
+   "r0": 69
+  },
+  "template": {
+   "src": "2026-11-17-editar-celular-srm-template.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Esse vlog cinema saiu",
+    "de um template"
+   ],
+   "tema": "vlog-template",
+   "fala": false,
+   "r0": 60.0
+  },
+  "ia": {
+   "src": "2026-11-17-ia-gabrielsaab.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Editado por IA",
+    "em 5 minutos?"
+   ],
+   "tema": "editado-por-ia",
+   "fala": true,
+   "r0": 30.0
+  },
+  "c-alex": {
+   "src": "2026-11-17-claude-eualexalvesdc.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Eu entre um prompt",
+    "e outro do Claude"
+   ],
+   "tema": "claude-entre-um-prompt-e-outro",
+   "fala": false,
+   "r0": 70.0
+  },
+  "c-sergio": {
+   "src": "2026-11-17-claude-sergiovitalhq.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "A empresa do Claude",
+    "tem 27 cursos grátis"
+   ],
+   "tema": "claude-27-cursos-gratis",
+   "fala": false,
+   "r0": 50.0
+  },
+  "c-osint": {
+   "src": "2026-11-17-claude-osintesetech.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Tem vírus que se esconde",
+    "até do Gerenciador"
+   ],
+   "tema": "claude-virus-gerenciador",
+   "fala": true,
+   "r0": 30.0
+  },
+  "c-cobaia": {
+   "src": "2026-11-17-claude-cobaia-dev.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Esse notebook velho",
+    "virou outra máquina"
+   ],
+   "tema": "claude-notebook-velho-dev",
+   "fala": false,
+   "r0": 15.0,
+   "delogo": [
+    485,
+    168,
+    150,
+    32
+   ]
+  },
+  "c-igao": {
+   "src": "2026-11-17-claude-igao-ia.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Como editar vídeo",
+    "com o Claude"
+   ],
+   "tema": "claude-editar-video",
+   "fala": true,
+   "r0": 75
+  },
+  "n1": {
+   "src": "2026-11-18-claude-oguiadaia-5-plugins.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "NÃO USE O CLAUDE",
+    "SEM ESSES 5 PLUGINS"
+   ],
+   "tema": "claude-5-plugins",
+   "fala": true,
+   "r0": 9
+  },
+  "n2": {
+   "src": "2026-11-18-ia-islamsousa-novos-codigos-chatgpt.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "COMANDOS DO CHATGPT",
+    "QUE POUCA GENTE USA"
+   ],
+   "tema": "chatgpt-comandos-pouca-gente",
+   "fala": false,
+   "r0": 18
+  },
+  "n3": {
+   "src": "2026-11-18-ia-jefdicastech-5-codigos-chatgpt.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "5 CÓDIGOS DO CHATGPT",
+    "QUE NÃO TE CONTAM"
+   ],
+   "tema": "chatgpt-5-codigos",
+   "fala": true,
+   "r0": 24
+  },
+  "n4": {
+   "src": "2026-11-18-ia-thauania-comandos-foto-chatgpt.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "FOTO BORRADA?",
+    "ARRUMA COM 1 COMANDO"
+   ],
+   "tema": "chatgpt-foto-borrada",
+   "fala": false,
+   "r0": 36
+  },
+  "n5": {
+   "src": "2026-11-18-ia-islamsousa-chatgpt-canva.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "CHATGPT + CANVA",
+    "ARTE EDITÁVEL"
+   ],
+   "tema": "chatgpt-canva",
+   "fala": true,
+   "r0": 42
+  },
+  "n6": {
+   "src": "2026-11-18-ia-vitorbohn-prompt-que-cria-prompt.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "PARE DE ESCREVER",
+    "PROMPT NA MÃO"
+   ],
+   "tema": "prompt-que-cria-prompt",
+   "fala": false,
+   "r0": 48
+  },
+  "n7": {
+   "src": "2026-11-18-ia-islamsousa-codigos-setembro.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "NOVOS CÓDIGOS",
+    "DO CHATGPT"
+   ],
+   "tema": "chatgpt-novos-codigos",
+   "fala": true,
+   "r0": 54
+  },
+  "n8": {
+   "src": "2026-11-18-ia-jefdicastech-codigos-absurdos.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "CÓDIGOS ABSURDOS",
+    "DO CHATGPT"
+   ],
+   "tema": "chatgpt-codigos-absurdos",
+   "fala": false,
+   "r0": 66
+  },
+  "n9": {
+   "src": "2026-11-18-ia-islamsousa-provador-chatgpt.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "PROVE A ROUPA",
+    "ANTES DE COMPRAR"
+   ],
+   "tema": "chatgpt-provador-virtual",
+   "fala": true,
+   "r0": 72
+  },
+  "n10": {
+   "src": "2026-11-18-ia-islamsousa-5-comandos-chatgpt.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "5 COMANDOS",
+    "QUE PARECEM SECRETOS"
+   ],
+   "tema": "chatgpt-5-comandos",
+   "fala": false,
+   "r0": 78
+  },
+  "k1": {
+   "src": "2026-11-21-claude-comandos-eduardocavalcanti.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "gancho": [
+    "1 palavra muda",
+    "a resposta do Claude"
+   ],
+   "tema": "claude-1-palavra-muda-resposta",
+   "fala": true,
+   "r0": 12
+  },
+  "k2": {
+   "src": "2026-11-21-claude-3-opcoes-jeldebeloni.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "3 coisas pra fazer",
+    "assim que usar o Claude"
+   ],
+   "tema": "claude-3-coisas-configurar",
+   "fala": false,
+   "r0": 30
+  },
+  "k3": {
+   "src": "2026-11-21-claude-code-tokens-graphify.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "gancho": [
+    "O fim do problema",
+    "de token no Claude?"
+   ],
+   "tema": "claude-code-token-graphify",
+   "fala": true,
+   "r0": 55
+  },
+  "k4": {
+   "src": "2026-11-21-claude-puxa-saco.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "O Claude é o maior",
+    "puxa-saco do mundo?"
+   ],
+   "tema": "claude-puxa-saco-conselho",
+   "fala": false,
+   "r0": 70
+  },
+  "k5": {
+   "src": "2026-11-21-claude-code-jarvis-maxcarrau-limpo.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Um Jarvis de verdade",
+    "no seu computador?"
+   ],
+   "tema": "claude-code-jarvis",
+   "fala": true,
+   "r0": 20
+  },
+  "k6": {
+   "src": "2026-11-21-claude-redes-jornadatop.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "O Claude analisando",
+    "o seu Instagram"
+   ],
+   "tema": "claude-analisa-instagram",
+   "fala": false,
+   "r0": 45
+  },
+  "k7": {
+   "src": "2026-11-21-claude-harvey-vendedor-gabrieltomaz.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Um vendedor que roda",
+    "dentro do Claude Code"
+   ],
+   "tema": "claude-code-vendedor-harvey",
+   "fala": true,
+   "r0": 8
+  },
+  "k8": {
+   "src": "2026-11-21-claude-aprende-youtube-igao.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "O Claude agora aprende",
+    "com vídeo do YouTube"
+   ],
+   "tema": "claude-aprende-youtube",
+   "fala": false,
+   "r0": 25
+  },
+  "k9": {
+   "src": "2026-11-21-claude-5-conectores-andreoliveira.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Os 5 conectores mais",
+    "poderosos do Claude"
+   ],
+   "tema": "claude-5-conectores",
+   "fala": true,
+   "r0": 60
+  },
+  "k10": {
+   "src": "2026-11-21-claude-apify-leads-rafagrandi.mp4",
+   "crop": [
+    "caber",
+    0,
+    0,
+    720,
+    1280
+   ],
+   "gancho": [
+    "Lista de clientes da sua",
+    "cidade com o Claude"
+   ],
+   "tema": "claude-lista-clientes-apify",
+   "fala": false,
+   "r0": 35
+  }
+ }
+}

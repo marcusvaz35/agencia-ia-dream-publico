@@ -1,0 +1,446 @@
+{
+  "_ajuda": "Medidas em pixels da imagem entradas/frente_hd.png (1024x1024). oculos: cada lente = [x0, y0, x1, y1] da borda EXTERNA do aro; espessura e raio do canto em px; ponte = [y0, y1] da barrinha entre as lentes; hastes_x = [x esquerda, x direita] até onde as hastes vão (borda do fone), na altura hastes_y = [y0, y1]. Medido à mão com a grade (diag/oculos-grade.png). Sem óculos: apague o bloco 'oculos'.",
+  "oculos": {
+    "lentes": [
+      [
+        468,
+        128,
+        509,
+        161
+      ],
+      [
+        521,
+        127,
+        564,
+        161
+      ]
+    ],
+    "espessura": 6.5,
+    "raio": 8,
+    "ponte": [
+      131,
+      138
+    ],
+    "hastes_x": [
+      452,
+      580
+    ],
+    "hastes_y": [
+      129,
+      136
+    ],
+    "cor": [
+      0.015,
+      0.015,
+      0.017
+    ],
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.006,
+    "rugosidade": 0.6,
+    "estilo": "tubo",
+    "raio_tubo_m": 0.0042,
+    "raio_haste_m": 0.0024
+  },
+  "remover": [
+    "fone"
+  ],
+  "_remover": "FINAL (CEO, 20/11/2026): gerente SEM fone (base v2), com orelhas, óculos em tubo, rosto encaixado por pontos e cabelo com mechas.",
+  "fone_malha": true,
+  "_fone_malha": "true = usa a forma da v1 (melhor rosto) e DESINFLA o fone na malha (conchas e arco), com as laterais afundando como crânio. A forma gerada sem fone (opcoes/hunyuan2mv-semfone-s1.glb) saiu pior (rosto achatado, aba na mandíbula).",
+  "fone_zona": {
+    "concha_x_min": 0.096,
+    "concha_z": [
+      1.512,
+      1.716
+    ],
+    "concha_y": [
+      -0.12,
+      0.108
+    ],
+    "arco_z_min": 1.655,
+    "arco_y": [
+      -0.064,
+      0.064
+    ],
+    "centro_cabeca": [
+      0.0,
+      0.01,
+      1.635
+    ],
+    "afundar_m": 0.024,
+    "voxel_m": 0.003
+  },
+  "oculos_retrato": {
+    "_ajuda": "Polígonos (px do retrato original 401x428 em escritorio/personagens/<slug>/retrato.png) do aro dos óculos pintados: cada aro = [contorno de fora, contorno de dentro]; extras = ponte e hastes. Medidos à mão com grade. Usados por remover_fone.py para apagar os óculos pintados do retrato (os óculos viram 3D).",
+    "aros": [
+      [
+        [
+          [
+            137,
+            112
+          ],
+          [
+            220,
+            103
+          ],
+          [
+            225,
+            110
+          ],
+          [
+            221,
+            167
+          ],
+          [
+            214,
+            172
+          ],
+          [
+            158,
+            174
+          ],
+          [
+            143,
+            165
+          ],
+          [
+            135,
+            118
+          ]
+        ],
+        [
+          [
+            146,
+            121
+          ],
+          [
+            211,
+            113
+          ],
+          [
+            212,
+            160
+          ],
+          [
+            161,
+            164
+          ],
+          [
+            151,
+            158
+          ],
+          [
+            145,
+            125
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            59,
+            142
+          ],
+          [
+            120,
+            129
+          ],
+          [
+            125,
+            136
+          ],
+          [
+            124,
+            185
+          ],
+          [
+            117,
+            193
+          ],
+          [
+            90,
+            195
+          ],
+          [
+            71,
+            189
+          ],
+          [
+            59,
+            151
+          ]
+        ],
+        [
+          [
+            71,
+            150
+          ],
+          [
+            114,
+            140
+          ],
+          [
+            115,
+            179
+          ],
+          [
+            109,
+            184
+          ],
+          [
+            93,
+            186
+          ],
+          [
+            77,
+            181
+          ],
+          [
+            71,
+            156
+          ]
+        ]
+      ]
+    ],
+    "extras": [
+      [
+        [
+          115,
+          124
+        ],
+        [
+          143,
+          119
+        ],
+        [
+          144,
+          134
+        ],
+        [
+          118,
+          139
+        ]
+      ],
+      [
+        [
+          217,
+          101
+        ],
+        [
+          242,
+          98
+        ],
+        [
+          242,
+          111
+        ],
+        [
+          217,
+          113
+        ]
+      ],
+      [
+        [
+          44,
+          139
+        ],
+        [
+          66,
+          136
+        ],
+        [
+          68,
+          151
+        ],
+        [
+          44,
+          154
+        ]
+      ]
+    ]
+  },
+  "fone": {
+    "_ajuda": "Decalque do 'M' nas conchas (desenhado em vetor, nítido). altura_m = altura da letra; cor/contorno em sRGB 0-255.",
+    "letra": "M",
+    "altura_m": 0.05,
+    "cor": [
+      247,
+      186,
+      40
+    ],
+    "contorno": [
+      160,
+      105,
+      10
+    ],
+    "zona": {
+      "z": [
+        1.53,
+        1.71
+      ],
+      "y": [
+        -0.11,
+        0.09
+      ],
+      "x_min": 0.13
+    }
+  },
+  "marcos_frente": {
+    "_ajuda": "Pontos de ENCAIXE da frente (px de entradas/frente_hd.png). 'malha' = onde o detalhe está no RELEVO 3D (trabalho/<slug>-geo-frente.png e o mapa de relevo); 'folha' = onde o mesmo detalhe está no desenho. Ordem: ponta do nariz, queixo, maçã esq., maçã dir., mandíbula esq., mandíbula dir.; o resto são âncoras fixas (não mexem).",
+    "malha": [
+      [
+        515,
+        167
+      ],
+      [
+        515,
+        216
+      ],
+      [
+        480,
+        160
+      ],
+      [
+        553,
+        163
+      ],
+      [
+        477,
+        200
+      ],
+      [
+        551,
+        200
+      ],
+      [
+        445,
+        110
+      ],
+      [
+        585,
+        110
+      ],
+      [
+        440,
+        175
+      ],
+      [
+        590,
+        175
+      ],
+      [
+        515,
+        98
+      ],
+      [
+        515,
+        240
+      ],
+      [
+        455,
+        225
+      ],
+      [
+        575,
+        225
+      ]
+    ],
+    "folha": [
+      [
+        515,
+        162
+      ],
+      [
+        515,
+        219
+      ],
+      [
+        478,
+        164
+      ],
+      [
+        552,
+        163
+      ],
+      [
+        471,
+        198
+      ],
+      [
+        556,
+        198
+      ],
+      [
+        445,
+        110
+      ],
+      [
+        585,
+        110
+      ],
+      [
+        440,
+        175
+      ],
+      [
+        590,
+        175
+      ],
+      [
+        515,
+        98
+      ],
+      [
+        515,
+        240
+      ],
+      [
+        455,
+        225
+      ],
+      [
+        575,
+        225
+      ]
+    ]
+  },
+  "cabelo": {
+    "_ajuda": "v4 (CEO: 'corrija o cabelo'): mechas esculpidas na malha e pintadas por código (ferramentas/3d-folhas/mechas.py). Cores sRGB 0-255 tiradas do retrato da folha, um pouco mais claras.",
+    "cores": {
+      "sombra": [
+        40,
+        22,
+        13
+      ],
+      "base": [
+        74,
+        46,
+        31
+      ],
+      "meio": [
+        96,
+        63,
+        44
+      ],
+      "brilho": [
+        140,
+        95,
+        68
+      ]
+    },
+    "topete_x": 0.022,
+    "topete_m": 0.016,
+    "topete_sx": 0.06,
+    "linha_irregular_m": 0.015,
+    "_refino": "20/11: menos 'capacete' — topete mais alto e puxado para o lado (como na folha) e linha do cabelo mais irregular"
+  },
+  "orelhas": {
+    "altura_m": 0.066,
+    "largura_m": 0.042,
+    "espessura_m": 0.022,
+    "z_centro_m": 1.628,
+    "y_centro_m": 0.012,
+    "inclinacao_graus": 12,
+    "abertura_graus": 16
+  }
+}

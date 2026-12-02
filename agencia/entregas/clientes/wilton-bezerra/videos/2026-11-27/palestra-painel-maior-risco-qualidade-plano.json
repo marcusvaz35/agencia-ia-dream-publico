@@ -1,0 +1,78 @@
+{
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "rosto_preferir": "esquerda",
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/c5293",
+ "fontes": {
+  "5293": {
+   "video": "/Users/marcusbrito/Desktop/bilionaria/IMG_5293.MOV",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-5293.json"
+  }
+ },
+ "trocar": {
+  "5293": {
+   "134": "mindset",
+   "203": "problema.",
+   "232": "seu.",
+   "239": "então,"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-maior-risco",
+   "fonte": "5293",
+   "palavras": "174-188"
+  },
+  {
+   "nome": "300-lojas",
+   "fonte": "5293",
+   "palavras": "85-115"
+  },
+  {
+   "nome": "incansavel-em-qualidade",
+   "fonte": "5293",
+   "palavras": "130-139"
+  },
+  {
+   "nome": "negocio-que-escala",
+   "fonte": "5293",
+   "palavras": "147-165"
+  },
+  {
+   "nome": "maior-risco",
+   "fonte": "5293",
+   "palavras": "174-188"
+  },
+  {
+   "nome": "nao-e-expansao",
+   "fonte": "5293",
+   "palavras": "189-219"
+  },
+  {
+   "nome": "escandalo-produto",
+   "fonte": "5293",
+   "palavras": "220-232"
+  },
+  {
+   "nome": "quality-assurance",
+   "fonte": "5293",
+   "palavras": "239-262"
+  }
+ ],
+ "cortar": {
+  "5293": []
+ },
+ "headline": "O maior risco de uma rede que escala não é vender pouco."
+}

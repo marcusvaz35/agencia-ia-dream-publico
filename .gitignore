@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.env
+.env.*
+# só a pasta de vídeos pessoais da raiz (o Mac não diferencia maiúscula: "Videos/" sem a barra escondia entregas/.../videos/)
+/Videos/
+*.log
+segredos.env
+*.pem
+*.key
+node_modules/
+*.jsonl
+.claude.json
+settings.local.json

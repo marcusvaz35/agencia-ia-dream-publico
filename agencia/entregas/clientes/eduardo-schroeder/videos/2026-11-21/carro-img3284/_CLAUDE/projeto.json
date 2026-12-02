@@ -1,0 +1,71 @@
+{
+ "projeto": "2026-11-21_carro-img3284",
+ "perfil": "agencia",
+ "tipo": "carro",
+ "cliente": "eduardo-schroeder",
+ "criado": "2026-11-21",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "concluido",
+  "motion_mapa": "nao_precisa",
+  "assets": "nao_precisa",
+  "motion_render": "nao_precisa",
+  "camera": "nao_precisa",
+  "sfx": "nao_precisa",
+  "entrega": "aguardando_ceo"
+ },
+ "pendencias": [
+  {
+   "id": "p01",
+   "etapa": "entrega",
+   "texto": "CEO: aprovar o tema (governo/impostos), a headline de 1 linha e a legenda (versão 1, 2 ou 3)",
+   "resolvida": false
+  }
+ ],
+ "midia": {
+  "bruto": "/Users/marcusbrito/Downloads/IMG_3284.MOV",
+  "arquivo": "/Users/marcusbrito/Movies/agencia-carro/IMG_3284/IMG_3284-sdr.mp4",
+  "duracao": 98.757,
+  "largura": 1080,
+  "altura": 1920,
+  "fps_bruto": 60,
+  "color_transfer_bruto": "arib-std-b67",
+  "color_transfer": "bt709",
+  "conversao": "avconvert Preset1920x1080"
+ },
+ "cortes": {
+  "versao": 1,
+  "arquivo": "Renders/carro-img3284_final_v01.mp4",
+  "duracao": 70.13,
+  "gancho": {
+   "fonte_s": 0.85,
+   "texto": "Quando foi que o mundo mudou? Que o empresário passou a ser o opressor e o governo passou a ser o protetor?",
+   "headline": "Empresário virou vilão?"
+  },
+  "ordem": "original (o gancho já é a abertura do bruto)",
+  "muletas_cortadas": [
+   22
+  ],
+  "corte": "pela onda (onda=true, +4 dB): 67 trechos, emenda ~0,12 s",
+  "zona": "texto y 1047-1242, x 145-935 (CEO: y 269-1248)",
+  "plano": "_CLAUDE/plano-carro.json",
+  "portao": "PASSOU: sem quadro preto, sem respiro ≥ 0,25 s (nenhum ≥ 0,15 s), texto na zona; −14,1 LUFS, pico −1,6 dBTP"
+ },
+ "entrega": {
+  "final": "Renders/carro-img3284_final_v01_topaz.mp4",
+  "leve_celular": "Renders/carro-img3284_final_v01_topaz-leve.mp4",
+  "sem_topaz": "Renders/carro-img3284_final_v01.mp4",
+  "duracao": 70.13,
+  "portao_topaz": "PASSOU (−14,3 LUFS, −1,6 dBTP)",
+  "aprovar": "VIDEOS-PRONTOS/2026-11-21/eduardo-schroeder_carro-08-30_empresario-virou-vilao-gancho-quando-foi-que-o-mun_topaz.mp4",
+  "legenda": "legenda-instagram.md (rascunho)",
+  "folhas": [
+   "folhas/carro-img3284-quadros.png",
+   "folhas/portao.png",
+   "folhas/portao-topaz.png",
+   "folhas/carro-img3284_final_v01-conferir.jpg"
+  ],
+  "postado": false
+ }
+}

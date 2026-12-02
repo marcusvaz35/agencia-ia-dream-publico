@@ -1,0 +1,67 @@
+v03 · Os 4 Hs da liderança (Jéssika) · efeitos das referências @r07qxo 13 a 18
+
+ARQUIVO
+- /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/jessika/videos/2026-11-28-os-4-hs-da-lideranca/os-4-hs-da-lideranca_v03.mp4
+  - 1080x1920, 30 fps, 144 MB.
+  - Versão leve: os-4-hs-da-lideranca_v03-leve.mp4 (720 px, 7,7 MB).
+- Duração: 01:21,7. São 80,5 s de fala mais 1,2 s parado no fecho.
+- Volume: -14,2 LUFS, pico -1,2 dBTP. Só a voz, sem efeito sonoro e sem trilha.
+- Brilho do rosto (YAVG): mínimo de 79,6/255 e máximo de 101 em 12 quadros medidos (o pedido era 60 ou mais). Só o fundo e as bordas foram escurecidos. Nos trechos de palco escuro, ela é o recorte iluminado.
+- Portão de qualidade: PASSOU. Sem quadro preto e sem respiro (o 1,2 s parado do fim não conta). Nenhum texto fora da zona segura.
+- Legenda do post (ângulo novo) e 3 ganchos escritos: legenda-instagram-v03.md.
+
+EFEITOS E TEMPOS
+00:00-00:04 · Gancho igual à ref 14:
+  - o quadro entra desfocado e com zoom e foca em 0,2 s;
+  - palco escuro com holofote, com a Jéssika recortada e menor;
+  - cartão de vidro fosco com pílula atrás dela;
+  - blocos de carregamento amarelos;
+  - letra misturada: "Todo líder precisa" fina branca, "desenvolver" manuscrita amarela com brilho (escrita na fala) e "4 Hs." negrito gigante com o ponto amarelo;
+  - "+" e "x" amarelos girando e risco de luz em cometa escrevendo a frase;
+  - em 00:03 o cartão encolhe e vira ícone com ✔, e um círculo amarelo é desenhado à mão em volta de "4 Hs.";
+  - saída com rastro de movimento.
+00:04-00:08 · 4 cartões de número em vidro escuro (ref 16). O 4 acende em "último" e entra "o mais importante?" manuscrito.
+00:08,8-00:11,8 · FRAME BREAK: o vídeo encolhe numa moldura de celular nossa, sem logo nem interface. O fundo fica desfocado e escuro e a cabeça sai por cima da borda.
+00:11,9 · Cartão de número 1.
+00:13,0-00:15,4 · HUMILDADE gigante atrás da Jéssika (ref 13).
+00:18-00:22 · Pílulas de vidro "ensinar" e "aprender".
+00:22,3 · Cartão 2.
+00:23,2-00:25,4 · HUMOR gigante atrás dela.
+00:27-00:31 · Lista de vidro com check amarelo: conquistar, conexão, motivar.
+00:32-00:34 · Pílulas "pressão" e "autoridade" riscadas em amarelo.
+00:34,2 · Cartão 3.
+00:35,2-00:36,3 · HONESTIDADE gigante atrás dela.
+00:36,3-00:38,4 · Tela preta: "E aqui não existe" e "negociação" em branco para amarelo, com arcos girando com brilho (o "show it?" da ref 14).
+00:39,6-00:42,4 · Cartão de vidro com letra misturada: "transparente," / "verdadeiro" / "e coerente.".
+00:45-00:47 · "é o mínimo." com círculo amarelo desenhado à mão.
+00:47,2 · Cartão 4.
+00:48,3-00:49,3 · HABILIDADE gigante atrás dela.
+00:49,3-00:54,2 · ORBIT: cartões "conhecimento", "experiência" e "capacidade" girando em volta do tronco. Os de trás passam atrás do corpo.
+00:54,3-00:56,4 · ZOOM DIGITAL com visor REC (cantos, REC piscando, bateria e tempo) e aproximação em degraus de 1,0 a 1,24.
+00:56,4-01:01 · Lista ✕ de credenciais (MBA, mestrado em Harvard, currículo impressionante), riscadas em amarelo em "se você não sabe".
+01:03-01:05,5 · Cartão de vidro com letra misturada: "o profissional" / "mais" / "capacitado.".
+01:07-01:11,7 · Lista ✕: sem cumprimentar ninguém, cara fechada, arrogância.
+01:13,8-01:17,2 · Recapitulação dos 4 Hs se acumulando (ref 17).
+01:17,3-01:21,7 · Fecho igual ao "pay." da ref 14:
+  - palco escuro com holofote, com o foco abrindo;
+  - "é sobre como as" fino e "pessoas." amarelo com degradê e brilho;
+  - anéis flutuando.
+O vídeo todo:
+  - legenda pequena branca no peito, de 2 a 4 palavras, com a palavra-chave em amarelo com brilho; as palavras escritas grandes não se repetem na legenda;
+  - rastro de movimento nas entradas e saídas;
+  - amarelo medido na ref 14: #FAF84A.
+
+O QUE FICOU DE FORA E POR QUÊ
+- Pull Back Reveal: escolhi o fecho "pay.". A direção pedia um dos dois.
+- Holofote de verdade: a gravação dela não tem. O palco escuro, o cone de luz e o recorte foram feitos por código e ficaram parecidos, não iguais.
+- Frame Break: a cabeça sai pouco acima da moldura, porque no quadro original ela está perto do topo.
+- Orbit: os cartões ficaram menores e o giro mais fechado do que na ref 18, para caberem na zona segura do Reels.
+- Palavra gigante atrás: o meio da palavra fica escondido pela cabeça dela, como na ref 13.
+- Recorte: a borda do cabelo solto fica um pouco menos precisa. Também sobra um pedaço escuro da poltrona no palco escuro, quase imperceptível.
+- Fontes: as originais não são livres, então usei equivalentes: Caveat (manuscrita, OFL), Archivo (fina e negrito, OFL), League Gothic (palavra gigante) e Inter (legenda).
+- Não usei Headline Wall, Glass Type, Couch Wall, Vertigo, Paper Cut, UI World nem os objetos 3D. Ficaram fora da mistura pedida ou precisariam de imagem gerada.
+
+SUGESTÕES DE MAGNIFIC (nada foi gerado; custo a levar ao CEO)
+1. 00:56-01:01, credenciais: um capelo de formatura e um diploma em 3D realista, flutuando ao lado da lista de MBA e mestrado. Hoje são ícones de linha. O objeto real daria o peso que a ref 13 tem com o xadrez e o pedestal.
+2. 00:36-00:38, tela preta de "negociação": uma balança dourada em 3D, ou um aperto de mão de vidro, girando no centro dos arcos. É a frase mais forte do trecho de honestidade, e hoje lá só tem texto e arcos.
+3. 01:17-01:21, fecho: uma pessoa sobre um pedestal amarelo, no estilo do cartão da ref 13 (23 s), atrás de "pessoas.". Reforçaria a ideia de que liderança é sobre as pessoas.

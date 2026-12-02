@@ -1,0 +1,194 @@
+[
+ {
+  "bloco": "gancho-nao-economize",
+  "fonte": "5291",
+  "fonte_ini": 185.6,
+  "fonte_fim": 189.667,
+  "saida_ini": 0.0,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gancho-nao-economize",
+  "fonte": "5291",
+  "fonte_ini": 190.367,
+  "fonte_fim": 192.3,
+  "saida_ini": 4.067,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "pergunta-times",
+  "fonte": "5291",
+  "fonte_ini": 43.933,
+  "fonte_fim": 44.967,
+  "saida_ini": 6.0,
+  "zoom": 1.217
+ },
+ {
+  "bloco": "pergunta-times",
+  "fonte": "5291",
+  "fonte_ini": 44.967,
+  "fonte_fim": 45.3,
+  "saida_ini": 7.033,
+  "zoom": 1.217
+ },
+ {
+  "bloco": "dor-de-todo-mundo",
+  "fonte": "5291",
+  "fonte_ini": 48.2,
+  "fonte_fim": 50.367,
+  "saida_ini": 7.367,
+  "zoom": 1.081
+ },
+ {
+  "bloco": "primeira-coisa-pessoas",
+  "fonte": "5291",
+  "fonte_ini": 72.2,
+  "fonte_fim": 73.133,
+  "saida_ini": 9.533,
+  "zoom": 1.005
+ },
+ {
+  "bloco": "primeira-coisa-pessoas",
+  "fonte": "5291",
+  "fonte_ini": 73.467,
+  "fonte_fim": 74.233,
+  "saida_ini": 10.467,
+  "zoom": 1.005
+ },
+ {
+  "bloco": "posicoes-chave",
+  "fonte": "5291",
+  "fonte_ini": 76.733,
+  "fonte_fim": 80.667,
+  "saida_ini": 11.233,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "posicoes-chave",
+  "fonte": "5291",
+  "fonte_ini": 80.667,
+  "fonte_fim": 82.9,
+  "saida_ini": 15.167,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "posicoes-chave",
+  "fonte": "5291",
+  "fonte_ini": 83.667,
+  "fonte_fim": 87.933,
+  "saida_ini": 17.4,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gargalo",
+  "fonte": "5291",
+  "fonte_ini": 90.467,
+  "fonte_fim": 93.833,
+  "saida_ini": 21.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gargalo",
+  "fonte": "5291",
+  "fonte_ini": 95.833,
+  "fonte_fim": 96.0,
+  "saida_ini": 25.033,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gargalo",
+  "fonte": "5291",
+  "fonte_ini": 96.5,
+  "fonte_fim": 100.667,
+  "saida_ini": 25.2,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gargalo",
+  "fonte": "5291",
+  "fonte_ini": 101.367,
+  "fonte_fim": 103.1,
+  "saida_ini": 29.367,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gargalo",
+  "fonte": "5291",
+  "fonte_ini": 103.4,
+  "fonte_fim": 105.533,
+  "saida_ini": 31.1,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gente-muito-boa",
+  "fonte": "5291",
+  "fonte_ini": 133.167,
+  "fonte_fim": 134.7,
+  "saida_ini": 33.233,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gente-muito-boa",
+  "fonte": "5291",
+  "fonte_ini": 135.0,
+  "fonte_fim": 136.9,
+  "saida_ini": 34.767,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gente-muito-boa",
+  "fonte": "5291",
+  "fonte_ini": 137.233,
+  "fonte_fim": 138.267,
+  "saida_ini": 36.667,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "gente-muito-boa",
+  "fonte": "5291",
+  "fonte_ini": 138.467,
+  "fonte_fim": 139.533,
+  "saida_ini": 37.7,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "melhor-do-mercado",
+  "fonte": "5291",
+  "fonte_ini": 181.867,
+  "fonte_fim": 184.267,
+  "saida_ini": 38.767,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "tres-lideres",
+  "fonte": "5291",
+  "fonte_ini": 185.6,
+  "fonte_fim": 189.667,
+  "saida_ini": 41.167,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "tres-lideres",
+  "fonte": "5291",
+  "fonte_ini": 190.367,
+  "fonte_fim": 193.867,
+  "saida_ini": 45.233,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "tres-lideres",
+  "fonte": "5291",
+  "fonte_ini": 194.333,
+  "fonte_fim": 195.6,
+  "saida_ini": 48.733,
+  "zoom": 1.0
+ },
+ {
+  "bloco": "tres-lideres",
+  "fonte": "5291",
+  "fonte_ini": 195.633,
+  "fonte_fim": 197.333,
+  "saida_ini": 50.0,
+  "zoom": 1.0
+ }
+]

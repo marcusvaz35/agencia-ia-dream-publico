@@ -1,0 +1,16 @@
+{
+  "duracao": 15.0,
+  "voz_inicio": 0.45,
+  "data_texto": "quinta-feira, 12 de novembro",
+  "cortes": [4.0, 9.3],
+  "cores": { "fundo": "#120a07", "creme": "#efe3cf", "laranja": "#ff7a1a", "caixa": "#1a1210", "tela": "#17120f" },
+  "etiquetas_maquinas": ["BUSCA", "ROTEIRO", "VÍDEO"],
+  "palavras_chave": ["quatro", "sozinha", "viralizaram", "roteiro", "vídeo", "celular", "aprovo"],
+  "correcoes": { "réus": "reels" },
+  "pausas_medidas": [[1.24,1.45],[3.38,3.59],[6.14,6.34],[8.72,8.97],[9.92,10.12],[12.12,12.29]],
+  "eventos": { "notif_madrugada": 2.9, "lupa_acha": 5.65, "digita": [6.9, 7.2, 7.5, 7.8], "video_pronto": 8.95, "notif_manha": 11.1, "botao": 12.6, "toque": 13.35, "aprovado": 13.45 },
+  "sfx": [
+    ["pop", 2.9, 0.55], ["click", 5.65, 0.5], ["click", 6.9, 0.35], ["click", 7.2, 0.35], ["click", 7.5, 0.35],
+    ["pop", 8.95, 0.55], ["chime", 11.1, 0.5], ["click", 13.35, 0.55], ["chime", 13.45, 0.45]
+  ]
+}

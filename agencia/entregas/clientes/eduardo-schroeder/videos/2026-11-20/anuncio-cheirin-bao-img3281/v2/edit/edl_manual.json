@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3281-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3281/brutos/IMG_3281-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "v2_01_eua_300",
+   "source": "IMG_3281-sdr",
+   "start": 130.4,
+   "end": 138.0,
+   "beat": "GANCHO",
+   "quote": "Cheirin Bão, é isso mesmo, uma marca que já está presente em mais de 300 cidades acaba de aterrissar aonde? Aqui nos Estados Unidos.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_02_ashland",
+   "source": "IMG_3281-sdr",
+   "start": 19.85,
+   "end": 22.62,
+   "beat": "PROVA",
+   "quote": "em Ashland, numa região de Boston.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_03_expansao",
+   "source": "IMG_3281-sdr",
+   "start": 138.4,
+   "end": 141.53,
+   "beat": "PROVA",
+   "quote": "E a gente começa a nossa expansão aqui agora com muita força.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_04_contratos",
+   "source": "IMG_3281-sdr",
+   "start": 141.7,
+   "end": 150.33,
+   "beat": "PROVA",
+   "quote": "Queremos colocar nos próximos meses pelo menos mais 20 contratos de franquia de pé para abrir essas unidades, agora ainda em 2027.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_05_fora",
+   "source": "IMG_3281-sdr",
+   "start": 150.33,
+   "end": 167.9,
+   "beat": "OFERTA",
+   "quote": "Se você pretende investir fora do Brasil, clica aqui nesse anúncio, vem falar direto comigo. Eu sou o fundador da marca, eu tô cuidando diretamente dessa expansão aqui nos Estados Unidos e eu quero te conhecer mais, quero entender quais são os seus planos, quero te apresentar o plano de investimento aqui na América.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v2_06_cta_eua",
+   "source": "IMG_3281-sdr",
+   "start": 168.88,
+   "end": 176.69,
+   "beat": "CTA",
+   "quote": "clica, fala comigo, quem sabe você não é o próximo franqueado aqui dos Estados Unidos. Vambora!",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  }
+ ]
+}

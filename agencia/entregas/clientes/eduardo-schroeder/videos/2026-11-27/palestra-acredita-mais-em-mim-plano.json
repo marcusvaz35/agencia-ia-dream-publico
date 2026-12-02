@@ -1,0 +1,88 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF753",
+ "fontes": {
+  "F753": {
+   "video": "/Users/marcusbrito/Downloads/A001_11271207_F753.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F753.json"
+  }
+ },
+ "trocar": {
+  "F753": {
+   "150": "acredito.",
+   "158": "faz.",
+   "198": "fazer.",
+   "275": "mesmo.",
+   "332": "vida.",
+   "291": "vida."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-acredita-mais-em-mim",
+   "fonte": "F753",
+   "palavras": "138-150"
+  },
+  {
+   "nome": "maior-impulsionador",
+   "fonte": "F753",
+   "palavras": "116-150"
+  },
+  {
+   "nome": "vai-la-faz",
+   "fonte": "F753",
+   "palavras": "151-158"
+  },
+  {
+   "nome": "voce-tem-que-fazer",
+   "fonte": "F753",
+   "palavras": "183-198"
+  },
+  {
+   "nome": "motor-na-sua-vida",
+   "fonte": "F753",
+   "palavras": "251-275"
+  },
+  {
+   "nome": "gratidao",
+   "fonte": "F753",
+   "palavras": "282-291",
+   "b": 82.0
+  },
+  {
+   "nome": "convidado-franquias-devo-a-voce",
+   "fonte": "F753",
+   "palavras": "341-377"
+  },
+  {
+   "nome": "convidado-ruim-pra-vender",
+   "fonte": "F753",
+   "palavras": "385-399"
+  },
+  {
+   "nome": "convidado-motor-na-minha-vida",
+   "fonte": "F753",
+   "palavras": "313-332"
+  }
+ ],
+ "cortar": {
+  "F753": [
+   "153-155"
+  ]
+ },
+ "headline": "Todo empresário precisa de alguém que acredite mais nele do que ele mesmo.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 1.0,
+ "nivelar": true,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

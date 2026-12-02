@@ -1,0 +1,582 @@
+[
+ {
+  "id": "EP0001-cena-01a",
+  "arq": "cenas/EP0001-cena-01a.png",
+  "t": 0.0,
+  "cena": 1,
+  "bloco": 1,
+  "camera": "zoom lento (push-in)",
+  "desc": "Close da panela de cobre remendada na areia, remendos brilhando em âmbar",
+  "dur": 14.63
+ },
+ {
+  "id": "EP0001-cena-01b",
+  "arq": "cenas/EP0001-cena-01b.png",
+  "t": 14.63,
+  "cena": 1,
+  "bloco": 1,
+  "camera": "pan lento ao longo da borda",
+  "desc": "Detalhe dos remendos e rebites na borda da panela",
+  "dur": 11.23
+ },
+ {
+  "id": "EP0001-cena-02a",
+  "arq": "cenas/EP0001-cena-02a.png",
+  "t": 25.86,
+  "cena": 2,
+  "bloco": 1,
+  "camera": "descida lenta + parallax",
+  "desc": "Ilha plana vista do alto, anel de espuma, névoa",
+  "dur": 8.17
+ },
+ {
+  "id": "EP0001-cena-02b",
+  "arq": "cenas/EP0001-cena-02b.png",
+  "t": 34.03,
+  "cena": 2,
+  "bloco": 1,
+  "camera": "pan lateral lento",
+  "desc": "A ilha ao entardecer, navio minúsculo no horizonte indo embora",
+  "dur": 9.61
+ },
+ {
+  "id": "EP0001-cena-03",
+  "arq": "cenas/EP0001-cena-03.png",
+  "t": 43.64,
+  "cena": 3,
+  "bloco": 2,
+  "camera": "zoom lento sobre o mapa",
+  "desc": "Mesa com mapa antigo do Oceano Índico à luz de vela, bússola",
+  "dur": 20.02
+ },
+ {
+  "id": "EP0001-cena-04a",
+  "arq": "cenas/EP0001-cena-04a.png",
+  "t": 63.66,
+  "cena": 4,
+  "bloco": 2,
+  "camera": "pan lento (parallax mar/céu)",
+  "desc": "Fragata Utile no mar ao pôr do sol, velas cheias",
+  "dur": 11.18
+ },
+ {
+  "id": "EP0001-cena-04b",
+  "arq": "cenas/EP0001-cena-04b.png",
+  "t": 74.84,
+  "cena": 4,
+  "bloco": 2,
+  "camera": "pan lento da direita para a esquerda",
+  "desc": "Baía de Madagascar, navio ao fundo, barcos pequenos e figuras distantes na praia",
+  "dur": 13.58
+ },
+ {
+  "id": "EP0001-cena-04c",
+  "arq": "cenas/EP0001-cena-04c.png",
+  "t": 88.42,
+  "cena": 4,
+  "bloco": 2,
+  "camera": "zoom lento",
+  "desc": "Grade de madeira de um porão fechada, luz fina entre as ripas, vazio",
+  "dur": 10.7
+ },
+ {
+  "id": "EP0001-cena-05a",
+  "arq": "cenas/EP0001-cena-05a.png",
+  "t": 99.12,
+  "cena": 5,
+  "bloco": 3,
+  "camera": "zoom lento para fora (pull-out)",
+  "desc": "Fragata silhueta no mar negro, céu estrelado, lanterna na popa",
+  "dur": 14.1
+ },
+ {
+  "id": "EP0001-cena-05b",
+  "arq": "cenas/EP0001-cena-05b.png",
+  "t": 113.22,
+  "cena": 5,
+  "bloco": 3,
+  "camera": "pan lento",
+  "desc": "Carta náutica com duas linhas a lápis que não batem, à luz de lampião",
+  "dur": 16.06
+ },
+ {
+  "id": "EP0001-cena-06a",
+  "arq": "cenas/EP0001-cena-06a.png",
+  "t": 129.28,
+  "cena": 6,
+  "bloco": 3,
+  "camera": "tremor leve + zoom rápido curto",
+  "desc": "O casco bate no recife: espuma branca na proa sob a lua",
+  "dur": 10.61
+ },
+ {
+  "id": "EP0001-cena-06b",
+  "arq": "cenas/EP0001-cena-06b.png",
+  "t": 139.89,
+  "cena": 6,
+  "bloco": 3,
+  "camera": "pan lento",
+  "desc": "Amanhecer: navio encalhado e uma faixa de areia vazia",
+  "dur": 10.61
+ },
+ {
+  "id": "EP0001-cena-07a",
+  "arq": "cenas/EP0001-cena-07a.png",
+  "t": 150.5,
+  "cena": 7,
+  "bloco": 4,
+  "camera": "zoom lento",
+  "desc": "Navio quebrando nas ondas à noite (sem pessoas)",
+  "dur": 15.02
+ },
+ {
+  "id": "EP0001-cena-07b",
+  "arq": "cenas/EP0001-cena-07b.png",
+  "t": 165.52,
+  "cena": 7,
+  "bloco": 4,
+  "camera": "pan lento",
+  "desc": "Manhã seguinte: praia com destroços e dois grupos pequenos e distantes, separados",
+  "dur": 11.72
+ },
+ {
+  "id": "EP0001-cena-07c",
+  "arq": "cenas/EP0001-cena-07c.png",
+  "t": 177.24,
+  "cena": 7,
+  "bloco": 4,
+  "camera": "zoom lento",
+  "desc": "Tábuas e corda na areia molhada, calma depois do desastre",
+  "dur": 13.84
+ },
+ {
+  "id": "EP0001-cena-08a",
+  "arq": "cenas/EP0001-cena-08a.png",
+  "t": 191.08,
+  "cena": 8,
+  "bloco": 5,
+  "camera": "zoom lento",
+  "desc": "Silhueta de costas cavando um poço na areia, pá, sol baixo",
+  "dur": 16.08
+ },
+ {
+  "id": "EP0001-cena-08b",
+  "arq": "cenas/EP0001-cena-08b.png",
+  "t": 207.16,
+  "cena": 8,
+  "bloco": 5,
+  "camera": "push-in lento",
+  "desc": "Mãos recolhendo água num poço raso no coral, reflexo do céu",
+  "dur": 18.88
+ },
+ {
+  "id": "EP0001-cena-09a",
+  "arq": "cenas/EP0001-cena-09a.png",
+  "t": 226.04,
+  "cena": 9,
+  "bloco": 5,
+  "camera": "zoom lento",
+  "desc": "Forno e forja de pedra com brasas e madeira do navio, silhuetas martelando",
+  "dur": 11.26
+ },
+ {
+  "id": "EP0001-cena-09b",
+  "arq": "cenas/EP0001-cena-09b.png",
+  "t": 237.3,
+  "cena": 9,
+  "bloco": 5,
+  "camera": "pan lento",
+  "desc": "Barco em construção na areia, andaime, grupo observando de longe",
+  "dur": 12.06
+ },
+ {
+  "id": "EP0001-cena-10a",
+  "arq": "cenas/EP0001-cena-10a.png",
+  "t": 249.36,
+  "cena": 10,
+  "bloco": 6,
+  "camera": "push-in muito lento",
+  "desc": "Casco do barco crescendo; fileira de silhuetas de costas olhando",
+  "dur": 18.98
+ },
+ {
+  "id": "EP0001-cena-10b",
+  "arq": "cenas/EP0001-cena-10b.png",
+  "t": 268.34,
+  "cena": 10,
+  "bloco": 6,
+  "camera": "zoom lento",
+  "desc": "Mão de silhueta apontando para o mar em promessa, contraluz âmbar",
+  "dur": 20.48
+ },
+ {
+  "id": "EP0001-cena-11a",
+  "arq": "cenas/EP0001-cena-11a-v2.png",
+  "t": 288.82,
+  "cena": 11,
+  "bloco": 6,
+  "camera": "pan lento seguindo o barco",
+  "desc": "O barco Providence parte, vela pequena ao amanhecer",
+  "dur": 15.02
+ },
+ {
+  "id": "EP0001-cena-11b",
+  "arq": "cenas/EP0001-cena-11b.png",
+  "t": 303.84,
+  "cena": 11,
+  "bloco": 6,
+  "camera": "zoom lento para fora",
+  "desc": "Os que ficaram: silhuetas de costas na beira da praia vendo o barco diminuir",
+  "dur": 6.9
+ },
+ {
+  "id": "EP0001-cena-12a",
+  "arq": "cenas/EP0001-cena-12a.png",
+  "t": 310.74,
+  "cena": 12,
+  "bloco": 7,
+  "camera": "pan lento",
+  "desc": "Barco chegando à costa de Madagascar",
+  "dur": 14.62
+ },
+ {
+  "id": "EP0001-cena-12b",
+  "arq": "cenas/EP0001-cena-12b.png",
+  "t": 325.36,
+  "cena": 12,
+  "bloco": 7,
+  "camera": "zoom lento",
+  "desc": "Sala de governo do século XVIII, mesa vazia, silhueta de costas na janela fechada",
+  "dur": 17.52
+ },
+ {
+  "id": "EP0001-cena-13",
+  "arq": "cenas/EP0001-cena-13.png",
+  "t": 342.88,
+  "cena": 13,
+  "bloco": 7,
+  "camera": "zoom lento",
+  "desc": "Mapa antigo com um ponto minúsculo (a ilha) coberto por mancha escura de tinta",
+  "dur": 8.98
+ },
+ {
+  "id": "EP0001-cena-14a",
+  "arq": "cenas/EP0001-cena-14a.png",
+  "t": 351.86,
+  "cena": 14,
+  "bloco": 8,
+  "camera": "pan lento",
+  "desc": "Sol de meio-dia brutal sobre areia clara sem sombra, miragem, silhueta sentada",
+  "dur": 12.76
+ },
+ {
+  "id": "EP0001-cena-14b",
+  "arq": "cenas/EP0001-cena-14b-v2.png",
+  "t": 364.62,
+  "cena": 14,
+  "bloco": 8,
+  "camera": "push-in lento",
+  "desc": "Barril de madeira vazio meio enterrado na areia",
+  "dur": 15.4
+ },
+ {
+  "id": "EP0001-cena-15a",
+  "arq": "cenas/EP0001-cena-15a-v2.png",
+  "t": 380.02,
+  "cena": 15,
+  "bloco": 8,
+  "camera": "zoom lento",
+  "desc": "Fogueira pequena de tábuas de navio, mãos aquecendo ao redor, noite estrelada",
+  "dur": 17.92
+ },
+ {
+  "id": "EP0001-cena-15b",
+  "arq": "cenas/EP0001-cena-15b-v2.png",
+  "t": 397.94,
+  "cena": 15,
+  "bloco": 8,
+  "camera": "push-in lento",
+  "desc": "Pedras de sílex e um ferro de faísca, faíscas voando",
+  "dur": 17.88
+ },
+ {
+  "id": "EP0001-cena-16a",
+  "arq": "cenas/EP0001-cena-16a-v2.png",
+  "t": 415.82,
+  "cena": 16,
+  "bloco": 8,
+  "camera": "pan lento (parallax)",
+  "desc": "Nuvem de andorinhas-do-mar sobre a ilha ao entardecer",
+  "dur": 10.72
+ },
+ {
+  "id": "EP0001-cena-16b",
+  "arq": "cenas/EP0001-cena-16b-v2.png",
+  "t": 426.54,
+  "cena": 16,
+  "bloco": 8,
+  "camera": "push-in lento",
+  "desc": "Cesto trançado com ovos de ave e um casco de tartaruga na areia",
+  "dur": 14.34
+ },
+ {
+  "id": "EP0001-cena-17a",
+  "arq": "cenas/EP0001-cena-17a-v2.png",
+  "t": 440.88,
+  "cena": 17,
+  "bloco": 9,
+  "camera": "zoom lento",
+  "desc": "Abrigos de pedra baixos, paredes grossas de coral, ao anoitecer, aspecto de túmulo",
+  "dur": 24.04
+ },
+ {
+  "id": "EP0001-cena-17b",
+  "arq": "cenas/EP0001-cena-17b.png",
+  "t": 464.92,
+  "cena": 17,
+  "bloco": 9,
+  "camera": "push-in lento",
+  "desc": "Interior do abrigo de pedra, abertura pequena, luz de fogo, vasilha vazia",
+  "dur": 12.38
+ },
+ {
+  "id": "EP0001-cena-17c",
+  "arq": "cenas/EP0001-cena-17c-v2.png",
+  "t": 477.3,
+  "cena": 17,
+  "bloco": 9,
+  "camera": "pull-out lento",
+  "desc": "Entrada baixa de pedra como porta de túmulo, silhueta minúscula e nuvens de ciclone",
+  "dur": 17.58
+ },
+ {
+  "id": "EP0001-cena-18a",
+  "arq": "cenas/EP0001-cena-18a.png",
+  "t": 494.88,
+  "cena": 18,
+  "bloco": 9,
+  "camera": "pan lento",
+  "desc": "Penas trançadas em tecido sobre uma pedra, detalhe",
+  "dur": 14.6
+ },
+ {
+  "id": "EP0001-cena-18b",
+  "arq": "cenas/EP0001-cena-18b.png",
+  "t": 509.48,
+  "cena": 18,
+  "bloco": 9,
+  "camera": "push-in lento",
+  "desc": "Torre de vigia de pedras empilhadas com silhueta olhando o horizonte, hora dourada",
+  "dur": 21.4
+ },
+ {
+  "id": "EP0001-cena-19",
+  "arq": "cenas/EP0001-cena-19.png",
+  "t": 530.88,
+  "cena": 19,
+  "bloco": 9,
+  "camera": "push-in lento",
+  "desc": "Tigela de chumbo cinza fosca ao lado de colher de cobre, sobre pedra",
+  "dur": 14.36
+ },
+ {
+  "id": "EP0001-cena-20a",
+  "arq": "cenas/EP0001-cena-20a.png",
+  "t": 545.24,
+  "cena": 20,
+  "bloco": 10,
+  "camera": "pan lento",
+  "desc": "Navio ao longe, silhuetas na praia acenando de longe, recife de espuma no meio",
+  "dur": 16.08
+ },
+ {
+  "id": "EP0001-cena-20b",
+  "arq": "cenas/EP0001-cena-20b.png",
+  "t": 561.32,
+  "cena": 20,
+  "bloco": 10,
+  "camera": "tremor leve",
+  "desc": "Barco pequeno jogado pelas ondas no recife, sem conseguir chegar",
+  "dur": 13.38
+ },
+ {
+  "id": "EP0001-cena-21a",
+  "arq": "cenas/EP0001-cena-21a.png",
+  "t": 574.7,
+  "cena": 21,
+  "bloco": 10,
+  "camera": "pan lento",
+  "desc": "Silhueta minúscula saindo da arrebentação para a areia, navio indo embora ao fundo",
+  "dur": 9.56
+ },
+ {
+  "id": "EP0001-cena-21b",
+  "arq": "cenas/EP0001-cena-21b.png",
+  "t": 584.26,
+  "cena": 21,
+  "bloco": 10,
+  "camera": "zoom lento para fora",
+  "desc": "O marinheiro de costas na beira da água vendo o navio sumir",
+  "dur": 12.56
+ },
+ {
+  "id": "EP0001-cena-22a",
+  "arq": "cenas/EP0001-cena-22a.png",
+  "t": 596.82,
+  "cena": 22,
+  "bloco": 11,
+  "camera": "push-in lento",
+  "desc": "Jangada de tábuas com vela de penas, na areia ao amanhecer, mãos amarrando cordas",
+  "dur": 22.16
+ },
+ {
+  "id": "EP0001-cena-22b",
+  "arq": "cenas/EP0001-cena-22b.png",
+  "t": 618.98,
+  "cena": 22,
+  "bloco": 11,
+  "camera": "pull-out lento",
+  "desc": "A jangada minúscula no mar imenso, vela de penas brilhando ao crepúsculo",
+  "dur": 14.26
+ },
+ {
+  "id": "EP0001-cena-23",
+  "arq": "cenas/EP0001-cena-23.png",
+  "t": 633.24,
+  "cena": 23,
+  "bloco": 11,
+  "camera": "zoom lento",
+  "desc": "Silhueta de mulher e de uma criança pequena, de costas, na duna olhando o horizonte",
+  "dur": 15.26
+ },
+ {
+  "id": "EP0001-cena-24a",
+  "arq": "cenas/EP0001-cena-24a.png",
+  "t": 648.5,
+  "cena": 24,
+  "bloco": 12,
+  "camera": "pan lento",
+  "desc": "Navio Dauphine se aproxima em mar calmo, luz dourada da manhã",
+  "dur": 9.14
+ },
+ {
+  "id": "EP0001-cena-24b",
+  "arq": "cenas/EP0001-cena-24b.png",
+  "t": 657.64,
+  "cena": 24,
+  "bloco": 12,
+  "camera": "push-in lento",
+  "desc": "Comandante de costas na amurada com luneta",
+  "dur": 14.42
+ },
+ {
+  "id": "EP0001-cena-25a",
+  "arq": "cenas/EP0001-cena-25a.png",
+  "t": 672.06,
+  "cena": 25,
+  "bloco": 12,
+  "camera": "zoom lento",
+  "desc": "Bote chegando à praia; oito silhuetas pequenas esperando na areia ao amanhecer",
+  "dur": 12.44
+ },
+ {
+  "id": "EP0001-cena-25b",
+  "arq": "cenas/EP0001-cena-25b.png",
+  "t": 684.5,
+  "cena": 25,
+  "bloco": 12,
+  "camera": "push-in muito lento",
+  "desc": "Mãos de mulher segurando um bebê embrulhado em pano, luz dourada",
+  "dur": 13.02
+ },
+ {
+  "id": "EP0001-cena-26a",
+  "arq": "cenas/EP0001-cena-26a.png",
+  "t": 697.52,
+  "cena": 26,
+  "bloco": 13,
+  "camera": "pan lento",
+  "desc": "Navio chegando à ilha Maurício, montanha verde, luz dourada",
+  "dur": 14.26
+ },
+ {
+  "id": "EP0001-cena-26b",
+  "arq": "cenas/EP0001-cena-26b.png",
+  "t": 711.78,
+  "cena": 26,
+  "bloco": 13,
+  "camera": "zoom lento",
+  "desc": "Porta de madeira de uma casa colonial com luz quente, três silhuetas entrando",
+  "dur": 13.48
+ },
+ {
+  "id": "EP0001-cena-27a",
+  "arq": "cenas/EP0001-cena-27a.png",
+  "t": 725.26,
+  "cena": 27,
+  "bloco": 13,
+  "camera": "pan lento",
+  "desc": "Arqueólogos pequenos escavando o solo de coral sob céu azul, barracas",
+  "dur": 8.56
+ },
+ {
+  "id": "EP0001-cena-27b",
+  "arq": "cenas/EP0001-cena-27b.png",
+  "t": 733.82,
+  "cena": 27,
+  "bloco": 13,
+  "camera": "pan lento",
+  "desc": "Bandeja de achados: colheres de cobre, pulseiras, pente, moeda, em pano escuro",
+  "dur": 18.62
+ },
+ {
+  "id": "EP0001-cena-28",
+  "arq": "cenas/EP0001-cena-28.png",
+  "t": 752.44,
+  "cena": 28,
+  "bloco": 13,
+  "camera": "pan lento",
+  "desc": "Estação meteorológica moderna e antena na ilha plana sob céu nublado",
+  "dur": 11.38
+ },
+ {
+  "id": "EP0001-cena-29a",
+  "arq": "cenas/EP0001-cena-29a-v2.png",
+  "t": 763.82,
+  "cena": 29,
+  "bloco": 14,
+  "camera": "pull-out lento",
+  "desc": "Panela de cobre ao lado de cinzas de fogueira fria, poço ao fundo, entardecer",
+  "dur": 15.24
+ },
+ {
+  "id": "EP0001-cena-29b",
+  "arq": "cenas/EP0001-cena-29b.png",
+  "t": 779.06,
+  "cena": 29,
+  "bloco": 14,
+  "camera": "zoom lento para fora",
+  "desc": "Ilha à noite, paredes de pedra, céu de estrelas e um brilho âmbar fino",
+  "dur": 14.86
+ },
+ {
+  "id": "EP0001-cena-30a",
+  "arq": "cenas/EP0001-cena-30a.png",
+  "t": 793.92,
+  "cena": 30,
+  "bloco": 14,
+  "camera": "push-in lento",
+  "desc": "Livro antigo de couro fechado com fecho, vela, mesa escura (aceno ao próximo vídeo)",
+  "dur": 6.0
+ },
+ {
+  "id": "EP0001-cena-30b",
+  "arq": "cenas/EP0001-cena-30b.png",
+  "t": 799.92,
+  "cena": 30,
+  "bloco": 14,
+  "camera": "parallax suave",
+  "desc": "Fundo limpo para tela final: azul-petróleo escuro com poeira dourada de luz",
+  "dur": 13.42
+ }
+]

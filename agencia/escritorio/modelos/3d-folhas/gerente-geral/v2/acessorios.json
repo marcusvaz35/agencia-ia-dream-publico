@@ -1,0 +1,268 @@
+{
+  "_ajuda": "Medidas em pixels da imagem entradas/frente_hd.png (1024x1024). oculos: cada lente = [x0, y0, x1, y1] da borda EXTERNA do aro; espessura e raio do canto em px; ponte = [y0, y1] da barrinha entre as lentes; hastes_x = [x esquerda, x direita] até onde as hastes vão (borda do fone), na altura hastes_y = [y0, y1]. Medido à mão com a grade (diag/oculos-grade.png). Sem óculos: apague o bloco 'oculos'.",
+  "oculos": {
+    "lentes": [
+      [
+        468,
+        128,
+        509,
+        161
+      ],
+      [
+        521,
+        127,
+        564,
+        161
+      ]
+    ],
+    "espessura": 6.5,
+    "raio": 8,
+    "ponte": [
+      131,
+      138
+    ],
+    "hastes_x": [
+      452,
+      580
+    ],
+    "hastes_y": [
+      129,
+      136
+    ],
+    "cor": [
+      0.018,
+      0.018,
+      0.02
+    ],
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.006,
+    "rugosidade": 0.65
+  },
+  "remover": [
+    "fone"
+  ],
+  "_remover": "Decisão do CEO (20/11/2026): o gerente NÃO usa fone de ouvido, mesmo a folha mostrando um. 'fone' em remover = apaga o fone das imagens (remover_fone.py), desinfla conchas e arco na malha e põe orelhas.",
+  "orelhas": {
+    "altura_m": 0.066,
+    "largura_m": 0.042,
+    "espessura_m": 0.022,
+    "z_centro_m": 1.628,
+    "y_centro_m": 0.012,
+    "inclinacao_graus": 12,
+    "abertura_graus": 16
+  },
+  "fone_malha": true,
+  "_fone_malha": "true = usa a forma da v1 (melhor rosto) e DESINFLA o fone na malha (conchas e arco), com as laterais afundando como crânio. A forma gerada sem fone (opcoes/hunyuan2mv-semfone-s1.glb) saiu pior (rosto achatado, aba na mandíbula).",
+  "fone_zona": {
+    "concha_x_min": 0.096,
+    "concha_z": [
+      1.512,
+      1.716
+    ],
+    "concha_y": [
+      -0.12,
+      0.108
+    ],
+    "arco_z_min": 1.655,
+    "arco_y": [
+      -0.064,
+      0.064
+    ],
+    "centro_cabeca": [
+      0.0,
+      0.01,
+      1.635
+    ],
+    "afundar_m": 0.024,
+    "voxel_m": 0.003
+  },
+  "oculos_retrato": {
+    "_ajuda": "Polígonos (px do retrato original 401x428 em escritorio/personagens/<slug>/retrato.png) do aro dos óculos pintados: cada aro = [contorno de fora, contorno de dentro]; extras = ponte e hastes. Medidos à mão com grade. Usados por remover_fone.py para apagar os óculos pintados do retrato (os óculos viram 3D).",
+    "aros": [
+      [
+        [
+          [
+            137,
+            112
+          ],
+          [
+            220,
+            103
+          ],
+          [
+            225,
+            110
+          ],
+          [
+            221,
+            167
+          ],
+          [
+            214,
+            172
+          ],
+          [
+            158,
+            174
+          ],
+          [
+            143,
+            165
+          ],
+          [
+            135,
+            118
+          ]
+        ],
+        [
+          [
+            146,
+            121
+          ],
+          [
+            211,
+            113
+          ],
+          [
+            212,
+            160
+          ],
+          [
+            161,
+            164
+          ],
+          [
+            151,
+            158
+          ],
+          [
+            145,
+            125
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            59,
+            142
+          ],
+          [
+            120,
+            129
+          ],
+          [
+            125,
+            136
+          ],
+          [
+            124,
+            185
+          ],
+          [
+            117,
+            193
+          ],
+          [
+            90,
+            195
+          ],
+          [
+            71,
+            189
+          ],
+          [
+            59,
+            151
+          ]
+        ],
+        [
+          [
+            71,
+            150
+          ],
+          [
+            114,
+            140
+          ],
+          [
+            115,
+            179
+          ],
+          [
+            109,
+            184
+          ],
+          [
+            93,
+            186
+          ],
+          [
+            77,
+            181
+          ],
+          [
+            71,
+            156
+          ]
+        ]
+      ]
+    ],
+    "extras": [
+      [
+        [
+          115,
+          124
+        ],
+        [
+          143,
+          119
+        ],
+        [
+          144,
+          134
+        ],
+        [
+          118,
+          139
+        ]
+      ],
+      [
+        [
+          217,
+          101
+        ],
+        [
+          242,
+          98
+        ],
+        [
+          242,
+          111
+        ],
+        [
+          217,
+          113
+        ]
+      ],
+      [
+        [
+          44,
+          139
+        ],
+        [
+          66,
+          136
+        ],
+        [
+          68,
+          151
+        ],
+        [
+          44,
+          154
+        ]
+      ]
+    ]
+  }
+}

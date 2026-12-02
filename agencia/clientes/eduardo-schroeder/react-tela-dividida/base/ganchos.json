@@ -1,0 +1,384 @@
+{
+ "fonte": "1-ganchos-edu.mp4",
+ "obs": "tempos do whisper; conferir pela onda antes de cortar (pode sobrar/cortar ~0,2 s)",
+ "ganchos": [
+  {
+   "id": "G01",
+   "ini": 0.6,
+   "fim": 1.98,
+   "texto": "Presta atenção nisso aqui."
+  },
+  {
+   "id": "G02",
+   "ini": 2.42,
+   "fim": 4.46,
+   "texto": "Você precisa ver isso até o final."
+  },
+  {
+   "id": "G03",
+   "ini": 4.86,
+   "fim": 6.98,
+   "texto": "Eu duvido que você já tenha visto isso."
+  },
+  {
+   "id": "G04",
+   "ini": 7.36,
+   "fim": 9.48,
+   "texto": "Olha isso aqui e me diz se você já sabia."
+  },
+  {
+   "id": "G05",
+   "ini": 9.9,
+   "fim": 12.58,
+   "texto": "Você provavelmente nunca viu alguém falar isso."
+  },
+  {
+   "id": "G06",
+   "ini": 12.96,
+   "fim": 14.94,
+   "texto": "Pouca gente percebeu o que aconteceu aqui."
+  },
+  {
+   "id": "G07",
+   "ini": 15.38,
+   "fim": 16.82,
+   "texto": "Olha o que esse cara acabou de falar."
+  },
+  {
+   "id": "G08",
+   "ini": 17.2,
+   "fim": 19.22,
+   "texto": "Eu não estava preparado para ouvir isso."
+  },
+  {
+   "id": "G09",
+   "ini": 19.56,
+   "fim": 21.54,
+   "texto": "Isso aqui merece muito mais atenção."
+  },
+  {
+   "id": "G10",
+   "ini": 21.94,
+   "fim": 24.54,
+   "texto": "Você não vai acreditar no que eu acabei de encontrar."
+  },
+  {
+   "id": "G11",
+   "ini": 24.94,
+   "fim": 26.42,
+   "texto": "Para tudo e olha isso aqui."
+  },
+  {
+   "id": "G12",
+   "ini": 26.8,
+   "fim": 28.58,
+   "texto": "Repara bem no que ele vai falar agora."
+  },
+  {
+   "id": "G13",
+   "ini": 28.58,
+   "fim": 31.56,
+   "texto": "Isso aqui não está aparecendo no seu feed por acaso."
+  },
+  {
+   "id": "G14",
+   "ini": 31.9,
+   "fim": 33.72,
+   "texto": "Quase ninguém está falando sobre isso."
+  },
+  {
+   "id": "G15",
+   "ini": 34.04,
+   "fim": 36.4,
+   "texto": "Você provavelmente não viu esse vídeo ainda."
+  },
+  {
+   "id": "G16",
+   "ini": 36.7,
+   "fim": 39.34,
+   "texto": "Esse vídeo deveria estar circulando por todo lugar."
+  },
+  {
+   "id": "G17",
+   "ini": 39.68,
+   "fim": 41.32,
+   "texto": "Como é que isso ainda não viralizou?"
+  },
+  {
+   "id": "G18",
+   "ini": 41.66,
+   "fim": 44.5,
+   "texto": "Eu não entendo porque pouca gente está compartilhando isso."
+  },
+  {
+   "id": "G19",
+   "ini": 44.8,
+   "fim": 47.5,
+   "texto": "Essa informação deveria chegar a muito mais pessoas."
+  },
+  {
+   "id": "G20",
+   "ini": 47.92,
+   "fim": 50.22,
+   "texto": "Poucos empresários estão prestando atenção nisso."
+  },
+  {
+   "id": "G21",
+   "ini": 50.56,
+   "fim": 53.68,
+   "texto": "Esse é o tipo de conteúdo que você salva e manda para alguém."
+  },
+  {
+   "id": "G22",
+   "ini": 53.98,
+   "fim": 57.06,
+   "texto": "Isso aqui está escondido no meio de tanta informação inútil."
+  },
+  {
+   "id": "G23",
+   "ini": 57.06,
+   "fim": 60.96,
+   "texto": "Esse é, sem dúvida, um dos melhores vídeos que eu vi essa semana."
+  },
+  {
+   "id": "G24",
+   "ini": 61.24,
+   "fim": 63.68,
+   "texto": "Se você me acompanha, precisa assistir isso."
+  },
+  {
+   "id": "G25",
+   "ini": 63.94,
+   "fim": 65.88,
+   "texto": "Eu assistiria esse vídeo duas vezes."
+  },
+  {
+   "id": "G26",
+   "ini": 66.28,
+   "fim": 68.76,
+   "texto": "Esse vídeo vale mais que muito curso por aí."
+  },
+  {
+   "id": "G27",
+   "ini": 69.06,
+   "fim": 71.62,
+   "texto": "Faz tempo que eu não vejo alguém explicar isso tão bem."
+  },
+  {
+   "id": "G28",
+   "ini": 71.92,
+   "fim": 74.44,
+   "texto": "Esse cara acabou de dar uma aula sem perceber."
+  },
+  {
+   "id": "G29",
+   "ini": 74.82,
+   "fim": 76.32,
+   "texto": "Anota o que essa pessoa vai falar."
+  },
+  {
+   "id": "G30",
+   "ini": 76.62,
+   "fim": 79.84,
+   "texto": "Presta atenção porque isso pode mudar a forma como você pensa."
+  },
+  {
+   "id": "G31",
+   "ini": 80.14,
+   "fim": 82.24,
+   "texto": "Eu precisava compartilhar isso com vocês."
+  },
+  {
+   "id": "G32",
+   "ini": 82.6,
+   "fim": 86.02,
+   "texto": "Esse vídeo tem uma das melhores reflexões que eu ouvi recentemente."
+  },
+  {
+   "id": "G33",
+   "ini": 86.28,
+   "fim": 88.98,
+   "texto": "Você pode até discordar, mas precisa ouvir isso."
+  },
+  {
+   "id": "G34",
+   "ini": 89.22,
+   "fim": 89.7,
+   "texto": "Cuidado!"
+  },
+  {
+   "id": "G35",
+   "ini": 89.92,
+   "fim": 92.3,
+   "texto": "O que você vai ouvir pode mudar sua opinião."
+  },
+  {
+   "id": "G36",
+   "ini": 92.58,
+   "fim": 94.56,
+   "texto": "Isso aqui vai incomodar muita gente."
+  },
+  {
+   "id": "G37",
+   "ini": 94.88,
+   "fim": 96.9,
+   "texto": "Poucos estão preparados para essa conversa."
+  },
+  {
+   "id": "G38",
+   "ini": 97.14,
+   "fim": 100.02,
+   "texto": "A verdade é que quase ninguém tem coragem de falar isso."
+  },
+  {
+   "id": "G39",
+   "ini": 100.34,
+   "fim": 103.02,
+   "texto": "Escuta isso antes de tomar qualquer decisão."
+  },
+  {
+   "id": "G40",
+   "ini": 103.28,
+   "fim": 105.86,
+   "texto": "Se você pensa assim, precisa ouvir esse vídeo."
+  },
+  {
+   "id": "G41",
+   "ini": 106.12,
+   "fim": 108.84,
+   "texto": "Essa é uma verdade que muita gente prefere ignorar."
+  },
+  {
+   "id": "G42",
+   "ini": 109.04,
+   "fim": 111.24,
+   "texto": "O problema é que ninguém está olhando para isso."
+  },
+  {
+   "id": "G43",
+   "ini": 111.48,
+   "fim": 114.26,
+   "texto": "Talvez você esteja cometendo esse erro sem perceber."
+  },
+  {
+   "id": "G44",
+   "ini": 114.52,
+   "fim": 117.9,
+   "texto": "O vídeo mais inteligente que apareceu no meu feed essa semana."
+  },
+  {
+   "id": "G45",
+   "ini": 118.18,
+   "fim": 120.56,
+   "texto": "Eu encontrei uma verdadeira aula no Instagram."
+  },
+  {
+   "id": "G46",
+   "ini": 120.92,
+   "fim": 124.0,
+   "texto": "Esse foi o vídeo que mais me fez pensar nos últimos dias."
+  },
+  {
+   "id": "G47",
+   "ini": 124.0,
+   "fim": 127.72,
+   "texto": "Se eu pudesse recomendar um único vídeo hoje, seria esse."
+  },
+  {
+   "id": "G48",
+   "ini": 127.92,
+   "fim": 130.64,
+   "texto": "O algoritmo acertou em cheio quando me entregou isso."
+  },
+  {
+   "id": "G49",
+   "ini": 130.92,
+   "fim": 133.68,
+   "texto": "Esse vídeo merece ser visto por todo empresário."
+  },
+  {
+   "id": "G50",
+   "ini": 133.88,
+   "fim": 136.56,
+   "texto": "Um dos melhores conteúdos que você vai assistir hoje."
+  },
+  {
+   "id": "G51",
+   "ini": 136.82,
+   "fim": 139.32,
+   "texto": "Eu precisava parar tudo para compartilhar isso."
+  },
+  {
+   "id": "G52",
+   "ini": 139.56,
+   "fim": 142.58,
+   "texto": "Esse vídeo me fez assistir até o final sem piscar."
+  },
+  {
+   "id": "G53",
+   "ini": 142.96,
+   "fim": 145.9,
+   "texto": "Sinceramente, esse é um dos melhores vídeos que eu já vi."
+  },
+  {
+   "id": "G54",
+   "ini": 146.12,
+   "fim": 148.22,
+   "texto": "Eu duvido que você tenha visto isso aqui."
+  },
+  {
+   "id": "G55",
+   "ini": 148.52,
+   "fim": 150.72,
+   "texto": "Presta atenção no que esse cara vai falar agora."
+  },
+  {
+   "id": "G56",
+   "ini": 150.8,
+   "fim": 154.18,
+   "texto": "Esse é o melhor vídeo que apareceu no meu feed essa semana."
+  },
+  {
+   "id": "G57",
+   "ini": 154.46,
+   "fim": 157.06,
+   "texto": "Pouca gente percebeu a genialidade disso aqui."
+  },
+  {
+   "id": "G58",
+   "ini": 157.32,
+   "fim": 159.52,
+   "texto": "Eu não sei como esse vídeo ainda não viralizou."
+  },
+  {
+   "id": "G59",
+   "ini": 159.78,
+   "fim": 162.24,
+   "texto": "Se você é empresário, precisa ouvir isso."
+  },
+  {
+   "id": "G60",
+   "ini": 162.46,
+   "fim": 165.64,
+   "texto": "O que essa pessoa falou nos próximos segundos é absurdo."
+  },
+  {
+   "id": "G61",
+   "ini": 165.82,
+   "fim": 168.32,
+   "texto": "Eu parei tudo o que estava fazendo para assistir isso."
+  },
+  {
+   "id": "G62",
+   "ini": 168.5,
+   "fim": 171.64,
+   "texto": "Você pode até discordar, mas não pode ignorar isso."
+  },
+  {
+   "id": "G63",
+   "ini": 171.84,
+   "fim": 174.84,
+   "texto": "Eu duvido que alguém tenha te explicado isso dessa forma."
+  }
+ ]
+}

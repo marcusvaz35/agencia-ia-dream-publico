@@ -1,0 +1,71 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/cF758",
+ "fontes": {
+  "F758": {
+   "video": "/Users/marcusbrito/Downloads/A001_11271244_F758.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-F758.json"
+  }
+ },
+ "trocar": {
+  "F758": {
+   "258": "falar",
+   "331": "e",
+   "355": "cara."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-disposto-a-repetir",
+   "fonte": "F758",
+   "palavras": "308-312"
+  },
+  {
+   "nome": "ligou-30-dias",
+   "fonte": "F758",
+   "palavras": "183-198"
+  },
+  {
+   "nome": "cadencia-meses",
+   "fonte": "F758",
+   "palavras": "199-251"
+  },
+  {
+   "nome": "direito-de-falar",
+   "fonte": "F758",
+   "palavras": "252-282"
+  },
+  {
+   "nome": "realidade-da-venda",
+   "fonte": "F758",
+   "palavras": "283-306"
+  },
+  {
+   "nome": "disposto-a-repetir",
+   "fonte": "F758",
+   "palavras": "307-312"
+  },
+  {
+   "nome": "ironman-repetir",
+   "fonte": "F758",
+   "palavras": "335-355"
+  }
+ ],
+ "cortar": {
+  "F758": []
+ },
+ "headline": "O lead não presta ou você parou de ligar?",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

@@ -1,0 +1,908 @@
+{
+ "projeto": "2026-11-21_eua-sysco-formatacao",
+ "perfil": "agencia",
+ "tipo": "reels",
+ "cliente": "eduardo-schroeder",
+ "criado": "2026-11-21",
+ "pedido": "CEO: 'faça esse vídeo bem editado' (video1111.mp4) + 'não precisa usar Topaz'",
+ "etapas": {
+  "iniciar": "concluido",
+  "preparar": "concluido",
+  "cortes": "concluido",
+  "motion_mapa": "concluido (rótulos de capítulo, sem cena cheia)",
+  "assets": "nao_precisa",
+  "motion_render": "concluido (Python/PIL, motor reel_falado.py)",
+  "camera": "concluido",
+  "sfx": "concluido",
+  "entrega": "aguardando_ceo"
+ },
+ "midia": {
+  "bruto_original": "/Users/marcusbrito/Desktop/video1111.mp4 (não alterado)",
+  "copia": "Brutos/video1111.mp4",
+  "duracao": 61.767,
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 30,
+  "color_transfer": "bt709 (SDR, sem conversão)"
+ },
+ "motor": "ferramentas/edicao/scripts/reel_falado.py (corte pela onda do carro-0830.py + câmera + headline + legenda 1 palavra + rótulos + SFX + −14 LUFS); plano gerado por _CLAUDE/montar_plano.py; tudo de novo: _CLAUDE/rodar.sh vNN",
+ "cortes": {
+  "gancho": {
+   "texto": "Muita gente aí faz formatação de franquia. Pega, formata um papel e fala: vai. Vai pra onde? Vai como? Nós não.",
+   "fonte_s": [
+    9.2,
+    22.7
+   ],
+   "headline": "Formatar franquia não é entregar um papel",
+   "headline_seg": 5.0
+  },
+  "ordem": "cold open: o trecho 0:09–0:30 (crítica + 'nossa formatação a gente prepara' + logística nos EUA) vem primeiro; depois 0:01–0:08 ('um dos pontos fundamentais… é esse aqui: distribuidor logístico'); depois 0:39–1:01 (ponto 2 + fecho na loja)",
+  "cortado": [
+   "Olha (abertura)",
+   "tá vendo? Esse é Sysco (o 'é/ó' ficou incerto; a Sysco aparece e é dita no trecho dos EUA)",
+   "olha a nossa loja lá",
+   "Eee… (alongado)",
+   "uma COF, um contrato (pedido do CEO: sem 'contrato' em vídeo da Cheirin Bão)",
+   "Mas (e) aí",
+   "que tá fazendo essa operação logística",
+   "No Brasil a gente faz com o MD (nome incerto: pendência)",
+   "então esse é um dos pontos fundamentais (repetido)",
+   "é/tá antes de 'isso aqui'",
+   "tá, gente?",
+   "tá? (final)",
+   "todas as pausas ≥ 0,14 s"
+  ],
+  "mapa": [
+   {
+    "bloco": "gancho",
+    "fonte": [
+     9.2,
+     10.967
+    ],
+    "saida": 0.0,
+    "texto": "Muita gente aí faz formatação de franquia,"
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     13.7,
+     15.333
+    ],
+    "saida": 1.767,
+    "texto": "pega, formata um papel,"
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     17.5,
+     18.333
+    ],
+    "saida": 3.4,
+    "texto": "e fala vai."
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     19.1,
+     20.4
+    ],
+    "saida": 4.233,
+    "texto": "Vai pra onde? Vai como?"
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     20.8,
+     22.7
+    ],
+    "saida": 5.533,
+    "texto": "Nós não. Nossa formatação a gente"
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     22.833,
+     26.4
+    ],
+    "saida": 7.433,
+    "texto": "prepara. Então você precisa de qual fornecedor logístico? Nós vamos entender,"
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     26.7,
+     28.467
+    ],
+    "saida": 11.0,
+    "texto": "nós vamos trazer. No caso aqui nos Estados Unidos,"
+   },
+   {
+    "bloco": "gancho",
+    "fonte": [
+     28.833,
+     29.733
+    ],
+    "saida": 12.767,
+    "texto": "nós estamos com a Sysco."
+   },
+   {
+    "bloco": "ponto1",
+    "fonte": [
+     1.0,
+     4.2
+    ],
+    "saida": 13.667,
+    "texto": "Um dos pontos fundamentais na formatação de uma franquia"
+   },
+   {
+    "bloco": "ponto1",
+    "fonte": [
+     4.6,
+     5.167
+    ],
+    "saida": 16.867,
+    "texto": "é esse aqui."
+   },
+   {
+    "bloco": "ponto1",
+    "fonte": [
+     7.0,
+     8.133
+    ],
+    "saida": 17.433,
+    "texto": "Distribuidor logístico."
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     39.533,
+     41.2
+    ],
+    "saida": 18.567,
+    "texto": "Segundo ponto fundamental: a gente"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     41.267,
+     44.067
+    ],
+    "saida": 20.233,
+    "texto": "constrói seu plano estratégico de expansão."
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     44.367,
+     49.0
+    ],
+    "saida": 23.033,
+    "texto": "Você não sai expandindo como eu faço? recebo aquele papel e vai pra onde agora? Não. Você vai pra onde"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     49.267,
+     49.6
+    ],
+    "saida": 27.667,
+    "texto": "a gente"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     49.733,
+     51.633
+    ],
+    "saida": 28.0,
+    "texto": "te direciona, você vai pra onde"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     51.833,
+     53.033
+    ],
+    "saida": 29.9,
+    "texto": "a gente te orienta,"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     53.3,
+     55.767
+    ],
+    "saida": 31.1,
+    "texto": "porque saber o conceito de expansão é fundamental."
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     56.167,
+     57.233
+    ],
+    "saida": 33.567,
+    "texto": "Tá aqui na sua loja:"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     57.333,
+     58.267
+    ],
+    "saida": 34.633,
+    "texto": "isso aqui o dia inteiro."
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     58.667,
+     59.433
+    ],
+    "saida": 35.567,
+    "texto": "O dia inteiro"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     59.433,
+     60.067
+    ],
+    "saida": 36.333,
+    "texto": "é"
+   },
+   {
+    "bloco": "ponto2",
+    "fonte": [
+     60.333,
+     60.933
+    ],
+    "saida": 36.967,
+    "texto": "isso aqui."
+   }
+  ],
+  "portao": "PASSOU (v03): sem quadro preto; −14,1 LUFS, pico −1,6 dBTP; nenhum respiro ≥ 0,25 s; texto da edição na zona (versão só-texto) — letreiros da própria gravação marcados como material em _CLAUDE/portao-final/projeto.json"
+ },
+ "tela": {
+  "zona_ceo": "y 269–1248, x 65–1015",
+  "medido": "texto/caixas da edição entre y 301–1235 e x 136–944",
+  "rotulos": [
+   {
+    "num": "1",
+    "texto": "LOGÍSTICA",
+    "t_num": 7.995,
+    "t_txt": 9.53,
+    "t_fim": 18.567
+   },
+   {
+    "num": "2",
+    "texto": "PLANO DE EXPANSÃO",
+    "t_num": 18.553,
+    "t_txt": 21.15,
+    "t_fim": 33.567
+   }
+  ],
+  "camera": [
+   {
+    "de": 20,
+    "t0": 0.0,
+    "t1": 1.767,
+    "z": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "de": 33,
+    "t0": 1.767,
+    "t1": 3.4,
+    "z": [
+     1.1,
+     1.13
+    ]
+   },
+   {
+    "de": 41,
+    "t0": 3.4,
+    "t1": 4.233,
+    "z": [
+     1.0,
+     1.02
+    ]
+   },
+   {
+    "de": 46,
+    "t0": 4.233,
+    "t1": 5.533,
+    "z": [
+     1.12,
+     1.14
+    ]
+   },
+   {
+    "de": 51,
+    "t0": 5.533,
+    "t1": 7.433,
+    "z": [
+     1.22,
+     1.26
+    ]
+   },
+   {
+    "de": 57,
+    "t0": 7.433,
+    "t1": 11.0,
+    "z": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "de": 68,
+    "t0": 11.0,
+    "t1": 12.767,
+    "z": [
+     1.0,
+     1.04
+    ]
+   },
+   {
+    "de": 77,
+    "t0": 12.767,
+    "t1": 13.667,
+    "z": [
+     1.0,
+     1.22
+    ]
+   },
+   {
+    "de": 1,
+    "t0": 13.667,
+    "t1": 16.867,
+    "z": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "de": 10,
+    "t0": 16.867,
+    "t1": 17.433,
+    "z": [
+     1.0,
+     1.4
+    ]
+   },
+   {
+    "de": 18,
+    "t0": 17.433,
+    "t1": 18.567,
+    "z": [
+     1.42,
+     1.5
+    ]
+   },
+   {
+    "de": 103,
+    "t0": 18.567,
+    "t1": 20.96,
+    "z": [
+     1.0,
+     1.05
+    ]
+   },
+   {
+    "de": 109,
+    "t0": 20.96,
+    "t1": 23.033,
+    "z": [
+     1.1,
+     1.13
+    ]
+   },
+   {
+    "de": 114,
+    "t0": 23.033,
+    "t1": 26.48,
+    "z": [
+     1.0,
+     1.03
+    ]
+   },
+   {
+    "de": 129,
+    "t0": 26.48,
+    "t1": 27.667,
+    "z": [
+     1.03,
+     1.16
+    ]
+   },
+   {
+    "de": 134,
+    "t0": 27.667,
+    "t1": 28.0,
+    "z": [
+     1.0,
+     1.02
+    ]
+   },
+   {
+    "de": 136,
+    "t0": 28.0,
+    "t1": 29.9,
+    "z": [
+     1.08,
+     1.1
+    ]
+   },
+   {
+    "de": 142,
+    "t0": 29.9,
+    "t1": 31.1,
+    "z": [
+     1.0,
+     1.03
+    ]
+   },
+   {
+    "de": 146,
+    "t0": 31.1,
+    "t1": 33.567,
+    "z": [
+     1.1,
+     1.14
+    ]
+   },
+   {
+    "de": 154,
+    "t0": 33.567,
+    "t1": 34.633,
+    "z": [
+     1.0,
+     1.04
+    ]
+   },
+   {
+    "de": 160,
+    "t0": 34.633,
+    "t1": 35.567,
+    "z": [
+     1.1,
+     1.12
+    ]
+   },
+   {
+    "de": 167,
+    "t0": 35.567,
+    "t1": 38.067,
+    "z": [
+     1.0,
+     1.12
+    ]
+   }
+  ],
+  "sons": [
+   {
+    "em": 51,
+    "t": 5.563,
+    "arquivo": "dull-thud.wav",
+    "ganho_db": -22
+   },
+   {
+    "em": 58,
+    "t": 8.145,
+    "arquivo": "swish-whoosh-large.wav",
+    "ganho_db": -29
+   },
+   {
+    "em": 10,
+    "t": 16.987,
+    "arquivo": "fast-whoosh.wav",
+    "ganho_db": -17
+   },
+   {
+    "em": 103,
+    "t": 18.703,
+    "arquivo": "swish-whoosh-large.wav",
+    "ganho_db": -28
+   },
+   {
+    "em": 129,
+    "t": 26.53,
+    "arquivo": "dull-thud.wav",
+    "ganho_db": -24
+   }
+  ]
+ },
+ "entrega": {
+  "final": "Renders/eua-sysco-formatacao_v04.mp4",
+  "leve": "Renders/eua-sysco-formatacao_v04-leve.mp4 (720x1280, 6,2 MB)",
+  "aprovar": "VIDEOS-PRONTOS/2026-11-21/eduardo-schroeder_reels_formatacao-de-franquia-nos-eua-sysco-v04-ordem-ori.mp4",
+  "topaz": "não (pedido do CEO: --sem-topaz)",
+  "duracao": 47.733,
+  "legenda": "legenda-instagram.md (final, pronta para colar)",
+  "folhas": [
+   "folhas/conferir-v02.png",
+   "folhas/portao-v03.png",
+   "folhas/portao-so-texto-v03.png"
+  ],
+  "postado": false,
+  "anterior_reprovada": "_CLAUDE/renders-anteriores/eua-sysco-formatacao_v03.mp4"
+ },
+ "pendencias": [
+  {
+   "id": "p01",
+   "texto": "Nome do distribuidor no Brasil ('MD'?): está no áudio, escondido na legenda; confirmar o nome",
+   "resolvida": false
+  },
+  {
+   "id": "p02",
+   "texto": "Conferir de ouvido: 'conceito de expansão' (~0:42) e 'recebo aquele papel' (~0:34)",
+   "resolvida": false
+  },
+  {
+   "id": "p03",
+   "texto": "CEO: aprovar a v04 (ordem original)",
+   "resolvida": false
+  }
+ ],
+ "revisoes": [
+  {
+   "versao": "v03",
+   "veredito": "REPROVADA pelo CEO: 'ficou sem contexto e estranho o vídeo'",
+   "causa": "reordenação (gancho tirado do meio), cortes fortes (38 s de 61,8 s) e punches com baque num vlog calmo"
+  }
+ ],
+ "v04": {
+  "regra": "fala na ORDEM ORIGINAL, sem cold open; só saem pausas ≥ 0,22 s (emenda ~0,16 s), muletas soltas, começo falso e 'uma COF, um contrato'",
+  "plano": "_CLAUDE/plano-v04.json (gerado por montar_plano_v04.py; tudo de novo: rodar-v04.sh v04)",
+  "headline": "Um dos pontos fundamentais para formatar uma franquia (0:00–0:05)",
+  "cortado": [
+   "silêncio antes do 'Olha'",
+   "Esse (sussurrado, antes de 'é Sysco')",
+   "Eee… alongado antes de 'pega'",
+   "uma COF, um contrato",
+   "tá fornecendo (começo falso; fica 'que tá fazendo essa operação logística')",
+   "Eee… antes de 'Então esse é um dos pontos fundamentais'",
+   "é/tá curtinho antes de 'isso aqui o dia inteiro'",
+   "tá, gente?",
+   "tá? (final)",
+   "pausas ≥ 0,22 s"
+  ],
+  "mantido": "todo o argumento: Sysco/distribuidor logístico, 'olha a nossa loja lá', crítica do papel, 'Nós não… a gente prepara', fornecedor logístico, EUA com a Sysco, 'No Brasil a gente faz com o MD' (no áudio; nome escondido na legenda), 'Então esse é um dos pontos fundamentais', ponto 2 inteiro, fecho na loja",
+  "camera": [
+   {
+    "de": 0,
+    "t0": 0.0,
+    "t1": 3.667,
+    "z": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "de": 10,
+    "t0": 3.667,
+    "t1": 6.633,
+    "z": [
+     1.0,
+     1.32
+    ]
+   },
+   {
+    "de": 20,
+    "t0": 6.633,
+    "t1": 19.367,
+    "z": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "de": 68,
+    "t0": 19.367,
+    "t1": 22.067,
+    "z": [
+     1.0,
+     1.14
+    ]
+   },
+   {
+    "de": 82,
+    "t0": 22.067,
+    "t1": 27.767,
+    "z": [
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "de": 106,
+    "t0": 27.767,
+    "t1": 43.067,
+    "z": [
+     1.0,
+     1.06
+    ]
+   },
+   {
+    "de": 157,
+    "t0": 43.067,
+    "t1": 47.733,
+    "z": [
+     1.0,
+     1.08
+    ]
+   }
+  ],
+  "rotulos": [
+   {
+    "num": "1",
+    "texto": "LOGÍSTICA",
+    "t_num": 5.213,
+    "t_txt": 5.77,
+    "t_fim": 27.767
+   },
+   {
+    "num": "2",
+    "texto": "PLANO DE EXPANSÃO",
+    "t_num": 27.787,
+    "t_txt": 30.425,
+    "t_fim": 43.067
+   }
+  ],
+  "sons": [
+   {
+    "em": 18,
+    "t": 5.363,
+    "arquivo": "swish-whoosh-large.wav",
+    "ganho_db": -31
+   },
+   {
+    "em": 106,
+    "t": 27.937,
+    "arquivo": "swish-whoosh-large.wav",
+    "ganho_db": -31
+   }
+  ],
+  "mapa": [
+   {
+    "bloco": "fala",
+    "fonte": [
+     0.533,
+     4.2
+    ],
+    "saida": 0.0,
+    "texto": "Olha, um dos pontos fundamentais na formatação de uma franquia"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     4.567,
+     5.6
+    ],
+    "saida": 3.667,
+    "texto": "é esse aqui, tá vendo?"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     5.833,
+     6.367
+    ],
+    "saida": 4.7,
+    "texto": "É Sysco."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     7.0,
+     8.4
+    ],
+    "saida": 5.233,
+    "texto": "Distribuidor logístico."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     9.167,
+     11.967
+    ],
+    "saida": 6.633,
+    "texto": "Muita gente aí faz formatação de franquia, olha a nossa loja lá."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     13.667,
+     15.367
+    ],
+    "saida": 9.433,
+    "texto": "pega, formata um papel,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     17.467,
+     18.333
+    ],
+    "saida": 11.133,
+    "texto": "e fala vai."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     18.667,
+     20.433
+    ],
+    "saida": 12.0,
+    "texto": "Mas aí, vai pra onde? Vai como?"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     20.767,
+     22.733
+    ],
+    "saida": 13.767,
+    "texto": "Nós não, Nossa formatação a gente"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     22.8,
+     26.433
+    ],
+    "saida": 15.733,
+    "texto": "prepara, Então você precisa de qual fornecedor logístico? Nós vamos entender,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     26.7,
+     28.467
+    ],
+    "saida": 19.367,
+    "texto": "nós vamos trazer, No caso aqui nos Estados Unidos,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     28.8,
+     29.733
+    ],
+    "saida": 21.133,
+    "texto": "nós estamos com a Sysco,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     30.367,
+     30.633
+    ],
+    "saida": 22.067,
+    "texto": "que"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     31.667,
+     34.833
+    ],
+    "saida": 22.333,
+    "texto": "tá fazendo essa operação logística, no Brasil a gente faz com o MD,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     36.867,
+     39.133
+    ],
+    "saida": 25.5,
+    "texto": "Então esse é um dos pontos fundamentais."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     39.5,
+     44.067
+    ],
+    "saida": 27.767,
+    "texto": "Segundo ponto fundamental: a gente constrói seu plano estratégico de expansão."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     44.367,
+     49.033
+    ],
+    "saida": 32.333,
+    "texto": "Você não sai expandindo como eu faço, recebo aquele papel e vai pra onde agora, Não. Você vai pra onde"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     49.267,
+     49.633
+    ],
+    "saida": 37.0,
+    "texto": "a gente"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     49.7,
+     51.667
+    ],
+    "saida": 37.367,
+    "texto": "te direciona, você vai pra onde"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     51.833,
+     53.033
+    ],
+    "saida": 39.333,
+    "texto": "a gente te orienta,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     53.267,
+     55.8
+    ],
+    "saida": 40.533,
+    "texto": "porque saber o conceito de expansão é fundamental."
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     56.133,
+     57.267
+    ],
+    "saida": 43.067,
+    "texto": "Tá aqui na sua loja:"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     57.333,
+     58.267
+    ],
+    "saida": 44.2,
+    "texto": "isso aqui o dia inteiro,"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     58.633,
+     60.1
+    ],
+    "saida": 45.133,
+    "texto": "O dia inteiro é"
+   },
+   {
+    "bloco": "fala",
+    "fonte": [
+     60.3,
+     60.933
+    ],
+    "saida": 46.6,
+    "texto": "isso aqui."
+   }
+  ],
+  "portao": "PASSOU: sem quadro preto; −14,1 LUFS, pico −1,7 dBTP; nenhum respiro ≥ 0,25 s; texto da edição na zona (portao/so-texto_v04.mp4); letreiros da gravação marcados em portao-final-v04/projeto.json",
+  "final": "Renders/eua-sysco-formatacao_v04.mp4",
+  "leve": "Renders/eua-sysco-formatacao_v04-leve.mp4 (720x1280, 6,2 MB)",
+  "aprovar": "VIDEOS-PRONTOS/2026-11-21/eduardo-schroeder_reels_formatacao-de-franquia-nos-eua-sysco-v04-ordem-ori.mp4",
+  "duracao": 47.733,
+  "folhas": [
+   "folhas/conferir-v04.png",
+   "folhas/portao-v04.png",
+   "folhas/portao-so-texto-v04.png"
+  ],
+  "postado": false
+ }
+}

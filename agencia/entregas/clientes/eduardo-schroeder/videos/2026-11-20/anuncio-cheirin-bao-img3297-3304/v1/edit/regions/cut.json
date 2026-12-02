@@ -1,0 +1,31 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/v1/edit/cut.mp4",
+  "source_sig": "29739059:1795218003500000000",
+  "stem": "cut",
+  "duration": 27.767,
+  "noise_db": -22.6,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      27.767
+    ]
+  ],
+  "silences": [],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.3,
+      -18.3
+    ],
+    "mix_db": -18.3,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -35.7,
+    "noise_peak_db": -17.6,
+    "speech_db": -16.6,
+    "threshold_db": -22.6
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3304-sdr.mp4",
+  "source_sig": "18039034:1795217333080000000",
+  "stem": "IMG_3304-sdr",
+  "duration": 8.97,
+  "noise_db": -33.4,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      6.403
+    ],
+    [
+      6.929,
+      7.503
+    ],
+    [
+      7.761,
+      8.637
+    ]
+  ],
+  "silences": [
+    [
+      6.403,
+      6.929
+    ],
+    [
+      7.503,
+      7.761
+    ],
+    [
+      8.637,
+      8.97
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -24.0,
+      -24.0
+    ],
+    "mix_db": -24.0,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -48.7,
+    "noise_peak_db": -36.4,
+    "speech_db": -24.8,
+    "threshold_db": -33.4
+  }
+}

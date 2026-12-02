@@ -1,0 +1,105 @@
+{
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/corteF712",
+ "fontes": {
+  "F712": {
+   "video": "/Users/marcusbrito/Downloads/A001_11261707_F712.mov",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-26-A001/palavras-F712.json"
+  }
+ },
+ "trocar": {
+  "F712": {
+   "407": "12:2,",
+   "471": "amoldai",
+   "501": "aquilo,",
+   "510": "acostumem.",
+   "676": "repete,",
+   "372": "aquilo,",
+   "432": "né?"
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-alguem-ja-viveu",
+   "fonte": "F712",
+   "palavras": "680-695"
+  },
+  {
+   "nome": "muitas-vozes",
+   "fonte": "F712",
+   "palavras": "344-354"
+  },
+  {
+   "nome": "muita-gente",
+   "fonte": "F712",
+   "palavras": "357-372"
+  },
+  {
+   "nome": "internet-barulho",
+   "fonte": "F712",
+   "palavras": "375-384"
+  },
+  {
+   "nome": "romanos",
+   "fonte": "F712",
+   "palavras": "400-407"
+  },
+  {
+   "nome": "ela-diz-o-que",
+   "fonte": "F712",
+   "palavras": "416-432"
+  },
+  {
+   "nome": "versiculo",
+   "fonte": "F712",
+   "palavras": "469-496"
+  },
+  {
+   "nome": "paulo",
+   "fonte": "F712",
+   "palavras": "497-510"
+  },
+  {
+   "nome": "barulho-de-quem-nao-fez",
+   "fonte": "F712",
+   "palavras": "529-547"
+  },
+  {
+   "nome": "nao-inventar-roda",
+   "fonte": "F712",
+   "palavras": "654-664"
+  },
+  {
+   "nome": "vida-e-um-ciclo",
+   "fonte": "F712",
+   "palavras": "672-679"
+  },
+  {
+   "nome": "problema-que-eu-vivo",
+   "fonte": "F712",
+   "palavras": "701-711"
+  },
+  {
+   "nome": "saida-quem-ja-passou",
+   "fonte": "F712",
+   "palavras": "712-731"
+  }
+ ],
+ "cortar": {
+  "F712": []
+ },
+ "headline": "A saída do seu problema está em quem já passou por ele.",
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17
+}

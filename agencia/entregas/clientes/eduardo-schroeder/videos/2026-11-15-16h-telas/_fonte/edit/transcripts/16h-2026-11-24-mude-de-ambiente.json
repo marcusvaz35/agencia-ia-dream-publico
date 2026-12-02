@@ -1,0 +1,659 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-24-mude-de-ambiente.mp4",
+  "source_sig": "55642487:1794748611300000000",
+  "stem": "16h-2026-11-24-mude-de-ambiente",
+  "duration": 36.6,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Quem",
+      "start": 0.0,
+      "end": 0.34,
+      "prob": 0.634
+    },
+    {
+      "text": "não",
+      "start": 0.34,
+      "end": 0.64,
+      "prob": 0.995
+    },
+    {
+      "text": "muda",
+      "start": 0.64,
+      "end": 1.32,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 1.32,
+      "end": 1.72,
+      "prob": 0.987
+    },
+    {
+      "text": "ambiente,",
+      "start": 1.72,
+      "end": 2.34,
+      "prob": 0.995
+    },
+    {
+      "text": "não",
+      "start": 2.52,
+      "end": 2.78,
+      "prob": 0.996
+    },
+    {
+      "text": "muda",
+      "start": 2.78,
+      "end": 3.04,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 3.04,
+      "end": 3.18,
+      "prob": 1.0
+    },
+    {
+      "text": "vida.",
+      "start": 3.18,
+      "end": 3.4,
+      "prob": 1.0
+    },
+    {
+      "text": "Salomão",
+      "start": 3.964,
+      "end": 4.32,
+      "prob": 0.992
+    },
+    {
+      "text": "falou,",
+      "start": 4.32,
+      "end": 4.58,
+      "prob": 0.998
+    },
+    {
+      "text": "quer",
+      "start": 4.74,
+      "end": 4.84,
+      "prob": 0.689
+    },
+    {
+      "text": "ser",
+      "start": 4.84,
+      "end": 5.0,
+      "prob": 0.997
+    },
+    {
+      "text": "sábio,",
+      "start": 5.0,
+      "end": 5.44,
+      "prob": 0.999
+    },
+    {
+      "text": "anda",
+      "start": 5.52,
+      "end": 5.58,
+      "prob": 0.98
+    },
+    {
+      "text": "com",
+      "start": 5.58,
+      "end": 5.8,
+      "prob": 0.981
+    },
+    {
+      "text": "o...",
+      "start": 5.8,
+      "end": 5.924,
+      "prob": 0.505
+    },
+    {
+      "text": "Sábio.",
+      "start": 6.193,
+      "end": 6.409,
+      "prob": 0.943
+    },
+    {
+      "text": "Quer",
+      "start": 6.978,
+      "end": 7.18,
+      "prob": 0.976
+    },
+    {
+      "text": "ser",
+      "start": 7.18,
+      "end": 7.36,
+      "prob": 1.0
+    },
+    {
+      "text": "pobre,",
+      "start": 7.36,
+      "end": 7.68,
+      "prob": 1.0
+    },
+    {
+      "text": "anda",
+      "start": 7.7,
+      "end": 7.86,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 7.86,
+      "end": 8.06,
+      "prob": 1.0
+    },
+    {
+      "text": "o...",
+      "start": 8.06,
+      "end": 8.6,
+      "prob": 0.993
+    },
+    {
+      "text": "Funciona",
+      "start": 8.984,
+      "end": 9.42,
+      "prob": 0.926
+    },
+    {
+      "text": "para",
+      "start": 9.42,
+      "end": 9.62,
+      "prob": 0.995
+    },
+    {
+      "text": "tudo.",
+      "start": 9.62,
+      "end": 9.92,
+      "prob": 0.999
+    },
+    {
+      "text": "Ande",
+      "start": 10.58,
+      "end": 11.04,
+      "prob": 0.961
+    },
+    {
+      "text": "com",
+      "start": 11.04,
+      "end": 11.26,
+      "prob": 1.0
+    },
+    {
+      "text": "pessoas",
+      "start": 11.26,
+      "end": 11.8,
+      "prob": 1.0
+    },
+    {
+      "text": "melhores",
+      "start": 11.8,
+      "end": 12.74,
+      "prob": 0.979
+    },
+    {
+      "text": "do",
+      "start": 12.74,
+      "end": 13.14,
+      "prob": 0.996
+    },
+    {
+      "text": "que",
+      "start": 13.14,
+      "end": 13.3,
+      "prob": 1.0
+    },
+    {
+      "text": "tu.",
+      "start": 13.3,
+      "end": 13.42,
+      "prob": 0.965
+    },
+    {
+      "text": "Pare",
+      "start": 14.04,
+      "end": 14.5,
+      "prob": 0.998
+    },
+    {
+      "text": "de",
+      "start": 14.5,
+      "end": 14.86,
+      "prob": 1.0
+    },
+    {
+      "text": "andar",
+      "start": 14.86,
+      "end": 15.26,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 15.26,
+      "end": 15.64,
+      "prob": 0.999
+    },
+    {
+      "text": "pessoas",
+      "start": 15.64,
+      "end": 16.06,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 16.06,
+      "end": 16.34,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 16.34,
+      "end": 16.48,
+      "prob": 1.0
+    },
+    {
+      "text": "querem",
+      "start": 16.48,
+      "end": 16.7,
+      "prob": 0.998
+    },
+    {
+      "text": "crescer,",
+      "start": 16.7,
+      "end": 17.2,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 17.52,
+      "end": 17.7,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 17.7,
+      "end": 17.82,
+      "prob": 1.0
+    },
+    {
+      "text": "querem",
+      "start": 17.82,
+      "end": 18.06,
+      "prob": 1.0
+    },
+    {
+      "text": "avançar.",
+      "start": 18.06,
+      "end": 18.54,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 18.9,
+      "end": 19.16,
+      "prob": 0.999
+    },
+    {
+      "text": "tenha",
+      "start": 19.16,
+      "end": 19.48,
+      "prob": 0.849
+    },
+    {
+      "text": "pena",
+      "start": 19.48,
+      "end": 19.98,
+      "prob": 0.933
+    },
+    {
+      "text": "de",
+      "start": 19.98,
+      "end": 20.16,
+      "prob": 1.0
+    },
+    {
+      "text": "quem",
+      "start": 20.16,
+      "end": 20.36,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 20.36,
+      "end": 20.52,
+      "prob": 1.0
+    },
+    {
+      "text": "quer",
+      "start": 20.52,
+      "end": 20.66,
+      "prob": 0.997
+    },
+    {
+      "text": "crescer.",
+      "start": 20.66,
+      "end": 21.14,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 21.46,
+      "end": 21.92,
+      "prob": 0.965
+    },
+    {
+      "text": "quer",
+      "start": 21.92,
+      "end": 22.14,
+      "prob": 0.999
+    },
+    {
+      "text": "crescer,",
+      "start": 22.14,
+      "end": 22.76,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 23.27,
+      "end": 23.36,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 23.36,
+      "end": 23.5,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 23.5,
+      "end": 23.62,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 23.62,
+      "end": 23.68,
+      "prob": 0.966
+    },
+    {
+      "text": "tua",
+      "start": 23.68,
+      "end": 23.74,
+      "prob": 1.0
+    },
+    {
+      "text": "presença.",
+      "start": 23.74,
+      "end": 24.14,
+      "prob": 1.0
+    },
+    {
+      "text": "Júnior,",
+      "start": 24.64,
+      "end": 25.0,
+      "prob": 0.93
+    },
+    {
+      "text": "você",
+      "start": 25.52,
+      "end": 25.84,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 25.84,
+      "end": 26.0,
+      "prob": 1.0
+    },
+    {
+      "text": "muda",
+      "start": 26.0,
+      "end": 26.32,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 26.32,
+      "end": 26.5,
+      "prob": 1.0
+    },
+    {
+      "text": "vida.",
+      "start": 26.5,
+      "end": 26.82,
+      "prob": 1.0
+    },
+    {
+      "text": "Se",
+      "start": 27.726,
+      "end": 27.915,
+      "prob": 0.529
+    },
+    {
+      "text": "não",
+      "start": 27.915,
+      "end": 28.035,
+      "prob": 0.999
+    },
+    {
+      "text": "me",
+      "start": 28.035,
+      "end": 28.195,
+      "prob": 0.737
+    },
+    {
+      "text": "dá",
+      "start": 28.195,
+      "end": 28.275,
+      "prob": 0.472
+    },
+    {
+      "text": "os",
+      "start": 28.275,
+      "end": 28.395,
+      "prob": 0.859
+    },
+    {
+      "text": "teus",
+      "start": 28.395,
+      "end": 28.575,
+      "prob": 0.935
+    },
+    {
+      "text": "relacionamentos,",
+      "start": 28.575,
+      "end": 29.175,
+      "prob": 0.997
+    },
+    {
+      "text": "é",
+      "start": 29.715,
+      "end": 29.835,
+      "prob": 0.995
+    },
+    {
+      "text": "impossível.",
+      "start": 29.835,
+      "end": 30.395,
+      "prob": 1.0
+    },
+    {
+      "text": "Um",
+      "start": 31.155,
+      "end": 31.635,
+      "prob": 0.311
+    },
+    {
+      "text": "amigo,",
+      "start": 31.635,
+      "end": 31.835,
+      "prob": 0.995
+    },
+    {
+      "text": "é",
+      "start": 31.935,
+      "end": 31.935,
+      "prob": 0.986
+    },
+    {
+      "text": "impossível.",
+      "start": 31.935,
+      "end": 32.395,
+      "prob": 0.999
+    },
+    {
+      "text": "Os",
+      "start": 32.955,
+      "end": 33.155,
+      "prob": 0.997
+    },
+    {
+      "text": "teus",
+      "start": 33.155,
+      "end": 33.515,
+      "prob": 1.0
+    },
+    {
+      "text": "relacionamentos",
+      "start": 33.515,
+      "end": 34.495,
+      "prob": 1.0
+    },
+    {
+      "text": "falam",
+      "start": 34.495,
+      "end": 34.915,
+      "prob": 0.997
+    },
+    {
+      "text": "muito",
+      "start": 34.915,
+      "end": 35.275,
+      "prob": 0.998
+    },
+    {
+      "text": "do",
+      "start": 35.275,
+      "end": 35.855,
+      "prob": 0.998
+    },
+    {
+      "text": "lugar",
+      "start": 35.855,
+      "end": 36.035,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 36.035,
+      "end": 36.155,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 36.155,
+      "end": 36.235,
+      "prob": 0.974
+    },
+    {
+      "text": "chegar.",
+      "start": 36.235,
+      "end": 36.475,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.4,
+      "text": "Quem não muda de ambiente, não muda de vida."
+    },
+    {
+      "start": 3.964,
+      "end": 5.924,
+      "text": "Salomão falou, quer ser sábio, anda com o..."
+    },
+    {
+      "start": 6.193,
+      "end": 6.409,
+      "text": "Sábio."
+    },
+    {
+      "start": 6.978,
+      "end": 8.6,
+      "text": "Quer ser pobre, anda com o..."
+    },
+    {
+      "start": 8.984,
+      "end": 9.92,
+      "text": "Funciona para tudo."
+    },
+    {
+      "start": 10.58,
+      "end": 13.42,
+      "text": "Ande com pessoas melhores do que tu."
+    },
+    {
+      "start": 14.04,
+      "end": 18.54,
+      "text": "Pare de andar com pessoas que não querem crescer, que não querem avançar."
+    },
+    {
+      "start": 18.9,
+      "end": 21.14,
+      "text": "Não tenha pena de quem não quer crescer."
+    },
+    {
+      "start": 21.46,
+      "end": 24.14,
+      "text": "Não quer crescer, não vai ter a tua presença."
+    },
+    {
+      "start": 24.64,
+      "end": 26.82,
+      "text": "Júnior, você não muda de vida."
+    },
+    {
+      "start": 27.726,
+      "end": 30.395,
+      "text": "Se não me dá os teus relacionamentos, é impossível."
+    },
+    {
+      "start": 31.155,
+      "end": 32.395,
+      "text": "Um amigo, é impossível."
+    },
+    {
+      "start": 32.955,
+      "end": 36.475,
+      "text": "Os teus relacionamentos falam muito do lugar que vai chegar."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.0,
+      -16.9
+    ],
+    "mix_db": -17.2,
+    "used": "mix",
+    "noise_db": -17.9,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 7
+  },
+  "timing": {
+    "audio_s": 0.37,
+    "whisper_s": 5.0,
+    "total_s": 5.37
+  },
+  "voz_s": 33.35
+}

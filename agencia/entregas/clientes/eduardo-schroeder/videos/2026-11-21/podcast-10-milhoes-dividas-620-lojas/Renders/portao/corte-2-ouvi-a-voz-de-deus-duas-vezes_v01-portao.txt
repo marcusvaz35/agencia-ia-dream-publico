@@ -1,0 +1,7 @@
+portão · corte-2-ouvi-a-voz-de-deus-duas-vezes_v01.mp4 · 66.9 s · 1080x1920
+  quadro preto: nenhum
+  volume: -14.0 LUFS, pico -2.0 dBTP
+  respiros de 0,25 s ou mais: nenhum
+  texto fora da zona segura ou na borda: nenhum (leitor vision)
+  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-21/podcast-10-milhoes-dividas-620-lojas/Renders/portao/corte-2-ouvi-a-voz-de-deus-duas-vezes_v01-portao.png
+PASSOU

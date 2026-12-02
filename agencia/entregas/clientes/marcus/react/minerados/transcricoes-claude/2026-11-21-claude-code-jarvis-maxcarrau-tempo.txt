@@ -1,0 +1,12 @@
+
+[00:00:00.000 --> 00:00:02.440]   Por que caralho tá todo mundo postando esse clipe do Jarvis de repente?
+[00:00:02.560 --> 00:00:05.620]   É porque agora dá pra você transformar o teu computador num Jarvis de verdade de graça.
+[00:00:05.740 --> 00:00:07.540]   Olha como eu vou montar o teu nos próximos 30 segundos.
+[00:00:07.620 --> 00:00:11.400]   Primeiro copia o link desse projeto do GitHub, abre o Cloud Code, cola e fala, configura isso na minha máquina.
+[00:00:11.520 --> 00:00:13.780]   O Cloud Code faz tudo pra você, ele baixa e instala tudo o que precisa.
+[00:00:13.900 --> 00:00:17.960]   Depois disso pega uma chave de voz na Leven Labs, escolha uma voz que você gosta de verdade e manda pro Cloud plugar pra você.
+[00:00:18.080 --> 00:00:21.080]   Daí é só conectar as tuas ferramentas, agenda, caixa de e-mail ou faturamento.
+[00:00:21.160 --> 00:00:23.740]   E ele para de abrir app e começa a te dar briefing e fazer as coisas por você.
+[00:00:23.740 --> 00:00:28.280]   4 itens e uma manhã mais calma, ligação de 1 e meia bate com 5 do acelerador e você ainda não respondeu.
+[00:00:28.340 --> 00:00:31.480]   E isso o projeto Pensoice, então é teu de verdade e ninguém pode cobrar caro por isso depois.
+[00:00:31.580 --> 00:00:34.880]   Pro link do projeto no GitHub e o guia completo do setup, comenta a Jarvis aqui embaixo que eu te mando.

@@ -1,0 +1,8 @@
+{
+  "vault": "/Users/marcusbrito/Documents/Dream",
+  "claude": "/Users/marcusbrito/.local/bin/claude",
+  "modelo": "sonnet",
+  "curador": "codex",
+  "codex": "/Users/marcusbrito/.local/bin/codex",
+  "modo": "sessao"
+}

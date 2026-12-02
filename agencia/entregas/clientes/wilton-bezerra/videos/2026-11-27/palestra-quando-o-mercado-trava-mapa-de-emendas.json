@@ -1,0 +1,202 @@
+[
+ {
+  "bloco": "gancho-todo-mundo-com-medo",
+  "fonte": "F748",
+  "fonte_ini": 79.0,
+  "fonte_fim": 82.7,
+  "saida_ini": 0.0,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "mas-esta-dificil",
+  "fonte": "F748",
+  "fonte_ini": 0.0,
+  "fonte_fim": 2.733,
+  "saida_ini": 3.7,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 2.8,
+  "fonte_fim": 5.067,
+  "saida_ini": 6.433,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 6.233,
+  "fonte_fim": 7.6,
+  "saida_ini": 8.7,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 8.067,
+  "fonte_fim": 11.133,
+  "saida_ini": 10.067,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 11.6,
+  "fonte_fim": 15.3,
+  "saida_ini": 13.133,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 15.733,
+  "fonte_fim": 16.133,
+  "saida_ini": 16.833,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 16.167,
+  "fonte_fim": 16.9,
+  "saida_ini": 17.233,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 17.233,
+  "fonte_fim": 17.9,
+  "saida_ini": 17.967,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "meta-e-premio",
+  "fonte": "F748",
+  "fonte_ini": 17.9,
+  "fonte_fim": 20.533,
+  "saida_ini": 18.633,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "receita",
+  "fonte": "F748",
+  "fonte_ini": 21.167,
+  "fonte_fim": 22.5,
+  "saida_ini": 21.267,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "crise-acelera",
+  "fonte": "F748",
+  "fonte_ini": 25.333,
+  "fonte_fim": 28.333,
+  "saida_ini": 22.6,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "crise-acelera",
+  "fonte": "F748",
+  "fonte_ini": 29.567,
+  "fonte_fim": 30.667,
+  "saida_ini": 25.6,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "crise-acelera",
+  "fonte": "F748",
+  "fonte_ini": 31.367,
+  "fonte_fim": 38.8,
+  "saida_ini": 26.7,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "70-produtos",
+  "fonte": "F748",
+  "fonte_ini": 39.733,
+  "fonte_fim": 41.067,
+  "saida_ini": 34.133,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "70-produtos",
+  "fonte": "F748",
+  "fonte_ini": 41.133,
+  "fonte_fim": 41.867,
+  "saida_ini": 35.467,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "70-produtos",
+  "fonte": "F748",
+  "fonte_ini": 42.9,
+  "fonte_fim": 43.533,
+  "saida_ini": 36.2,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "ao-longo-dos-anos",
+  "fonte": "F748",
+  "fonte_ini": 48.7,
+  "fonte_fim": 50.533,
+  "saida_ini": 36.833,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "por-que",
+  "fonte": "F748",
+  "fonte_ini": 78.633,
+  "fonte_fim": 79.0,
+  "saida_ini": 38.667,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "por-que",
+  "fonte": "F748",
+  "fonte_ini": 79.033,
+  "fonte_fim": 82.7,
+  "saida_ini": 39.033,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-e-loucura",
+  "fonte": "F748",
+  "fonte_ini": 83.467,
+  "fonte_fim": 84.5,
+  "saida_ini": 42.7,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-e-loucura",
+  "fonte": "F748",
+  "fonte_ini": 84.633,
+  "fonte_fim": 85.433,
+  "saida_ini": 43.733,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-e-loucura",
+  "fonte": "F748",
+  "fonte_ini": 85.933,
+  "fonte_fim": 87.8,
+  "saida_ini": 44.533,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-e-loucura",
+  "fonte": "F748",
+  "fonte_ini": 87.833,
+  "fonte_fim": 90.667,
+  "saida_ini": 46.4,
+  "zoom": 2.0
+ },
+ {
+  "bloco": "nao-e-loucura",
+  "fonte": "F748",
+  "fonte_ini": 91.233,
+  "fonte_fim": 92.4,
+  "saida_ini": 49.233,
+  "zoom": 2.0
+ }
+]

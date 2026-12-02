@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "sources": {
+  "IMG_3297-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3297-sdr.mp4",
+  "IMG_3298-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3298-sdr.mp4",
+  "IMG_3300-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3300-sdr.mp4",
+  "IMG_3301-sdr": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-20/anuncio-cheirin-bao-img3297-3304/brutos/IMG_3301-sdr.mp4"
+ },
+ "output": {
+  "format": "vertical",
+  "width": 1080,
+  "height": 1920
+ },
+ "grade": "",
+ "jcut": {
+  "lead_frames": 4,
+  "tail_trim_frames": 2
+ },
+ "ranges": [
+  {
+   "id": "v5_01_quando_entrou",
+   "source": "IMG_3301-sdr",
+   "start": 4.59,
+   "end": 7.02,
+   "beat": "GANCHO",
+   "quote": "Quando a Cheirin Bão entrou no mercado, o que ela fez?",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_02_trouxe",
+   "source": "IMG_3301-sdr",
+   "start": 7.28,
+   "end": 17.72,
+   "beat": "PROVA",
+   "quote": "Trouxe uma experiência que o cliente não tinha, um café especial que o cliente nunca tinha tomado e uma forma de atender que não tinha no mercado brasileiro. Isso fez com que a marca crescesse, fidelizasse o cliente.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_03_metodologia",
+   "source": "IMG_3301-sdr",
+   "start": 30.4,
+   "end": 32.97,
+   "beat": "PROVA",
+   "quote": "Não é por acaso, tem uma metodologia por trás,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_04_modelo",
+   "source": "IMG_3298-sdr",
+   "start": 16.7,
+   "end": 18.98,
+   "beat": "PROVA",
+   "quote": "Quando você pensa no modelo de negócio de Cheirin Bão,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_05_pe_cafe",
+   "source": "IMG_3298-sdr",
+   "start": 19.38,
+   "end": 24.21,
+   "beat": "PROVA",
+   "quote": "nós temos do pé de café até a xícara, toda a cadeia de produção e cadeia de distribuição.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_06_nos_temos",
+   "source": "IMG_3297-sdr",
+   "start": 18.22,
+   "end": 23.5,
+   "beat": "PROVA",
+   "quote": "Nós temos, obviamente, centenas já de franquias espalhadas em mais de 300 cidades do país,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_07_oportunidade",
+   "source": "IMG_3297-sdr",
+   "start": 24.0,
+   "end": 26.21,
+   "beat": "OFERTA",
+   "quote": "mas existe oportunidade para você ainda,",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  },
+  {
+   "id": "v5_08_cheirin_e",
+   "source": "IMG_3300-sdr",
+   "start": 21.54,
+   "end": 22.21,
+   "beat": "OFERTA",
+   "quote": "Cheirin Bão é",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0,
+   "dry": false
+  },
+  {
+   "id": "v5_09_oport_precisa",
+   "source": "IMG_3300-sdr",
+   "start": 22.5,
+   "end": 23.95,
+   "beat": "OFERTA",
+   "quote": "a oportunidade que você precisa.",
+   "reason": "tomada limpa; sem muletas/respiros; fora qualquer promessa de ganho",
+   "gain_db": 0
+  }
+ ]
+}

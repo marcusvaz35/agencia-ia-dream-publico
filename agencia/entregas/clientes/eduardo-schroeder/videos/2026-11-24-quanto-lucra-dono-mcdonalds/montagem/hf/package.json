@@ -1,0 +1,6 @@
+{
+ "name": "quanto-lucra-mcdonalds",
+ "private": true,
+ "type": "module",
+ "scripts": {"render": "npx --yes hyperframes@0.8.79 render"}
+}

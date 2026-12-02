@@ -1,0 +1,17 @@
+{
+  "_leia": "Padrão do documentário Cheirin Bão (IMG_3262, 20/11/2026). Ainda NÃO aprovado pelo CEO: vira padrão da casa só depois do OK. Montador: doc/montar.py (base ffmpeg + camada HyperFrames + acabamento).",
+  "modelo": "documentario-entrevista-com-cidades",
+  "formato": {"largura": 1080, "altura": 1920, "fps": 30, "cor": "bt709"},
+  "fontes": {"palavra_chave": "Playfair Display ExtraBold Italic (até 150 px, encaixe em 790 px)", "texto": "Inter 700 (legenda 50 px, apoio 38 px)", "cartao_branco": "Inter 900", "letreiro_cidade": "Playfair Display Italic 700 78 px + Inter 700 22 px caixa alta espaçada"},
+  "cores": {"texto": "#ffffff", "palavra_chave": "#fff8ec com brilho quente", "fio_letreiro": "#e9b26b", "cartao_branco": "#f3f1ec", "fundo_quadro": "#120d0a"},
+  "cor_do_video": "eq contraste 1.12 / brilho -0.04 / saturação 0.86 + curvas com sombra azulada e meio-tom quente + vinheta 0.78 + grão leve (noise c0s=6)",
+  "legenda": {"max_palavras": 3, "y": 1188, "placa_escura_atras": true, "na_tela_dividida": "pílula escura na divisa (y 960)"},
+  "destaque": {"layout": "linha sans pequena por cima + palavra serifada itálica grande + linha sans embaixo", "entrada": "desfoque 22 px -> nítido em 0,42 s, cada palavra no tempo medido na onda", "frequencia": "1 a cada 3-6 s"},
+  "cidades": {"tela_dividida": "foto em cima (1080x960) com Ken Burns, pessoa embaixo, letreiro no canto sup. esquerdo", "quadro": "foto 840x1120 com cantos 34 px e vinheta sobre fundo escuro", "fonte": "Wikimedia Commons com licença livre + creditos-imagens.md"},
+  "cartao_branco": {"uso": "número ou palavra-tese (4 ANOS, ATENDIMENTO)", "entrada": "flash branco + light leak"},
+  "ritmo": {"respiro_max_s": 0.25, "zoom_parado_alternado": [1.0, 1.16], "troca_visual_s": [2, 4], "broll_camera_lenta": "50% a partir da fonte de 60 fps"},
+  "som": {"efeitos": "pasta do CEO: swoosh nas entradas, riser+boom nas viradas, charge nas fotos, ratchet (ger 2) nos cartões, clicks nas palavras-chave, projetor nas memórias", "nivel": "5-12 dB abaixo da voz"},
+  "trilha": {"arquivo": "Dreamer (Kevin MacLeod, CC BY 4.0)", "db_abaixo_da_voz": 23, "duck": true},
+  "fim": {"cartao_final_s": 2.0, "logo": true},
+  "loudness_lufs": -14
+}

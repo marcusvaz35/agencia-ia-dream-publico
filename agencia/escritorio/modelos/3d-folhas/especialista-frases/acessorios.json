@@ -1,0 +1,208 @@
+{
+  "_ajuda": "especialista-frases: óculos redondos de sol (lente laranja, aro fino dourado). px de entradas/frente_hd.png.",
+  "oculos": {
+    "lentes": [
+      [
+        462,
+        137,
+        506,
+        177
+      ],
+      [
+        530,
+        135,
+        576,
+        175
+      ]
+    ],
+    "espessura": 2.6,
+    "raio": 19,
+    "ponte": [
+      148,
+      153
+    ],
+    "hastes_x": [
+      452,
+      588
+    ],
+    "hastes_y": [
+      144,
+      149
+    ],
+    "estilo": "tubo",
+    "raio_tubo_m": 0.0016,
+    "raio_haste_m": 0.0012,
+    "afastamento_m": 0.0015,
+    "profundidade_m": 0.004,
+    "cor": [
+      0.45,
+      0.3,
+      0.12
+    ],
+    "rugosidade": 0.35
+  },
+  "detectar_abas": false,
+  "_oculos_nota": "lentes medidas no RELEVO da malha (os olhos da malha ficam ~22 px abaixo dos do desenho; o desenho vai até eles pelos marcos)",
+  "rosto_mascara": {
+    "poligono": [
+      [
+        485,
+        92
+      ],
+      [
+        545,
+        92
+      ],
+      [
+        562,
+        110
+      ],
+      [
+        568,
+        150
+      ],
+      [
+        556,
+        185
+      ],
+      [
+        515,
+        207
+      ],
+      [
+        476,
+        185
+      ],
+      [
+        464,
+        150
+      ],
+      [
+        468,
+        110
+      ]
+    ]
+  },
+  "cabelo_cor": {
+    "amostra": [
+      150,
+      15,
+      250,
+      45
+    ],
+    "dist_max": 24,
+    "detalhe": 0.55,
+    "z_min_rel": 0.8
+  },
+  "marcos_frente": {
+    "malha": [
+      [
+        490,
+        153
+      ],
+      [
+        545,
+        150
+      ],
+      [
+        515,
+        172
+      ],
+      [
+        515,
+        188
+      ],
+      [
+        515,
+        203
+      ],
+      [
+        515,
+        90
+      ],
+      [
+        445,
+        115
+      ],
+      [
+        590,
+        115
+      ],
+      [
+        440,
+        215
+      ],
+      [
+        592,
+        215
+      ],
+      [
+        515,
+        240
+      ],
+      [
+        470,
+        232
+      ],
+      [
+        562,
+        232
+      ]
+    ],
+    "folha": [
+      [
+        488,
+        128
+      ],
+      [
+        540,
+        128
+      ],
+      [
+        515,
+        150
+      ],
+      [
+        515,
+        167
+      ],
+      [
+        515,
+        195
+      ],
+      [
+        515,
+        90
+      ],
+      [
+        445,
+        115
+      ],
+      [
+        590,
+        115
+      ],
+      [
+        440,
+        215
+      ],
+      [
+        592,
+        215
+      ],
+      [
+        515,
+        240
+      ],
+      [
+        470,
+        232
+      ],
+      [
+        562,
+        232
+      ]
+    ]
+  },
+  "_refino": "20/11: deformar a malha (marcos_malha) PIOROU (rosto apertado, óculos acima dos olhos): voltou para marcos_frente (textura)"
+}

@@ -1,0 +1,799 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-28-quem-honra-a-casa.mp4",
+  "source_sig": "58011357:1794748216140000000",
+  "stem": "16h-2026-11-28-quem-honra-a-casa",
+  "duration": 38.59,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Primeiro",
+      "start": 0.739,
+      "end": 0.98,
+      "prob": 0.865
+    },
+    {
+      "text": "código",
+      "start": 0.98,
+      "end": 1.22,
+      "prob": 0.896
+    },
+    {
+      "text": "de",
+      "start": 1.22,
+      "end": 1.34,
+      "prob": 0.927
+    },
+    {
+      "text": "conduz",
+      "start": 1.34,
+      "end": 1.58,
+      "prob": 0.744
+    },
+    {
+      "text": "que",
+      "start": 1.58,
+      "end": 1.66,
+      "prob": 0.719
+    },
+    {
+      "text": "você",
+      "start": 1.66,
+      "end": 1.7,
+      "prob": 0.964
+    },
+    {
+      "text": "precisa",
+      "start": 1.7,
+      "end": 1.86,
+      "prob": 0.953
+    },
+    {
+      "text": "atender",
+      "start": 1.86,
+      "end": 2.1,
+      "prob": 0.738
+    },
+    {
+      "text": "na",
+      "start": 2.1,
+      "end": 2.24,
+      "prob": 0.979
+    },
+    {
+      "text": "sua",
+      "start": 2.24,
+      "end": 2.34,
+      "prob": 0.997
+    },
+    {
+      "text": "casa.",
+      "start": 2.34,
+      "end": 2.7,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 3.1,
+      "end": 3.12,
+      "prob": 0.96
+    },
+    {
+      "text": "honrar",
+      "start": 3.12,
+      "end": 3.34,
+      "prob": 0.996
+    },
+    {
+      "text": "a",
+      "start": 3.34,
+      "end": 3.36,
+      "prob": 0.569
+    },
+    {
+      "text": "sua",
+      "start": 3.36,
+      "end": 3.48,
+      "prob": 1.0
+    },
+    {
+      "text": "casa",
+      "start": 3.48,
+      "end": 3.72,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 3.72,
+      "end": 3.86,
+      "prob": 0.997
+    },
+    {
+      "text": "honrar",
+      "start": 3.86,
+      "end": 4.04,
+      "prob": 0.997
+    },
+    {
+      "text": "a",
+      "start": 4.04,
+      "end": 4.08,
+      "prob": 0.993
+    },
+    {
+      "text": "sua",
+      "start": 4.08,
+      "end": 4.16,
+      "prob": 0.999
+    },
+    {
+      "text": "família.",
+      "start": 4.16,
+      "end": 4.52,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 5.758,
+      "end": 5.8,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 5.8,
+      "end": 5.9,
+      "prob": 0.998
+    },
+    {
+      "text": "você",
+      "start": 5.9,
+      "end": 6.1,
+      "prob": 1.0
+    },
+    {
+      "text": "fizer",
+      "start": 6.1,
+      "end": 6.42,
+      "prob": 1.0
+    },
+    {
+      "text": "isso,",
+      "start": 6.42,
+      "end": 6.86,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 7.06,
+      "end": 7.4,
+      "prob": 0.997
+    },
+    {
+      "text": "vai",
+      "start": 7.4,
+      "end": 7.54,
+      "prob": 1.0
+    },
+    {
+      "text": "ver",
+      "start": 7.54,
+      "end": 7.64,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 7.64,
+      "end": 7.74,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 7.74,
+      "end": 7.82,
+      "prob": 0.999
+    },
+    {
+      "text": "sua",
+      "start": 7.82,
+      "end": 7.9,
+      "prob": 1.0
+    },
+    {
+      "text": "vida",
+      "start": 7.9,
+      "end": 8.1,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 8.1,
+      "end": 8.3,
+      "prob": 1.0
+    },
+    {
+      "text": "mudar.",
+      "start": 8.3,
+      "end": 8.56,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 10.161,
+      "end": 10.38,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 10.38,
+      "end": 10.52,
+      "prob": 1.0
+    },
+    {
+      "text": "nada",
+      "start": 10.52,
+      "end": 10.88,
+      "prob": 1.0
+    },
+    {
+      "text": "melhor",
+      "start": 10.88,
+      "end": 11.42,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 11.42,
+      "end": 11.6,
+      "prob": 1.0
+    },
+    {
+      "text": "vida",
+      "start": 11.6,
+      "end": 11.78,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 11.78,
+      "end": 11.88,
+      "prob": 0.988
+    },
+    {
+      "text": "que",
+      "start": 11.88,
+      "end": 11.92,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 11.92,
+      "end": 12.06,
+      "prob": 0.999
+    },
+    {
+      "text": "paz.",
+      "start": 12.06,
+      "end": 12.403,
+      "prob": 0.987
+    },
+    {
+      "text": "E",
+      "start": 12.943,
+      "end": 13.18,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 13.18,
+      "end": 13.36,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 13.36,
+      "end": 13.54,
+      "prob": 0.989
+    },
+    {
+      "text": "paz",
+      "start": 13.54,
+      "end": 13.8,
+      "prob": 0.999
+    },
+    {
+      "text": "quando",
+      "start": 13.8,
+      "end": 13.98,
+      "prob": 0.998
+    },
+    {
+      "text": "anda",
+      "start": 13.98,
+      "end": 14.16,
+      "prob": 0.986
+    },
+    {
+      "text": "correto.",
+      "start": 14.16,
+      "end": 14.58,
+      "prob": 0.943
+    },
+    {
+      "text": "Orgulhe-se",
+      "start": 15.08,
+      "end": 15.56,
+      "prob": 0.994
+    },
+    {
+      "text": "de",
+      "start": 15.56,
+      "end": 15.72,
+      "prob": 1.0
+    },
+    {
+      "text": "ser",
+      "start": 15.72,
+      "end": 15.86,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 15.86,
+      "end": 15.96,
+      "prob": 0.998
+    },
+    {
+      "text": "homem",
+      "start": 15.96,
+      "end": 16.08,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 16.08,
+      "end": 16.18,
+      "prob": 1.0
+    },
+    {
+      "text": "caráter.",
+      "start": 16.18,
+      "end": 16.6,
+      "prob": 0.998
+    },
+    {
+      "text": "Orgulhe-se",
+      "start": 16.74,
+      "end": 17.22,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 17.22,
+      "end": 17.24,
+      "prob": 0.999
+    },
+    {
+      "text": "ser",
+      "start": 17.24,
+      "end": 17.3,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 17.3,
+      "end": 17.38,
+      "prob": 0.999
+    },
+    {
+      "text": "mulher",
+      "start": 17.38,
+      "end": 17.54,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 17.54,
+      "end": 17.66,
+      "prob": 1.0
+    },
+    {
+      "text": "caráter.",
+      "start": 17.66,
+      "end": 17.992,
+      "prob": 1.0
+    },
+    {
+      "text": "Sabe",
+      "start": 18.408,
+      "end": 18.48,
+      "prob": 0.999
+    },
+    {
+      "text": "por",
+      "start": 18.48,
+      "end": 18.66,
+      "prob": 1.0
+    },
+    {
+      "text": "quê?",
+      "start": 18.66,
+      "end": 18.76,
+      "prob": 0.994
+    },
+    {
+      "text": "Porque",
+      "start": 19.118,
+      "end": 19.14,
+      "prob": 0.999
+    },
+    {
+      "text": "se",
+      "start": 19.14,
+      "end": 19.28,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 19.28,
+      "end": 19.42,
+      "prob": 1.0
+    },
+    {
+      "text": "tiver",
+      "start": 19.42,
+      "end": 19.68,
+      "prob": 0.95
+    },
+    {
+      "text": "princípio",
+      "start": 19.68,
+      "end": 20.02,
+      "prob": 0.988
+    },
+    {
+      "text": "dentro",
+      "start": 20.02,
+      "end": 20.16,
+      "prob": 0.999
+    },
+    {
+      "text": "da",
+      "start": 20.16,
+      "end": 20.24,
+      "prob": 0.996
+    },
+    {
+      "text": "sua",
+      "start": 20.24,
+      "end": 20.36,
+      "prob": 0.628
+    },
+    {
+      "text": "casa,",
+      "start": 20.36,
+      "end": 20.72,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 21.169,
+      "end": 21.2,
+      "prob": 1.0
+    },
+    {
+      "text": "nunca",
+      "start": 21.2,
+      "end": 21.34,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 21.34,
+      "end": 21.5,
+      "prob": 1.0
+    },
+    {
+      "text": "trair",
+      "start": 21.5,
+      "end": 21.64,
+      "prob": 0.846
+    },
+    {
+      "text": "seu",
+      "start": 21.64,
+      "end": 21.74,
+      "prob": 0.959
+    },
+    {
+      "text": "patrão.",
+      "start": 21.74,
+      "end": 22.04,
+      "prob": 0.999
+    },
+    {
+      "text": "E",
+      "start": 23.012,
+      "end": 23.08,
+      "prob": 1.0
+    },
+    {
+      "text": "se",
+      "start": 23.08,
+      "end": 23.18,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 23.18,
+      "end": 23.36,
+      "prob": 1.0
+    },
+    {
+      "text": "entender",
+      "start": 23.36,
+      "end": 23.8,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 23.8,
+      "end": 24.26,
+      "prob": 1.0
+    },
+    {
+      "text": "você,",
+      "start": 24.26,
+      "end": 24.92,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 25.622,
+      "end": 25.68,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 25.68,
+      "end": 25.78,
+      "prob": 0.892
+    },
+    {
+      "text": "movimento",
+      "start": 25.78,
+      "end": 26.16,
+      "prob": 1.0
+    },
+    {
+      "text": "diferente,",
+      "start": 26.16,
+      "end": 26.66,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 27.073,
+      "end": 27.12,
+      "prob": 1.0
+    },
+    {
+      "text": "jogo",
+      "start": 27.12,
+      "end": 27.3,
+      "prob": 1.0
+    },
+    {
+      "text": "vira.",
+      "start": 27.3,
+      "end": 27.64,
+      "prob": 1.0
+    },
+    {
+      "text": "Quem",
+      "start": 30.187,
+      "end": 30.255,
+      "prob": 0.885
+    },
+    {
+      "text": "honra",
+      "start": 30.255,
+      "end": 30.475,
+      "prob": 0.976
+    },
+    {
+      "text": "a",
+      "start": 30.475,
+      "end": 30.595,
+      "prob": 0.979
+    },
+    {
+      "text": "casa,",
+      "start": 30.595,
+      "end": 30.875,
+      "prob": 1.0
+    },
+    {
+      "text": "honra",
+      "start": 31.779,
+      "end": 31.955,
+      "prob": 0.998
+    },
+    {
+      "text": "na",
+      "start": 31.955,
+      "end": 32.055,
+      "prob": 0.978
+    },
+    {
+      "text": "rua,",
+      "start": 32.055,
+      "end": 32.315,
+      "prob": 1.0
+    },
+    {
+      "text": "honra",
+      "start": 32.915,
+      "end": 33.055,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 33.055,
+      "end": 33.115,
+      "prob": 0.981
+    },
+    {
+      "text": "trabalho.",
+      "start": 33.115,
+      "end": 33.415,
+      "prob": 1.0
+    },
+    {
+      "text": "Quem",
+      "start": 35.181,
+      "end": 35.255,
+      "prob": 0.999
+    },
+    {
+      "text": "desonra",
+      "start": 35.255,
+      "end": 35.595,
+      "prob": 0.894
+    },
+    {
+      "text": "a",
+      "start": 35.595,
+      "end": 35.735,
+      "prob": 1.0
+    },
+    {
+      "text": "casa,",
+      "start": 35.735,
+      "end": 36.055,
+      "prob": 1.0
+    },
+    {
+      "text": "desonra",
+      "start": 36.555,
+      "end": 36.855,
+      "prob": 0.999
+    },
+    {
+      "text": "na",
+      "start": 36.855,
+      "end": 36.995,
+      "prob": 0.993
+    },
+    {
+      "text": "rua",
+      "start": 36.995,
+      "end": 37.275,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 37.275,
+      "end": 37.401,
+      "prob": 0.952
+    },
+    {
+      "text": "desonra",
+      "start": 37.835,
+      "end": 38.215,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 38.215,
+      "end": 38.295,
+      "prob": 0.997
+    },
+    {
+      "text": "trabalho.",
+      "start": 38.295,
+      "end": 38.455,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.739,
+      "end": 2.7,
+      "text": "Primeiro código de conduz que você precisa atender na sua casa."
+    },
+    {
+      "start": 3.1,
+      "end": 4.52,
+      "text": "É honrar a sua casa e honrar a sua família."
+    },
+    {
+      "start": 5.758,
+      "end": 8.56,
+      "text": "E se você fizer isso, você vai ver que a sua vida vai mudar."
+    },
+    {
+      "start": 10.161,
+      "end": 12.403,
+      "text": "Não tem nada melhor na vida do que ter paz."
+    },
+    {
+      "start": 12.943,
+      "end": 14.58,
+      "text": "E você tem paz quando anda correto."
+    },
+    {
+      "start": 15.08,
+      "end": 16.6,
+      "text": "Orgulhe-se de ser um homem com caráter."
+    },
+    {
+      "start": 16.74,
+      "end": 18.76,
+      "text": "Orgulhe-se de ser uma mulher com caráter. Sabe por quê?"
+    },
+    {
+      "start": 19.118,
+      "end": 22.04,
+      "text": "Porque se você tiver princípio dentro da sua casa, você nunca vai trair seu patrão."
+    },
+    {
+      "start": 23.012,
+      "end": 27.64,
+      "text": "E se você entender que você, com um movimento diferente, o jogo vira."
+    },
+    {
+      "start": 30.187,
+      "end": 33.415,
+      "text": "Quem honra a casa, honra na rua, honra o trabalho."
+    },
+    {
+      "start": 35.181,
+      "end": 38.455,
+      "text": "Quem desonra a casa, desonra na rua e desonra o trabalho."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.2,
+      -17.2
+    ],
+    "mix_db": -17.2,
+    "used": "mix",
+    "noise_db": -19.1,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 16
+  },
+  "timing": {
+    "audio_s": 0.39,
+    "whisper_s": 5.26,
+    "total_s": 5.66
+  },
+  "voz_s": 29.31
+}

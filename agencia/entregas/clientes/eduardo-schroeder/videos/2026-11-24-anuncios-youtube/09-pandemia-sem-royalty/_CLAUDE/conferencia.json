@@ -1,0 +1,404 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/09-pandemia-sem-royalty/Renders/pandemia-sem-royalty_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:19:24",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [],
+  "sem_aviso": []
+ },
+ "corte": {
+  "manual_sig": "977d79c910d7d340",
+  "respiros_fechados": 7,
+  "respiros_sobrando": [
+   [
+    14.04,
+    14.32
+   ],
+   [
+    15.49,
+    15.89
+   ]
+  ],
+  "avisos_onda": [
+   "aviso: f02 ('Nessa época eu não tinha visão que eu, d'): o começo em 11.60 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('Peguei os produtos, porque senão eu ia p'): o começo em 40.30 s está em cima de fala; pode cortar palavra",
+   "aviso: f06 ('Peguei os produtos, porque senão eu ia p'): o fim em 44.87 s está em cima de fala; pode cortar palavra",
+   "aviso: f07 ('Peguei o produto pros caras, parcelei de'): o começo em 45.68 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('Falei, cara, isento. Isento vocês de roy'): o fim em 39.80 s está em cima de fala; pode cortar palavra"
+  ],
+  "fala_baixa_recuperada": [
+   {
+    "fala": "f00",
+    "de": 29.465,
+    "ate": 29.63,
+    "ganho_db": 7.8
+   },
+   {
+    "fala": "f04",
+    "de": 30.985,
+    "ate": 31.04,
+    "ganho_db": 12.0
+   }
+  ],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 35.33,
+  "trechos": 21
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 0.17,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: RESULTA"
+  },
+  {
+   "de": 0.17,
+   "ate": 1.47,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: RESULTAD"
+  },
+  {
+   "de": 1.47,
+   "ate": 5.03,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: RESULT"
+  },
+  {
+   "de": 5.03,
+   "ate": 21.13,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: EMPAUTA"
+  },
+  {
+   "de": 21.13,
+   "ate": 21.17,
+   "quem": "apresentador",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 21.17,
+   "ate": 22.27,
+   "quem": "apresentador",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 22.27,
+   "ate": 22.37,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: RESULTAD("
+  },
+  {
+   "de": 22.37,
+   "ate": 22.87,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: RESULTAD("
+  },
+  {
+   "de": 22.87,
+   "ate": 30.73,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: EM"
+  },
+  {
+   "de": 30.73,
+   "ate": 35.33,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": "texto da gravação: RESULTADC"
+  }
+ ],
+ "som": {
+  "ganho_db": 7.84,
+  "tipo_normalizacao": "dynamic",
+  "entrada_lufs": -21.84,
+  "saida_lufs": -14.0,
+  "saida_pico": -1.6,
+  "nivel_voz_dbfs": -19.1,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "ar",
+    "t": 21.133,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-46",
+    "arquivo": "pack-46.wav",
+    "ganho_db": -30.0,
+    "abaixo_da_voz_db": 16.0,
+    "pico_no_arquivo": 1.95
+   },
+   {
+    "tipo": "ar",
+    "t": 22.267,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-28",
+    "arquivo": "pack-28.wav",
+    "ganho_db": -24.7,
+    "abaixo_da_voz_db": 16.0,
+    "pico_no_arquivo": 1.2
+   },
+   {
+    "tipo": "grave",
+    "t": 31.492,
+    "db": 0.0,
+    "auto": false,
+    "som": "cinematic-boom-sound-effect",
+    "arquivo": "cinematic-boom-sound-effect.wav",
+    "ganho_db": -25.5,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 0.28
+   },
+   {
+    "tipo": "cartao",
+    "t": 35.333333333333336,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-12",
+    "arquivo": "pack-12.wav",
+    "ganho_db": -21.0,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 1.35
+   }
+  ],
+  "avisos": []
+ },
+ "texto_da_gravacao": {
+  "ajustes": [
+   {
+    "tomada": 3,
+    "de": 5.03,
+    "ate": 21.13,
+    "texto": "EMPAUTA",
+    "recorte": {
+     "x": 326.8,
+     "y": 0.0,
+     "w": 1080.0,
+     "h": 880.0,
+     "e": 1.0
+    },
+    "onde": "final"
+   }
+  ]
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/09-pandemia-sem-royalty/editavel",
+  "arquivos": [
+   "pandemia-sem-royalty_v01.srt",
+   "pandemia-sem-royalty_v01.xml",
+   "pandemia-sem-royalty_v01_artes.mov",
+   "pandemia-sem-royalty_v01_corte-limpo.mp4",
+   "pandemia-sem-royalty_v01_efeitos.wav",
+   "pandemia-sem-royalty_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1150,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "pandemia-sem-royalty_v01_corte-limpo.mp4",
+     "quadros": 1151
+    },
+    "file-artes": {
+     "arquivo": "pandemia-sem-royalty_v01_artes.mov",
+     "quadros": 1150
+    },
+    "file-voz": {
+     "arquivo": "pandemia-sem-royalty_v01_voz.wav",
+     "quadros": 1150
+    },
+    "file-efeitos": {
+     "arquivo": "pandemia-sem-royalty_v01_efeitos.wav",
+     "quadros": 1150
+    }
+   }
+  },
+  "tamanho_mb": 72.6
+ },
+ "medidas": {
+  "formato": "1080x1920 30/1 bt709/None",
+  "duracao": 38.33,
+  "tamanho_mb": 14.1,
+  "lufs": -14.0,
+  "pico_dbtp": -1.6
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · pandemia-sem-royalty_v01.mp4 · 38.3 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -1.6 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/09-pandemia-sem-royalty/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1150 quadros (50 s)\n  lidos 400 de 1150 quadros (68 s)\n  lidos 600 de 1150 quadros (85 s)\n  lidos 800 de 1150 quadros (103 s)\n  lidos 1000 de 1150 quadros (122 s)\n  lidos 1150 de 1150 quadros (137 s)\nconferir_dados: 1150 quadros lidos (todos os quadros) de pandemia-sem-royalty_v01.mp4, 00:00.00 a 00:38.33, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/09-pandemia-sem-royalty/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "Ficamos seis meses sem cobrar royalties. Aí nós olhamos para o financeiro. Foi aí que nós olhamos e falamos, cara, o problema está na gestão. Nessa época, eu não tinha a visão que eu, dono, era o responsável dessa cadeira de fazer a empresa vender mais. O tempo inteiro eu ficava olhando e querendo que os outros fizessem. Então a gente corrige essa rota, chamamos os franqueados que estavam todos e falamos, cara, o que vocês precisam? O que vocês precisam da gente? Cara, isenta a gente de royalties. Quantos franqueados já na seta? 80. Peguei os produtos, porque senão eu ia perder o estoque, meu produto é perecível, totalmente perecível. Peguei o produto para os caras, parcelei em dez vezes os produtos, para os caras. Falei, cara, isenta, pá, isenta o seis de royalties, não tem problema. Vamos voltar a trabalhar.",
+  "igual_pct": 90.3,
+  "diferencas": [
+   "royalty → royalties",
+   "— → o",
+   "— → a",
+   "royalty → royalties",
+   "nessa época → na seta",
+   "pros → para os",
+   "— → em",
+   "pros → para os",
+   "isento isento vocês → isenta pá isenta o 6",
+   "royalty → royalties"
+  ],
+  "por_trecho": [
+   {
+    "fala": 0,
+    "roteiro": "Ficamos seis meses sem cobrar royalty",
+    "ouvido": "Ficamos seis meses sem cobrar arroz.",
+    "faltou": [
+     "royalty"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 3,
+    "roteiro": "O tempo inteiro eu ficava olhando e querendo que os outros fizessem. Então a gente corrige essa rota, chamamos os franqueados que estavam todos e falamos, cara, o que vocês precisam? O que vocês precisam da gente? Cara, isenta a gente de royalty",
+    "ouvido": "O tempo inteiro eu ficava olhando e querendo que os outros fizessem. Então a gente corrige essa rota, chamamos os franqueados que estavam todos e falamos cara, o que vocês precisam? O que vocês precisam da gente? Cara, isenta a gente de royalties.",
+    "faltou": [
+     "royalty"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 4,
+    "roteiro": "Quantos franqueados já nessa época?",
+    "ouvido": "- Quantos franqueados já nasce?",
+    "faltou": [
+     "nessa",
+     "época"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 7,
+    "roteiro": "Peguei o produto pros caras, parcelei dez vezes os produtos pros caras.",
+    "ouvido": "Peguei o produto pros caras, parcelei dez vezes os produtos pros caras.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 8,
+    "roteiro": "Falei, cara, isento. Isento vocês de royalty. Não tem problema. Vamos voltar a trabalhar.",
+    "ouvido": "Falei, cara, isento. Pá, isento, seis de royalties. Não tem problema. Vamos voltar a trabalhar.",
+    "faltou": [
+     "vocês",
+     "royalty"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [
+   "fala 0: royalty",
+   "fala 3: royalty",
+   "fala 4: nessa",
+   "fala 4: época",
+   "fala 8: vocês",
+   "fala 8: royalty"
+  ],
+  "muletas_nao_ouvidas": [],
+  "numeros_ditos": [
+   "80"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/09-pandemia-sem-royalty/Renders/pandemia-sem-royalty_v01-leve.mp4",
+  "tamanho_mb": 5.4
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 0.0,
+  "palavras": 0.0,
+  "recorte": 1.3,
+  "base": 0.0,
+  "cenas": 0.0,
+  "render_artes": 0.0,
+  "som": 3.9,
+  "final": 21.8,
+  "texto_no_final": 67.5,
+  "editavel": 1.9,
+  "conferencia": 137.2,
+  "leve (em paralelo)": 139.1,
+  "total": 233.6
+ },
+ "avisos": [
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 0: royalty', 'fala 3: royalty', 'fala 4: nessa', 'fala 4: época', 'fala 8: vocês', 'fala 8: royalty']"
+ ]
+}

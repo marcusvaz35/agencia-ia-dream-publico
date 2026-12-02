@@ -1,0 +1,8 @@
+- [ ] cortes · reels externo: o Whisper (mlx) esticou "constrói" por cima de uma pausa de 0,15 s e jogou "a gente | constrói" no trecho errado; conferir CADA trecho transcrevendo-o sozinho (whisper-cli) antes do render · 21/11/2026
+- [ ] cortes · emenda sem silêncio (fala colada "prepara|então") não corta limpo: reordenar os blocos para a emenda cair num silêncio · 21/11/2026
+- [ ] cortes · ataque baixinho ("Distribuidor", "(e)xpansão") e o "Esse" sussurrado somem com o limiar +4 dB: forçar o começo do trecho (`inicio`) ou proteger (`nao_dividir`); palavra baixinha mantida vira respiro no portão · 21/11/2026
+- [ ] entrega · gravação de rua tem letreiro (caminhão, loja em frente, placa): o portão reprova por texto que não é nosso; conferir a edição numa versão só-texto (`--so-texto`) e marcar os letreiros como material no projeto do portão · 21/11/2026
+- [ ] sfx · Woven no ganho "padrão" ficou 0 a +5 dB acima da voz; medido e baixado até ~8 dB abaixo (thud −22/−24, swish −28/−29, fast-whoosh −17) · 21/11/2026
+- [ ] motion · legenda branca só com sombra some sobre céu/carro branco: contorno escuro fino (3 px) · 21/11/2026
+- [ ] cortes · CEO reprovou a v03 ("sem contexto e estranho"): em vlog explicativo gravado andando, NÃO reordenar nem tirar o argumento; ordem original, só pausas longas/muletas/começo falso; câmera calma, sem punch com baque · 21/11/2026
+- [ ] cortes · o mlx engoliu um começo falso ("que tá fornecendo… tá fazendo") e chamou um "Eee…" de "então": transcrever cada trecho sozinho (whisper-cli) pega isso · 21/11/2026

@@ -1,0 +1,70 @@
+{
+ "headline_ate": 8.0,
+ "hl_bottom": 1500,
+ "hl_largura": 800,
+ "hl_size": 52,
+ "leg_y": 1230,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "rosto_alvo": 0.1,
+ "zoom_max": 2.0,
+ "rosto_preferir": "esquerda",
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "onda_mais_db": 4,
+ "crf": 17,
+ "trabalho": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/c5290",
+ "fontes": {
+  "5290": {
+   "video": "/Users/marcusbrito/Desktop/bilionaria/IMG_5290.MOV",
+   "palavras": "/Users/marcusbrito/Movies/agencia-palestras/2026-11-27-bilionaria/palavras-5290.json"
+  }
+ },
+ "trocar": {
+  "5290": {
+   "115": "esquisito.",
+   "124": "boca.",
+   "137": "paramos."
+  }
+ },
+ "blocos": [
+  {
+   "nome": "gancho-da-dinheiro",
+   "fonte": "5290",
+   "palavras": "36-57"
+  },
+  {
+   "nome": "so-entrega-o-que-consome",
+   "fonte": "5290",
+   "palavras": "11-35"
+  },
+  {
+   "nome": "escola-barata",
+   "fonte": "5290",
+   "palavras": "75-85"
+  },
+  {
+   "nome": "esquisito-meia-boca",
+   "fonte": "5290",
+   "palavras": "104-124"
+  },
+  {
+   "nome": "quatro-operacoes",
+   "fonte": "5290",
+   "palavras": "135-137",
+   "a": 38.8
+  },
+  {
+   "nome": "licao",
+   "fonte": "5290",
+   "palavras": "159-188"
+  }
+ ],
+ "cortar": {
+  "5290": [
+   "172-173"
+  ]
+ },
+ "headline": "Nem tudo que dá dinheiro vale a pena vender."
+}

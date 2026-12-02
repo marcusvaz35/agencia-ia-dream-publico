@@ -1,0 +1,143 @@
+{
+ "abertura_hist_10bins": [
+  4,
+  23,
+  72,
+  148,
+  209,
+  238,
+  122,
+  36,
+  5,
+  3
+ ],
+ "abertura_delta_medio_quadro": 0.060535506402793954,
+ "abertura_delta_p95": 0.22068965517241387,
+ "lag_quadros_melhor": 6,
+ "corr_rms_abertura": 0.08669527392108485,
+ "desloc_cabelo_dy_std_dx_std_px": [
+  1.5824750513623302,
+  0.7505505383691824
+ ],
+ "desloc_cabelo_dy_range": [
+  -4.4572783155108695,
+  4.729743494532941
+ ],
+ "desloc_sobrancelhas_dy_std_dx_std_px": [
+  1.7179549031804573,
+  0.7033103059458182
+ ],
+ "desloc_sobrancelhas_dy_range": [
+  -5.104285318332888,
+  3.4161204128152978
+ ],
+ "desloc_olhos_dy_std_dx_std_px": [
+  1.8583404683766687,
+  0.40998231279481856
+ ],
+ "desloc_olhos_dy_range": [
+  -4.857121377353504,
+  6.687937840087086
+ ],
+ "desloc_nariz_dy_std_dx_std_px": [
+  2.3573017861533168,
+  1.8142269350031823
+ ],
+ "desloc_nariz_dy_range": [
+  -5.156251393447967,
+  9.323961586318276
+ ],
+ "desloc_bigode_dy_std_dx_std_px": [
+  2.036118365288264,
+  4.158898676883039
+ ],
+ "desloc_bigode_dy_range": [
+  -5.98781926781858,
+  6.865096922246367
+ ],
+ "desloc_queixo_dy_std_dx_std_px": [
+  2.6091368296812587,
+  1.3320233706278244
+ ],
+ "desloc_queixo_dy_range": [
+  -9.421905563962227,
+  10.133311818861579
+ ],
+ "mandibula_dy_std": 2.3902886100104794,
+ "mandibula_dy_range": [
+  -9.12725255999576,
+  5.037544808693016
+ ],
+ "corr_mandibula_abertura": 0.2203042610007734,
+ "bigode_dy_std": 2.400098848210445,
+ "corr_bigode_abertura": -0.2689967459147041,
+ "sobrancelha_dy_std": 0.5621012122822953,
+ "sobrancelha_dy_range": [
+  -3.0915231110388603,
+  1.7146502660910414
+ ],
+ "cabeca_dx_std": 0.7505505383691824,
+ "cabeca_dy_std": 1.5824750513623302,
+ "cabeca_dy_freq_dominante_hz": 0.872093023255814,
+ "piscadas_tempos_s": [
+  0.9,
+  3.0,
+  4.4,
+  5.6,
+  5.97,
+  7.53,
+  8.1,
+  8.53,
+  11.13,
+  12.5,
+  13.3,
+  15.0,
+  15.87,
+  16.67,
+  17.4,
+  18.37,
+  20.13,
+  21.33,
+  22.27,
+  23.6,
+  24.73,
+  25.87,
+  27.17,
+  27.7
+ ],
+ "piscadas_duracao_quadros": [
+  13,
+  8,
+  27,
+  6,
+  13,
+  14,
+  7,
+  10,
+  8,
+  5,
+  5,
+  6,
+  9,
+  9,
+  17,
+  18,
+  18,
+  8,
+  14,
+  9,
+  4,
+  8,
+  5,
+  19
+ ],
+ "eye_min_med_max": [
+  123.0,
+  378.0,
+  559.0
+ ],
+ "pausa_quadros": 0,
+ "pausa_abertura_media": null,
+ "fala_abertura_media": 0.47488800295918787,
+ "rms_pico": -6.188771326036923
+}

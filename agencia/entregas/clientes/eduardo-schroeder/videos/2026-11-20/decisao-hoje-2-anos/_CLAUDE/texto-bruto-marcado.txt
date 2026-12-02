@@ -1,0 +1,21 @@
+#0-16 (0.4s) Você já imaginou hoje, você está acordando e comemorando uma decisão que você tomou há dois anos?
+#17-33 (6.2s) Comemorando a criação de um projeto, de uma empresa que você tomou essa decisão há dois anos?
+#34-54 (10.2s) Pois é, isso é o que está acontecendo hoje aqui na nossa vida, é o que está acontecendo exatamente hoje aqui.
+#55-56 (16.4s) É isso.
+#57-65 (17.1s) Hoje a gente comemora dois anos lá da Ex-Franchise.
+#66-80 (21.8s) Um projeto que a gente queria realmente levar conhecimento, levar e transformar o franchise brasileiro.
+#81-90 (29.0s) Esse é um ponto importante, muita gente pergunta por quê?
+#91-98 (30.8s) Vocês já eram bem-sucedidos no que vocês faziam?
+#99-102 (33.4s) Pra que vocês queriam?
+#103-114 (34.1s) Porque {a} {gente} {gosta} {de} {transformar,} {a} gente gosta de construir coisas.
+#115-129 (38.4s) E a segunda decisão é que hoje também a gente dá o pontapé inicial aqui.
+#130-154 (42.9s) Num projeto da nossa nova Cheirinho Bom, que também foi uma decisão de dois anos, que está inaugurando hoje, Cheirinho Bom, aqui nos Estados Unidos.
+#155-175 (53.9s) Então, imagina, você está aí, parado, sentado, você não toma uma decisão, você não avança, você não escolhe fazer alguma coisa.
+#176-188 (61.1s) Enquanto você não fizer isso, você não vai poder comemorar lá na frente.
+#189-202 (64.6s) Porque se você não toma uma decisão hoje, não tem comemoração lá na frente.
+#203-230 (68.5s) E o mais legal é que tu tá comemorando hoje, mas nossa cabeça já tá de novo, [mais] [à] [frente,] mais à frente, porque a comemoração de hoje
+#231-242 (74.2s) não garante nada do nosso futuro, absolutamente nada, tem que continuar construindo.
+#243-270 (80.9s) Então vai lá, levanta essa bunda, toma novas decisões, construa novas coisas, porque você vai chegar o dia de estar podendo comemorar as suas decisões lá de trás.
+
+[entre colchetes] = cortado automaticamente (muleta ou começo falso repetido)
+{entre chaves} = talvez repetição/correção — decidir (cortar_extra) ou deixar

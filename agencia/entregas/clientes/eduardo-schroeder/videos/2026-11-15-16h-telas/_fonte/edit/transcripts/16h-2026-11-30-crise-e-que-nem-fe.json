@@ -1,0 +1,695 @@
+{
+  "source": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-15-16h-telas/16h-2026-11-30-crise-e-que-nem-fe.mp4",
+  "source_sig": "40029810:1794748275710000000",
+  "stem": "16h-2026-11-30-crise-e-que-nem-fe",
+  "duration": 26.433,
+  "language": "pt",
+  "engine": "mlx-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Crise",
+      "start": 0.0,
+      "end": 0.26,
+      "prob": 0.949
+    },
+    {
+      "text": "que",
+      "start": 0.26,
+      "end": 0.38,
+      "prob": 0.848
+    },
+    {
+      "text": "nem",
+      "start": 0.38,
+      "end": 0.5,
+      "prob": 0.971
+    },
+    {
+      "text": "fé,",
+      "start": 0.5,
+      "end": 0.74,
+      "prob": 0.962
+    },
+    {
+      "text": "só",
+      "start": 0.84,
+      "end": 0.94,
+      "prob": 0.999
+    },
+    {
+      "text": "funciona",
+      "start": 0.94,
+      "end": 1.28,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 1.28,
+      "end": 1.4,
+      "prob": 0.43
+    },
+    {
+      "text": "quem",
+      "start": 1.4,
+      "end": 1.52,
+      "prob": 1.0
+    },
+    {
+      "text": "acredita.",
+      "start": 1.52,
+      "end": 2.04,
+      "prob": 1.0
+    },
+    {
+      "text": "Ninguém",
+      "start": 2.94,
+      "end": 3.3,
+      "prob": 0.94
+    },
+    {
+      "text": "parou",
+      "start": 3.3,
+      "end": 3.54,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 3.54,
+      "end": 3.62,
+      "prob": 1.0
+    },
+    {
+      "text": "beber,",
+      "start": 3.62,
+      "end": 3.82,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 3.98,
+      "end": 4.0,
+      "prob": 0.999
+    },
+    {
+      "text": "vestir,",
+      "start": 4.0,
+      "end": 4.28,
+      "prob": 0.993
+    },
+    {
+      "text": "de",
+      "start": 4.34,
+      "end": 4.4,
+      "prob": 1.0
+    },
+    {
+      "text": "comer,",
+      "start": 4.4,
+      "end": 4.6,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 4.7,
+      "end": 4.76,
+      "prob": 1.0
+    },
+    {
+      "text": "dormir,",
+      "start": 4.76,
+      "end": 4.98,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 5.08,
+      "end": 5.12,
+      "prob": 1.0
+    },
+    {
+      "text": "consumir.",
+      "start": 5.12,
+      "end": 5.46,
+      "prob": 1.0
+    },
+    {
+      "text": "Que",
+      "start": 5.5,
+      "end": 5.58,
+      "prob": 0.986
+    },
+    {
+      "text": "crise",
+      "start": 5.58,
+      "end": 5.84,
+      "prob": 0.996
+    },
+    {
+      "text": "é",
+      "start": 5.84,
+      "end": 5.98,
+      "prob": 1.0
+    },
+    {
+      "text": "essa?",
+      "start": 5.98,
+      "end": 6.18,
+      "prob": 1.0
+    },
+    {
+      "text": "Que",
+      "start": 6.7,
+      "end": 6.88,
+      "prob": 0.998
+    },
+    {
+      "text": "ilusão",
+      "start": 6.88,
+      "end": 7.46,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 7.46,
+      "end": 7.62,
+      "prob": 1.0
+    },
+    {
+      "text": "essa",
+      "start": 7.62,
+      "end": 7.8,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 7.8,
+      "end": 7.9,
+      "prob": 0.901
+    },
+    {
+      "text": "tem",
+      "start": 7.9,
+      "end": 8.0,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 8.0,
+      "end": 8.1,
+      "prob": 0.997
+    },
+    {
+      "text": "crise?",
+      "start": 8.1,
+      "end": 8.22,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 8.44,
+      "end": 8.8,
+      "prob": 0.95
+    },
+    {
+      "text": "falta",
+      "start": 8.8,
+      "end": 9.12,
+      "prob": 1.0
+    },
+    {
+      "text": "dinheiro.",
+      "start": 9.12,
+      "end": 9.5,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 9.72,
+      "end": 9.94,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 9.94,
+      "end": 10.04,
+      "prob": 1.0
+    },
+    {
+      "text": "jeito",
+      "start": 10.04,
+      "end": 10.28,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 10.28,
+      "end": 10.46,
+      "prob": 1.0
+    },
+    {
+      "text": "cada",
+      "start": 10.46,
+      "end": 10.72,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 10.72,
+      "end": 10.84,
+      "prob": 0.999
+    },
+    {
+      "text": "tá",
+      "start": 10.84,
+      "end": 10.94,
+      "prob": 0.822
+    },
+    {
+      "text": "movimentando.",
+      "start": 10.94,
+      "end": 11.46,
+      "prob": 1.0
+    },
+    {
+      "text": "Tem",
+      "start": 11.52,
+      "end": 11.58,
+      "prob": 0.991
+    },
+    {
+      "text": "mais",
+      "start": 11.58,
+      "end": 11.74,
+      "prob": 1.0
+    },
+    {
+      "text": "dinheiro",
+      "start": 11.74,
+      "end": 11.94,
+      "prob": 1.0
+    },
+    {
+      "text": "nas",
+      "start": 11.94,
+      "end": 12.1,
+      "prob": 1.0
+    },
+    {
+      "text": "caixinhas",
+      "start": 12.1,
+      "end": 12.5,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 12.5,
+      "end": 12.6,
+      "prob": 0.996
+    },
+    {
+      "text": "movimentar",
+      "start": 12.6,
+      "end": 13.2,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 13.2,
+      "end": 13.44,
+      "prob": 0.97
+    },
+    {
+      "text": "que",
+      "start": 13.44,
+      "end": 13.52,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 13.52,
+      "end": 13.6,
+      "prob": 1.0
+    },
+    {
+      "text": "nossa",
+      "start": 13.6,
+      "end": 13.74,
+      "prob": 1.0
+    },
+    {
+      "text": "capacidade",
+      "start": 13.74,
+      "end": 14.42,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 14.42,
+      "end": 14.78,
+      "prob": 1.0
+    },
+    {
+      "text": "tomar.",
+      "start": 14.78,
+      "end": 15.7,
+      "prob": 0.998
+    },
+    {
+      "text": "Tem",
+      "start": 16.06,
+      "end": 16.36,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 16.36,
+      "end": 16.58,
+      "prob": 1.0
+    },
+    {
+      "text": "gente",
+      "start": 16.58,
+      "end": 16.78,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 16.78,
+      "end": 16.9,
+      "prob": 1.0
+    },
+    {
+      "text": "consumir",
+      "start": 16.9,
+      "end": 17.36,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 17.36,
+      "end": 17.42,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 17.42,
+      "end": 17.5,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 17.5,
+      "end": 17.56,
+      "prob": 1.0
+    },
+    {
+      "text": "nossa",
+      "start": 17.56,
+      "end": 17.7,
+      "prob": 1.0
+    },
+    {
+      "text": "capacidade",
+      "start": 17.7,
+      "end": 18.12,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 18.12,
+      "end": 18.26,
+      "prob": 1.0
+    },
+    {
+      "text": "produzir.",
+      "start": 18.26,
+      "end": 18.72,
+      "prob": 1.0
+    },
+    {
+      "text": "Então,",
+      "start": 18.9,
+      "end": 19.08,
+      "prob": 0.999
+    },
+    {
+      "text": "pra",
+      "start": 19.18,
+      "end": 19.22,
+      "prob": 0.962
+    },
+    {
+      "text": "empreender,",
+      "start": 19.22,
+      "end": 19.66,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 20.3,
+      "end": 20.5,
+      "prob": 0.904
+    },
+    {
+      "text": "precisa",
+      "start": 20.5,
+      "end": 20.64,
+      "prob": 0.491
+    },
+    {
+      "text": "ter",
+      "start": 20.64,
+      "end": 20.82,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 20.82,
+      "end": 20.9,
+      "prob": 0.999
+    },
+    {
+      "text": "centro",
+      "start": 20.9,
+      "end": 21.08,
+      "prob": 0.314
+    },
+    {
+      "text": "do",
+      "start": 21.08,
+      "end": 21.14,
+      "prob": 0.347
+    },
+    {
+      "text": "IPJ",
+      "start": 21.14,
+      "end": 21.42,
+      "prob": 0.972
+    },
+    {
+      "text": "pra",
+      "start": 21.42,
+      "end": 21.58,
+      "prob": 1.0
+    },
+    {
+      "text": "empreender,",
+      "start": 21.58,
+      "end": 21.92,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 21.98,
+      "end": 22.06,
+      "prob": 0.998
+    },
+    {
+      "text": "precisa",
+      "start": 22.06,
+      "end": 22.24,
+      "prob": 0.999
+    },
+    {
+      "text": "ter",
+      "start": 22.24,
+      "end": 22.34,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 22.34,
+      "end": 22.42,
+      "prob": 0.569
+    },
+    {
+      "text": "atitude",
+      "start": 22.42,
+      "end": 22.9,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 22.9,
+      "end": 23.08,
+      "prob": 1.0
+    },
+    {
+      "text": "querer",
+      "start": 23.08,
+      "end": 23.28,
+      "prob": 1.0
+    },
+    {
+      "text": "fazer.",
+      "start": 23.28,
+      "end": 23.58,
+      "prob": 1.0
+    },
+    {
+      "text": "Então,",
+      "start": 24.031,
+      "end": 24.22,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 24.28,
+      "end": 24.36,
+      "prob": 1.0
+    },
+    {
+      "text": "realidade,",
+      "start": 24.36,
+      "end": 24.66,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 25.04,
+      "end": 25.38,
+      "prob": 1.0
+    },
+    {
+      "text": "sou",
+      "start": 25.38,
+      "end": 25.5,
+      "prob": 1.0
+    },
+    {
+      "text": "maior",
+      "start": 25.5,
+      "end": 25.72,
+      "prob": 0.996
+    },
+    {
+      "text": "que",
+      "start": 25.72,
+      "end": 25.84,
+      "prob": 0.982
+    },
+    {
+      "text": "meus",
+      "start": 25.84,
+      "end": 25.98,
+      "prob": 0.503
+    },
+    {
+      "text": "problemas.",
+      "start": 25.98,
+      "end": 26.26,
+      "prob": 0.998
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.04,
+      "text": "Crise que nem fé, só funciona pra quem acredita."
+    },
+    {
+      "start": 2.94,
+      "end": 5.46,
+      "text": "Ninguém parou de beber, de vestir, de comer, de dormir, de consumir."
+    },
+    {
+      "start": 5.5,
+      "end": 6.18,
+      "text": "Que crise é essa?"
+    },
+    {
+      "start": 6.7,
+      "end": 8.22,
+      "text": "Que ilusão é essa que tem uma crise?"
+    },
+    {
+      "start": 8.44,
+      "end": 9.5,
+      "text": "Não falta dinheiro."
+    },
+    {
+      "start": 9.72,
+      "end": 11.46,
+      "text": "É o jeito que cada um tá movimentando."
+    },
+    {
+      "start": 11.52,
+      "end": 13.2,
+      "text": "Tem mais dinheiro nas caixinhas pra movimentar"
+    },
+    {
+      "start": 13.2,
+      "end": 15.7,
+      "text": "do que a nossa capacidade de tomar."
+    },
+    {
+      "start": 16.06,
+      "end": 18.72,
+      "text": "Tem mais gente pra consumir do que a nossa capacidade de produzir."
+    },
+    {
+      "start": 18.9,
+      "end": 19.66,
+      "text": "Então, pra empreender,"
+    },
+    {
+      "start": 20.3,
+      "end": 21.92,
+      "text": "você precisa ter um centro do IPJ pra empreender,"
+    },
+    {
+      "start": 21.98,
+      "end": 23.58,
+      "text": "você precisa ter a atitude de querer fazer."
+    },
+    {
+      "start": 24.031,
+      "end": 26.26,
+      "text": "Então, na realidade, eu sou maior que meus problemas."
+    }
+  ],
+  "prompt": "Ééé, hum, tipo, né, então... Aí, olha só, sabe?",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.4,
+      -17.4
+    ],
+    "mix_db": -17.5,
+    "used": "mix",
+    "noise_db": -20.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 1
+  },
+  "timing": {
+    "audio_s": 0.42,
+    "whisper_s": 4.47,
+    "total_s": 4.89
+  },
+  "voz_s": 24.44
+}

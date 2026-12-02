@@ -1,0 +1,476 @@
+[
+  {
+    "text": "A",
+    "start": 0,
+    "end": 0.06,
+    "id": "w0"
+  },
+  {
+    "text": "maior",
+    "start": 0.06,
+    "end": 0.31,
+    "id": "w1"
+  },
+  {
+    "text": "praia",
+    "start": 0.47,
+    "end": 0.69,
+    "id": "w2"
+  },
+  {
+    "text": "que",
+    "start": 0.69,
+    "end": 0.88,
+    "id": "w3"
+  },
+  {
+    "text": "você",
+    "start": 0.88,
+    "end": 1.2,
+    "id": "w4"
+  },
+  {
+    "text": "everá",
+    "start": 1.2,
+    "end": 1.57,
+    "id": "w5"
+  },
+  {
+    "text": "chorar",
+    "start": 1.57,
+    "end": 2,
+    "id": "w6"
+  },
+  {
+    "text": "é",
+    "start": 2,
+    "end": 2.1,
+    "id": "w7"
+  },
+  {
+    "text": "agradecer",
+    "start": 2.18,
+    "end": 3.05,
+    "id": "w8"
+  },
+  {
+    "text": "a",
+    "start": 3.12,
+    "end": 3.16,
+    "id": "w9"
+  },
+  {
+    "text": "Deus",
+    "start": 3.16,
+    "end": 3.58,
+    "id": "w10"
+  },
+  {
+    "text": "quando",
+    "start": 3.58,
+    "end": 3.85,
+    "id": "w11"
+  },
+  {
+    "text": "você",
+    "start": 3.85,
+    "end": 4.07,
+    "id": "w12"
+  },
+  {
+    "text": "não",
+    "start": 4.07,
+    "end": 4.24,
+    "id": "w13"
+  },
+  {
+    "text": "vê",
+    "start": 4.25,
+    "end": 4.38,
+    "id": "w14"
+  },
+  {
+    "text": "o",
+    "start": 4.38,
+    "end": 4.42,
+    "id": "w15"
+  },
+  {
+    "text": "que",
+    "start": 4.42,
+    "end": 4.55,
+    "id": "w16"
+  },
+  {
+    "text": "Ele",
+    "start": 4.55,
+    "end": 4.68,
+    "id": "w17"
+  },
+  {
+    "text": "está",
+    "start": 4.68,
+    "end": 4.9,
+    "id": "w18"
+  },
+  {
+    "text": "fazendo.",
+    "start": 4.9,
+    "end": 6,
+    "id": "w19"
+  },
+  {
+    "text": "É",
+    "start": 6,
+    "end": 6.5,
+    "id": "w20"
+  },
+  {
+    "text": "fácil",
+    "start": 6.5,
+    "end": 7,
+    "id": "w21"
+  },
+  {
+    "text": "agradecer",
+    "start": 7,
+    "end": 7.5,
+    "id": "w22"
+  },
+  {
+    "text": "a",
+    "start": 7.5,
+    "end": 8,
+    "id": "w23"
+  },
+  {
+    "text": "Deus",
+    "start": 8,
+    "end": 8.01,
+    "id": "w24"
+  },
+  {
+    "text": "quando",
+    "start": 8.01,
+    "end": 8.56,
+    "id": "w25"
+  },
+  {
+    "text": "ele",
+    "start": 8.56,
+    "end": 8.83,
+    "id": "w26"
+  },
+  {
+    "text": "está",
+    "start": 8.83,
+    "end": 9.29,
+    "id": "w27"
+  },
+  {
+    "text": "indo",
+    "start": 9.29,
+    "end": 9.59,
+    "id": "w28"
+  },
+  {
+    "text": "bem,",
+    "start": 9.7,
+    "end": 11,
+    "id": "w29"
+  },
+  {
+    "text": "mas",
+    "start": 11,
+    "end": 11.27,
+    "id": "w30"
+  },
+  {
+    "text": "quando",
+    "start": 11.27,
+    "end": 11.81,
+    "id": "w31"
+  },
+  {
+    "text": "a",
+    "start": 11.81,
+    "end": 11.9,
+    "id": "w32"
+  },
+  {
+    "text": "porta",
+    "start": 11.9,
+    "end": 12.35,
+    "id": "w33"
+  },
+  {
+    "text": "close,",
+    "start": 12.35,
+    "end": 13,
+    "id": "w34"
+  },
+  {
+    "text": "os",
+    "start": 13,
+    "end": 13.1,
+    "id": "w35"
+  },
+  {
+    "text": "planos",
+    "start": 13.25,
+    "end": 14.05,
+    "id": "w36"
+  },
+  {
+    "text": "falam,",
+    "start": 14.05,
+    "end": 14.85,
+    "id": "w37"
+  },
+  {
+    "text": "você",
+    "start": 15,
+    "end": 15.31,
+    "id": "w38"
+  },
+  {
+    "text": "faz",
+    "start": 15.48,
+    "end": 15.62,
+    "id": "w39"
+  },
+  {
+    "text": "tudo",
+    "start": 15.62,
+    "end": 15.92,
+    "id": "w40"
+  },
+  {
+    "text": "certo,",
+    "start": 15.93,
+    "end": 16.46,
+    "id": "w41"
+  },
+  {
+    "text": "mas",
+    "start": 16.47,
+    "end": 16.59,
+    "id": "w42"
+  },
+  {
+    "text": "ainda",
+    "start": 16.7,
+    "end": 17.08,
+    "id": "w43"
+  },
+  {
+    "text": "está",
+    "start": 17.08,
+    "end": 17.46,
+    "id": "w44"
+  },
+  {
+    "text": "errado.",
+    "start": 17.69,
+    "end": 18,
+    "id": "w45"
+  },
+  {
+    "text": "É",
+    "start": 18,
+    "end": 18.19,
+    "id": "w46"
+  },
+  {
+    "text": "a",
+    "start": 18.19,
+    "end": 18.28,
+    "id": "w47"
+  },
+  {
+    "text": "fé",
+    "start": 18.28,
+    "end": 18.57,
+    "id": "w48"
+  },
+  {
+    "text": "que",
+    "start": 18.57,
+    "end": 18.86,
+    "id": "w49"
+  },
+  {
+    "text": "realmente",
+    "start": 18.86,
+    "end": 19.72,
+    "id": "w50"
+  },
+  {
+    "text": "significa",
+    "start": 19.72,
+    "end": 20.1,
+    "id": "w51"
+  },
+  {
+    "text": "algo.",
+    "start": 20.69,
+    "end": 21,
+    "id": "w52"
+  },
+  {
+    "text": "A",
+    "start": 21,
+    "end": 21.333,
+    "id": "w53"
+  },
+  {
+    "text": "fé",
+    "start": 21.333,
+    "end": 21.667,
+    "id": "w54"
+  },
+  {
+    "text": "no",
+    "start": 21.667,
+    "end": 22,
+    "id": "w55"
+  },
+  {
+    "text": "ar",
+    "start": 22,
+    "end": 22.333,
+    "id": "w56"
+  },
+  {
+    "text": "diz",
+    "start": 22.333,
+    "end": 22.667,
+    "id": "w57"
+  },
+  {
+    "text": "algo",
+    "start": 22.667,
+    "end": 23,
+    "id": "w58"
+  },
+  {
+    "text": "que",
+    "start": 23,
+    "end": 23.27,
+    "id": "w59"
+  },
+  {
+    "text": "a",
+    "start": 23.27,
+    "end": 23.31,
+    "id": "w60"
+  },
+  {
+    "text": "fé",
+    "start": 23.48,
+    "end": 23.77,
+    "id": "w61"
+  },
+  {
+    "text": "no",
+    "start": 23.77,
+    "end": 24.02,
+    "id": "w62"
+  },
+  {
+    "text": "céu",
+    "start": 24.02,
+    "end": 24.53,
+    "id": "w63"
+  },
+  {
+    "text": "não",
+    "start": 24.53,
+    "end": 25.04,
+    "id": "w64"
+  },
+  {
+    "text": "pode.",
+    "start": 25.04,
+    "end": 26,
+    "id": "w65"
+  },
+  {
+    "text": "Ele",
+    "start": 27,
+    "end": 27.31,
+    "id": "w66"
+  },
+  {
+    "text": "diz,",
+    "start": 27.48,
+    "end": 28.09,
+    "id": "w67"
+  },
+  {
+    "text": "Deus,",
+    "start": 28.09,
+    "end": 28.91,
+    "id": "w68"
+  },
+  {
+    "text": "eu",
+    "start": 28.91,
+    "end": 29.09,
+    "id": "w69"
+  },
+  {
+    "text": "confio",
+    "start": 29.17,
+    "end": 30,
+    "id": "w70"
+  },
+  {
+    "text": "em",
+    "start": 30,
+    "end": 30.27,
+    "id": "w71"
+  },
+  {
+    "text": "você.",
+    "start": 30.27,
+    "end": 31,
+    "id": "w72"
+  },
+  {
+    "text": "Eessa",
+    "start": 32,
+    "end": 32.86,
+    "id": "w73"
+  },
+  {
+    "text": "fé",
+    "start": 32.86,
+    "end": 34,
+    "id": "w74"
+  },
+  {
+    "text": "não",
+    "start": 34,
+    "end": 34.19,
+    "id": "w75"
+  },
+  {
+    "text": "vai",
+    "start": 34.69,
+    "end": 35.06,
+    "id": "w76"
+  },
+  {
+    "text": "ser",
+    "start": 35.12,
+    "end": 35.57,
+    "id": "w77"
+  },
+  {
+    "text": "entendida.",
+    "start": 35.57,
+    "end": 37,
+    "id": "w78"
+  }
+]

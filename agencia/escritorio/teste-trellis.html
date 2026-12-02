@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teste do boneco TRELLIS com esqueleto</title>
+<style>html,body{margin:0;height:100%;background:#cfd8e3;font-family:system-ui}#info{position:fixed;left:10px;top:10px;background:#0009;color:#fff;padding:6px 10px;border-radius:8px}
+#bt{position:fixed;left:10px;top:50px;display:flex;gap:6px}#bt button{padding:6px 10px;border-radius:8px;border:0;background:#223;color:#fff;cursor:pointer}</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head><body><div id="info">TRELLIS + esqueleto por código · ?pose=andando|trabalhando|parado · ?ang=graus · ?esq=1 (ossos) · ?t=segundos (congela)</div>
+<div id="bt"></div>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { carregarBonecoTrellis } from './boneco-trellis.js';
+const P = new URLSearchParams(location.search);
+const r = new THREE.WebGLRenderer({ antialias: true }); r.setSize(innerWidth, innerHeight); r.setPixelRatio(devicePixelRatio); r.outputColorSpace = THREE.SRGBColorSpace; document.body.appendChild(r.domElement);
+const cena = new THREE.Scene(); cena.background = new THREE.Color('#cfd8e3');
+cena.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, +(P.get('luz') || 2.4))); const d = new THREE.DirectionalLight(0xffffff, 1.6); d.position.set(2, 4, 3); cena.add(d);
+const chao = new THREE.Mesh(new THREE.CircleGeometry(1.2, 48).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ color: '#aeb9c6' })); cena.add(chao);
+const cam = new THREE.PerspectiveCamera(35, innerWidth / innerHeight, 0.05, 100);
+const ang = (+P.get('ang') || 0) * Math.PI / 180;
+cam.position.set(Math.sin(ang) * 4.2, 1.1, Math.cos(ang) * 4.2);
+const c = new OrbitControls(cam, r.domElement); c.target.set(0, 0.9, 0); c.update();
+let pose = P.get('pose') || 'andando'; const fixo = P.get('t');
+const bt = document.getElementById('bt'); for (const p of ['parado', 'andando', 'trabalhando']) { const b = document.createElement('button'); b.textContent = p; b.onclick = () => pose = p; bt.appendChild(b); }
+const b = await carregarBonecoTrellis('modelos/trellis-masculino/masculino-trellis.glb', { esqueleto: !!P.get('esq') });
+cena.add(b.raiz); if (b.esqueleto) cena.add(b.esqueleto); window.__b = b;
+const rel = new THREE.Clock(); let T = 0;
+(function loop() { const dt = Math.min(rel.getDelta(), 0.05); T += dt; if (fixo !== null) { for (let i = 0; i < 120; i++) b.animar(pose, +fixo, 1.4, +fixo / 120); } else b.animar(pose, T, 1.4, dt); r.render(cena, cam); requestAnimationFrame(loop); })();
+</script></body></html>

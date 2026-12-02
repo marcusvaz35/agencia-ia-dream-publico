@@ -1,0 +1,22 @@
+
+[00:00:00.000 --> 00:00:03.540]   Três coisas que você precisa fazer imediatamente assim que começar a usar o Cloud.
+[00:00:03.660 --> 00:00:08.140]   Muita gente tá deixando de usar o chat GPT e tá migrando pro Cloud porque essa IA tá absurda.
+[00:00:08.140 --> 00:00:13.980]   Se você fizer essas três coisas que eu vou te mostrar aqui no Cloud, você já vai ficar melhor do que 95% das pessoas que estão usando essa ferramenta.
+[00:00:14.040 --> 00:00:17.860]   Primeira coisa que vai fazer é clicar aqui embaixo no seu nome, vir aqui em configurações.
+[00:00:17.960 --> 00:00:21.660]   Agora você vai procurar aqui ó, por capacidades e vai ativar essas duas opções.
+[00:00:21.780 --> 00:00:28.840]   Essas duas opções servem pra lembrar o Cloud ter uma memória sobre você e ser mais eficiente nas suas respostas, cada vez mais personalizado pra você, tá?
+[00:00:29.160 --> 00:00:32.620]   Depois vai ter um botão aqui ó, que tá escrito iniciar importação.
+[00:00:32.920 --> 00:00:38.060]   Você vai clicar em cima disso aqui, vai copiar esse prompt, vai jogar no GPT, no Gemini, em outra IA que você usa.
+[00:00:38.200 --> 00:00:41.640]   A hora que a outra IA gerar a resposta, você vai colar aqui e clicar em adicionar a memória.
+[00:00:41.740 --> 00:00:45.780]   Dessa forma ele vai pegar a memória de outras IAs que você já conversou e trazer pro Cloud pra ser mais assertivo.
+[00:00:45.920 --> 00:00:52.740]   Depois ainda nessa tela você vai vir aqui em conectores e você vai verificar qual dessas ferramentas aqui tá ativado pra você configurar.
+[00:00:52.840 --> 00:00:56.740]   Google Drive, o GitHub, o Notion, o Gmail, o Google Agenda, tudo que você usa no seu dia a dia.
+[00:00:56.740 --> 00:01:03.440]   Dessa forma o Cloud pode te ajudar a te lembrar de compromissos e ser muito mais efetivo no trabalho do dia a dia com essas ferramentas conectadas.
+[00:01:03.540 --> 00:01:11.380]   E a terceira coisa é vir aqui nesse link da Antrop, que é dona do Cloud, que ela tem vários cursos aqui gratuitos pra você aprender Cloud Code,
+[00:01:11.700 --> 00:01:16.300]   aprender Vibe Code, um monte de coisa que pode te deixar ainda mais profissional e é totalmente de graça.
+[00:01:16.580 --> 00:01:23.360]   Mas é aqui que vem o pulo do gato, se você copiar aquele link lá e escrever, dar um print nessa tela aqui, nisso aqui ó, que eu escrevi,
+[00:01:23.440 --> 00:01:30.300]   ele vai pegar todo o conteúdo que tá nesse link e mostrar pra você como que você pode usar as melhores skills, plugins e tudo mais no dia a dia
+[00:01:30.300 --> 00:01:32.160]   pra extrair o melhor do Cloud sobre você.
+[00:01:32.240 --> 00:01:38.040]   Por conta de tudo isso, eu consegui criar uma IA que te ajuda a escalar as vendas do seu produto, tanto na loja física quanto nas vendas online.
+[00:01:38.040 --> 00:01:41.520]   Se você quer receber ela de graça, comenta plano aqui embaixo que eu mando ela aí na tua DM.
+[00:01:41.600 --> 00:01:43.540]   E segue o Gel de Belônia aí pra não perder o próximo vídeo.

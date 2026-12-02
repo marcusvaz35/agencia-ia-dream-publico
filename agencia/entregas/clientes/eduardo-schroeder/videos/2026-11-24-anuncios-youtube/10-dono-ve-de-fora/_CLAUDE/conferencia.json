@@ -1,0 +1,394 @@
+{
+ "versao": "v01",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/10-dono-ve-de-fora/Renders/dono-ve-de-fora_v01.mp4",
+ "molde": "1.0 (24/11/2026)",
+ "inicio": "2026-11-24 13:23:48",
+ "roteiro": {
+  "proibido_na_tela": [],
+  "proibido_na_fala": [],
+  "nome_proibido_na_tela": [],
+  "numero_na_tela_sem_fala": [],
+  "sem_aviso": []
+ },
+ "corte": {
+  "manual_sig": "d9967c7f7e8607d6",
+  "respiros_fechados": 3,
+  "respiros_sobrando": [],
+  "avisos_onda": [
+   "aviso: f01 ('Ele só atrapalha, ele vê de dentro, ele '): o fim em 66.53 s está em cima de fala; pode cortar palavra",
+   "aviso: f02 ('dono vê negócio por fora, dono não vê ne'): o começo em 71.06 s está em cima de fala; pode cortar palavra",
+   "aviso: f04 ('recentemente, eu fui ao Rio, numa dessas'): o começo em 134.22 s está em cima de fala; pode cortar palavra",
+   "aviso: f04 ('recentemente, eu fui ao Rio, numa dessas'): o fim em 138.54 s está em cima de fala; pode cortar palavra",
+   "aviso: f05 ('Tava a minha franqueada sentada num cant'): o fim em 152.72 s está em cima de fala; pode cortar palavra",
+   "aviso: f07 ('Ela, não, tô aqui nesse momento agora, p'): o começo em 165.62 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('Ela tava lá organizando estoque, ela tav'): o começo em 173.67 s está em cima de fala; pode cortar palavra",
+   "aviso: f08 ('Ela tava lá organizando estoque, ela tav'): o fim em 176.93 s está em cima de fala; pode cortar palavra",
+   "aviso: f11 ('E aí, essa mulher nesse nível, cara, olh'): o começo em 226.57 s está em cima de fala; pode cortar palavra",
+   "aviso: f12 ('Ela não organiza nada, ela chega no fina'): o começo em 236.90 s está em cima de fala; pode cortar palavra",
+   "aviso: f12 ('Ela não organiza nada, ela chega no fina'): o fim em 239.79 s está em cima de fala; pode cortar palavra",
+   "aviso: f00 ('eu não gosto franqueado de barriga no ba'): o fim estava colado na palavra seguinte; parou no vale entre as duas em 58.69 s (21 dB abaixo delas), depois da consoante final. O verify_cut ainda marca EDGE-IN-SPEECH nessa borda (a palavra seguinte começa logo depois): é esperado, o fade de 30 ms do render cobre; confira ouvindo"
+  ],
+  "fala_baixa_recuperada": [
+   {
+    "fala": "f03",
+    "de": 82.645,
+    "ate": 82.76,
+    "ganho_db": 7.0
+   },
+   {
+    "fala": "f04",
+    "de": 134.105,
+    "ate": 134.22,
+    "ganho_db": 3.2
+   }
+  ],
+  "fala_baixa_protegida": [],
+  "duracao_fala": 45.29,
+  "trechos": 24
+ },
+ "recortes": [
+  {
+   "de": 0.0,
+   "ate": 1.92,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 1.92,
+   "ate": 5.17,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.7787,
+   "motivo": "maior rosto",
+   "incerto": true,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 5.17,
+   "ate": 9.46,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 9.46,
+   "ate": 14.04,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 14.04,
+   "ate": 18.12,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 18.12,
+   "ate": 20.46,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 20.46,
+   "ate": 22.08,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 22.08,
+   "ate": 31.17,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 31.17,
+   "ate": 34.42,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 34.42,
+   "ate": 36.12,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 36.12,
+   "ate": 36.75,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.3563,
+   "motivo": "maior rosto",
+   "incerto": true,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 36.75,
+   "ate": 42.33,
+   "quem": "eduardo",
+   "tipo": "fechado",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  },
+  {
+   "de": 42.33,
+   "ate": 45.29,
+   "quem": "eduardo",
+   "tipo": "medio",
+   "zoom": 1.0,
+   "motivo": "maior rosto",
+   "incerto": false,
+   "vizinho_cortado": false,
+   "grupo": false,
+   "ajuste": null
+  }
+ ],
+ "texto_da_gravacao": {
+  "ajustes": [],
+  "sobrou": [],
+  "leitor": "vision",
+  "erro": null
+ },
+ "som": {
+  "ganho_db": 7.88,
+  "tipo_normalizacao": "dynamic",
+  "entrada_lufs": -21.89,
+  "saida_lufs": -14.01,
+  "saida_pico": -1.6,
+  "nivel_voz_dbfs": -18.9,
+  "fonte_dos_efeitos": "/Volumes/HD 1TB/Agencia IA Dream/ferramentas/sfx-ceo",
+  "efeitos": [
+   {
+    "tipo": "grave",
+    "t": 34.731,
+    "db": 0.0,
+    "auto": false,
+    "som": "pack-16",
+    "arquivo": "pack-16.wav",
+    "ganho_db": -24.8,
+    "abaixo_da_voz_db": 11.0,
+    "pico_no_arquivo": 0.53
+   },
+   {
+    "tipo": "cartao",
+    "t": 45.291666666666664,
+    "db": 0.0,
+    "auto": true,
+    "som": "pack-12",
+    "arquivo": "pack-12.wav",
+    "ganho_db": -20.9,
+    "abaixo_da_voz_db": 13.0,
+    "pico_no_arquivo": 1.35
+   }
+  ],
+  "avisos": []
+ },
+ "editavel": {
+  "pasta": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/10-dono-ve-de-fora/editavel",
+  "arquivos": [
+   "dono-ve-de-fora_v01.srt",
+   "dono-ve-de-fora_v01.xml",
+   "dono-ve-de-fora_v01_artes.mov",
+   "dono-ve-de-fora_v01_corte-limpo.mp4",
+   "dono-ve-de-fora_v01_efeitos.wav",
+   "dono-ve-de-fora_v01_voz.wav"
+  ],
+  "xml": {
+   "ok": true,
+   "problemas": [],
+   "faixas_video": 2,
+   "faixas_audio": 4,
+   "quadros": 1159,
+   "arquivos": {
+    "file-corte": {
+     "arquivo": "dono-ve-de-fora_v01_corte-limpo.mp4",
+     "quadros": 1159
+    },
+    "file-artes": {
+     "arquivo": "dono-ve-de-fora_v01_artes.mov",
+     "quadros": 1160
+    },
+    "file-voz": {
+     "arquivo": "dono-ve-de-fora_v01_voz.wav",
+     "quadros": 1159
+    },
+    "file-efeitos": {
+     "arquivo": "dono-ve-de-fora_v01_efeitos.wav",
+     "quadros": 1159
+    }
+   }
+  },
+  "tamanho_mb": 80.7
+ },
+ "medidas": {
+  "formato": "1080x1920 24/1 bt709/None",
+  "duracao": 48.29,
+  "tamanho_mb": 19.3,
+  "lufs": -14.0,
+  "pico_dbtp": -1.7
+ },
+ "portao": {
+  "resultado": "PASSOU",
+  "log": "portão · dono-ve-de-fora_v01.mp4 · 48.3 s · 1080x1920\n  quadro preto: nenhum\n  volume: -14.0 LUFS, pico -1.7 dBTP\n  respiros de 0,25 s ou mais: nenhum (o silêncio do fim, 2.9 s, é o fim parado ou o cartão e não conta)\n  texto fora da zona segura ou na borda: nenhum (leitor vision)\n  folha de quadros: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/10-dono-ve-de-fora/_CLAUDE/molde/v01/hf/renders/portao.png\nPASSOU\n"
+ },
+ "dados_pessoais": {
+  "achados": 0,
+  "log": "  lidos 200 de 1160 quadros (26 s)\n  lidos 400 de 1160 quadros (37 s)\n  lidos 600 de 1160 quadros (47 s)\n  lidos 800 de 1160 quadros (56 s)\n  lidos 1000 de 1160 quadros (66 s)\n  lidos 1159 de 1160 quadros (74 s)\nconferir_dados: 1159 quadros lidos (todos os quadros) de dono-ve-de-fora_v01.mp4, 00:00.00 a 00:48.29, leitor vision · 0 achado(s)\n  Nada achado não prova que não tem dado: o leitor erra letra pequena, borrada, girada ou em movimento. Olhe também o primeiro e o último quadro e cada troca de tela.\nrelatório: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/10-dono-ve-de-fora/_CLAUDE/molde/v01/conferir_dados.json\n"
+ },
+ "whisper": {
+  "ouvido": "Eu não gosto franquear barriga no balcão. Ele só atrapalha. Ele vê de dentro, ele não vê de fora. Dono vê negócio por fora. Dono não vê negócio de dentro. Porque você, dentro, você tá ali preparando um café, você tá de costa pro seu cliente abrir. Recentemente eu fui ao Rio, numa dessas palestras, e cheguei numa loja, eu cheguei sem avisar. Tava minha franqueada sentada num cantinho de uma mesa, com um computador ali, trabalhando. Ela, não tô aqui nesse momento agora, porque é um momento que eu sei que é tranquilo, e daqui 40 minutos essa loja não cabe mais ninguém. Ela tava lá organizando estoque, organizando financeiro, chamava o gerente, olha aquela mesa ali, tá demorando. Não foi atendido. Ela tem três lojas nossas no Rio de Janeiro. E aí, essa mulher nesse nível, cara, olhando pra loja de fora. Agora, se ela tá lá dentro, fazendo café, ela não organiza nada. Ela chega no final do dia e fala que ela não tem tempo pra nada.",
+  "igual_pct": 96.8,
+  "diferencas": [
+   "franqueado de → franquear",
+   "amigo → abrir",
+   "a → —",
+   "o → 1",
+   "— → e",
+   "ela estava → —"
+  ],
+  "por_trecho": [
+   {
+    "fala": 0,
+    "roteiro": "eu não gosto franqueado de barriga no balcão,",
+    "ouvido": "Eu não gosto de franquear barriga no balcão.",
+    "faltou": [
+     "franqueado"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 3,
+    "roteiro": "porque você, dentro, você tá ali preparando um café, você tá de costa pro seu cliente, amigo.",
+    "ouvido": "Porque você, dentro, você tá ali preparando um café, você tá de costas pro seu cliente amigo.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": [
+     "costa"
+    ]
+   },
+   {
+    "fala": 5,
+    "roteiro": "Tava a minha franqueada sentada num cantinho de uma mesa,",
+    "ouvido": "Estava minha franqueada sentada num cantinho de uma mesa",
+    "faltou": [
+     "a"
+    ],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 6,
+    "roteiro": "com o computador ali, trabalhando,",
+    "ouvido": "com o computador ali trabalhando.",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   },
+   {
+    "fala": 8,
+    "roteiro": "Ela tava lá organizando estoque, ela tava organizando financeiro,",
+    "ouvido": "Ela estava lá organizando estoque, ela estava organizando o financeiro,",
+    "faltou": [],
+    "muletas_nao_ouvidas": [],
+    "grafia_parecida": []
+   }
+  ],
+  "palavras_faltando": [
+   "fala 0: franqueado",
+   "fala 5: a"
+  ],
+  "muletas_nao_ouvidas": [],
+  "numeros_ditos": [
+   "40"
+  ],
+  "numeros_faltando": []
+ },
+ "leve": {
+  "arquivo": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/10-dono-ve-de-fora/Renders/dono-ve-de-fora_v01-leve.mp4",
+  "tamanho_mb": 7.5
+ },
+ "tempos_s": {
+  "roteiro": 0.0,
+  "transcricao": 0.0,
+  "corte": 54.0,
+  "palavras": 0.0,
+  "recorte": 8.1,
+  "base": 9.8,
+  "cenas": 0.0,
+  "render_artes": 57.6,
+  "texto_da_gravacao": 0.0,
+  "som": 3.5,
+  "final": 14.6,
+  "texto_no_final": 9.8,
+  "editavel": 1.0,
+  "conferencia": 73.9,
+  "leve (em paralelo)": 74.9,
+  "total": 232.3
+ },
+ "avisos": [
+  "rosto de quem fala INCERTO em 1.92-5.17 s, 36.12-36.75 s: confira /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-anuncios-youtube/10-dono-ve-de-fora/_CLAUDE/molde/v01/recortes.jpg e ponha quem_x no roteiro",
+  "palavra do roteiro que o whisper não ouviu nem no trecho isolado (ouvir): ['fala 0: franqueado', 'fala 5: a']"
+ ]
+}

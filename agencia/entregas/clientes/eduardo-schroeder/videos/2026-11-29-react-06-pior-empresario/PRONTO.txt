@@ -1,0 +1,16 @@
+REACT 06 · pior-empresario · PRONTO para conferir (29/11/2026)
+
+Arquivo: /Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-29-react-06-pior-empresario/react-pior-empresario_v01.mp4
+Duração: 61,6 s (gancho 2,7 s + minerado 54,7 s + CTA 4,1 s) · 1080x1920 · 30 fps · 58 MB
+Volume: -14,0 LUFS, pico -1,5 dB · respiros.py: nenhum silêncio >= 0,25 s
+Gancho: G59 "Se você é empresário, precisa ouvir isso." (alt. G43)
+Topo: "encaixe" ya=385, yb=1450 (título "O PIOR TIPO de EMPRESÁRIO" + as 2 imagens inteiras, em 973 px de largura, com o próprio vídeo desfocado nas laterais). Não rodei o "inteiro": pela conta, ele ficaria com 540 px de largura e o conteúdo útil com menos da metade da altura; o encaixe mostra TODAS as imagens e bem maiores.
+Faixas: [[0, 54.87]] (vídeo inteiro; os respiros saíram pela onda)
+Legenda do minerado: [] (ele tem legenda queimada palavra a palavra o tempo todo); gancho e CTA com legenda.
+Desfoque: não há @ do criador na imagem. Mas o B-roll da direita traz a marca d'água "Wow Tech" (outro canal), que ANDA pela imagem de 6,0 a 12,3 s. Como o "borrar" do montar.py vale para o vídeo todo (deixaria uma mancha fixa por 55 s), fiz uma CÓPIA do minerado com 5 caixas de desfoque, cada uma só no seu intervalo (5,7 a 12,7 s): _fonte/minerado-sem-marca.mp4 (o original não foi alterado). O plano aponta para essa cópia. Conferido no arquivo final: a marca não aparece.
+Legenda do post: legenda-instagram.md (sem @, sem o "20%" da fala, com Levítico 19:13).
+
+Dúvidas / avisos:
+- Sugestão para a ferramenta (não mexi): aceitar "de"/"ate" em cada região do "borrar", para não precisar da cópia.
+- Tema perto do react de 23/11 ("empregado feliz") e do nº 08 (aviso da mineração).
+- A fala do vídeo cita "quase 20% de eficiência no mês": é do criador, sem fonte; não repeti na legenda.

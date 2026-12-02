@@ -1,0 +1,646 @@
+{
+ "video": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-casa-de-bolos-carro/_CLAUDE/../Renders/casa-de-bolos-carro_v02.mp4",
+ "saida": "/Volumes/HD 1TB/Agencia IA Dream/entregas/clientes/eduardo-schroeder/videos/2026-11-24-casa-de-bolos-carro/_CLAUDE/../Renders/casa-de-bolos-carro_v02-seco.mp4",
+ "pausa_max": 0.15,
+ "pausa_min": 0.24,
+ "fps": 25.0,
+ "ponto_de_corte": "diferença entre quadros do próprio vídeo",
+ "sfx": null,
+ "voz": null,
+ "limiar_db": -31.0,
+ "fraco_db": -40.6,
+ "cortes": [
+  {
+   "pausa": [
+    2.09,
+    2.41
+   ],
+   "q": [
+    54,
+    58
+   ],
+   "removido": [
+    2.16,
+    2.32
+   ],
+   "dur": 0.16,
+   "sobra": 0.16,
+   "imagem": 9.46,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    6.2,
+    6.65
+   ],
+   "q": [
+    157,
+    164
+   ],
+   "removido": [
+    6.28,
+    6.56
+   ],
+   "dur": 0.28,
+   "sobra": 0.17,
+   "imagem": 18.53,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    20.4,
+    20.85
+   ],
+   "q": [
+    512,
+    519
+   ],
+   "removido": [
+    20.48,
+    20.76
+   ],
+   "dur": 0.28,
+   "sobra": 0.17,
+   "imagem": 14.55,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    21.73,
+    21.99
+   ],
+   "q": [
+    545,
+    547
+   ],
+   "removido": [
+    21.8,
+    21.88
+   ],
+   "dur": 0.08,
+   "sobra": 0.18,
+   "imagem": 2.92,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    36.98,
+    37.32
+   ],
+   "q": [
+    927,
+    931
+   ],
+   "removido": [
+    37.08,
+    37.24
+   ],
+   "dur": 0.16,
+   "sobra": 0.18,
+   "imagem": 10.84,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    48.88,
+    49.12
+   ],
+   "q": [
+    1224,
+    1226
+   ],
+   "removido": [
+    48.96,
+    49.04
+   ],
+   "dur": 0.08,
+   "sobra": 0.16,
+   "imagem": 2.03,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    50.38,
+    50.64
+   ],
+   "q": [
+    1262,
+    1264
+   ],
+   "removido": [
+    50.48,
+    50.56
+   ],
+   "dur": 0.08,
+   "sobra": 0.18,
+   "imagem": 6.96,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    52.25,
+    52.52
+   ],
+   "q": [
+    1308,
+    1311
+   ],
+   "removido": [
+    52.32,
+    52.44
+   ],
+   "dur": 0.12,
+   "sobra": 0.15,
+   "imagem": 2.9,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    59.64,
+    59.92
+   ],
+   "q": [
+    1493,
+    1496
+   ],
+   "removido": [
+    59.72,
+    59.84
+   ],
+   "dur": 0.12,
+   "sobra": 0.16,
+   "imagem": 9.27,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    62.75,
+    63.0
+   ],
+   "q": [
+    1571,
+    1573
+   ],
+   "removido": [
+    62.84,
+    62.92
+   ],
+   "dur": 0.08,
+   "sobra": 0.17,
+   "imagem": 2.67,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    66.26,
+    66.56
+   ],
+   "q": [
+    1658,
+    1661
+   ],
+   "removido": [
+    66.32,
+    66.44
+   ],
+   "dur": 0.12,
+   "sobra": 0.18,
+   "imagem": 9.67,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    72.66,
+    73.09
+   ],
+   "q": [
+    1818,
+    1825
+   ],
+   "removido": [
+    72.72,
+    73.0
+   ],
+   "dur": 0.28,
+   "sobra": 0.15,
+   "imagem": 15.47,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    75.27,
+    75.61
+   ],
+   "q": [
+    1884,
+    1888
+   ],
+   "removido": [
+    75.36,
+    75.52
+   ],
+   "dur": 0.16,
+   "sobra": 0.18,
+   "imagem": 5.41,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    75.92,
+    76.19
+   ],
+   "q": [
+    1900,
+    1903
+   ],
+   "removido": [
+    76.0,
+    76.12
+   ],
+   "dur": 0.12,
+   "sobra": 0.15,
+   "imagem": 9.12,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    80.26,
+    80.53
+   ],
+   "q": [
+    2008,
+    2011
+   ],
+   "removido": [
+    80.32,
+    80.44
+   ],
+   "dur": 0.12,
+   "sobra": 0.15,
+   "imagem": 17.5,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    91.51,
+    91.89
+   ],
+   "q": [
+    2290,
+    2295
+   ],
+   "removido": [
+    91.6,
+    91.8
+   ],
+   "dur": 0.2,
+   "sobra": 0.18,
+   "imagem": 3.47,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    100.72,
+    101.12
+   ],
+   "q": [
+    2520,
+    2526
+   ],
+   "removido": [
+    100.8,
+    101.04
+   ],
+   "dur": 0.24,
+   "sobra": 0.16,
+   "imagem": 16.4,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    126.36,
+    126.62
+   ],
+   "q": [
+    3161,
+    3163
+   ],
+   "removido": [
+    126.44,
+    126.52
+   ],
+   "dur": 0.08,
+   "sobra": 0.18,
+   "imagem": 12.88,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    131.28,
+    131.52
+   ],
+   "q": [
+    3284,
+    3286
+   ],
+   "removido": [
+    131.36,
+    131.44
+   ],
+   "dur": 0.08,
+   "sobra": 0.16,
+   "imagem": 1.4,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    135.84,
+    136.18
+   ],
+   "q": [
+    3398,
+    3402
+   ],
+   "removido": [
+    135.92,
+    136.08
+   ],
+   "dur": 0.16,
+   "sobra": 0.18,
+   "imagem": 4.38,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    139.19,
+    139.45
+   ],
+   "q": [
+    3482,
+    3484
+   ],
+   "removido": [
+    139.28,
+    139.36
+   ],
+   "dur": 0.08,
+   "sobra": 0.18,
+   "imagem": 68.83,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    147.51,
+    147.77
+   ],
+   "q": [
+    3690,
+    3692
+   ],
+   "removido": [
+    147.6,
+    147.68
+   ],
+   "dur": 0.08,
+   "sobra": 0.18,
+   "imagem": 1.79,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    164.91,
+    165.16
+   ],
+   "q": [
+    4125,
+    4127
+   ],
+   "removido": [
+    165.0,
+    165.08
+   ],
+   "dur": 0.08,
+   "sobra": 0.17,
+   "imagem": 4.6,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    186.37,
+    186.63
+   ],
+   "q": [
+    4661,
+    4663
+   ],
+   "removido": [
+    186.44,
+    186.52
+   ],
+   "dur": 0.08,
+   "sobra": 0.18,
+   "imagem": 2.42,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    199.88,
+    200.13
+   ],
+   "q": [
+    4999,
+    5001
+   ],
+   "removido": [
+    199.96,
+    200.04
+   ],
+   "dur": 0.08,
+   "sobra": 0.17,
+   "imagem": 1.75,
+   "inicio": false
+  },
+  {
+   "pausa": [
+    211.41,
+    211.68
+   ],
+   "q": [
+    5287,
+    5290
+   ],
+   "removido": [
+    211.48,
+    211.6
+   ],
+   "dur": 0.12,
+   "sobra": 0.15,
+   "imagem": 2.95,
+   "inicio": false
+  }
+ ],
+ "mantidas": [],
+ "removido_s": 3.52,
+ "duracao_entrada": 259.0,
+ "duracao_saida": 255.48,
+ "mapa": [
+  [
+   0.0,
+   2.16,
+   0.0
+  ],
+  [
+   2.32,
+   6.28,
+   2.16
+  ],
+  [
+   6.56,
+   20.48,
+   6.12
+  ],
+  [
+   20.76,
+   21.8,
+   20.04
+  ],
+  [
+   21.88,
+   37.08,
+   21.08
+  ],
+  [
+   37.24,
+   48.96,
+   36.28
+  ],
+  [
+   49.04,
+   50.48,
+   48.0
+  ],
+  [
+   50.56,
+   52.32,
+   49.44
+  ],
+  [
+   52.44,
+   59.72,
+   51.2
+  ],
+  [
+   59.84,
+   62.84,
+   58.48
+  ],
+  [
+   62.92,
+   66.32,
+   61.48
+  ],
+  [
+   66.44,
+   72.72,
+   64.88
+  ],
+  [
+   73.0,
+   75.36,
+   71.16
+  ],
+  [
+   75.52,
+   76.0,
+   73.52
+  ],
+  [
+   76.12,
+   80.32,
+   74.0
+  ],
+  [
+   80.44,
+   91.6,
+   78.2
+  ],
+  [
+   91.8,
+   100.8,
+   89.36
+  ],
+  [
+   101.04,
+   126.44,
+   98.36
+  ],
+  [
+   126.52,
+   131.36,
+   123.76
+  ],
+  [
+   131.44,
+   135.92,
+   128.6
+  ],
+  [
+   136.08,
+   139.28,
+   133.08
+  ],
+  [
+   139.36,
+   147.6,
+   136.28
+  ],
+  [
+   147.68,
+   165.0,
+   144.52
+  ],
+  [
+   165.08,
+   186.44,
+   161.84
+  ],
+  [
+   186.52,
+   199.96,
+   183.2
+  ],
+  [
+   200.04,
+   211.48,
+   196.64
+  ],
+  [
+   211.6,
+   259.0,
+   208.08
+  ]
+ ],
+ "conferencia": {
+  "duracao_esperada": 255.48,
+  "duracao_video": 255.48,
+  "duracao_audio": 255.48,
+  "quadros_conferidos": 6387,
+  "quadros_no_lugar": 6387,
+  "quadros_fora": [],
+  "trechos_de_som_conferidos": 26,
+  "desvio_som_ms": 0.06,
+  "lufs_final": -14.0,
+  "pico_final_dbtp": -1.58,
+  "pausas_que_sobraram": [
+   [
+    110.05,
+    0.23
+   ],
+   [
+    188.3,
+    0.23
+   ]
+  ]
+ },
+ "ajuste_volume": "linear"
+}

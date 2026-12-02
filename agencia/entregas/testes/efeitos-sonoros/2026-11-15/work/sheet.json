@@ -1,0 +1,15 @@
+{
+ "png": "/Volumes/HD 1TB/Agencia IA Dream/entregas/testes/efeitos-sonoros/2026-11-15/result/folha-espectro-sfx.png",
+ "width": 2000,
+ "height": 1331,
+ "start": 0.0,
+ "end": 10.496,
+ "thumbnails": 21,
+ "labelled_events": 17,
+ "tagged_events": 20,
+ "events": 54,
+ "cuts": 5,
+ "timeline_summary": "react-claude-tokens-sfx.mp4: 0:00.00-0:10.50 (10.5 s). Loudness -14.2 LUFS integrated, true peak -1.6 dBTP, LRA 4.3 LU; loudest 0:05.00-0:08.00 (-12.5 LUFS short-term). 1 stop-down(s)/gap(s): 0:08.65 0.9 s drop. No steady beat grid (pulse clarity 0.12 < 0.15). 1 section(s): 0:00.00-0:10.50 trap beat?, vocal chop, aggressive | voice: voice-over narration. 54 events (5.1/s); 20 tagged (9 voice, 4 whoosh, 2 drum, 2 key, 1 note, 1 hit, 1 ui; tags are hints). Strongest accents over a running bed: 0:09.39 +21 dB, 0:02.49 +17 dB, 0:05.26 +17 dB (sub bass drop). Sync to 5 cuts: 0% have an onset within 1 frame (chance 29%), 100% within 100 ms, median |offset| 44 ms; 0% land on a strong accent (>= 14 dB over the bed) within 1 frame (chance 4%). Sync to 6 cues: 100% have an onset within 40 ms (chance 35%), 100% within 100 ms, median |offset| 20 ms; 50% land on a strong accent (>= 14 dB over the bed) within 40 ms (chance 8%).",
+ "summary": "Wrote /Volumes/HD 1TB/Agencia IA Dream/entregas/testes/efeitos-sonoros/2026-11-15/result/folha-espectro-sfx.png (2000x1331): 0:00.00-0:10.50, 21 frames, 17 of 20 tagged events labelled, 54 event ticks, 5 cut lines. Open it with an image viewer / Read tool.",
+ "text": "Wrote /Volumes/HD 1TB/Agencia IA Dream/entregas/testes/efeitos-sonoros/2026-11-15/result/folha-espectro-sfx.png (2000x1331): 0:00.00-0:10.50, 21 frames, 17 of 20 tagged events labelled, 54 event ticks, 5 cut lines. Open it with an image viewer / Read tool.\n\nTimeline: react-claude-tokens-sfx.mp4: 0:00.00-0:10.50 (10.5 s). Loudness -14.2 LUFS integrated, true peak -1.6 dBTP, LRA 4.3 LU; loudest 0:05.00-0:08.00 (-12.5 LUFS short-term). 1 stop-down(s)/gap(s): 0:08.65 0.9 s drop. No steady beat grid (pulse clarity 0.12 < 0.15). 1 section(s): 0:00.00-0:10.50 trap beat?, vocal chop, aggressive | voice: voice-over narration. 54 events (5.1/s); 20 tagged (9 voice, 4 whoosh, 2 drum, 2 key, 1 note, 1 hit, 1 ui; tags are hints). Strongest accents over a running bed: 0:09.39 +21 dB, 0:02.49 +17 dB, 0:05.26 +17 dB (sub bass drop). Sync to 5 cuts: 0% have an onset within 1 frame (chance 29%), 100% within 100 ms, median |offset| 44 ms; 0% land on a strong accent (>= 14 dB over the bed) within 1 frame (chance 4%). Sync to 6 cues: 100% have an onset within 40 ms (chance 35%), 100% within 100 ms, median |offset| 20 ms; 50% land on a strong accent (>= 14 dB over the bed) within 40 ms (chance 8%)."
+}

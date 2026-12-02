@@ -1,0 +1,75 @@
+{
+ "fonte": "/Users/marcusbrito/Movies/agencia-carro/IMG_3336/IMG_3336-sdr.mp4",
+ "palavras_de": "/Users/marcusbrito/Movies/agencia-carro/IMG_3336/plano.json",
+ "trocar": {
+  "123": "proa",
+  "135": "destino."
+ },
+ "cortar": [
+  "41"
+ ],
+ "headline": "Você nunca vai ter certeza\ndo resultado daqui a 2 anos.\nDo próximo passo, sim.",
+ "headline_ate_bloco": 2,
+ "hl_bottom": 1240,
+ "hl_size": 52,
+ "hl_largura": 940,
+ "leg_y_com_headline": 905,
+ "leg_y": 1150,
+ "leg_size": 96,
+ "rosto_y": 0.27,
+ "pad_ini": 0.04,
+ "pad_fim": 0.06,
+ "gap_max": 0.12,
+ "blocos": [
+  {
+   "nome": "gancho",
+   "palavras": "43-52",
+   "zoom": 1.85,
+   "a": 14.4
+  },
+  {
+   "nome": "desejo",
+   "palavras": "0-22",
+   "zoom": 1.45
+  },
+  {
+   "nome": "verdade",
+   "palavras": "23-30",
+   "zoom": 1.65
+  },
+  {
+   "nome": "vida",
+   "palavras": "31-40",
+   "zoom": 1.65
+  },
+  {
+   "nome": "virada",
+   "palavras": "42-64",
+   "zoom": 1.85,
+   "a": 14.22
+  },
+  {
+   "nome": "aviao",
+   "palavras": "115-135",
+   "zoom": 1.45
+  },
+  {
+   "nome": "sem-ver",
+   "palavras": "142-167",
+   "zoom": 1.65
+  },
+  {
+   "nome": "tempestade",
+   "palavras": "168-187",
+   "zoom": 1.45
+  },
+  {
+   "nome": "chegar",
+   "palavras": "188-199",
+   "zoom": 1.85,
+   "b": 67.5
+  }
+ ],
+ "onda_mais_db": 4,
+ "maiuscula_no_bloco": true
+}

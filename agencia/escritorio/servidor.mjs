@@ -11,6 +11,18 @@ const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '..');
 const PORTA = Number(process.env.PORT) || 5173;
 
+// Endereços aceitos (02/12/2026, contra DNS rebinding): um site malicioso pode fazer o próprio domínio
+// apontar para 127.0.0.1 e, com isso, ler /pedidos, /cerebro, /arquivo e mandar POST /pedido. O navegador
+// continua mandando o nome do site dele no cabeçalho Host, então só atendemos os nomes deste Mac:
+// localhost, os IPs do Tailscale e o nome COMPLETO do Mac no Tailscale (nome.xxx.ts.net), que só valem
+// enquanto o Tailscale está ligado (ver o fim do arquivo), e nomes extras em ESCRITORIO_HOSTS="nome1,nome2".
+// Em ESCRITORIO_HOSTS use só IP ou nome .ts.net: nome curto ou .local qualquer Wi-Fi consegue falsificar.
+// Qualquer outro Host = 403.
+const HOSTS_OK = new Set([`localhost:${PORTA}`, `127.0.0.1:${PORTA}`, `[::1]:${PORTA}`]);
+const comPorta = (h) => (/^(\[[0-9a-f:.]+\]|[^:[\]]+):\d+$/.test(h) ? h : `${h}:${PORTA}`);
+for (const h of String(process.env.ESCRITORIO_HOSTS || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean)) HOSTS_OK.add(comPorta(h));
+const hostOk = (req) => HOSTS_OK.has(String(req.headers.host || '').toLowerCase());
+
 const visivel = (nome) => !nome.startsWith('.'); // ignora ._arquivos do macOS e ocultos
 
 function lerAgentes() {
@@ -263,8 +275,10 @@ function ambienteLimpo() {
 function receberPedido(req, res) {
   const resp = (cod, obj) => { res.writeHead(cod, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }); res.end(JSON.stringify(obj)); };
   const origem = req.headers.origin;
-  if (req.headers['x-pedido-escritorio'] !== '1' || !String(req.headers['content-type'] || '').startsWith('application/json')
-    || (origem && new URL(origem).host !== req.headers.host)) return resp(403, { erro: 'pedido recusado' });
+  let origemOk = true;
+  if (origem) { try { const o = new URL(origem).host.toLowerCase(); origemOk = HOSTS_OK.has(o) && o === String(req.headers.host || '').toLowerCase(); } catch { origemOk = false; } }
+  if (!hostOk(req) || !origemOk || req.headers['x-pedido-escritorio'] !== '1'
+    || !String(req.headers['content-type'] || '').startsWith('application/json')) return resp(403, { erro: 'pedido recusado' });
   let corpo = '';
   req.on('data', (c) => { corpo += c; if (corpo.length > 20000) req.destroy(); });
   req.on('end', () => {
@@ -347,9 +361,12 @@ function servirArquivo(req, res, rel) {
   const tipo = { '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
     '.md': 'text/plain; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.json': 'application/json; charset=utf-8', '.html': 'text/plain; charset=utf-8', '.pdf': 'application/pdf' }[ext] || 'application/octet-stream';
   const tam = fs.statSync(arq).size;
-  const faixa = /bytes=(\d*)-(\d*)/.exec(req.headers.range || '');
-  if (faixa) {
-    const a = faixa[1] ? Number(faixa[1]) : 0; const b = faixa[2] ? Number(faixa[2]) : tam - 1;
+  // Faixa fora do arquivo derrubava o servidor (ERR_OUT_OF_RANGE): agora responde 416.
+  const faixa = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+  if (faixa && (faixa[1] || faixa[2])) {
+    const a = faixa[1] ? Number(faixa[1]) : Math.max(0, tam - Number(faixa[2]));
+    const b = faixa[1] && faixa[2] ? Math.min(Number(faixa[2]), tam - 1) : tam - 1;
+    if (!(a <= b)) { res.writeHead(416, { 'Content-Range': `bytes */${tam}` }); return res.end(); }
     res.writeHead(206, { 'Content-Type': tipo, 'Content-Range': `bytes ${a}-${b}/${tam}`, 'Accept-Ranges': 'bytes', 'Content-Length': b - a + 1 });
     return fs.createReadStream(arq, { start: a, end: b }).pipe(res);
   }
@@ -358,7 +375,16 @@ function servirArquivo(req, res, rel) {
 }
 
 const servidor = http.createServer((req, res) => {
-  const url = decodeURIComponent((req.url || '/').split('?')[0]);
+  // Host de outro site (DNS rebinding) não passa daqui, em nenhuma rota.
+  if (!hostOk(req)) {
+    res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' });
+    return res.end('Endereço não permitido. Abra pelo localhost ou pelo IP do Tailscale.');
+  }
+  // Outros sites não podem embutir nossas respostas (vídeo, imagem, JSON) nas páginas deles.
+  res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  let url;
+  try { url = decodeURIComponent((req.url || '/').split('?')[0]); } catch { res.writeHead(400); return res.end(); }
   if (url === '/pedido' && req.method === 'POST') return receberPedido(req, res);
   if (url === '/pedidos') {
     res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
@@ -396,6 +422,8 @@ servidor.listen(PORTA, '127.0.0.1', () => {
 // ligar; assim, ligar o Tailscale depois basta para o endereço aparecer, sem reiniciar o servidor.
 import('node:os').then((os) => {
   const ouvindo = new Map();
+  let nomeTs = null; // "nome.xxx.ts.net:PORTA" deste Mac; vale só enquanto há IP do Tailscale escutando
+  const tirarNome = () => { if (nomeTs && ouvindo.size === 0) { HOSTS_OK.delete(nomeTs); nomeTs = null; } };
   const conferir = () => {
     const ips = Object.values(os.networkInterfaces()).flat().filter((i) => i && i.family === 'IPv4'
       && /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(i.address)).map((i) => i.address);
@@ -403,11 +431,29 @@ import('node:os').then((os) => {
       if (ouvindo.has(ip)) continue;
       const extra = http.createServer(servidor.listeners('request')[0]);
       ouvindo.set(ip, extra);
-      extra.on('error', (e) => { console.log('Tailscale: não foi possível escutar em', ip, e.code); ouvindo.delete(ip); });
+      HOSTS_OK.add(`${ip}:${PORTA}`);
+      extra.on('error', (e) => { console.log('Tailscale: não foi possível escutar em', ip, e.code); ouvindo.delete(ip); HOSTS_OK.delete(`${ip}:${PORTA}`); tirarNome(); });
       extra.listen(PORTA, ip, () => console.log(`Escritório 3D (Tailscale) em http://${ip}:${PORTA}`));
     }
     for (const [ip, srv] of ouvindo) {
-      if (!ips.includes(ip)) { srv.close(); ouvindo.delete(ip); console.log('Tailscale desligado:', ip); }
+      if (!ips.includes(ip)) { srv.close(); ouvindo.delete(ip); HOSTS_OK.delete(`${ip}:${PORTA}`); console.log('Tailscale desligado:', ip); }
+    }
+    tirarNome();
+    if (ouvindo.size && !nomeTs) nomeTailscale(); // se o nome ainda não veio (Tailscale subindo), tenta de novo em 20 s
+  };
+  // Nome completo do Mac no Tailscale (MagicDNS), ex.: http://nome-do-mac.xxx.ts.net:5173, só enquanto o
+  // Tailscale está ligado. O nome curto NÃO entra: é o mesmo nome Bonjour do Mac e um Wi-Fi hostil consegue falsificá-lo.
+  const nomeTailscale = () => {
+    for (const bin of ['/usr/local/bin/tailscale', '/Applications/Tailscale.app/Contents/MacOS/Tailscale']) {
+      try {
+        const st = JSON.parse(execFileSync(bin, ['status', '--json'], { timeout: 4000, stdio: ['ignore', 'pipe', 'ignore'] }));
+        const dns = String(st.Self?.DNSName || '').toLowerCase().replace(/\.$/, '');
+        if (st.BackendState === 'Running' && ouvindo.size && /^[a-z0-9-]+(\.[a-z0-9-]+)*\.ts\.net$/.test(dns)) {
+          nomeTs = `${dns}:${PORTA}`;
+          HOSTS_OK.add(nomeTs);
+        }
+        return;
+      } catch { /* Tailscale ausente ou desligado: segue só com os IPs */ }
     }
   };
   conferir();
